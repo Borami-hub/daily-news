@@ -1,0 +1,2451 @@
+{
+ "date": "2026-12-02",
+ "headline": "Bright Nights, Quiet Storms and a Satellite Says Goodbye",
+ "teaser": "Can street lights change an animal's genes? Why did the Atlantic get just one hurricane? And what do we lose when an old satellite stops watching Earth?",
+ "articles": [
+  {
+   "id": "n20261202-1",
+   "topic": "Animals",
+   "title": "City Lights Are Rewriting the Genes of Britain's Bats",
+   "dek": "Bright streets make people feel safe, but a new study suggests they are stressing bats and splitting their colonies apart. Can towns be both safe and wildlife-friendly?",
+   "sources": [
+    {
+     "name": "EurekAlert! (University of Exeter), 29 November 2026",
+     "url": "https://www.eurekalert.org/news-releases/1153433"
+    },
+    {
+     "name": "Phys.org, 30 November 2026",
+     "url": "https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html"
+    },
+    {
+     "name": "Next Horizon, 1 December 2026",
+     "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-1-2026.html"
+    }
+   ],
+   "paras": [
+    "For most of human history, night meant darkness. Today, street lamps, floodlit car parks and glowing shop windows mean that many towns are never truly dark, and the change has happened far faster than wildlife can adapt. A new study from the universities of Exeter and Bath, published in the journal Biological Conservation, suggests that this artificial glow does more than disturb animals' behaviour. In one of Britain's most carefully protected mammals, the lesser horseshoe bat, it appears to reach all the way into the genes.",
+    "The lesser horseshoe bat is a tiny insect-eater, weighing roughly as much as a couple of coins, that hunts by echolocation: it sends out high-pitched calls and listens for the echoes that bounce back from moths and flies. Because it flies slowly and close to vegetation, it is especially vulnerable to predators such as owls, so it has evolved to avoid light. The species is a conservation priority in Britain, where its summer colonies often gather in old barns and the roofs of country houses before the bats spread out along hedgerows and woodland edges to feed.",
+    "To measure the short-term effects of light, the researchers ran an experiment in a barn in Somerset. Ten bats were tested on dark nights and ten on nights when the barn was lit to the brightness of a city street. When the team compared which genes were switched on, they found that 251 genes were expressed more strongly in the lit conditions. Many of these genes are linked to repairing damage caused by ultraviolet light and to coping with stress. In other words, being exposed to light appears to push the bats' bodies into a kind of emergency mode.",
+    "The second part of the study looked at a much longer timescale. The team sequenced the whole genomes of nearly 200 bats from 19 sites across England and Wales and compared them with the amount of artificial light around each colony. Bats from more brightly lit areas showed genetic differences in genes connected to vision and brain function. Because the researchers could not run a controlled experiment over many generations, this part of the evidence is a correlation rather than proof of cause. Even so, the pattern suggests that light may be acting as a force of natural selection, quietly favouring some versions of genes over others.",
+    "Perhaps the most worrying finding concerns movement between colonies. Where woodland cover is limited and artificial light is high, the two together seem to act as a barrier that bats are unwilling to cross. Colonies that are cut off from one another can no longer exchange members, so the bats inside them are more likely to breed with close relatives. Over time, this inbreeding can reduce genetic diversity, making a population less able to survive disease or a changing climate, and in the worst cases it can lead to the loss of entire colonies. “Artificial lights have a major impact on both the short-term resilience and long-term persistence of bats,” said Dr Orly Razgour, who led the research.",
+    "Not everyone will see the solution as simple. Street lighting is installed for good reasons: people feel safer walking home along well-lit streets, and drivers can see hazards more clearly. Many councils have replaced old orange lamps with bright white LEDs, which save energy and money but can be more disruptive to wildlife. Critics of strict lighting limits argue that human safety must come first, and that bats are only one of many species competing for attention and funding. It is also true that not all bats respond in the same way; some faster-flying species even feed on the insects that gather around lamps.",
+    "The researchers, however, argue that the choice is not between safety and nature. Co-author Dr Emma Stone recommends reducing light around known bat colonies, creating more unlit areas, planting more woodland and building “dark corridors” that link habitats together. Many of these measures, such as dimming lamps late at night or pointing them downward, cost little. The study's broader message is that pollution is not only about what we put into the air or water. Light, too, can leave a mark, and in this case the mark may be written into the DNA of the animals that share our towns."
+   ],
+   "words": [
+    {
+     "w": "vulnerable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvʌlnərəbəl/",
+     "syl": [
+      "vul",
+      "ner",
+      "a",
+      "ble"
+     ],
+     "def": "easily harmed or attacked, physically or emotionally",
+     "ex": "Young children are more vulnerable to the cold than adults are."
+    },
+    {
+     "w": "echolocation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌekoʊloʊˈkeɪʃən/",
+     "syl": [
+      "ech",
+      "o",
+      "lo",
+      "ca",
+      "tion"
+     ],
+     "def": "finding objects by sending out sounds and listening to the echoes that return",
+     "ex": "Dolphins use echolocation to find fish in dark or muddy water."
+    },
+    {
+     "w": "genome",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈdʒiːnoʊm/",
+     "syl": [
+      "ge",
+      "nome"
+     ],
+     "def": "the complete set of genetic information in a living thing",
+     "ex": "Scientists finished reading the human genome in the early 2000s."
+    },
+    {
+     "w": "correlation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌkɔːrəˈleɪʃən/",
+     "syl": [
+      "cor",
+      "re",
+      "la",
+      "tion"
+     ],
+     "def": "a connection between two things in which one changes when the other does, without proving that one causes the other",
+     "ex": "There is a strong correlation between hours of sleep and test scores."
+    },
+    {
+     "w": "inbreeding",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɪnˌbriːdɪŋ/",
+     "syl": [
+      "in",
+      "breed",
+      "ing"
+     ],
+     "def": "breeding between closely related animals or plants",
+     "ex": "Zoos swap animals with each other to avoid inbreeding."
+    },
+    {
+     "w": "diversity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/daɪˈvɜːrsəti/",
+     "syl": [
+      "di",
+      "ver",
+      "si",
+      "ty"
+     ],
+     "def": "a range of many different types or kinds",
+     "ex": "The coral reef supports a huge diversity of fish."
+    },
+    {
+     "w": "resilience",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/rɪˈzɪliəns/",
+     "syl": [
+      "re",
+      "sil",
+      "i",
+      "ence"
+     ],
+     "def": "the ability to recover quickly from difficulty, damage or stress",
+     "ex": "The forest showed great resilience and grew back within ten years of the fire."
+    },
+    {
+     "w": "persistence",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/pərˈsɪstəns/",
+     "syl": [
+      "per",
+      "sis",
+      "tence"
+     ],
+     "def": "the fact of continuing to exist or happen for a long time",
+     "ex": "The persistence of the drought worried farmers across the region."
+    },
+    {
+     "w": "disruptive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/dɪsˈrʌptɪv/",
+     "syl": [
+      "dis",
+      "rup",
+      "tive"
+     ],
+     "def": "causing trouble that stops something from continuing normally",
+     "ex": "Loud building work next to the school was very disruptive to lessons."
+    },
+    {
+     "w": "habitat",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈhæbɪtæt/",
+     "syl": [
+      "hab",
+      "i",
+      "tat"
+     ],
+     "def": "the natural home or environment of an animal or plant",
+     "ex": "Wetlands are an important habitat for migrating birds."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "A new study from the universities of Exeter and Bath, published in the journal Biological Conservation, suggests that this artificial glow does more than disturb animals' behaviour.",
+     "kind": "Main idea",
+     "note": "This sentence states the passage's central claim: light affects more than behaviour. The next sentence narrows it to genes."
+    },
+    {
+     "para": 2,
+     "text": "Because it flies slowly and close to vegetation, it is especially vulnerable to predators such as owls, so it has evolved to avoid light.",
+     "kind": "Cause → effect",
+     "note": "A chain of causes (slow flight → danger from owls → avoiding light) explains why this species is a good test case."
+    },
+    {
+     "para": 3,
+     "text": "When the team compared which genes were switched on, they found that 251 genes were expressed more strongly in the lit conditions.",
+     "kind": "Key details",
+     "note": "TOEFL factual questions often target exact results like this number and its direction (more strongly, not less)."
+    },
+    {
+     "para": 4,
+     "text": "Because the researchers could not run a controlled experiment over many generations, this part of the evidence is a correlation rather than proof of cause.",
+     "kind": "Hedging",
+     "note": "Hedging language signals how strong a claim is, which is a common basis for inference questions."
+    },
+    {
+     "para": 5,
+     "text": "Where woodland cover is limited and artificial light is high, the two together seem to act as a barrier that bats are unwilling to cross.",
+     "kind": "Cause → effect",
+     "note": "Two conditions combine to create one effect; notice that both are needed."
+    },
+    {
+     "para": 7,
+     "text": "The researchers, however, argue that the choice is not between safety and nature.",
+     "kind": "Author's view",
+     "note": "“However” answers the critics in paragraph 6 and introduces the researchers' position."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word “favouring” in paragraph 4 is closest in meaning to",
+     "opts": [
+      "asking a kindness of",
+      "giving an advantage to",
+      "preferring to spend time with",
+      "looking similar to"
+     ],
+     "a": 1,
+     "why": "Natural selection “favours” some gene versions by helping them survive and spread, so the word means giving them an advantage.",
+     "evidence": "quietly favouring some versions of genes over others",
+     "optWhy": [
+      "Wrong: another meaning of the word. “Ask a favour” means asking someone for help, but natural selection cannot ask genes for anything.",
+      "Correct. “favouring some versions of genes over others” = giving some versions an advantage, which is what natural selection does.",
+      "Wrong: another meaning of the word. People “favour” friends they like, but the paragraph is about genes surviving, not about liking.",
+      "Wrong: another meaning of the word. In informal English a child may “favour” (look like) a parent, but “favouring … over others” describes choosing, not resemblance."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Even so, the pattern suggests that light may be acting as a force of natural selection, quietly favouring some versions of genes over others.",
+       "hl": "favouring some versions of genes over others"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“Favouring” is in the last sentence of paragraph 4, right after “a force of natural selection”."
+      },
+      {
+       "t": "Use the context",
+       "x": "Natural selection helps some genes survive and spread more than others, so “favouring … over others” means giving them an edge."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "“Ask a favour”, “like someone more” and “look like” are real uses of favour, but genes cannot be asked, liked or resembled here."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what did the researchers find in the Somerset barn experiment?",
+     "opts": [
+      "Light caused 251 of the bats' stress-related genes to switch off completely.",
+      "Bats kept in darkness showed more signs of ultraviolet damage.",
+      "Bats in the lit barn left early to hunt in darker places.",
+      "Many genes linked to stress and repair were more active under light."
+     ],
+     "a": 3,
+     "why": "Paragraph 3 says 251 genes were expressed more strongly under light, and many were linked to repairing UV damage and coping with stress.",
+     "evidence": "they found that 251 genes were expressed more strongly in the lit conditions",
+     "optWhy": [
+      "Wrong: reversed. The genes were “expressed more strongly” (switched on more), not switched off.",
+      "Wrong: detail swapped. The repair genes were more active in the lit barn, not in darkness; nothing says dark-kept bats had UV damage.",
+      "Wrong: not mentioned. The paragraph compares gene activity; it says nothing about bats leaving the barn or where they hunted.",
+      "Correct. “251 genes were expressed more strongly in the lit conditions” and were “linked to repairing damage … and to coping with stress” = more active under light."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "When the team compared which genes were switched on, they found that 251 genes were expressed more strongly in the lit conditions.",
+       "hl": "251 genes were expressed more strongly in the lit conditions"
+      },
+      {
+       "para": 3,
+       "text": "Many of these genes are linked to repairing damage caused by ultraviolet light and to coping with stress.",
+       "hl": "repairing damage caused by ultraviolet light and to coping with stress"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the experiment",
+       "x": "Paragraph 3 describes the Somerset barn test: ten bats in the dark and ten under street-level light."
+      },
+      {
+       "t": "Locate the result",
+       "x": "The key result is “251 genes were expressed more strongly in the lit conditions”, linked to UV repair and stress."
+      },
+      {
+       "t": "Check direction and group",
+       "x": "Reject options that reverse the direction (switched off) or swap the groups (dark bats damaged)."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 2,
+     "q": "According to paragraph 2, all of the following are true of the lesser horseshoe bat EXCEPT:",
+     "opts": [
+      "It usually hunts over open, brightly lit fields.",
+      "It finds its prey by listening to returning echoes.",
+      "Its slow flight puts it at risk from owls.",
+      "Its summer colonies often gather in old buildings."
+     ],
+     "a": 0,
+     "why": "The bat flies close to vegetation and has evolved to avoid light, so hunting over open, brightly lit fields is the opposite of what paragraph 2 says.",
+     "evidence": "Because it flies slowly and close to vegetation",
+     "optWhy": [
+      "Correct (this is the false statement). The bat flies “close to vegetation” and “has evolved to avoid light”, and it feeds along “hedgerows and woodland edges”, not open lit fields.",
+      "Wrong: this is true. It “listens for the echoes that bounce back from moths and flies”.",
+      "Wrong: this is true. “Because it flies slowly … it is especially vulnerable to predators such as owls.”",
+      "Wrong: this is true. “Its summer colonies often gather in old barns and the roofs of country houses.”"
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Because it flies slowly and close to vegetation, it is especially vulnerable to predators such as owls, so it has evolved to avoid light.",
+       "hl": "close to vegetation"
+      },
+      {
+       "para": 2,
+       "text": "The species is a conservation priority in Britain, where its summer colonies often gather in old barns and the roofs of country houses before the bats spread out along hedgerows and woodland edges to feed.",
+       "hl": "hedgerows and woodland edges"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the EXCEPT carefully",
+       "x": "You need the one statement that paragraph 2 does NOT support."
+      },
+      {
+       "t": "Tick off what is stated",
+       "x": "Echoes, slow flight and owls, and colonies in old barns are all stated in paragraph 2."
+      },
+      {
+       "t": "Spot the contradiction",
+       "x": "“Open, brightly lit fields” clashes with “close to vegetation” and “evolved to avoid light”."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the genome study of nearly 200 bats?",
+     "opts": [
+      "It proved that light directly changes the structure of bats' brains.",
+      "It was carried out on bats kept in a barn for many generations.",
+      "Its conclusions about cause should be treated with some caution.",
+      "It found no genetic differences between bats at lit and dark sites."
+     ],
+     "a": 2,
+     "why": "Because the genome evidence is only a correlation rather than proof of cause, its claims about light causing genetic change must be treated cautiously.",
+     "evidence": "this part of the evidence is a correlation rather than proof of cause",
+     "optWhy": [
+      "Wrong: too extreme. The paragraph says the evidence is “a correlation rather than proof of cause”, so nothing was proved.",
+      "Wrong: detail confused. The barn experiment is in paragraph 3; the genome study used wild bats “from 19 sites”, and the team “could not run a controlled experiment over many generations”.",
+      "Correct. “a correlation rather than proof of cause” and “the pattern suggests” imply that the link is likely but not certain, so caution is needed.",
+      "Wrong: contradicts the text. “Bats from more brightly lit areas showed genetic differences in genes connected to vision and brain function.”"
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Because the researchers could not run a controlled experiment over many generations, this part of the evidence is a correlation rather than proof of cause.",
+       "hl": "a correlation rather than proof of cause"
+      },
+      {
+       "para": 4,
+       "text": "Bats from more brightly lit areas showed genetic differences in genes connected to vision and brain function.",
+       "hl": "showed genetic differences"
+      },
+      {
+       "para": 3,
+       "text": "To measure the short-term effects of light, the researchers ran an experiment in a barn in Somerset.",
+       "hl": "an experiment in a barn in Somerset"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the genome study",
+       "x": "Paragraph 4 describes sequencing nearly 200 bats from 19 sites."
+      },
+      {
+       "t": "Notice the hedging",
+       "x": "“Correlation rather than proof of cause” and “suggests” signal that the authors are being careful."
+      },
+      {
+       "t": "Reject overstatements",
+       "x": "“Proved” is too strong, and “no differences” contradicts the paragraph."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention that “some faster-flying species even feed on the insects that gather around lamps” in paragraph 6?",
+     "opts": [
+      "To show that bat species react to light in different ways",
+      "To argue that street lamps are good for bat populations overall",
+      "To explain why lesser horseshoe bats are drawn towards lamps",
+      "To suggest that councils should install more white LED lamps"
+     ],
+     "a": 0,
+     "why": "The example directly supports the claim just before it: “not all bats respond in the same way”.",
+     "evidence": "It is also true that not all bats respond in the same way",
+     "optWhy": [
+      "Correct. The example illustrates “not all bats respond in the same way”: some species even benefit from insects around lamps.",
+      "Wrong: too extreme. One example about some species does not show lamps help bats “overall”; the rest of the passage describes harm.",
+      "Wrong: contradicts the text. Lesser horseshoe bats have “evolved to avoid light” (paragraph 2); the example is about other, faster species.",
+      "Wrong: not the purpose. White LEDs are mentioned as possibly “more disruptive to wildlife”, not recommended."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "It is also true that not all bats respond in the same way; some faster-flying species even feed on the insects that gather around lamps.",
+       "hl": "not all bats respond in the same way"
+      },
+      {
+       "para": 2,
+       "text": "Because it flies slowly and close to vegetation, it is especially vulnerable to predators such as owls, so it has evolved to avoid light.",
+       "hl": "it has evolved to avoid light"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "It ends paragraph 6, after a semicolon."
+      },
+      {
+       "t": "Look at what comes before",
+       "x": "The first half of the sentence makes a claim: “not all bats respond in the same way”; the example supports it."
+      },
+      {
+       "t": "Check the species",
+       "x": "The example is about faster-flying species, not lesser horseshoe bats, which avoid light."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Disease and a changing climate are the main reasons that bat colonies become inbred and die out.",
+      "Inbreeding is a smaller danger to most bat colonies than disease or climate change.",
+      "Once inbreeding begins, entire colonies are usually lost within just a few years.",
+      "Inbreeding can weaken a population against threats and may even wipe out whole colonies."
+     ],
+     "a": 3,
+     "why": "The sentence says inbreeding reduces diversity, which makes populations less able to cope with disease or climate change, and can sometimes destroy whole colonies.",
+     "evidence": "this inbreeding can reduce genetic diversity",
+     "optWhy": [
+      "Wrong: cause and effect reversed. In the sentence, inbreeding makes the population less able to survive disease; disease does not cause the inbreeding.",
+      "Wrong: comparison not in the text. The sentence never ranks inbreeding against disease or climate change.",
+      "Wrong: too extreme and time changed. The text says “over time” and “in the worst cases”, not “usually” within “a few years”.",
+      "Correct. “less able to survive disease or a changing climate” = weaker ability to cope with threats; “in the worst cases … the loss of entire colonies” = may even wipe out whole colonies."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Over time, this inbreeding can reduce genetic diversity, making a population less able to survive disease or a changing climate, and in the worst cases it can lead to the loss of entire colonies.",
+       "hl": "in the worst cases it can lead to the loss of entire colonies"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Break the sentence into parts",
+       "x": "Cause: inbreeding reduces diversity. Effect 1: less able to survive threats. Effect 2: worst case, colonies lost."
+      },
+      {
+       "t": "Keep the direction",
+       "x": "Inbreeding is the cause; disease and climate are the threats it makes harder to survive."
+      },
+      {
+       "t": "Watch the limiting words",
+       "x": "“Can”, “over time” and “in the worst cases” rule out “usually” and “within a few years”."
+      }
+     ],
+     "highlight": "Over time, this inbreeding can reduce genetic diversity, making a population less able to survive disease or a changing climate, and in the worst cases it can lead to the loss of entire colonies."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261202-1-k1",
+     "tag": "The species",
+     "fact": "The lesser horseshoe bat flies slowly close to vegetation and has evolved to avoid light.",
+     "q": "Why does the lesser horseshoe bat avoid light?",
+     "opts": [
+      "Light hurts its eyes",
+      "Its slow flight makes it easy prey for owls",
+      "Insects avoid lit areas"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-1-k2",
+     "tag": "Barn test",
+     "fact": "Under street-level light, 251 genes linked to stress and UV repair became more active.",
+     "q": "What happened to 251 genes under light?",
+     "opts": [
+      "They became more active",
+      "They switched off",
+      "They disappeared"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261202-1-k3",
+     "tag": "Genomes",
+     "fact": "Bats from brighter areas showed genetic differences in genes for vision and brain function, but this is a correlation.",
+     "q": "What kind of evidence did the genome study give?",
+     "opts": [
+      "Proof of cause",
+      "A correlation",
+      "No evidence"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-1-k4",
+     "tag": "Barriers",
+     "fact": "Little woodland plus bright light acts as a barrier, isolating colonies and leading to inbreeding.",
+     "q": "What can isolated colonies lead to?",
+     "opts": [
+      "More food",
+      "Inbreeding",
+      "Faster flight"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-1-k5",
+     "tag": "Solutions",
+     "fact": "Researchers suggest dimming lights, creating unlit areas and building dark corridors between habitats.",
+     "q": "Which is a suggested solution?",
+     "opts": [
+      "Brighter white LEDs",
+      "Dark corridors linking habitats",
+      "Moving bats to zoos"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Light and bats",
+    "question": "Can towns be safe and wildlife-friendly?",
+    "branches": [
+     {
+      "title": "The bat",
+      "paras": "1–2",
+      "blanks": [
+       "evolved to avoid light"
+      ],
+      "kps": [
+       "n20261202-1-k1"
+      ]
+     },
+     {
+      "title": "Short-term stress",
+      "paras": "3",
+      "blanks": [
+       "251 genes more active"
+      ],
+      "kps": [
+       "n20261202-1-k2"
+      ]
+     },
+     {
+      "title": "Long-term change",
+      "paras": "4–5",
+      "blanks": [
+       "correlation, not proof",
+       "colonies cut off"
+      ],
+      "kps": [
+       "n20261202-1-k3",
+       "n20261202-1-k4"
+      ]
+     },
+     {
+      "title": "Safety vs nature",
+      "paras": "6–7",
+      "blanks": [
+       "dark corridors"
+      ],
+      "kps": [
+       "n20261202-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "bats moved into city zoos",
+     "light helps lesser horseshoe bats hunt"
+    ]
+   },
+   "summary": {
+    "intro": "A new study suggests that artificial light at night affects lesser horseshoe bats in Britain.",
+    "model": "Artificial light appears to stress lesser horseshoe bats and may shape their genes, while bright, treeless areas cut colonies off from each other. However, because lights keep people safe, researchers suggest cheap measures such as dimming and dark corridors.",
+    "options": [
+     {
+      "t": "Under street-level light, bats showed a stress response in hundreds of genes.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the main short-term finding in paragraph 3.",
+      "para": 3,
+      "evidence": "251 genes were expressed more strongly in the lit conditions"
+     },
+     {
+      "t": "Light and limited woodland may isolate colonies, leading to inbreeding and possible colony loss.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the most worrying long-term finding (paragraph 5).",
+      "para": 5,
+      "evidence": "the two together seem to act as a barrier that bats are unwilling to cross"
+     },
+     {
+      "t": "Researchers argue that cheap changes, such as dimming lights and creating dark corridors, can protect bats without sacrificing safety.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the passage's conclusion about solutions (paragraph 7).",
+      "para": 7,
+      "evidence": "the choice is not between safety and nature"
+     },
+     {
+      "t": "The bats' summer colonies often gather in old barns and the roofs of country houses.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but only a background detail about where the bats live.",
+      "para": 2,
+      "evidence": "its summer colonies often gather in old barns and the roofs of country houses"
+     },
+     {
+      "t": "The government has already banned bright street lights near all bat colonies.",
+      "ok": false,
+      "type": "not",
+      "why": "No ban is mentioned anywhere in the passage.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The genome study proved that light directly causes changes in bats' brains.",
+      "ok": false,
+      "type": "contra",
+      "why": "The passage says the evidence is a correlation, not proof of cause.",
+      "para": 4,
+      "evidence": "a correlation rather than proof of cause"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think cities should turn off most outdoor lights after midnight to save energy and protect animals. Others think lights should stay on all night for safety. Which do you prefer, and why? Use specific reasons and examples.",
+    "hint": "Give your view; add one reason about safety or energy and one about wildlife (use the bat study); end with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Dr. Lewis: This week we read about a study showing that artificial light at night stresses bats and may even change their genes. Many towns now face a choice. Some people argue that bright street lighting is essential for public safety and should not be reduced. Others say towns should switch off or dim many lights at night to protect wildlife. Which approach do you support, and why?\nGrace: “I think safety must come first. If a street is dark, people, especially those walking home late, feel nervous and accidents are more likely. Bats are important, but we can protect them in the countryside rather than in busy town centres.”\nLeo: “I disagree. Most streets are lit all night even when nobody is using them. Dimming lamps after midnight or pointing them downward would cost very little and would help animals a lot. We do not need to choose between people and nature.”",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact from the passage.",
+     "Respond to Grace or Leo by name and add an idea they did not mention.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "n20261202-2",
+   "topic": "Nature",
+   "title": "One Hurricane in a Whole Season: What the Quiet Atlantic Teaches Us",
+   "dek": "The 2026 Atlantic hurricane season produced just one hurricane, the fewest since 1925. Is a quiet year good news, or a dangerous reason to relax?",
+   "sources": [
+    {
+     "name": "Jax Today, 30 November 2026",
+     "url": "https://jaxtoday.org/2026/11/30/quiet-hurricane-season-2026/"
+    },
+    {
+     "name": "Fox10 News, 30 November 2026",
+     "url": "https://www.fox10tv.com/2026/11/30/2026-hurricane-season-ends-one-quietest-record-isaias-proved-it-only-takes-one/"
+    },
+    {
+     "name": "AccuWeather, 9 November 2026",
+     "url": "https://www.accuweather.com/en/hurricane/2026-atlantic-hurricane-season-is-over/1955742"
+    },
+    {
+     "name": "CBS News / AP, 12 September 2026",
+     "url": "https://www.cbsnews.com/news/atlantic-hurricane-season-record-low-el-nino/"
+    }
+   ],
+   "paras": [
+    "Every year, from 1 June to 30 November, people living along the coasts of the United States, Mexico and the Caribbean keep one eye on the weather forecast. Based on the 1991–2020 average, an Atlantic hurricane season brings around fourteen named storms, seven of which grow into hurricanes and three into major hurricanes. The 2026 season, which officially ended on 30 November, broke that pattern dramatically. Only ten named storms formed, and just one of them, Hurricane Isaias, became a hurricane. It was the first season with a single hurricane since 1925.",
+    "The season was strange from the start. For months, storms formed, weakened and disappeared before they could grow. The first hurricane did not appear until 8 October, the latest start to a season in more than a century. Scientists measure a season's overall strength using a number called accumulated cyclone energy, or ACE, which combines how many storms form, how strong they become and how long they last. By the end of November, the Atlantic had produced only about 16 percent of its average ACE, the lowest total since 1983.",
+    "The main explanation lies thousands of kilometres away, in the Pacific Ocean. This year a strong El Niño developed earlier than usual. El Niño is a natural, temporary warming of the surface waters in the central and eastern tropical Pacific, and it reshapes wind patterns around the world. Over the Atlantic, it produced record-high vertical wind shear, a sharp change in wind speed or direction at different heights. Shear tilts and tears apart young storms before they can organise into the tall, spinning columns that hurricanes need. Dry air and dust blowing from the Sahara added to the problem. Remarkably, the Atlantic's waters remained unusually warm, which normally fuels storms, but the warmth could not overcome these hostile conditions.",
+    "The conditions that starved the Atlantic of storms fed them in the Pacific. The same El Niño helped the eastern Pacific break seasonal hurricane records; by early November, the central and eastern Pacific had produced 24 named storms, 13 of them hurricanes. The contrast is a reminder that the ocean and the atmosphere work as one connected system. A change in one ocean basin can calm the weather on one side of a continent while stirring it up on the other.",
+    "The quiet season also embarrassed the forecasters. In April, the team at Colorado State University predicted that the season's ACE would reach 73 percent of average; by July and August, they had lowered the figure to 41 percent. The real total, 16 percent, was far below even the revised forecast. The researchers themselves acknowledge that their models explain only about 50 to 60 percent of the year-to-year changes in hurricane activity. Some people see this as proof that seasonal forecasts are unreliable. Others argue that the forecasts pointed in the right direction, and that predicting the weather months ahead will always involve uncertainty.",
+    "It would be a mistake, however, to call the season harmless. Isaias strengthened into a Category 3 storm over the Gulf of Mexico and struck the Florida Panhandle near the town of Destin on 9 October as a Category 2 hurricane, with winds of about 105 miles per hour. Around 450,000 homes and businesses in Florida lost power, and people died in both Florida and Alabama. Three tropical storms had also made landfall on the Gulf Coast earlier in the year. For the families affected, the season's record-low statistics meant very little. As emergency managers often say, it only takes one storm.",
+    "Experts also warn against reading too much into a single quiet year. El Niño events usually fade within a year or two, and scientists expect this one to weaken during 2027. If the Atlantic stays warm while the wind shear disappears, the conditions that suppressed storms this year could be replaced by ones that favour them. Colorado State University will publish its first full forecast for the 2027 season in April. Until then, the lesson of 2026 may be less about the storms that did not happen and more about the danger of letting a calm year make people careless."
+   ],
+   "words": [
+    {
+     "w": "suppress",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/səˈpres/",
+     "syl": [
+      "sup",
+      "press"
+     ],
+     "def": "to stop something from growing, developing or being expressed",
+     "ex": "Some medicines suppress the body's natural reaction to pain."
+    },
+    {
+     "w": "accumulate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈkjuːmjəleɪt/",
+     "syl": [
+      "ac",
+      "cu",
+      "mu",
+      "late"
+     ],
+     "def": "to gradually increase in amount over a period of time",
+     "ex": "Dust will accumulate on the shelves if nobody cleans them."
+    },
+    {
+     "w": "temporary",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈtempəreri/",
+     "syl": [
+      "tem",
+      "po",
+      "rar",
+      "y"
+     ],
+     "def": "lasting for only a limited period of time",
+     "ex": "The road closure is only temporary while workers repair the bridge."
+    },
+    {
+     "w": "acknowledge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əkˈnɑːlɪdʒ/",
+     "syl": [
+      "ac",
+      "knowl",
+      "edge"
+     ],
+     "def": "to accept or admit that something is true",
+     "ex": "The coach was willing to acknowledge that the team had played badly."
+    },
+    {
+     "w": "uncertainty",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ʌnˈsɜːrtənti/",
+     "syl": [
+      "un",
+      "cer",
+      "tain",
+      "ty"
+     ],
+     "def": "a situation in which something is not known or not sure",
+     "ex": "There is still some uncertainty about the date of the final exam."
+    },
+    {
+     "w": "revise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈvaɪz/",
+     "syl": [
+      "re",
+      "vise"
+     ],
+     "def": "to change an estimate, plan or opinion because of new information",
+     "ex": "The company had to revise its sales targets after a slow summer."
+    },
+    {
+     "w": "wind shear",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈwɪnd ʃɪr/",
+     "syl": [
+      "wind",
+      "shear"
+     ],
+     "def": "a sudden change in wind speed or direction over a short distance or between different heights",
+     "ex": "Strong wind shear near the airport made the landing difficult."
+    },
+    {
+     "w": "landfall",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈlændfɔːl/",
+     "syl": [
+      "land",
+      "fall"
+     ],
+     "def": "the moment when a storm moving over the sea reaches land",
+     "ex": "The typhoon is expected to make landfall early on Sunday morning."
+    },
+    {
+     "w": "basin",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈbeɪsən/",
+     "syl": [
+      "ba",
+      "sin"
+     ],
+     "def": "a large area of ocean or land where water or storms are studied as one region",
+     "ex": "The Atlantic basin usually sees most of its hurricanes in September."
+    },
+    {
+     "w": "atmosphere",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈætməsfɪr/",
+     "syl": [
+      "at",
+      "mos",
+      "phere"
+     ],
+     "def": "the layer of gases that surrounds the Earth",
+     "ex": "Volcanic ash can stay in the atmosphere for months after an eruption."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "It was the first season with a single hurricane since 1925.",
+     "kind": "Key details",
+     "note": "A short, striking fact that shows how unusual the season was; expect factual questions on such records."
+    },
+    {
+     "para": 2,
+     "text": "Scientists measure a season's overall strength using a number called accumulated cyclone energy, or ACE, which combines how many storms form, how strong they become and how long they last.",
+     "kind": "Key details",
+     "note": "TOEFL passages often define a technical term in one sentence; questions then test whether you understood the definition."
+    },
+    {
+     "para": 3,
+     "text": "The main explanation lies thousands of kilometres away, in the Pacific Ocean.",
+     "kind": "Topic sentence",
+     "note": "This topic sentence announces the cause that the rest of the paragraph explains."
+    },
+    {
+     "para": 4,
+     "text": "The contrast is a reminder that the ocean and the atmosphere work as one connected system.",
+     "kind": "Interpretation",
+     "note": "The author turns an example into a general idea, which is often the target of inference questions."
+    },
+    {
+     "para": 5,
+     "text": "Others argue that the forecasts pointed in the right direction, and that predicting the weather months ahead will always involve uncertainty.",
+     "kind": "Critical thinking",
+     "note": "“Some … Others …” presents two views; be ready to identify which view each statement supports."
+    },
+    {
+     "para": 6,
+     "text": "It would be a mistake, however, to call the season harmless.",
+     "kind": "Author's view",
+     "note": "“However” signals a turn: the record-low numbers do not mean the season was safe."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word “hostile” in paragraph 3 is closest in meaning to",
+     "opts": [
+      "unfriendly towards people",
+      "belonging to an enemy army",
+      "unfavourable",
+      "unexpected"
+     ],
+     "a": 2,
+     "why": "The “hostile conditions” are wind shear, dry air and dust, which make it hard for storms to form, so they are unfavourable.",
+     "evidence": "but the warmth could not overcome these hostile conditions",
+     "optWhy": [
+      "Wrong: another meaning of the word. A hostile person is unfriendly, but here the word describes weather conditions, not people's attitudes.",
+      "Wrong: another meaning of the word. “Hostile forces” can mean enemy soldiers, but there is no war in this paragraph.",
+      "Correct. “hostile conditions” = conditions that work against storms (shear, dry air, dust) = unfavourable.",
+      "Wrong: does not fit the logic. The conditions are described as causes that stopped storms, not as surprises; “unexpected” ignores the contrast with warm water that “normally fuels storms”."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Remarkably, the Atlantic's waters remained unusually warm, which normally fuels storms, but the warmth could not overcome these hostile conditions.",
+       "hl": "these hostile conditions"
+      },
+      {
+       "para": 3,
+       "text": "Shear tilts and tears apart young storms before they can organise into the tall, spinning columns that hurricanes need.",
+       "hl": "tears apart young storms"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“Hostile” is in the last sentence of paragraph 3: “these hostile conditions”."
+      },
+      {
+       "t": "Ask what “these” refers to",
+       "x": "It points back to wind shear, dry air and Saharan dust, which all stop storms from growing."
+      },
+      {
+       "t": "Choose the weather meaning",
+       "x": "Conditions that work against storms are unfavourable; the people and army meanings do not fit."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what does accumulated cyclone energy (ACE) measure?",
+     "opts": [
+      "The number, strength and lifespan of storms combined",
+      "The total damage that storms cause after reaching land",
+      "How warm the ocean is beneath a developing storm",
+      "How many named storms form compared with the average"
+     ],
+     "a": 0,
+     "why": "Paragraph 2 defines ACE as combining how many storms form, how strong they become and how long they last.",
+     "evidence": "which combines how many storms form, how strong they become and how long they last",
+     "optWhy": [
+      "Correct. “how many storms form, how strong they become and how long they last” = number, strength and lifespan taken together.",
+      "Wrong: not mentioned. ACE is about storms' energy over their lives, not damage on land; damage is only discussed in paragraph 6.",
+      "Wrong: detail from another paragraph. Warm water appears in paragraph 3, but ACE does not measure water temperature.",
+      "Wrong: incomplete. The number of storms is only one of the three parts of ACE; strength and duration are left out."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Scientists measure a season's overall strength using a number called accumulated cyclone energy, or ACE, which combines how many storms form, how strong they become and how long they last.",
+       "hl": "combines how many storms form, how strong they become and how long they last"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the definition",
+       "x": "Paragraph 2 introduces ACE with “a number called accumulated cyclone energy”."
+      },
+      {
+       "t": "Read the “which” clause",
+       "x": "It lists three parts: how many, how strong and how long."
+      },
+      {
+       "t": "Rule out partial answers",
+       "x": "An option that mentions only one part, or something from another paragraph, is incomplete."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, all of the following helped to suppress storms in the Atlantic EXCEPT",
+     "opts": [
+      "strong vertical wind shear",
+      "dry air over the ocean",
+      "dust blowing from the Sahara",
+      "cooler-than-normal ocean water"
+     ],
+     "a": 3,
+     "why": "The paragraph says the Atlantic stayed unusually warm, which normally fuels storms, so cool water was not a factor.",
+     "evidence": "the Atlantic's waters remained unusually warm",
+     "optWhy": [
+      "Wrong: this is stated. El Niño “produced record-high vertical wind shear”, which “tears apart young storms”.",
+      "Wrong: this is stated. “Dry air and dust … added to the problem.”",
+      "Wrong: this is stated. “Dust blowing from the Sahara added to the problem.”",
+      "Correct (this is NOT a cause). The text says “the Atlantic's waters remained unusually warm”; warm water “normally fuels storms”."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Dry air and dust blowing from the Sahara added to the problem.",
+       "hl": "Dry air and dust blowing from the Sahara"
+      },
+      {
+       "para": 3,
+       "text": "Remarkably, the Atlantic's waters remained unusually warm, which normally fuels storms, but the warmth could not overcome these hostile conditions.",
+       "hl": "remained unusually warm"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the causes",
+       "x": "Paragraph 3 names wind shear, dry air and Saharan dust as things that held storms back."
+      },
+      {
+       "t": "Check the water",
+       "x": "The text says the Atlantic was “unusually warm”, which helps storms rather than stopping them."
+      },
+      {
+       "t": "Pick the odd one out",
+       "x": "“Cooler-than-normal water” contradicts the paragraph, so it is the EXCEPT answer."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4?",
+     "opts": [
+      "El Niño always produces more storms than usual around the world.",
+      "One weather pattern can have opposite effects on different oceans.",
+      "The Pacific storms of 2026 caused more damage than Hurricane Isaias.",
+      "Forecasters expected the Pacific to be quieter than the Atlantic."
+     ],
+     "a": 1,
+     "why": "The same El Niño calmed the Atlantic but helped the Pacific break records, so one pattern had opposite effects in two oceans.",
+     "evidence": "A change in one ocean basin can calm the weather on one side of a continent while stirring it up on the other.",
+     "optWhy": [
+      "Wrong: too extreme. El Niño reduced storms in the Atlantic, so it does not “always” produce more storms everywhere.",
+      "Correct. “The conditions that starved the Atlantic of storms fed them in the Pacific” and “calm the weather on one side … while stirring it up on the other” = opposite effects.",
+      "Wrong: not mentioned. Paragraph 4 counts Pacific storms but says nothing about their damage compared with Isaias.",
+      "Wrong: not mentioned. The paragraph gives no information about what forecasters expected for the Pacific."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "The conditions that starved the Atlantic of storms fed them in the Pacific.",
+       "hl": "starved the Atlantic of storms fed them in the Pacific"
+      },
+      {
+       "para": 4,
+       "text": "A change in one ocean basin can calm the weather on one side of a continent while stirring it up on the other.",
+       "hl": "calm the weather on one side of a continent while stirring it up on the other"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Compare the two oceans",
+       "x": "Paragraph 4 contrasts a quiet Atlantic with a record-breaking Pacific."
+      },
+      {
+       "t": "Find the general point",
+       "x": "The last sentence turns the example into a rule: one change can calm one side and stir up the other."
+      },
+      {
+       "t": "Avoid “always” and outside facts",
+       "x": "Reject options that overgeneralise or add damage or forecast details the paragraph never gives."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author describe the effects of Hurricane Isaias in paragraph 6?",
+     "opts": [
+      "To prove that the season was more active than the official figures suggest",
+      "To criticise Florida for failing to prepare properly for the storm",
+      "To show that a season with few storms can still cause serious harm",
+      "To explain why Isaias grew stronger over the Gulf of Mexico"
+     ],
+     "a": 2,
+     "why": "The paragraph opens by saying it would be a mistake to call the season harmless, then uses Isaias's power cuts and deaths as evidence.",
+     "evidence": "It would be a mistake, however, to call the season harmless.",
+     "optWhy": [
+      "Wrong: distorts the point. The author accepts the “record-low statistics”; the point is that low numbers can still hurt people, not that the numbers are wrong.",
+      "Wrong: not mentioned. Paragraph 6 gives no criticism of Florida's preparations.",
+      "Correct. “It would be a mistake … to call the season harmless” + power cuts and deaths = a quiet season can still cause serious harm.",
+      "Wrong: true detail but not the purpose. The paragraph says Isaias strengthened, but it does not explain why; the details support the “not harmless” point."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "It would be a mistake, however, to call the season harmless.",
+       "hl": "It would be a mistake, however, to call the season harmless."
+      },
+      {
+       "para": 6,
+       "text": "For the families affected, the season's record-low statistics meant very little.",
+       "hl": "record-low statistics meant very little"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the topic sentence",
+       "x": "Paragraph 6 begins: “It would be a mistake, however, to call the season harmless.”"
+      },
+      {
+       "t": "See how the details serve it",
+       "x": "Power cuts, deaths and landfalls are evidence that the quiet season still hurt people."
+      },
+      {
+       "t": "Separate detail from purpose",
+       "x": "Options about why Isaias strengthened or about blame describe things the author is not trying to do."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Both the warm water and the wind shear will disappear next year, so fewer storms will form.",
+      "A warm Atlantic without strong wind shear could encourage storms instead of stopping them.",
+      "Storms were suppressed this year because the Atlantic was unusually cool and calm.",
+      "Wind shear will grow even stronger next year, so the Atlantic should stay quiet."
+     ],
+     "a": 1,
+     "why": "The sentence is a condition: warm water plus no wind shear could turn conditions that stopped storms into ones that help them.",
+     "evidence": "If the Atlantic stays warm while the wind shear disappears",
+     "optWhy": [
+      "Wrong: contradicts the condition. The sentence says the Atlantic “stays warm”, and it predicts more favourable conditions, not fewer storms.",
+      "Correct. “stays warm while the wind shear disappears” = warm Atlantic without strong shear; “replaced by ones that favour them” = encourage storms.",
+      "Wrong: contradicts the passage. The Atlantic was “unusually warm” this year (paragraph 3), and shear, not cool water, suppressed storms.",
+      "Wrong: reversed. The sentence imagines wind shear disappearing, not growing stronger."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "If the Atlantic stays warm while the wind shear disappears, the conditions that suppressed storms this year could be replaced by ones that favour them.",
+       "hl": "could be replaced by ones that favour them"
+      },
+      {
+       "para": 3,
+       "text": "Remarkably, the Atlantic's waters remained unusually warm, which normally fuels storms, but the warmth could not overcome these hostile conditions.",
+       "hl": "remained unusually warm"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the condition",
+       "x": "“If the Atlantic stays warm while the wind shear disappears” sets up two changes."
+      },
+      {
+       "t": "Find the result",
+       "x": "Conditions that “suppressed” storms could be replaced by ones that “favour” them, meaning more storms."
+      },
+      {
+       "t": "Check every detail",
+       "x": "Options that make the water cool or the shear stronger reverse the sentence."
+      }
+     ],
+     "highlight": "If the Atlantic stays warm while the wind shear disappears, the conditions that suppressed storms this year could be replaced by ones that favour them."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261202-2-k1",
+     "tag": "The record",
+     "fact": "The 2026 Atlantic season had ten named storms and only one hurricane, the fewest since 1925.",
+     "q": "How many hurricanes formed in the 2026 Atlantic season?",
+     "opts": [
+      "One",
+      "Seven",
+      "Fourteen"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261202-2-k2",
+     "tag": "ACE",
+     "fact": "ACE combines how many storms form, how strong they get and how long they last; 2026 reached only about 16% of average.",
+     "q": "About what share of average ACE did the Atlantic reach?",
+     "opts": [
+      "16%",
+      "41%",
+      "73%"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261202-2-k3",
+     "tag": "The cause",
+     "fact": "A strong El Niño created record wind shear over the Atlantic, tearing young storms apart.",
+     "q": "What tore young Atlantic storms apart?",
+     "opts": [
+      "Cold water",
+      "Strong wind shear",
+      "Heavy rain"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-2-k4",
+     "tag": "Pacific contrast",
+     "fact": "The same El Niño helped the eastern Pacific break seasonal hurricane records.",
+     "q": "What happened in the eastern Pacific?",
+     "opts": [
+      "It was also quiet",
+      "It broke hurricane records",
+      "It had no storms"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-2-k5",
+     "tag": "Still harmful",
+     "fact": "Hurricane Isaias hit Florida as a Category 2 storm, cutting power to about 450,000 homes and businesses.",
+     "q": "What does Isaias show?",
+     "opts": [
+      "Quiet seasons are always safe",
+      "It only takes one storm",
+      "Forecasts are always right"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "A quiet Atlantic",
+    "question": "Is a quiet year good news or a risk?",
+    "branches": [
+     {
+      "title": "The record",
+      "paras": "1–2",
+      "blanks": [
+       "one hurricane since 1925",
+       "16 percent of average ACE"
+      ],
+      "kps": [
+       "n20261202-2-k1",
+       "n20261202-2-k2"
+      ]
+     },
+     {
+      "title": "Why so quiet",
+      "paras": "3–4",
+      "blanks": [
+       "record wind shear",
+       "Pacific broke records"
+      ],
+      "kps": [
+       "n20261202-2-k3",
+       "n20261202-2-k4"
+      ]
+     },
+     {
+      "title": "Forecasts",
+      "paras": "5",
+      "blanks": [
+       "far below revised forecast"
+      ],
+      "kps": []
+     },
+     {
+      "title": "Still dangerous",
+      "paras": "6–7",
+      "blanks": [
+       "it only takes one storm"
+      ],
+      "kps": [
+       "n20261202-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "cold Atlantic water stopped storms",
+     "forecasters predicted only one hurricane"
+    ]
+   },
+   "summary": {
+    "intro": "The 2026 Atlantic hurricane season was one of the quietest ever recorded.",
+    "model": "A strong El Niño created record wind shear, so the Atlantic produced just one hurricane while the Pacific broke records. However, because Isaias still caused deaths and damage, experts warn that a quiet year should not make people careless.",
+    "options": [
+     {
+      "t": "The season produced only one hurricane and its lowest storm energy in decades.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the central fact of paragraphs 1–2.",
+      "para": 1,
+      "evidence": "It was the first season with a single hurricane since 1925."
+     },
+     {
+      "t": "A strong El Niño caused record wind shear that tore Atlantic storms apart while helping Pacific storms.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the main explanation (paragraphs 3–4).",
+      "para": 3,
+      "evidence": "it produced record-high vertical wind shear"
+     },
+     {
+      "t": "Isaias still caused deaths and damage, so experts warn against becoming careless after a calm year.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the passage's main warning (paragraphs 6–7).",
+      "para": 6,
+      "evidence": "It would be a mistake, however, to call the season harmless."
+     },
+     {
+      "t": "Colorado State University will publish its first full forecast for 2027 in April.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but a minor detail about timing.",
+      "para": 7,
+      "evidence": "Colorado State University will publish its first full forecast for the 2027 season in April."
+     },
+     {
+      "t": "Several hurricanes from the Pacific crossed into the Atlantic during the season.",
+      "ok": false,
+      "type": "not",
+      "why": "The passage never mentions storms crossing between oceans.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The Atlantic stayed quiet mainly because its waters were colder than normal.",
+      "ok": false,
+      "type": "contra",
+      "why": "The passage says the waters stayed unusually warm.",
+      "para": 3,
+      "evidence": "the Atlantic's waters remained unusually warm"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people prepare carefully for emergencies such as storms even when they seem unlikely. Others think it is a waste of time and money to prepare for things that may never happen. Which view do you agree with, and why? Use specific reasons and examples.",
+    "hint": "State your view; give one reason and one example (Isaias, or something from your own life); finish with a one-sentence conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Dr. Moreno: The 2026 Atlantic hurricane season was one of the quietest ever recorded, yet forecasters had predicted far more activity. Some people say that when forecasts are wrong this often, governments should spend less money on long-range predictions. Others believe such forecasts are still valuable and deserve more investment. What is your view, and why?\nHannah: “I think the money would be better spent elsewhere. If a forecast says a season will be busy and it turns out to be the quietest in a century, people will simply stop listening. Building stronger homes and better warning systems would protect more lives.”\nKevin: “I see it differently. The forecasts were too high, but they did predict a below-average season. Long-range forecasts help emergency services plan their budgets, and the only way to make them better is to keep studying and improving them.”",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact from the passage.",
+     "Respond to Hannah or Kevin by name and add an idea they did not mention.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_sarah"
+  },
+  {
+   "id": "n20261202-3",
+   "topic": "Space",
+   "title": "Goodbye, Terra: The Satellite That Watched Earth for 27 Years",
+   "dek": "NASA's Terra satellite has stopped collecting data after nearly 27 years in orbit. Can newer instruments really replace a record that took decades to build?",
+   "sources": [
+    {
+     "name": "NASA Science, 17 November 2026",
+     "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/"
+    },
+    {
+     "name": "NASA Earth Observer, “Terra: The End of an Era”",
+     "url": "https://science.nasa.gov/science-research/earth-science/terra-the-end-of-an-era"
+    },
+    {
+     "name": "Nature World News, 1 December 2026",
+     "url": "https://www.natureworldnews.com/articles/74182/20261201/nasas-terra-satellite-stops-collecting-science-data-after-nearly-27-years-watching-earths.htm"
+    }
+   ],
+   "paras": [
+    "On 1 December 2026, a satellite that had circled Earth more than 100,000 times quietly stopped collecting science data. NASA's Terra was launched in December 1999 on a mission that was supposed to last six years. Instead, it kept working for nearly 27, producing one of the longest continuous records of our planet ever gathered from space. In January 2027, after using its remaining fuel to lower its orbit, the spacecraft will be switched off for good.",
+    "Terra was the first flagship of NASA's Earth Observing System, a fleet of satellites designed to study the planet as a single system of land, oceans, ice and air. It carried five instruments, each with its own task. MODIS photographed almost the entire surface of Earth every one to two days, mapping plants, snow, clouds, sea temperatures and active fires. ASTER produced detailed images of volcanoes and glaciers and helped build a widely used global elevation map. CERES measured how much of the Sun's energy Earth absorbs and how much it sends back into space, while MISR viewed the planet from several angles to study clouds, haze and smoke. MOPITT tracked carbon monoxide released by fires and by burning fuel.",
+    "Over almost three decades, these instruments changed how scientists understand environmental change. MODIS fire detections fed near-real-time wildfire maps used by firefighters. Its vegetation data helped researchers measure forest loss in places such as the Amazon, follow the spread of droughts and show that growing seasons are shifting. Terra's images also tracked dust storms, floods, the retreat of sea ice and volcanic eruptions. According to NASA, the satellite's data has been cited in more than 27,000 scientific publications.",
+    "Why, then, is the mission ending? The simple answer is age. Like any machine, Terra has been wearing out. Its batteries have weakened, so engineers have had to cut its power use; one instrument, MOPITT, was turned off in 2025 to save energy. In late 2020, NASA also stopped adjusting the satellite's orbit, keeping the last of its fuel for a safe ending. Without those adjustments, Terra has slowly drifted lower, and the time at which it passes over the equator each morning has moved earlier. For a satellite whose value depends on observing the same places at the same time of day, that drift gradually makes the data harder to compare.",
+    "The end of Terra raises an important question about long-term science. Some argue that the loss is manageable. Terra's sister satellite, Aqua, launched in 2002, carries its own MODIS instrument, and a newer instrument called VIIRS flies on several weather satellites; NASA has pointed researchers towards it for continuity. From this point of view, newer technology can take over, and keeping an ageing satellite alive would waste money that could fund better missions.",
+    "Others are more worried. A climate record is only useful if it is consistent, and MODIS and VIIRS differ in resolution and timing, so scientists must carefully adjust one set of measurements to match the other. Ideally, an old and a new instrument should overlap in orbit for years so that they can be calibrated against each other. Aqua, too, is nearing the end of its life. If gaps appear in the record, it becomes harder to tell whether a change in forests, ice or air quality is real or simply the result of switching instruments.",
+    "Whatever the answer, Terra's work will not disappear. Its enormous archive of observations remains free for anyone to use, from university researchers to school students, and scientists will be studying it for decades. In that sense, Terra's story is a lesson in patience. Many of the most important discoveries about our changing planet did not come from a single dramatic image, but from the slow, steady habit of looking at the same Earth, day after day, for more than a quarter of a century."
+   ],
+   "words": [
+    {
+     "w": "continuous",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kənˈtɪnjuəs/",
+     "syl": [
+      "con",
+      "tin",
+      "u",
+      "ous"
+     ],
+     "def": "happening or existing without a break or interruption",
+     "ex": "The hospital monitors the patient's heartbeat in a continuous stream of data."
+    },
+    {
+     "w": "absorb",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əbˈzɔːrb/",
+     "syl": [
+      "ab",
+      "sorb"
+     ],
+     "def": "to take in heat, light, liquid or energy",
+     "ex": "Dark clothes absorb more heat from the sun than white ones."
+    },
+    {
+     "w": "consistent",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kənˈsɪstənt/",
+     "syl": [
+      "con",
+      "sis",
+      "tent"
+     ],
+     "def": "always done or measured in the same way, so results can be compared",
+     "ex": "To be fair, the teacher must use consistent marking for every student."
+    },
+    {
+     "w": "resolution",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌrezəˈluːʃən/",
+     "syl": [
+      "res",
+      "o",
+      "lu",
+      "tion"
+     ],
+     "def": "the amount of detail that an image or instrument can show",
+     "ex": "The new phone camera takes photos with a much higher resolution."
+    },
+    {
+     "w": "calibrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkælɪbreɪt/",
+     "syl": [
+      "cal",
+      "i",
+      "brate"
+     ],
+     "def": "to adjust a measuring instrument so that its readings are accurate",
+     "ex": "Scientists calibrate their thermometers before every experiment."
+    },
+    {
+     "w": "archive",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɑːrkaɪv/",
+     "syl": [
+      "ar",
+      "chive"
+     ],
+     "def": "a collection of records or data kept for future use",
+     "ex": "The newspaper's online archive goes back more than a hundred years."
+    },
+    {
+     "w": "orbit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɔːrbɪt/",
+     "syl": [
+      "or",
+      "bit"
+     ],
+     "def": "the curved path of an object travelling around a planet, moon or star",
+     "ex": "The space station completes one orbit of the Earth about every ninety minutes."
+    },
+    {
+     "w": "equator",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪˈkweɪtər/",
+     "syl": [
+      "e",
+      "qua",
+      "tor"
+     ],
+     "def": "the imaginary line around the middle of the Earth, halfway between the North and South Poles",
+     "ex": "Countries near the equator have warm weather all year round."
+    },
+    {
+     "w": "elevation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌelɪˈveɪʃən/",
+     "syl": [
+      "el",
+      "e",
+      "va",
+      "tion"
+     ],
+     "def": "the height of a place above sea level",
+     "ex": "At high elevation, water boils at a lower temperature."
+    },
+    {
+     "w": "flagship",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈflæɡʃɪp/",
+     "syl": [
+      "flag",
+      "ship"
+     ],
+     "def": "the most important product, project or member of a group",
+     "ex": "The museum's flagship exhibition attracts thousands of visitors every week."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Instead, it kept working for nearly 27, producing one of the longest continuous records of our planet ever gathered from space.",
+     "kind": "Main idea",
+     "note": "This sentence explains why Terra matters: not just its long life, but the continuous record it produced."
+    },
+    {
+     "para": 2,
+     "text": "It carried five instruments, each with its own task.",
+     "kind": "Topic sentence",
+     "note": "A short topic sentence that sets up a list; questions often ask you to match a detail to the right item in the list."
+    },
+    {
+     "para": 3,
+     "text": "Over almost three decades, these instruments changed how scientists understand environmental change.",
+     "kind": "Topic sentence",
+     "note": "The examples that follow (fires, forests, sea ice) all support this general claim."
+    },
+    {
+     "para": 4,
+     "text": "For a satellite whose value depends on observing the same places at the same time of day, that drift gradually makes the data harder to compare.",
+     "kind": "Cause → effect",
+     "note": "This sentence links a technical problem (drift) to its consequence for science."
+    },
+    {
+     "para": 5,
+     "text": "The end of Terra raises an important question about long-term science.",
+     "kind": "Critical thinking",
+     "note": "This sentence introduces the debate in paragraphs 5–6; the next sentences give one side, and paragraph 6 gives the other."
+    },
+    {
+     "para": 6,
+     "text": "A climate record is only useful if it is consistent, and MODIS and VIIRS differ in resolution and timing, so scientists must carefully adjust one set of measurements to match the other.",
+     "kind": "Cause → effect",
+     "note": "This sentence gives the opposing view's main reason; notice the condition “only useful if”."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word “drift” in paragraph 4 is closest in meaning to",
+     "opts": [
+      "a pile of snow blown by the wind",
+      "the general meaning of what someone says",
+      "a sudden fall from a great height",
+      "a slow, gradual movement"
+     ],
+     "a": 3,
+     "why": "“That drift” refers back to Terra slowly moving lower and its equator-crossing time moving earlier, so it means a slow, gradual movement.",
+     "evidence": "that drift gradually makes the data harder to compare",
+     "optWhy": [
+      "Wrong: another meaning of the word. A “snowdrift” is a pile of snow, but the paragraph is about a satellite's orbit.",
+      "Wrong: another meaning of the word. “To get someone's drift” means to understand their general meaning, which has nothing to do with an orbit.",
+      "Wrong: does not fit the context. The text says Terra “has slowly drifted lower”; the change is slow, not sudden.",
+      "Correct. “slowly drifted lower” and the crossing time “has moved earlier” = a slow, gradual movement away from its original position."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Without those adjustments, Terra has slowly drifted lower, and the time at which it passes over the equator each morning has moved earlier.",
+       "hl": "slowly drifted lower"
+      },
+      {
+       "para": 4,
+       "text": "For a satellite whose value depends on observing the same places at the same time of day, that drift gradually makes the data harder to compare.",
+       "hl": "that drift"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“Drift” appears in the last sentence of paragraph 4 as “that drift”."
+      },
+      {
+       "t": "Look back for the reference",
+       "x": "“That” points to the previous sentence: Terra “slowly drifted lower” and its timing “moved earlier”."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Snow piles, general meaning and sudden falls are not what a slowly sinking satellite does."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, which instrument measured how much of the Sun's energy Earth takes in and gives back?",
+     "opts": [
+      "MODIS",
+      "MISR",
+      "CERES",
+      "ASTER"
+     ],
+     "a": 2,
+     "why": "Paragraph 2 says CERES measured how much of the Sun's energy Earth absorbs and sends back into space.",
+     "evidence": "CERES measured how much of the Sun's energy Earth absorbs and how much it sends back into space",
+     "optWhy": [
+      "Wrong: detail swapped. MODIS photographed Earth every one to two days, mapping plants, snow, clouds, sea temperatures and fires.",
+      "Wrong: detail swapped. MISR “viewed the planet from several angles to study clouds, haze and smoke”; it is in the same sentence as CERES, which makes it a tempting trap.",
+      "Correct. “CERES measured how much of the Sun's energy Earth absorbs and how much it sends back” = takes in and gives back.",
+      "Wrong: detail swapped. ASTER made detailed images of volcanoes and glaciers and helped build an elevation map."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "CERES measured how much of the Sun's energy Earth absorbs and how much it sends back into space, while MISR viewed the planet from several angles to study clouds, haze and smoke.",
+       "hl": "CERES measured how much of the Sun's energy Earth absorbs and how much it sends back into space"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Scan for the key idea",
+       "x": "Look for “Sun's energy” in paragraph 2."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "“Takes in and gives back” = “absorbs and … sends back into space”."
+      },
+      {
+       "t": "Watch the second clause",
+       "x": "MISR is in the same sentence after “while”, but it studies clouds, haze and smoke."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, Terra's data was used for all of the following EXCEPT",
+     "opts": [
+      "mapping wildfires almost as they happened",
+      "predicting earthquakes before they struck",
+      "measuring forest loss in the Amazon",
+      "following the retreat of sea ice"
+     ],
+     "a": 1,
+     "why": "Paragraph 3 lists wildfire maps, forest loss, droughts, growing seasons, dust storms, floods, sea ice and volcanic eruptions, but never earthquakes.",
+     "evidence": "Terra's images also tracked dust storms, floods, the retreat of sea ice and volcanic eruptions.",
+     "optWhy": [
+      "Wrong: this is stated. “MODIS fire detections fed near-real-time wildfire maps” = mapping fires almost as they happened.",
+      "Correct (not mentioned). Earthquakes do not appear in paragraph 3; the closest item is “volcanic eruptions”, which were tracked, not predicted.",
+      "Wrong: this is stated. Vegetation data “helped researchers measure forest loss in places such as the Amazon”.",
+      "Wrong: this is stated. Terra's images “tracked … the retreat of sea ice”."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "MODIS fire detections fed near-real-time wildfire maps used by firefighters.",
+       "hl": "near-real-time wildfire maps"
+      },
+      {
+       "para": 3,
+       "text": "Terra's images also tracked dust storms, floods, the retreat of sea ice and volcanic eruptions.",
+       "hl": "volcanic eruptions"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Make a list",
+       "x": "Paragraph 3 names fires, forest loss, droughts, growing seasons, dust storms, floods, sea ice and volcanoes."
+      },
+      {
+       "t": "Check each option",
+       "x": "Fires, the Amazon and sea ice are all on the list."
+      },
+      {
+       "t": "Beware near-matches",
+       "x": "Volcanic eruptions were tracked, but nothing is said about predicting earthquakes."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about Terra's data in its final years?",
+     "opts": [
+      "It became gradually harder to compare with earlier observations.",
+      "It was more detailed because the satellite was flying at a lower height.",
+      "It was still collected at exactly the same time each morning as before.",
+      "It no longer included any images of places near the equator."
+     ],
+     "a": 0,
+     "why": "As Terra drifted lower and passed over the equator earlier, it no longer observed places at the same time of day, so its later data became harder to compare with earlier data.",
+     "evidence": "that drift gradually makes the data harder to compare",
+     "optWhy": [
+      "Correct. “that drift gradually makes the data harder to compare” = the data became gradually less suitable for comparison.",
+      "Wrong: not mentioned. The paragraph never says flying lower improved detail; it presents the drift as a problem.",
+      "Wrong: contradicts the text. The crossing time “has moved earlier”, so it was not the same time as before.",
+      "Wrong: misreads a detail. The equator is mentioned only as the point used to measure timing; nothing says images of it stopped."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Without those adjustments, Terra has slowly drifted lower, and the time at which it passes over the equator each morning has moved earlier.",
+       "hl": "has moved earlier"
+      },
+      {
+       "para": 4,
+       "text": "For a satellite whose value depends on observing the same places at the same time of day, that drift gradually makes the data harder to compare.",
+       "hl": "harder to compare"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the effect of the orbit change",
+       "x": "Paragraph 4 says Terra drifted lower and crossed the equator earlier."
+      },
+      {
+       "t": "Connect to the data",
+       "x": "The last sentence explains why that matters: the satellite should observe the same places at the same time, so the data became harder to compare."
+      },
+      {
+       "t": "Reject unsupported ideas",
+       "x": "Nothing says the lower orbit improved detail or that equator images stopped."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention Aqua and VIIRS in paragraph 5?",
+     "opts": [
+      "To describe two more instruments that Terra itself carried",
+      "To show that newer satellites have also stopped collecting data",
+      "To criticise NASA for launching too many similar satellites",
+      "To support the view that others can continue Terra's work"
+     ],
+     "a": 3,
+     "why": "Aqua and VIIRS are evidence for the opinion introduced by “Some argue that the loss is manageable”: newer technology can take over.",
+     "evidence": "From this point of view, newer technology can take over",
+     "optWhy": [
+      "Wrong: detail confused. Terra's five instruments are listed in paragraph 2; Aqua is a separate “sister satellite” and VIIRS flies on weather satellites.",
+      "Wrong: not stated in this paragraph. Paragraph 5 presents them as replacements that are still working; Aqua's ageing is only mentioned in paragraph 6.",
+      "Wrong: not mentioned. The author never criticises NASA for having too many satellites.",
+      "Correct. After “Some argue that the loss is manageable”, Aqua and VIIRS show how “newer technology can take over” = other instruments can continue the work."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Some argue that the loss is manageable.",
+       "hl": "the loss is manageable"
+      },
+      {
+       "para": 5,
+       "text": "From this point of view, newer technology can take over, and keeping an ageing satellite alive would waste money that could fund better missions.",
+       "hl": "newer technology can take over"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the claim",
+       "x": "Paragraph 5 starts with an opinion: “Some argue that the loss is manageable.”"
+      },
+      {
+       "t": "See the examples' job",
+       "x": "Aqua's MODIS and VIIRS are evidence that the work can continue."
+      },
+      {
+       "t": "Check the conclusion",
+       "x": "“From this point of view, newer technology can take over” confirms the purpose."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Key discoveries came from patient observation over many years, not from one striking picture.",
+      "A few dramatic images of Earth have led to more important discoveries than decades of routine observation.",
+      "Scientists photographed exactly the same small area of Earth once every day for more than twenty-five years.",
+      "Because Earth changes so slowly, satellites rarely capture any dramatic images that are worth studying."
+     ],
+     "a": 0,
+     "why": "The sentence contrasts one dramatic image with years of steady observation and says the important discoveries came from the second.",
+     "evidence": "did not come from a single dramatic image, but from the slow, steady habit of looking at the same Earth",
+     "optWhy": [
+      "Correct. “not from a single dramatic image, but from the slow, steady habit of looking … day after day” = patient, repeated observation, not one striking picture.",
+      "Wrong: reversed. The sentence says discoveries did NOT come from a single dramatic image.",
+      "Wrong: too narrow and adds details. “The same Earth” means the whole planet, and the text never says “once every day” of one small area.",
+      "Wrong: cause invented. The sentence does not say satellites rarely capture dramatic images, or explain this by Earth changing slowly."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Many of the most important discoveries about our changing planet did not come from a single dramatic image, but from the slow, steady habit of looking at the same Earth, day after day, for more than a quarter of a century.",
+       "hl": "did not come from a single dramatic image, but from the slow, steady habit"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Spot the structure",
+       "x": "The sentence uses “not … but …” to contrast one image with steady observation."
+      },
+      {
+       "t": "Keep both halves",
+       "x": "A good answer keeps what discoveries did NOT come from and what they DID come from."
+      },
+      {
+       "t": "Reject reversals and additions",
+       "x": "Options that flip the contrast or add “small area” or “rarely” change the meaning."
+      }
+     ],
+     "highlight": "Many of the most important discoveries about our changing planet did not come from a single dramatic image, but from the slow, steady habit of looking at the same Earth, day after day, for more than a quarter of a century."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261202-3-k1",
+     "tag": "Long life",
+     "fact": "Terra was planned for six years but worked for nearly 27, circling Earth more than 100,000 times.",
+     "q": "How long was Terra's mission originally planned to last?",
+     "opts": [
+      "Six years",
+      "Twenty-seven years",
+      "One hundred years"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261202-3-k2",
+     "tag": "Instruments",
+     "fact": "Terra carried five instruments; MODIS imaged almost the whole Earth every one to two days.",
+     "q": "Which instrument photographed almost the whole Earth every one to two days?",
+     "opts": [
+      "CERES",
+      "MODIS",
+      "MOPITT"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-3-k3",
+     "tag": "Impact",
+     "fact": "Terra's data tracked fires, forest loss, sea ice and eruptions and was cited in more than 27,000 publications.",
+     "q": "How many publications have cited Terra's data?",
+     "opts": [
+      "About 2,700",
+      "More than 27,000",
+      "Fewer than 100"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261202-3-k4",
+     "tag": "Why it ended",
+     "fact": "Weak batteries and a drifting orbit made Terra's data harder to compare, so its mission ended.",
+     "q": "Why did the drifting orbit matter?",
+     "opts": [
+      "It made data harder to compare",
+      "It made images sharper",
+      "It used more fuel"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261202-3-k5",
+     "tag": "The debate",
+     "fact": "Some say Aqua and VIIRS can take over; others warn that switching instruments can break a consistent record.",
+     "q": "What worries scientists about switching instruments?",
+     "opts": [
+      "The data becomes private",
+      "The record may not stay consistent",
+      "Satellites become too heavy"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Terra's long watch",
+    "question": "Can new instruments replace a long record?",
+    "branches": [
+     {
+      "title": "The mission",
+      "paras": "1–2",
+      "blanks": [
+       "planned for six years",
+       "five instruments"
+      ],
+      "kps": [
+       "n20261202-3-k1",
+       "n20261202-3-k2"
+      ]
+     },
+     {
+      "title": "What it showed",
+      "paras": "3",
+      "blanks": [
+       "cited in 27,000 publications"
+      ],
+      "kps": [
+       "n20261202-3-k3"
+      ]
+     },
+     {
+      "title": "Why it ended",
+      "paras": "4",
+      "blanks": [
+       "orbit drifted lower"
+      ],
+      "kps": [
+       "n20261202-3-k4"
+      ]
+     },
+     {
+      "title": "The debate",
+      "paras": "5–6",
+      "blanks": [
+       "newer technology can take over",
+       "old and new should overlap"
+      ],
+      "kps": [
+       "n20261202-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "Terra crashed into the ocean",
+     "its data will be deleted"
+    ]
+   },
+   "summary": {
+    "intro": "NASA's Terra satellite stopped collecting science data after nearly 27 years.",
+    "model": "Terra far outlived its planned six-year mission, and its instruments tracked fires, forests and ice for decades. However, while some say newer instruments can take over, others worry that switching instruments may break a consistent climate record.",
+    "options": [
+     {
+      "t": "Terra worked for nearly 27 years and produced one of the longest continuous records of Earth from space.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the central fact of paragraph 1.",
+      "para": 1,
+      "evidence": "producing one of the longest continuous records of our planet ever gathered from space"
+     },
+     {
+      "t": "Its instruments helped scientists track fires, forest loss, sea ice and other environmental changes.",
+      "ok": true,
+      "type": "main",
+      "why": "This sums up Terra's scientific value (paragraph 3).",
+      "para": 3,
+      "evidence": "these instruments changed how scientists understand environmental change"
+     },
+     {
+      "t": "People disagree about whether newer instruments can replace Terra without breaking the long-term record.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the debate in paragraphs 5–6.",
+      "para": 5,
+      "evidence": "The end of Terra raises an important question about long-term science."
+     },
+     {
+      "t": "MOPITT tracked carbon monoxide released by fires and by burning fuel.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but a minor detail about one instrument.",
+      "para": 2,
+      "evidence": "MOPITT tracked carbon monoxide released by fires and by burning fuel."
+     },
+     {
+      "t": "NASA plans to bring Terra back to Earth and display it in a museum.",
+      "ok": false,
+      "type": "not",
+      "why": "The passage never mentions a museum or returning the satellite.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Terra's data archive will no longer be available to the public.",
+      "ok": false,
+      "type": "contra",
+      "why": "The passage says the archive remains free for anyone to use.",
+      "para": 7,
+      "evidence": "Its enormous archive of observations remains free for anyone to use"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people prefer to keep using old things, such as phones or bikes, for as long as they work. Others prefer to replace them with newer, better models. Which do you prefer, and why? Use specific reasons and examples.",
+    "hint": "Give your preference; add one reason about cost or waste and one about performance; mention Terra as an example; end with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Dr. Chen: NASA's Terra satellite has stopped collecting data after nearly 27 years. Some people argue that space agencies should keep old instruments running as long as possible so that long-term records are not broken. Others believe that money is better spent on new satellites with more advanced technology. Which approach do you think is better for science, and why?\nSofia: “I think keeping old satellites running is worth it. Climate change happens slowly, so the most valuable thing is a long record measured in the same way. If we keep switching instruments, we may confuse a real change with a change in the equipment.”\nRyan: “I disagree. Technology improves so quickly that a satellite from 1999 cannot compete with modern instruments. Scientists can adjust the new data to match the old, so it makes more sense to invest in better missions instead of repairing ageing ones.”",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact from the passage.",
+     "Respond to Sofia or Ryan by name and add an idea they did not mention.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · C1 Advanced",
+  "intro": "Cambridge C1 Advanced (CAE) style practice built on today's three stories: collocations, grammar and word formation.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "City lights and bats",
+    "task": "Read the text and decide which answer (A, B, C or D) best fits each gap.",
+    "text": "Most of us take bright streets for {1}, but new research suggests that artificial light {2} a hidden price for wildlife. Scientists studying lesser horseshoe bats found that light {3} off a stress response in hundreds of genes. Over time, brightly lit areas with few trees may also {4} colonies off from one another, which increases the {5} of inbreeding. Critics argue that safety must {6} priority over animals. However, the researchers insist that we do not have to choose: dimming lamps late at night would make a real {7} at very little cost, and dark corridors could help bats move freely. As one scientist put it, light pollution is a problem we can easily {8} if we decide to act.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "granted",
+       "given",
+       "accepted",
+       "allowed"
+      ],
+      "a": 0,
+      "focus": "Fixed phrase",
+      "why": "“Take something for granted” means to assume it will always be there; the other verbs do not form this phrase."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "takes",
+       "makes",
+       "comes",
+       "carries"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "Something “carries a price” (has a cost attached); “take”, “make” and “come” do not collocate with “a price” in this sense."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "set",
+       "put",
+       "took",
+       "gave"
+      ],
+      "a": 0,
+      "focus": "Phrasal verb",
+      "why": "“Set off” a reaction means to cause it to start; “put off” means delay, “took off” means remove or leave, and “gave off” means release a smell or heat."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "break",
+       "cut",
+       "drop",
+       "split"
+      ],
+      "a": 1,
+      "focus": "Phrasal verb",
+      "why": "“Cut someone off from” means to isolate them; “break off”, “drop off” and “split off” do not take this pattern with “from one another”."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "danger",
+       "threat",
+       "hazard",
+       "risk"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "“Increase the risk of” is the standard collocation; “danger”, “threat” and “hazard” are not normally used with “increase the … of”."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "give",
+       "take",
+       "hold",
+       "keep"
+      ],
+      "a": 1,
+      "focus": "Fixed phrase",
+      "why": "“Take priority over” means to be more important than; “give priority to” needs a different preposition."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "change",
+       "effect",
+       "difference",
+       "impact"
+      ],
+      "a": 2,
+      "focus": "Collocation",
+      "why": "“Make a (real) difference” is the fixed collocation; we “have an effect/impact”, not “make” one in this sense."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "answer",
+       "repair",
+       "solve",
+       "correct"
+      ],
+      "a": 2,
+      "focus": "Collocation",
+      "why": "We “solve a problem”; “answer” goes with questions, “repair” with objects and “correct” with mistakes."
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "The quiet hurricane season",
+    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+    "text": "The 2026 Atlantic hurricane season was one of the quietest on record. {9} ten named storms formed, only one became a hurricane. Forecasters had expected far {10} activity, but a strong El Niño produced powerful winds high above the ocean, {11} tore developing storms apart. Not {12} 1925 had the Atlantic seen a season with just one hurricane. {13} the low numbers, the season was far from harmless: Hurricane Isaias left about 450,000 homes and businesses in Florida without power. Experts warn that people should not let a calm year make them careless, {14} next season could be very different. If El Niño fades, the warm Atlantic {15} produce many more storms. In other words, the real danger lies not in the storms that did happen, {16} in the false sense of security they leave behind.",
+    "items": [
+     {
+      "n": 9,
+      "ans": [
+       "although",
+       "though",
+       "while",
+       "whilst"
+      ],
+      "focus": "Linking word (contrast)",
+      "why": "A contrast between ten storms and only one hurricane needs a concessive conjunction such as “although”."
+     },
+     {
+      "n": 10,
+      "ans": [
+       "more"
+      ],
+      "focus": "Comparative",
+      "why": "“Far more” is the comparative of “much” before an uncountable noun (activity)."
+     },
+     {
+      "n": 11,
+      "ans": [
+       "which"
+      ],
+      "focus": "Relative pronoun",
+      "why": "A non-defining relative clause after a comma referring to “winds” needs “which” (not “that”)."
+     },
+     {
+      "n": 12,
+      "ans": [
+       "since"
+      ],
+      "focus": "Inversion",
+      "why": "“Not since + time + had …” is a negative adverbial that causes inversion; “since” marks the starting point."
+     },
+     {
+      "n": 13,
+      "ans": [
+       "despite"
+      ],
+      "focus": "Preposition (contrast)",
+      "why": "“Despite” is followed by a noun phrase (“the low numbers”) to express contrast; “although” would need a clause."
+     },
+     {
+      "n": 14,
+      "ans": [
+       "as",
+       "because",
+       "since"
+      ],
+      "focus": "Linking word (reason)",
+      "why": "The second clause gives a reason, so a conjunction of reason such as “as” or “because” is needed."
+     },
+     {
+      "n": 15,
+      "ans": [
+       "could",
+       "may",
+       "might",
+       "would",
+       "will",
+       "can"
+      ],
+      "focus": "Modal verb",
+      "why": "A modal verb is needed before the bare infinitive “produce” to express possibility in a conditional sentence."
+     },
+     {
+      "n": 16,
+      "ans": [
+       "but"
+      ],
+      "focus": "Correlative structure",
+      "why": "“Not … but …” contrasts the wrong idea with the right one."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word formation",
+    "topic": "The end of the Terra satellite",
+    "task": "Use the word given in capitals to form a word that fits in the gap.",
+    "text": "After nearly 27 years in orbit, NASA's Terra satellite has finally stopped working. Its mission was {17} planned to last only six years, but the spacecraft proved {18} reliable. Over the decades, its instruments delivered an {19} stream of data about fires, forests and ice. Scientists say the {20} of such a long record is hard to overstate. However, the satellite's ageing batteries and drifting orbit made its later measurements {21} with earlier ones, and engineers decided that a safe ending was the most {22} choice. Some researchers worry about the {23} of a gap in the climate record, while others are {24} that newer instruments will take over.",
+    "items": [
+     {
+      "n": 17,
+      "stem": "ORIGIN",
+      "ans": [
+       "originally"
+      ],
+      "focus": "Adverb from noun",
+      "why": "An adverb is needed before the participle “planned”: origin → original → originally."
+     },
+     {
+      "n": 18,
+      "stem": "REMARK",
+      "ans": [
+       "remarkably"
+      ],
+      "focus": "Adverb + adjective",
+      "why": "An adverb modifies the adjective “reliable”: remark → remarkable → remarkably."
+     },
+     {
+      "n": 19,
+      "stem": "INTERRUPT",
+      "ans": [
+       "uninterrupted"
+      ],
+      "focus": "Negative prefix + participle adjective",
+      "why": "“An” signals a vowel sound, and the meaning (continuous) needs the negative prefix: uninterrupted."
+     },
+     {
+      "n": 20,
+      "stem": "SIGNIFY",
+      "ans": [
+       "significance"
+      ],
+      "focus": "Noun from verb",
+      "why": "After “the” and before “of” a noun is needed: signify → significance."
+     },
+     {
+      "n": 21,
+      "stem": "CONSISTENT",
+      "ans": [
+       "inconsistent"
+      ],
+      "focus": "Negative prefix + adjective",
+      "why": "The drifting orbit meant later data no longer matched earlier data, so the negative prefix in- is needed: inconsistent."
+     },
+     {
+      "n": 22,
+      "stem": "SENSE",
+      "ans": [
+       "sensible"
+      ],
+      "focus": "Adjective from noun",
+      "why": "“The most … choice” needs an adjective meaning wise or reasonable: sense → sensible (not sensitive)."
+     },
+     {
+      "n": 23,
+      "stem": "POSSIBLE",
+      "ans": [
+       "possibility"
+      ],
+      "focus": "Noun from adjective",
+      "why": "After “the” and before “of” a noun is needed: possible → possibility."
+     },
+     {
+      "n": 24,
+      "stem": "CONFIDENCE",
+      "ans": [
+       "confident"
+      ],
+      "focus": "Adjective from noun",
+      "why": "After “are” and before “that” an adjective is needed: confidence → confident."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence so that it has a similar meaning to the first, using the word given. Use between three and six words, including the word given.",
+    "items": [
+     {
+      "n": 25,
+      "s1": "Bats avoid light because they are afraid of owls.",
+      "key": "FEAR",
+      "pre": "Bats avoid light",
+      "post": "owls.",
+      "ans": [
+       "for fear of",
+       "out of fear of",
+       "because of their fear of",
+       "because they fear"
+      ],
+      "focus": "Fixed phrase",
+      "why": "“For fear of + noun” expresses the reason someone avoids something."
+     },
+     {
+      "n": 26,
+      "s1": "It is possible that light is changing the bats' genes.",
+      "key": "MAY",
+      "pre": "Light",
+      "post": "the bats' genes.",
+      "ans": [
+       "may be changing",
+       "may have been changing",
+       "may well be changing"
+      ],
+      "focus": "Modal of possibility",
+      "why": "“It is possible that …” becomes the modal “may” + continuous infinitive “be changing”."
+     },
+     {
+      "n": 27,
+      "s1": "Only one hurricane formed in the Atlantic this season.",
+      "key": "NO",
+      "pre": "There was",
+      "post": "one hurricane in the Atlantic this season.",
+      "ans": [
+       "no more than",
+       "no more than just"
+      ],
+      "focus": "Quantifier phrase",
+      "why": "“No more than” means “only” and emphasises how small the number is."
+     },
+     {
+      "n": 28,
+      "s1": "The forecasters expected a much busier season.",
+      "key": "NEARLY",
+      "pre": "The season was",
+      "post": "the forecasters expected.",
+      "ans": [
+       "not nearly as busy as",
+       "nowhere nearly as busy as"
+      ],
+      "focus": "Comparison",
+      "why": "“Not nearly as + adjective + as” means “much less than”."
+     },
+     {
+      "n": 29,
+      "s1": "Terra worked for much longer than NASA had planned.",
+      "key": "FAR",
+      "pre": "Terra worked",
+      "post": "NASA had planned.",
+      "ans": [
+       "far longer than",
+       "for far longer than"
+      ],
+      "focus": "Intensifier",
+      "why": "“Far” intensifies a comparative: far longer than = much longer than."
+     },
+     {
+      "n": 30,
+      "s1": "Scientists will be able to use Terra's data for decades.",
+      "key": "USE",
+      "pre": "Terra's data will",
+      "post": "for decades.",
+      "ans": [
+       "be of use to scientists",
+       "be in use by scientists",
+       "still be of use to scientists",
+       "be put to use by scientists"
+      ],
+      "focus": "Passive / noun phrase",
+      "why": "“Be of use to” means to be useful to someone, turning the verb into a noun phrase."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "For most of human history, night meant darkness. Today, street lamps, floodlit car parks and glowing shop windows mean that many towns are never truly dark, and the change has happened far faster than wildlife can adapt. A new study from the universities of Exeter and Bath, published in the journal Biological Conservation, suggests that this artificial glow does more than disturb animals' behaviour. In one of Britain's most carefully protected mammals, the lesser horseshoe bat, it appears to reach all the way into the genes.": "audio/2026-12-02/a1-p1.mp3",
+  "The lesser horseshoe bat is a tiny insect-eater, weighing roughly as much as a couple of coins, that hunts by echolocation: it sends out high-pitched calls and listens for the echoes that bounce back from moths and flies. Because it flies slowly and close to vegetation, it is especially vulnerable to predators such as owls, so it has evolved to avoid light. The species is a conservation priority in Britain, where its summer colonies often gather in old barns and the roofs of country houses before the bats spread out along hedgerows and woodland edges to feed.": "audio/2026-12-02/a1-p2.mp3",
+  "To measure the short-term effects of light, the researchers ran an experiment in a barn in Somerset. Ten bats were tested on dark nights and ten on nights when the barn was lit to the brightness of a city street. When the team compared which genes were switched on, they found that 251 genes were expressed more strongly in the lit conditions. Many of these genes are linked to repairing damage caused by ultraviolet light and to coping with stress. In other words, being exposed to light appears to push the bats' bodies into a kind of emergency mode.": "audio/2026-12-02/a1-p3.mp3",
+  "The second part of the study looked at a much longer timescale. The team sequenced the whole genomes of nearly 200 bats from 19 sites across England and Wales and compared them with the amount of artificial light around each colony. Bats from more brightly lit areas showed genetic differences in genes connected to vision and brain function. Because the researchers could not run a controlled experiment over many generations, this part of the evidence is a correlation rather than proof of cause. Even so, the pattern suggests that light may be acting as a force of natural selection, quietly favouring some versions of genes over others.": "audio/2026-12-02/a1-p4.mp3",
+  "Perhaps the most worrying finding concerns movement between colonies. Where woodland cover is limited and artificial light is high, the two together seem to act as a barrier that bats are unwilling to cross. Colonies that are cut off from one another can no longer exchange members, so the bats inside them are more likely to breed with close relatives. Over time, this inbreeding can reduce genetic diversity, making a population less able to survive disease or a changing climate, and in the worst cases it can lead to the loss of entire colonies. “Artificial lights have a major impact on both the short-term resilience and long-term persistence of bats,” said Dr Orly Razgour, who led the research.": "audio/2026-12-02/a1-p5.mp3",
+  "Not everyone will see the solution as simple. Street lighting is installed for good reasons: people feel safer walking home along well-lit streets, and drivers can see hazards more clearly. Many councils have replaced old orange lamps with bright white LEDs, which save energy and money but can be more disruptive to wildlife. Critics of strict lighting limits argue that human safety must come first, and that bats are only one of many species competing for attention and funding. It is also true that not all bats respond in the same way; some faster-flying species even feed on the insects that gather around lamps.": "audio/2026-12-02/a1-p6.mp3",
+  "The researchers, however, argue that the choice is not between safety and nature. Co-author Dr Emma Stone recommends reducing light around known bat colonies, creating more unlit areas, planting more woodland and building “dark corridors” that link habitats together. Many of these measures, such as dimming lamps late at night or pointing them downward, cost little. The study's broader message is that pollution is not only about what we put into the air or water. Light, too, can leave a mark, and in this case the mark may be written into the DNA of the animals that share our towns.": "audio/2026-12-02/a1-p7.mp3",
+  "vulnerable": "audio/2026-12-02/a1-w-vulnerable.mp3",
+  "Young children are more vulnerable to the cold than adults are.": "audio/2026-12-02/a1-ex-vulnerable.mp3",
+  "echolocation": "audio/2026-12-02/a1-w-echolocation.mp3",
+  "Dolphins use echolocation to find fish in dark or muddy water.": "audio/2026-12-02/a1-ex-echolocation.mp3",
+  "genome": "audio/2026-12-02/a1-w-genome.mp3",
+  "Scientists finished reading the human genome in the early 2000s.": "audio/2026-12-02/a1-ex-genome.mp3",
+  "correlation": "audio/2026-12-02/a1-w-correlation.mp3",
+  "There is a strong correlation between hours of sleep and test scores.": "audio/2026-12-02/a1-ex-correlation.mp3",
+  "inbreeding": "audio/2026-12-02/a1-w-inbreeding.mp3",
+  "Zoos swap animals with each other to avoid inbreeding.": "audio/2026-12-02/a1-ex-inbreeding.mp3",
+  "diversity": "audio/2026-12-02/a1-w-diversity.mp3",
+  "The coral reef supports a huge diversity of fish.": "audio/2026-12-02/a1-ex-diversity.mp3",
+  "resilience": "audio/2026-12-02/a1-w-resilience.mp3",
+  "The forest showed great resilience and grew back within ten years of the fire.": "audio/2026-12-02/a1-ex-resilience.mp3",
+  "persistence": "audio/2026-12-02/a1-w-persistence.mp3",
+  "The persistence of the drought worried farmers across the region.": "audio/2026-12-02/a1-ex-persistence.mp3",
+  "disruptive": "audio/2026-12-02/a1-w-disruptive.mp3",
+  "Loud building work next to the school was very disruptive to lessons.": "audio/2026-12-02/a1-ex-disruptive.mp3",
+  "habitat": "audio/2026-12-02/a1-w-habitat.mp3",
+  "Wetlands are an important habitat for migrating birds.": "audio/2026-12-02/a1-ex-habitat.mp3",
+  "A new study from the universities of Exeter and Bath, published in the journal Biological Conservation, suggests that this artificial glow does more than disturb animals' behaviour.": "audio/2026-12-02/a1-ks1.mp3",
+  "Because it flies slowly and close to vegetation, it is especially vulnerable to predators such as owls, so it has evolved to avoid light.": "audio/2026-12-02/a1-ks2.mp3",
+  "When the team compared which genes were switched on, they found that 251 genes were expressed more strongly in the lit conditions.": "audio/2026-12-02/a1-ks3.mp3",
+  "Because the researchers could not run a controlled experiment over many generations, this part of the evidence is a correlation rather than proof of cause.": "audio/2026-12-02/a1-ks4.mp3",
+  "Where woodland cover is limited and artificial light is high, the two together seem to act as a barrier that bats are unwilling to cross.": "audio/2026-12-02/a1-ks5.mp3",
+  "The researchers, however, argue that the choice is not between safety and nature.": "audio/2026-12-02/a1-ks6.mp3",
+  "Every year, from 1 June to 30 November, people living along the coasts of the United States, Mexico and the Caribbean keep one eye on the weather forecast. Based on the 1991–2020 average, an Atlantic hurricane season brings around fourteen named storms, seven of which grow into hurricanes and three into major hurricanes. The 2026 season, which officially ended on 30 November, broke that pattern dramatically. Only ten named storms formed, and just one of them, Hurricane Isaias, became a hurricane. It was the first season with a single hurricane since 1925.": "audio/2026-12-02/a2-p1.mp3",
+  "The season was strange from the start. For months, storms formed, weakened and disappeared before they could grow. The first hurricane did not appear until 8 October, the latest start to a season in more than a century. Scientists measure a season's overall strength using a number called accumulated cyclone energy, or ACE, which combines how many storms form, how strong they become and how long they last. By the end of November, the Atlantic had produced only about 16 percent of its average ACE, the lowest total since 1983.": "audio/2026-12-02/a2-p2.mp3",
+  "The main explanation lies thousands of kilometres away, in the Pacific Ocean. This year a strong El Niño developed earlier than usual. El Niño is a natural, temporary warming of the surface waters in the central and eastern tropical Pacific, and it reshapes wind patterns around the world. Over the Atlantic, it produced record-high vertical wind shear, a sharp change in wind speed or direction at different heights. Shear tilts and tears apart young storms before they can organise into the tall, spinning columns that hurricanes need. Dry air and dust blowing from the Sahara added to the problem. Remarkably, the Atlantic's waters remained unusually warm, which normally fuels storms, but the warmth could not overcome these hostile conditions.": "audio/2026-12-02/a2-p3.mp3",
+  "The conditions that starved the Atlantic of storms fed them in the Pacific. The same El Niño helped the eastern Pacific break seasonal hurricane records; by early November, the central and eastern Pacific had produced 24 named storms, 13 of them hurricanes. The contrast is a reminder that the ocean and the atmosphere work as one connected system. A change in one ocean basin can calm the weather on one side of a continent while stirring it up on the other.": "audio/2026-12-02/a2-p4.mp3",
+  "The quiet season also embarrassed the forecasters. In April, the team at Colorado State University predicted that the season's ACE would reach 73 percent of average; by July and August, they had lowered the figure to 41 percent. The real total, 16 percent, was far below even the revised forecast. The researchers themselves acknowledge that their models explain only about 50 to 60 percent of the year-to-year changes in hurricane activity. Some people see this as proof that seasonal forecasts are unreliable. Others argue that the forecasts pointed in the right direction, and that predicting the weather months ahead will always involve uncertainty.": "audio/2026-12-02/a2-p5.mp3",
+  "It would be a mistake, however, to call the season harmless. Isaias strengthened into a Category 3 storm over the Gulf of Mexico and struck the Florida Panhandle near the town of Destin on 9 October as a Category 2 hurricane, with winds of about 105 miles per hour. Around 450,000 homes and businesses in Florida lost power, and people died in both Florida and Alabama. Three tropical storms had also made landfall on the Gulf Coast earlier in the year. For the families affected, the season's record-low statistics meant very little. As emergency managers often say, it only takes one storm.": "audio/2026-12-02/a2-p6.mp3",
+  "Experts also warn against reading too much into a single quiet year. El Niño events usually fade within a year or two, and scientists expect this one to weaken during 2027. If the Atlantic stays warm while the wind shear disappears, the conditions that suppressed storms this year could be replaced by ones that favour them. Colorado State University will publish its first full forecast for the 2027 season in April. Until then, the lesson of 2026 may be less about the storms that did not happen and more about the danger of letting a calm year make people careless.": "audio/2026-12-02/a2-p7.mp3",
+  "suppress": "audio/2026-12-02/a2-w-suppress.mp3",
+  "Some medicines suppress the body's natural reaction to pain.": "audio/2026-12-02/a2-ex-suppress.mp3",
+  "accumulate": "audio/2026-12-02/a2-w-accumulate.mp3",
+  "Dust will accumulate on the shelves if nobody cleans them.": "audio/2026-12-02/a2-ex-accumulate.mp3",
+  "temporary": "audio/2026-12-02/a2-w-temporary.mp3",
+  "The road closure is only temporary while workers repair the bridge.": "audio/2026-12-02/a2-ex-temporary.mp3",
+  "acknowledge": "audio/2026-12-02/a2-w-acknowledge.mp3",
+  "The coach was willing to acknowledge that the team had played badly.": "audio/2026-12-02/a2-ex-acknowledge.mp3",
+  "uncertainty": "audio/2026-12-02/a2-w-uncertainty.mp3",
+  "There is still some uncertainty about the date of the final exam.": "audio/2026-12-02/a2-ex-uncertainty.mp3",
+  "revise": "audio/2026-12-02/a2-w-revise.mp3",
+  "The company had to revise its sales targets after a slow summer.": "audio/2026-12-02/a2-ex-revise.mp3",
+  "wind shear": "audio/2026-12-02/a2-w-wind-shear.mp3",
+  "Strong wind shear near the airport made the landing difficult.": "audio/2026-12-02/a2-ex-wind-shear.mp3",
+  "landfall": "audio/2026-12-02/a2-w-landfall.mp3",
+  "The typhoon is expected to make landfall early on Sunday morning.": "audio/2026-12-02/a2-ex-landfall.mp3",
+  "basin": "audio/2026-12-02/a2-w-basin.mp3",
+  "The Atlantic basin usually sees most of its hurricanes in September.": "audio/2026-12-02/a2-ex-basin.mp3",
+  "atmosphere": "audio/2026-12-02/a2-w-atmosphere.mp3",
+  "Volcanic ash can stay in the atmosphere for months after an eruption.": "audio/2026-12-02/a2-ex-atmosphere.mp3",
+  "It was the first season with a single hurricane since 1925.": "audio/2026-12-02/a2-ks1.mp3",
+  "Scientists measure a season's overall strength using a number called accumulated cyclone energy, or ACE, which combines how many storms form, how strong they become and how long they last.": "audio/2026-12-02/a2-ks2.mp3",
+  "The main explanation lies thousands of kilometres away, in the Pacific Ocean.": "audio/2026-12-02/a2-ks3.mp3",
+  "The contrast is a reminder that the ocean and the atmosphere work as one connected system.": "audio/2026-12-02/a2-ks4.mp3",
+  "Others argue that the forecasts pointed in the right direction, and that predicting the weather months ahead will always involve uncertainty.": "audio/2026-12-02/a2-ks5.mp3",
+  "It would be a mistake, however, to call the season harmless.": "audio/2026-12-02/a2-ks6.mp3",
+  "On 1 December 2026, a satellite that had circled Earth more than 100,000 times quietly stopped collecting science data. NASA's Terra was launched in December 1999 on a mission that was supposed to last six years. Instead, it kept working for nearly 27, producing one of the longest continuous records of our planet ever gathered from space. In January 2027, after using its remaining fuel to lower its orbit, the spacecraft will be switched off for good.": "audio/2026-12-02/a3-p1.mp3",
+  "Terra was the first flagship of NASA's Earth Observing System, a fleet of satellites designed to study the planet as a single system of land, oceans, ice and air. It carried five instruments, each with its own task. MODIS photographed almost the entire surface of Earth every one to two days, mapping plants, snow, clouds, sea temperatures and active fires. ASTER produced detailed images of volcanoes and glaciers and helped build a widely used global elevation map. CERES measured how much of the Sun's energy Earth absorbs and how much it sends back into space, while MISR viewed the planet from several angles to study clouds, haze and smoke. MOPITT tracked carbon monoxide released by fires and by burning fuel.": "audio/2026-12-02/a3-p2.mp3",
+  "Over almost three decades, these instruments changed how scientists understand environmental change. MODIS fire detections fed near-real-time wildfire maps used by firefighters. Its vegetation data helped researchers measure forest loss in places such as the Amazon, follow the spread of droughts and show that growing seasons are shifting. Terra's images also tracked dust storms, floods, the retreat of sea ice and volcanic eruptions. According to NASA, the satellite's data has been cited in more than 27,000 scientific publications.": "audio/2026-12-02/a3-p3.mp3",
+  "Why, then, is the mission ending? The simple answer is age. Like any machine, Terra has been wearing out. Its batteries have weakened, so engineers have had to cut its power use; one instrument, MOPITT, was turned off in 2025 to save energy. In late 2020, NASA also stopped adjusting the satellite's orbit, keeping the last of its fuel for a safe ending. Without those adjustments, Terra has slowly drifted lower, and the time at which it passes over the equator each morning has moved earlier. For a satellite whose value depends on observing the same places at the same time of day, that drift gradually makes the data harder to compare.": "audio/2026-12-02/a3-p4.mp3",
+  "The end of Terra raises an important question about long-term science. Some argue that the loss is manageable. Terra's sister satellite, Aqua, launched in 2002, carries its own MODIS instrument, and a newer instrument called VIIRS flies on several weather satellites; NASA has pointed researchers towards it for continuity. From this point of view, newer technology can take over, and keeping an ageing satellite alive would waste money that could fund better missions.": "audio/2026-12-02/a3-p5.mp3",
+  "Others are more worried. A climate record is only useful if it is consistent, and MODIS and VIIRS differ in resolution and timing, so scientists must carefully adjust one set of measurements to match the other. Ideally, an old and a new instrument should overlap in orbit for years so that they can be calibrated against each other. Aqua, too, is nearing the end of its life. If gaps appear in the record, it becomes harder to tell whether a change in forests, ice or air quality is real or simply the result of switching instruments.": "audio/2026-12-02/a3-p6.mp3",
+  "Whatever the answer, Terra's work will not disappear. Its enormous archive of observations remains free for anyone to use, from university researchers to school students, and scientists will be studying it for decades. In that sense, Terra's story is a lesson in patience. Many of the most important discoveries about our changing planet did not come from a single dramatic image, but from the slow, steady habit of looking at the same Earth, day after day, for more than a quarter of a century.": "audio/2026-12-02/a3-p7.mp3",
+  "continuous": "audio/2026-12-02/a3-w-continuous.mp3",
+  "The hospital monitors the patient's heartbeat in a continuous stream of data.": "audio/2026-12-02/a3-ex-continuous.mp3",
+  "absorb": "audio/2026-12-02/a3-w-absorb.mp3",
+  "Dark clothes absorb more heat from the sun than white ones.": "audio/2026-12-02/a3-ex-absorb.mp3",
+  "consistent": "audio/2026-12-02/a3-w-consistent.mp3",
+  "To be fair, the teacher must use consistent marking for every student.": "audio/2026-12-02/a3-ex-consistent.mp3",
+  "resolution": "audio/2026-12-02/a3-w-resolution.mp3",
+  "The new phone camera takes photos with a much higher resolution.": "audio/2026-12-02/a3-ex-resolution.mp3",
+  "calibrate": "audio/2026-12-02/a3-w-calibrate.mp3",
+  "Scientists calibrate their thermometers before every experiment.": "audio/2026-12-02/a3-ex-calibrate.mp3",
+  "archive": "audio/2026-12-02/a3-w-archive.mp3",
+  "The newspaper's online archive goes back more than a hundred years.": "audio/2026-12-02/a3-ex-archive.mp3",
+  "orbit": "audio/2026-12-02/a3-w-orbit.mp3",
+  "The space station completes one orbit of the Earth about every ninety minutes.": "audio/2026-12-02/a3-ex-orbit.mp3",
+  "equator": "audio/2026-12-02/a3-w-equator.mp3",
+  "Countries near the equator have warm weather all year round.": "audio/2026-12-02/a3-ex-equator.mp3",
+  "elevation": "audio/2026-12-02/a3-w-elevation.mp3",
+  "At high elevation, water boils at a lower temperature.": "audio/2026-12-02/a3-ex-elevation.mp3",
+  "flagship": "audio/2026-12-02/a3-w-flagship.mp3",
+  "The museum's flagship exhibition attracts thousands of visitors every week.": "audio/2026-12-02/a3-ex-flagship.mp3",
+  "Instead, it kept working for nearly 27, producing one of the longest continuous records of our planet ever gathered from space.": "audio/2026-12-02/a3-ks1.mp3",
+  "It carried five instruments, each with its own task.": "audio/2026-12-02/a3-ks2.mp3",
+  "Over almost three decades, these instruments changed how scientists understand environmental change.": "audio/2026-12-02/a3-ks3.mp3",
+  "For a satellite whose value depends on observing the same places at the same time of day, that drift gradually makes the data harder to compare.": "audio/2026-12-02/a3-ks4.mp3",
+  "The end of Terra raises an important question about long-term science.": "audio/2026-12-02/a3-ks5.mp3",
+  "A climate record is only useful if it is consistent, and MODIS and VIIRS differ in resolution and timing, so scientists must carefully adjust one set of measurements to match the other.": "audio/2026-12-02/a3-ks6.mp3"
+ }
+}
