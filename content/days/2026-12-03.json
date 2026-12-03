@@ -1,0 +1,2400 @@
+{
+ "date": "2026-12-03",
+ "headline": "Phone Bans, a Prize Without Rules and a Map of Two Billion Stars",
+ "teaser": "Should schools ban phones all day? Who deserves the credit when an AI helps solve a famous math problem? And how can a spacecraft find black holes that give off no light?",
+ "articles": [
+  {
+   "id": "n20261203-1",
+   "topic": "Society",
+   "title": "Massachusetts Moves to Ban Phones in School and Keep Under-14s off Social Media",
+   "dek": "A US state wants phone-free classrooms and no social media accounts for under-14s, but will bans work, and who should be responsible for young people's screen time?",
+   "sources": [
+    {
+     "name": "GBH News, Dec 1, 2026",
+     "url": "https://www.wgbh.org/news/local/2026-12-01/school-cellphone-social-media-regulations-move-closer-to-becoming-mass-law"
+    },
+    {
+     "name": "The Boston Globe, Dec 1, 2026",
+     "url": "https://www.bostonglobe.com/2026/12/01/metro/cellphone-ban-social-media-massachusetts-law/"
+    },
+    {
+     "name": "New Bedford Guide (State House News Service), Dec 1, 2026",
+     "url": "https://www.newbedfordguide.com/massachusetts-bill-would-bar-kids-under-14-from-addictive-social-media-ban-phones-during-school-day/2026/12/01"
+    }
+   ],
+   "paras": [
+    "Late on the night of November 30, after months of deadlock, lawmakers in the US state of Massachusetts announced that they had reached a preliminary agreement on two closely watched issues: smartphones in schools and children's use of social media. Under the deal, students would be barred from using their phones \"bell to bell,\" meaning from the first bell of the school day to the last. In addition, \"addictive social media platforms\" would no longer be allowed to let children under 14 open accounts, and companies could not require young users to rely on addictive design features. The full text of the bill has not yet been released, but the agreement signals that Massachusetts is ready to take a much firmer line on young people's screen time.",
+    "The compromise had to bridge two quite different approaches. The state House of Representatives had passed a bill that combined a school phone ban with an outright prohibition on social media accounts for under-14s. The Senate, by contrast, preferred to change the platforms rather than exclude the users: its version would have forced apps to switch off features such as autoplay and infinite scrolling by default for minors, block notifications between midnight and 6 a.m., and remind young people how long they had been online. The final deal appears to borrow from both, keeping the House's age limit while adopting the Senate's focus on design.",
+    "Supporters argue that the case for action is strong. Teachers in particular complain that phones fragment students' attention and that policing their use in every lesson wastes valuable time. The bill's lead negotiators, Senator Brendan Crighton and Representative Alice Peisch, said it would ensure that \"every student has the focus, support, and environment they need to thrive,\" while protecting young people from what they called \"the well-documented harms of addictive social media use.\" In August, the state's attorney general had also announced a settlement with Meta, the owner of Instagram and Facebook, that bars children under 13 from those apps and limits notifications for older teenagers, a sign that pressure on technology companies was already building.",
+    "Yet the evidence behind such measures is less clear-cut than the political enthusiasm might suggest. Large studies of existing school phone restrictions have found only modest academic benefits, if any. Australia's experience offers a further warning. Its ban on social media for under-16s took effect a year ago, and although the government reported that millions of accounts had been removed, a study this summer found that most of the young people sampled were still using social media, often through borrowed accounts, fake profiles or VPNs, tools that hide a user's location. Critics described the policy as a \"massive failure\"; defenders replied that even an imperfect law changes what families regard as normal.",
+    "Other objections concern privacy and freedom of expression. To keep 13-year-olds off a platform, a company must first know how old every user is. Civil liberties groups such as Fight for the Future warn that age verification could require people to hand over identity documents or submit to facial recognition, which is not always accurate, and that adults would be affected too. LGBTQ+ advocates have raised a different concern: young people who feel isolated at home or at school sometimes find their only supportive community online, and a blanket age limit could cut them off from it.",
+    "Practical questions also remain unanswered. Earlier drafts did not explain how schools should enforce the phone ban, and neither chamber set aside new money for it. Lockable phone pouches, a popular solution, can cost a district tens of thousands of dollars. Earlier versions of the bill also included exceptions for students who need devices for translation or for disability support, as well as a way for parents and children to reach each other during the day. Families will be watching these details closely when the final text appears.",
+    "Ultimately, the Massachusetts debate reflects a wider dilemma facing governments around the world. Few people dispute that smartphones and social media can harm young people's sleep, concentration and mood. The harder question is who should bear responsibility for reducing that harm: lawmakers who set age limits, companies that design addictive products, schools that make the rules, or families and teenagers themselves. Whether this law proves effective may depend less on the ban itself than on whether it is enforced fairly, respects privacy, and is matched by efforts to teach young people how to use technology wisely."
+   ],
+   "words": [
+    {
+     "w": "deadlock",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈdedlɒk/",
+     "syl": [
+      "dead",
+      "lock"
+     ],
+     "def": "a situation in which two sides cannot agree and no progress can be made",
+     "ex": "After weeks of deadlock, the two teams finally agreed on a new schedule."
+    },
+    {
+     "w": "prohibition",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌprəʊɪˈbɪʃn/",
+     "syl": [
+      "pro",
+      "hi",
+      "bi",
+      "tion"
+     ],
+     "def": "an official rule that says something is not allowed",
+     "ex": "The school introduced a strict prohibition on bringing energy drinks to class."
+    },
+    {
+     "w": "fragment",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/fræɡˈment/",
+     "syl": [
+      "frag",
+      "ment"
+     ],
+     "def": "to break something into small, separate parts",
+     "ex": "Constant messages can fragment your focus when you are trying to study."
+    },
+    {
+     "w": "settlement",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsetlmənt/",
+     "syl": [
+      "set",
+      "tle",
+      "ment"
+     ],
+     "def": "an official agreement that ends a legal dispute without a full trial",
+     "ex": "The company paid millions of dollars as part of a settlement with the city."
+    },
+    {
+     "w": "clear-cut",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌklɪə ˈkʌt/",
+     "syl": [
+      "clear",
+      "cut"
+     ],
+     "def": "easy to understand and with no doubt or uncertainty",
+     "ex": "The results of the experiment were not as clear-cut as the scientists had hoped."
+    },
+    {
+     "w": "verification",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌverɪfɪˈkeɪʃn/",
+     "syl": [
+      "ver",
+      "i",
+      "fi",
+      "ca",
+      "tion"
+     ],
+     "def": "the process of checking that something is true or correct",
+     "ex": "The bank requires verification of your identity before opening an account."
+    },
+    {
+     "w": "addictive",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/əˈdɪktɪv/",
+     "syl": [
+      "ad",
+      "dic",
+      "tive"
+     ],
+     "def": "making people want to keep doing or using something, often more than is good for them",
+     "ex": "Many players find the game's reward system highly addictive."
+    },
+    {
+     "w": "blanket",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈblæŋkɪt/",
+     "syl": [
+      "blan",
+      "ket"
+     ],
+     "def": "affecting everyone or everything in a group, without exceptions",
+     "ex": "The city rejected a blanket ban on scooters and chose stricter speed limits instead."
+    },
+    {
+     "w": "enforce",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪnˈfɔːs/",
+     "syl": [
+      "en",
+      "force"
+     ],
+     "def": "to make sure that people obey a law or rule",
+     "ex": "It is difficult to enforce a dress code when teachers disagree about it."
+    },
+    {
+     "w": "dilemma",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/dɪˈlemə/",
+     "syl": [
+      "di",
+      "lem",
+      "ma"
+     ],
+     "def": "a difficult situation in which you must choose between options that each have disadvantages",
+     "ex": "She faced a dilemma: tell her friend the truth or keep the secret."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Under the deal, students would be barred from using their phones \"bell to bell,\" meaning from the first bell of the school day to the last.",
+     "kind": "Main idea",
+     "note": "This sentence gives the first half of the news and defines the key term \"bell to bell\" with the signal word \"meaning\"."
+    },
+    {
+     "para": 2,
+     "text": "The final deal appears to borrow from both, keeping the House's age limit while adopting the Senate's focus on design.",
+     "kind": "Interpretation",
+     "note": "It summarizes the compromise. \"Appears to\" is a hedge: the full text is not public yet."
+    },
+    {
+     "para": 4,
+     "text": "Yet the evidence behind such measures is less clear-cut than the political enthusiasm might suggest.",
+     "kind": "Topic sentence",
+     "note": "\"Yet\" turns from supporters to doubts; TOEFL often asks about such turning points."
+    },
+    {
+     "para": 5,
+     "text": "To keep 13-year-olds off a platform, a company must first know how old every user is.",
+     "kind": "Cause → effect",
+     "note": "This simple logic explains why an age limit leads to privacy concerns for everyone, adults included."
+    },
+    {
+     "para": 7,
+     "text": "The harder question is who should bear responsibility for reducing that harm: lawmakers who set age limits, companies that design addictive products, schools that make the rules, or families and teenagers themselves.",
+     "kind": "Critical thinking",
+     "note": "The author moves from \"is it harmful?\" to \"who is responsible?\", which is the real debate of the passage."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The word \"blanket\" in paragraph 5 is closest in meaning to",
+     "opts": [
+      "applying to everyone without exception",
+      "offering warmth and comfort",
+      "lasting for only a short period",
+      "chosen after a long public debate"
+     ],
+     "a": 0,
+     "why": "A \"blanket age limit\" covers every child under the age, with no exceptions; that is why it could cut off even isolated teens who need online support.",
+     "evidence": "a blanket age limit could cut them off from it",
+     "optWhy": [
+      "Correct. A \"blanket age limit\" covers every child under the age, with no exceptions; that is why it could cut off even isolated teens who need online support.",
+      "Wrong. This is the noun meaning of blanket (a warm cover). Here it is an adjective describing \"age limit\", so warmth makes no sense.",
+      "Wrong. Nothing in paragraph 5 says the limit is temporary; the worry is that it applies to all young people.",
+      "Wrong. The paragraph says nothing about how the limit was chosen; this option ignores the context of \"a blanket age limit could cut them off\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "young people who feel isolated at home or at school sometimes find their only supportive community online, and a blanket age limit could cut them off from it.",
+       "hl": "a blanket age limit"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Go to paragraph 5 and read the whole sentence containing \"blanket age limit\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "The limit could cut off every isolated young person, so it applies to all of them with no exceptions."
+      },
+      {
+       "t": "Check the trap",
+       "x": "Reject the noun meaning (a warm cover); blanket is an adjective here."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, how did the Senate's version of the legislation differ from the House's version?",
+     "opts": [
+      "It allowed teenagers to use any social media app without limits.",
+      "It aimed to change how apps work for minors instead of excluding them.",
+      "It set a higher minimum age for social media accounts than the House did.",
+      "It required parents to approve every notification sent after midnight."
+     ],
+     "a": 1,
+     "why": "\"change the platforms rather than exclude the users\" = change how apps work instead of excluding minors.",
+     "evidence": "The Senate, by contrast, preferred to change the platforms rather than exclude the users",
+     "optWhy": [
+      "Wrong. The Senate wanted apps to \"switch off features such as autoplay and infinite scrolling by default for minors\", so it did not allow use \"without limits\".",
+      "Correct. \"change the platforms rather than exclude the users\" = change how apps work instead of excluding minors.",
+      "Wrong. No higher age limit is mentioned; in fact the final deal kept \"the House's age limit\", and the Senate's approach was about design, not age.",
+      "Wrong. Detail swapped: the Senate bill would \"block notifications between midnight and 6 a.m.\"; parents approving notifications is never mentioned."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The Senate, by contrast, preferred to change the platforms rather than exclude the users: its version would have forced apps to switch off features such as autoplay and infinite scrolling by default for minors, block notifications between midnight and 6 a.m., and remind young people how long they had been online.",
+       "hl": "change the platforms rather than exclude the users"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the contrast",
+       "x": "In paragraph 2, find the signal phrase \"by contrast\", which introduces the Senate's approach."
+      },
+      {
+       "t": "Paraphrase it",
+       "x": "\"Change the platforms rather than exclude the users\" means redesign apps instead of keeping minors off them."
+      },
+      {
+       "t": "Rule out details",
+       "x": "Check each distractor against the list of Senate measures: no higher age, no parental approval, and real limits on features."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following are true of Australia's social media ban EXCEPT:",
+     "opts": [
+      "It applies to young people under the age of 16.",
+      "Many young people got around it with borrowed or fake accounts.",
+      "Researchers found that it raised students' exam results.",
+      "The government said millions of accounts were removed."
+     ],
+     "a": 2,
+     "why": "This is NOT stated. The idea of academic results is borrowed from the earlier sentence about school phone studies (\"only modest academic benefits, if any\"), which has nothing to do with Australia's ban.",
+     "evidence": "Its ban on social media for under-16s took effect a year ago",
+     "optWhy": [
+      "True, so not the answer: the text says \"Its ban on social media for under-16s\".",
+      "True, so not the answer: young people used \"borrowed accounts, fake profiles or VPNs\".",
+      "Correct. This is NOT stated. The idea of academic results is borrowed from the earlier sentence about school phone studies (\"only modest academic benefits, if any\"), which has nothing to do with Australia's ban.",
+      "True, so not the answer: \"the government reported that millions of accounts had been removed\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Its ban on social media for under-16s took effect a year ago, and although the government reported that millions of accounts had been removed, a study this summer found that most of the young people sampled were still using social media, often through borrowed accounts, fake profiles or VPNs, tools that hide a user's location.",
+       "hl": "borrowed accounts, fake profiles or VPNs"
+      },
+      {
+       "para": 4,
+       "text": "Large studies of existing school phone restrictions have found only modest academic benefits, if any.",
+       "hl": "modest academic benefits"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the Australia part",
+       "x": "In paragraph 4, read the sentences that begin with \"Australia's experience\"."
+      },
+      {
+       "t": "Tick off true options",
+       "x": "Match the age (under-16s), the removed accounts and the borrowed or fake accounts to the text."
+      },
+      {
+       "t": "Spot the borrowed detail",
+       "x": "Exam results come from the sentence about school phone studies, not from Australia, so that option is the exception."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about the school phone ban?",
+     "opts": [
+      "Most families in Massachusetts oppose the use of phone pouches.",
+      "Schools will be required to buy a lockable pouch for every student.",
+      "The final law will certainly include exceptions for students with disabilities.",
+      "Some school districts may find it hard to pay for enforcing it."
+     ],
+     "a": 3,
+     "why": "No new money (\"neither chamber set aside new money for it\") plus pouches costing \"tens of thousands of dollars\" suggests some districts may struggle to pay.",
+     "evidence": "neither chamber set aside new money for it",
+     "optWhy": [
+      "Wrong. Families' opinions of pouches are never mentioned; the text only says families \"will be watching these details closely\".",
+      "Wrong. Too strong: drafts \"did not explain how schools should enforce the phone ban\"; pouches are only \"a popular solution\", not a requirement.",
+      "Wrong. Too certain: the exceptions appeared in \"Earlier versions of the bill\", and the final text has not appeared yet.",
+      "Correct. No new money (\"neither chamber set aside new money for it\") plus pouches costing \"tens of thousands of dollars\" suggests some districts may struggle to pay."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Earlier drafts did not explain how schools should enforce the phone ban, and neither chamber set aside new money for it.",
+       "hl": "neither chamber set aside new money for it"
+      },
+      {
+       "para": 6,
+       "text": "Lockable phone pouches, a popular solution, can cost a district tens of thousands of dollars.",
+       "hl": "tens of thousands of dollars"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Collect the facts",
+       "x": "Paragraph 6 gives two facts: no new money was set aside, and pouches are expensive."
+      },
+      {
+       "t": "Combine them",
+       "x": "Put the facts together: if schools get no extra money but tools cost a lot, some districts may struggle."
+      },
+      {
+       "t": "Reject overstatements",
+       "x": "Rule out options with \"required\", \"certainly\" or opinions that the text never gives."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "q": "Why does the author mention the settlement with Meta in paragraph 3?",
+     "opts": [
+      "To show that pressure on tech companies was already growing",
+      "To argue that the settlement made the new law unnecessary",
+      "To explain the method Meta uses to check users' ages",
+      "To criticize the attorney general for acting without lawmakers"
+     ],
+     "a": 0,
+     "why": "The author explains the purpose directly: the settlement is \"a sign that pressure on technology companies was already building\".",
+     "evidence": "a sign that pressure on technology companies was already building",
+     "optWhy": [
+      "Correct. The author explains the purpose directly: the settlement is \"a sign that pressure on technology companies was already building\".",
+      "Wrong. The settlement appears in the paragraph about supporters' arguments for action; the author never says it made the law unnecessary.",
+      "Wrong. Age checks are discussed in paragraph 5 (\"age verification\"), and nothing is said about Meta's method.",
+      "Wrong attitude. The author reports the settlement neutrally and never criticizes the attorney general."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "In August, the state's attorney general had also announced a settlement with Meta, the owner of Instagram and Facebook, that bars children under 13 from those apps and limits notifications for older teenagers, a sign that pressure on technology companies was already building.",
+       "hl": "a sign that pressure on technology companies was already building"
+      },
+      {
+       "para": 3,
+       "text": "Supporters argue that the case for action is strong.",
+       "hl": "the case for action is strong"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the paragraph's aim",
+       "x": "Paragraph 3 opens with \"Supporters argue that the case for action is strong\", so its examples support action."
+      },
+      {
+       "t": "Find the author's comment",
+       "x": "The sentence ends with \"a sign that pressure ... was already building\", which states the purpose."
+      },
+      {
+       "t": "Check tone",
+       "x": "The author is neutral, so options that criticize or dismiss the law are wrong."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "The law is certain to fail because it ignores privacy and is enforced unfairly.",
+      "Fairness, privacy and digital education may matter more to its success than the ban.",
+      "Teaching young people to use technology wisely works better than any phone ban.",
+      "The ban itself matters most, although fairness and privacy also play a part."
+     ],
+     "a": 1,
+     "why": "It keeps the comparison \"depend less on the ban itself than on\" and all three conditions: fair enforcement, privacy and teaching wise technology use.",
+     "evidence": "may depend less on the ban itself than on whether it is enforced fairly",
+     "optWhy": [
+      "Wrong. Too extreme: the sentence says success \"may depend\" on these factors; it does not say the law \"is certain to fail\" or is already unfair.",
+      "Correct. It keeps the comparison \"depend less on the ban itself than on\" and all three conditions: fair enforcement, privacy and teaching wise technology use.",
+      "Wrong. It changes the comparison: the sentence compares factors in this law's success, not education versus \"any phone ban\".",
+      "Wrong. Reversed: the sentence says success may depend \"less on the ban itself\", not that the ban matters most."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Whether this law proves effective may depend less on the ban itself than on whether it is enforced fairly, respects privacy, and is matched by efforts to teach young people how to use technology wisely.",
+       "hl": "depend less on the ban itself than on"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the core structure",
+       "x": "The sentence says success depends less on X (the ban) than on Y (fairness, privacy, education)."
+      },
+      {
+       "t": "Keep every key part",
+       "x": "The right answer must keep the comparison and all three conditions in Y."
+      },
+      {
+       "t": "Reject distortions",
+       "x": "Rule out options that predict failure, reverse the comparison or change what is being compared."
+      }
+     ],
+     "highlight": "Whether this law proves effective may depend less on the ban itself than on whether it is enforced fairly, respects privacy, and is matched by efforts to teach young people how to use technology wisely."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261203-1-k1",
+     "tag": "The deal",
+     "fact": "Massachusetts lawmakers agreed on a bell-to-bell school phone ban and no accounts for under-14s on addictive platforms.",
+     "q": "What does \"bell to bell\" mean?",
+     "opts": [
+      "Only during lessons",
+      "From the first bell of the school day to the last",
+      "From the end of school until bedtime"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261203-1-k2",
+     "tag": "Two approaches",
+     "fact": "The House wanted to keep under-14s off social media; the Senate wanted to redesign apps for minors.",
+     "q": "What was the Senate's main idea?",
+     "opts": [
+      "Change the platforms rather than exclude the users",
+      "Raise the age limit to 16",
+      "Let parents approve every app"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261203-1-k3",
+     "tag": "Weak evidence",
+     "fact": "Studies of school phone bans show only modest academic benefits, and many Australian under-16s still use social media.",
+     "q": "What did a study find after Australia's ban?",
+     "opts": [
+      "Exam results rose sharply",
+      "All teen accounts disappeared",
+      "Most sampled under-16s were still using social media"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261203-1-k4",
+     "tag": "Privacy",
+     "fact": "Age verification may require ID documents or facial recognition and would affect adults too.",
+     "q": "Why do civil liberties groups worry about age limits?",
+     "opts": [
+      "Apps would become more expensive",
+      "Checking ages could threaten everyone's privacy",
+      "Teachers would lose their jobs"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261203-1-k5",
+     "tag": "Practical gaps",
+     "fact": "No new money was set aside for the phone ban, and pouches can cost a district tens of thousands of dollars.",
+     "q": "What practical problem might schools face?",
+     "opts": [
+      "Paying for enforcement",
+      "Finding enough teachers",
+      "Buying new laptops"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Phones and teens",
+    "question": "Who should protect teens from addictive tech?",
+    "branches": [
+     {
+      "title": "The deal",
+      "paras": "1–2",
+      "blanks": [
+       "bell-to-bell phone ban",
+       "no accounts under 14"
+      ],
+      "kps": [
+       "n20261203-1-k1",
+       "n20261203-1-k2"
+      ]
+     },
+     {
+      "title": "Supporters",
+      "paras": "3",
+      "blanks": [
+       "phones fragment attention"
+      ],
+      "kps": [
+       "n20261203-1-k1"
+      ]
+     },
+     {
+      "title": "Doubts",
+      "paras": "4–5",
+      "blanks": [
+       "only modest academic benefits",
+       "age checks threaten privacy"
+      ],
+      "kps": [
+       "n20261203-1-k3",
+       "n20261203-1-k4"
+      ]
+     },
+     {
+      "title": "Open questions",
+      "paras": "6–7",
+      "blanks": [
+       "no new money for schools"
+      ],
+      "kps": [
+       "n20261203-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "parents fined for phone use",
+     "teachers oppose the phone ban"
+    ]
+   },
+   "summary": {
+    "intro": "Massachusetts lawmakers have agreed to limit phones in schools and social media accounts for young teenagers.",
+    "model": "Massachusetts plans to ban phones during the school day and keep under-14s off addictive social media, because supporters say phones harm focus. However, evidence is mixed, age checks threaten privacy, and enforcement is unclear, so success may depend on fairness and education.",
+    "options": [
+     {
+      "t": "Lawmakers agreed on a school-day phone ban and an account ban for under-14s on addictive platforms.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the news itself, given in paragraph 1.",
+      "para": 1,
+      "evidence": "students would be barred from using their phones \"bell to bell,\""
+     },
+     {
+      "t": "Research on phone bans and Australia's experience suggest such measures may work less well than supporters hope.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraph 4 is a major turn in the passage: the evidence is weaker than the enthusiasm.",
+      "para": 4,
+      "evidence": "the evidence behind such measures is less clear-cut than the political enthusiasm might suggest"
+     },
+     {
+      "t": "Critics worry about privacy, isolated young people, and how the rules will be paid for and enforced.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 5 and 6 develop the main objections.",
+      "para": 5,
+      "evidence": "Other objections concern privacy and freedom of expression."
+     },
+     {
+      "t": "Lockable phone pouches can cost a district tens of thousands of dollars.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but only a supporting detail about cost in paragraph 6.",
+      "para": 6,
+      "evidence": "can cost a district tens of thousands of dollars"
+     },
+     {
+      "t": "Massachusetts will fine parents whose children break the new rules.",
+      "ok": false,
+      "type": "not",
+      "why": "Fines for parents are never mentioned.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The Senate wanted to ban all teenagers from social media until the age of 16.",
+      "ok": false,
+      "type": "contra",
+      "why": "The Senate preferred to change the platforms, not exclude users.",
+      "para": 2,
+      "evidence": "preferred to change the platforms rather than exclude the users"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some schools ban phones for the whole school day, while others allow students to use them during lunch and breaks. Which policy do you prefer? Explain why, using specific reasons and examples.",
+    "hint": "Give your choice in the first sentence; add one reason about learning and one about responsibility or safety; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Many governments are now considering laws that keep children under a certain age, such as 14 or 16, off social media. Supporters say such laws protect young people's mental health and concentration. Others believe that teaching young people to use social media responsibly is a better solution than banning it. Which approach do you think is better, and why?\nLena: “I support age limits. Social media apps are designed by experts to keep us scrolling, so it is unfair to expect a 12-year-old to resist them alone. A clear legal limit also makes it easier for parents to say no, because \"everyone else has an account\" is no longer true.”\nMarcus: “I disagree. Bans are easy to get around with fake accounts or VPNs, as Australia shows. Students will join social media sooner or later anyway, so schools should teach them how to manage their time, protect their privacy and spot harmful content before they start.”",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact or example from the passage.",
+     "Respond to one student by name and add an idea they did not mention.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  },
+  {
+   "id": "n20261203-2",
+   "topic": "Technology",
+   "title": "An AI Helped Crack a 167-Year-Old Math Puzzle. So Who Gets the $1 Million Prize?",
+   "dek": "A famous problem about prime numbers appears to have been solved with the help of an AI, and now nobody is sure who deserves the credit or how humans can understand the result.",
+   "sources": [
+    {
+     "name": "The Decoder (citing BBC News), Dec 2, 2026",
+     "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
+    },
+    {
+     "name": "WinBuzzer, Dec 2, 2026",
+     "url": "https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/"
+    },
+    {
+     "name": "Resultsense (citing BBC News), Dec 2, 2026",
+     "url": "https://www.resultsense.com/news/2026-12-02-clay-institute-riemann-prize-ai-proof/"
+    },
+    {
+     "name": "IBM Think, Nov 20, 2026",
+     "url": "https://www.ibm.com/think/news/anthropic-claude-riemann-hypothesis-math-proof"
+    }
+   ],
+   "paras": [
+    "In 1859, the German mathematician Bernhard Riemann made a bold guess about the prime numbers, the numbers such as 2, 3, 5 and 7 that can be divided only by 1 and themselves. Primes appear to be scattered almost randomly along the number line, yet Riemann suspected that their distribution is governed by a hidden pattern linked to what is now called the zeta function. For more than 160 years, his guess, known as the Riemann hypothesis, resisted every attempt to prove it. In 2000, the Clay Mathematics Institute listed it among seven \"Millennium Prize Problems,\" each carrying a reward of one million dollars.",
+    "On November 20, Levent Alpöge, a mathematician who works at the AI company Anthropic, announced that he had found a proof, developed with the help of an unreleased version of the company's AI model, Claude. Rather than publishing a traditional paper, he released the argument as a library written in Lean, a programming language in which every logical step can be checked automatically by a computer. The original files ran to about 17.4 million lines. The next day, the teams behind Lean and its shared mathematics library, Mathlib, issued a joint statement certifying that the code proves the standard version of the hypothesis, after several independently built checking programs confirmed each deduction.",
+    "For many mathematicians, the news was both thrilling and unsettling. James Maynard, an Oxford professor and Fields Medal winner, told the BBC that he was \"super excited\" the problem had been solved but found it \"slightly unsatisfying\" that an AI had produced the proof. His reaction captures a central tension. Mathematics has traditionally been valued not only for establishing what is true but also for explaining why it is true. A proof that a computer has verified, but that no human yet fully understands, answers the first question while leaving the second largely open.",
+    "Researchers have already begun to narrow that gap. Colleagues at Anthropic produced much shorter Lean versions of the proof, the most compact of which is around 113,000 lines, and a new preprint presents a related argument in conventional mathematical language that people can read without the code. Meanwhile, Alpöge has openly admitted that Claude \"outpaced\" him toward the end of the work, although he supplied the initial ideas. That admission lies at the heart of the newest controversy.",
+    "On December 2, Martin Bridson, the president of the Clay Mathematics Institute, said that no decision had been made about the prize, explaining that its rules \"were drawn up in a pre-AI era.\" Those rules normally require a solution to be published in a recognized journal, to wait at least two years, and to gain general acceptance among mathematicians before an expert committee is even formed. They allow the prize to be shared among several people, but they say nothing about crediting a machine. As a result, it is unclear whether the money should go to Alpöge, to Anthropic, to both, or to no one.",
+    "Opinions are sharply divided. Some argue that the human who chose the problem, directed the work and takes responsibility for the result deserves the credit, just as scientists are credited for discoveries made with a telescope or a particle accelerator. Others reply that Claude was not a mere instrument: if it generated much of the reasoning, honoring a single person would misrepresent how the proof was actually produced. A third view, expressed by the mathematician David Holmes to Quanta Magazine, is that authorship means being able to explain the work and answer for its errors, roles that a language model cannot fulfil. In June, a group of mathematicians signed the Leiden Declaration, which calls on researchers to disclose how AI was used in their work.",
+    "Whatever the Clay Institute decides, the case is likely to set a precedent far beyond mathematics. Journals, universities and funding bodies will increasingly face the same question whenever AI contributes substantially to a discovery. Bridson himself described mathematics as \"the canary in the coal mine,\" warning that breakthroughs once expected decades from now may arrive much sooner. The challenge is not only to reward progress fairly but also to make sure that human understanding keeps pace with results produced by machines."
+   ],
+   "words": [
+    {
+     "w": "hypothesis",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/haɪˈpɒθəsɪs/",
+     "syl": [
+      "hy",
+      "poth",
+      "e",
+      "sis"
+     ],
+     "def": "an idea or explanation that has not yet been proved to be true",
+     "ex": "The students designed an experiment to test their hypothesis about plant growth."
+    },
+    {
+     "w": "distribution",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌdɪstrɪˈbjuːʃn/",
+     "syl": [
+      "dis",
+      "tri",
+      "bu",
+      "tion"
+     ],
+     "def": "the way in which something is spread out or arranged over an area or range",
+     "ex": "The map shows the distribution of rainfall across the country."
+    },
+    {
+     "w": "deduction",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/dɪˈdʌkʃn/",
+     "syl": [
+      "de",
+      "duc",
+      "tion"
+     ],
+     "def": "a conclusion reached by reasoning logically from facts or rules",
+     "ex": "Each deduction in the detective's argument followed clearly from the evidence."
+    },
+    {
+     "w": "unsettling",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ʌnˈsetlɪŋ/",
+     "syl": [
+      "un",
+      "set",
+      "tling"
+     ],
+     "def": "making you feel worried, uncomfortable or unsure",
+     "ex": "It was unsettling to hear that the bridge had not been inspected for years."
+    },
+    {
+     "w": "verify",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈverɪfaɪ/",
+     "syl": [
+      "ver",
+      "i",
+      "fy"
+     ],
+     "def": "to check or prove that something is true or correct",
+     "ex": "Journalists must verify a story with at least two sources before publishing it."
+    },
+    {
+     "w": "compact",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kəmˈpækt/",
+     "syl": [
+      "com",
+      "pact"
+     ],
+     "def": "using little space or few words; small and efficiently arranged",
+     "ex": "Her compact summary covered the main points in just three sentences."
+    },
+    {
+     "w": "outpace",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˌaʊtˈpeɪs/",
+     "syl": [
+      "out",
+      "pace"
+     ],
+     "def": "to move, develop or work faster than someone or something",
+     "ex": "Demand for electric cars may soon outpace the supply of batteries."
+    },
+    {
+     "w": "precedent",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈpresɪdənt/",
+     "syl": [
+      "prec",
+      "e",
+      "dent"
+     ],
+     "def": "an earlier action or decision that is used as an example or rule for later cases",
+     "ex": "The court's ruling set a precedent for similar cases in the future."
+    },
+    {
+     "w": "disclose",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/dɪsˈkləʊz/",
+     "syl": [
+      "dis",
+      "close"
+     ],
+     "def": "to make information known, especially information that was private or hidden",
+     "ex": "Companies must disclose any risks that could affect their investors."
+    },
+    {
+     "w": "substantially",
+     "level": "Academic",
+     "pos": "adverb",
+     "ipa": "/səbˈstænʃəli/",
+     "syl": [
+      "sub",
+      "stan",
+      "tial",
+      "ly"
+     ],
+     "def": "to a large degree; considerably",
+     "ex": "The new design substantially reduced the amount of energy the building uses."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "For more than 160 years, his guess, known as the Riemann hypothesis, resisted every attempt to prove it.",
+     "kind": "Key details",
+     "note": "This sentence shows why the problem is famous: it defeated mathematicians for over a century."
+    },
+    {
+     "para": 2,
+     "text": "Rather than publishing a traditional paper, he released the argument as a library written in Lean, a programming language in which every logical step can be checked automatically by a computer.",
+     "kind": "Key details",
+     "note": "\"Rather than\" contrasts the new method with tradition; the appositive explains what Lean is."
+    },
+    {
+     "para": 3,
+     "text": "Mathematics has traditionally been valued not only for establishing what is true but also for explaining why it is true.",
+     "kind": "Critical thinking",
+     "note": "The \"not only ... but also\" structure sets up the two questions that the next sentence refers back to."
+    },
+    {
+     "para": 5,
+     "text": "As a result, it is unclear whether the money should go to Alpöge, to Anthropic, to both, or to no one.",
+     "kind": "Cause → effect",
+     "note": "\"As a result\" links the old prize rules to the present uncertainty about credit."
+    },
+    {
+     "para": 7,
+     "text": "Whatever the Clay Institute decides, the case is likely to set a precedent far beyond mathematics.",
+     "kind": "Author's view",
+     "note": "The author widens the topic: this is not just about one prize but about AI and credit everywhere. \"Likely\" is a hedge."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"compact\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "agreed upon in a formal contract",
+      "most powerful in computing terms",
+      "shortest and most concise",
+      "most recently produced"
+     ],
+     "a": 2,
+     "why": "The context \"much shorter Lean versions of the proof, the most compact of which is around 113,000 lines\" shows that compact means shortest or most concise.",
+     "evidence": "the most compact of which is around 113,000 lines",
+     "optWhy": [
+      "Wrong. Another meaning of the word: as a noun, a compact can be a formal agreement, but here it is an adjective describing a version of the proof.",
+      "Wrong. The paragraph compares length (\"much shorter Lean versions\"), not computing power.",
+      "Correct. The context \"much shorter Lean versions of the proof, the most compact of which is around 113,000 lines\" shows that compact means shortest or most concise.",
+      "Wrong. Nothing in the paragraph compares when the versions were made; the comparison is about length."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Colleagues at Anthropic produced much shorter Lean versions of the proof, the most compact of which is around 113,000 lines, and a new preprint presents a related argument in conventional mathematical language that people can read without the code.",
+       "hl": "much shorter Lean versions of the proof, the most compact of which"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "In paragraph 4, read the phrase \"the most compact of which is around 113,000 lines\"."
+      },
+      {
+       "t": "Use the nearby clue",
+       "x": "The same sentence says \"much shorter Lean versions\", so compact is about length."
+      },
+      {
+       "t": "Avoid the other meaning",
+       "x": "Reject \"formal contract\", which is the noun meaning of compact."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what did the Lean and Mathlib teams do the day after Alpöge's announcement?",
+     "opts": [
+      "They rewrote the proof as a traditional paper for a journal.",
+      "They reduced the length of the proof to about 113,000 lines.",
+      "They awarded Alpöge a prize for the first computer-checked proof.",
+      "They confirmed that the code proves the standard form of the hypothesis."
+     ],
+     "a": 3,
+     "why": "\"issued a joint statement certifying that the code proves the standard version of the hypothesis\" = confirmed that the code proves the standard form.",
+     "evidence": "issued a joint statement certifying that the code proves the standard version of the hypothesis",
+     "optWhy": [
+      "Wrong. The text says Alpöge released the proof \"Rather than publishing a traditional paper\", and the Lean teams certified the code; they did not rewrite it.",
+      "Wrong. Detail borrowed from paragraph 4: \"Colleagues at Anthropic\" produced the shorter versions, not the Lean and Mathlib teams.",
+      "Wrong. No prize is given in the passage; paragraph 5 says \"no decision had been made about the prize\".",
+      "Correct. \"issued a joint statement certifying that the code proves the standard version of the hypothesis\" = confirmed that the code proves the standard form."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The next day, the teams behind Lean and its shared mathematics library, Mathlib, issued a joint statement certifying that the code proves the standard version of the hypothesis, after several independently built checking programs confirmed each deduction.",
+       "hl": "certifying that the code proves the standard version of the hypothesis"
+      },
+      {
+       "para": 4,
+       "text": "Colleagues at Anthropic produced much shorter Lean versions of the proof, the most compact of which is around 113,000 lines",
+       "hl": "Colleagues at Anthropic"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Scan for the time clue",
+       "x": "Look for \"The next day\" in paragraph 2."
+      },
+      {
+       "t": "Paraphrase the action",
+       "x": "\"Certifying that the code proves the standard version\" means confirming the proof is correct."
+      },
+      {
+       "t": "Check who did what",
+       "x": "The shorter versions came from Anthropic colleagues (paragraph 4), so that option swaps the people."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 5,
+     "q": "According to paragraph 5, which of the following is NOT one of the Clay Institute's usual requirements for awarding the prize?",
+     "opts": [
+      "The solution must be checked by an AI system before it is submitted.",
+      "The solution must appear in a recognized journal.",
+      "At least two years must pass after the solution is published.",
+      "Mathematicians must generally accept the solution."
+     ],
+     "a": 0,
+     "why": "This is NOT a requirement. The rules \"were drawn up in a pre-AI era\" and \"say nothing about crediting a machine\"; the idea of computer checking is borrowed from paragraph 2.",
+     "evidence": "Those rules normally require a solution to be published in a recognized journal, to wait at least two years, and to gain general acceptance among mathematicians",
+     "optWhy": [
+      "Correct. This is NOT a requirement. The rules \"were drawn up in a pre-AI era\" and \"say nothing about crediting a machine\"; the idea of computer checking is borrowed from paragraph 2.",
+      "Stated, so not the answer: \"published in a recognized journal\".",
+      "Stated, so not the answer: \"to wait at least two years\".",
+      "Stated, so not the answer: \"to gain general acceptance among mathematicians\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Those rules normally require a solution to be published in a recognized journal, to wait at least two years, and to gain general acceptance among mathematicians before an expert committee is even formed.",
+       "hl": "published in a recognized journal, to wait at least two years, and to gain general acceptance"
+      },
+      {
+       "para": 5,
+       "text": "explaining that its rules \"were drawn up in a pre-AI era.\"",
+       "hl": "pre-AI era"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "Paragraph 5 lists the rules in one sentence beginning \"Those rules normally require\"."
+      },
+      {
+       "t": "Tick off each rule",
+       "x": "Journal publication, a two-year wait and general acceptance are all in the list."
+      },
+      {
+       "t": "Pick the extra",
+       "x": "AI checking is not in the list, and the rules come from a \"pre-AI era\"."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from paragraph 3 about James Maynard's view of the proof?",
+     "opts": [
+      "He doubts whether the proof is actually correct.",
+      "He believes AI should be banned from mathematical research.",
+      "He values knowing why a result is true, not just that it is true.",
+      "He thinks the Riemann hypothesis was less important than people claimed."
+     ],
+     "a": 2,
+     "why": "The author explains his reaction: mathematics is valued \"not only for establishing what is true but also for explaining why it is true\", and no human yet fully understands this proof.",
+     "evidence": "found it \"slightly unsatisfying\" that an AI had produced the proof",
+     "optWhy": [
+      "Wrong. He was \"super excited\" that the problem \"had been solved\", which shows he accepts the result rather than doubting it.",
+      "Wrong. Too extreme: \"slightly unsatisfying\" is a mild feeling, not a call to ban AI.",
+      "Correct. The author explains his reaction: mathematics is valued \"not only for establishing what is true but also for explaining why it is true\", and no human yet fully understands this proof.",
+      "Wrong. Nothing suggests he thinks the problem is unimportant; he was \"super excited\" it was solved."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "James Maynard, an Oxford professor and Fields Medal winner, told the BBC that he was \"super excited\" the problem had been solved but found it \"slightly unsatisfying\" that an AI had produced the proof.",
+       "hl": "\"slightly unsatisfying\""
+      },
+      {
+       "para": 3,
+       "text": "Mathematics has traditionally been valued not only for establishing what is true but also for explaining why it is true.",
+       "hl": "explaining why it is true"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read his two feelings",
+       "x": "Maynard was \"super excited\" but also found it \"slightly unsatisfying\"."
+      },
+      {
+       "t": "Link to the explanation",
+       "x": "The next sentences explain the tension: maths should explain why something is true."
+      },
+      {
+       "t": "Avoid extremes",
+       "x": "Reject options that say he doubts the proof or wants AI banned; the text is much milder."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention \"a telescope or a particle accelerator\" in paragraph 6?",
+     "opts": [
+      "To give examples of tools that AI has recently replaced in science",
+      "To show that physics faces more disputes over credit than mathematics",
+      "To suggest that Claude was more creative than any scientific instrument",
+      "To illustrate the view that the human user of a tool deserves the credit"
+     ],
+     "a": 3,
+     "why": "\"just as scientists are credited for discoveries made with a telescope\" is an analogy supporting the view that \"the human who chose the problem, directed the work\" deserves the credit.",
+     "evidence": "just as scientists are credited for discoveries made with a telescope or a particle accelerator",
+     "optWhy": [
+      "Wrong. The passage never says AI has replaced telescopes or particle accelerators; they are used as an analogy.",
+      "Wrong. No comparison is made between credit disputes in physics and mathematics.",
+      "Wrong. This mixes up the views: the idea that Claude \"was not a mere instrument\" belongs to the second group, while the telescope example supports the first group; \"more creative\" is never claimed.",
+      "Correct. \"just as scientists are credited for discoveries made with a telescope\" is an analogy supporting the view that \"the human who chose the problem, directed the work\" deserves the credit."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Some argue that the human who chose the problem, directed the work and takes responsibility for the result deserves the credit, just as scientists are credited for discoveries made with a telescope or a particle accelerator.",
+       "hl": "just as scientists are credited for discoveries made with a telescope or a particle accelerator"
+      },
+      {
+       "para": 6,
+       "text": "Others reply that Claude was not a mere instrument",
+       "hl": "not a mere instrument"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the signal",
+       "x": "\"just as\" introduces a comparison in paragraph 6."
+      },
+      {
+       "t": "Ask which view it supports",
+       "x": "The comparison belongs to the first view: the human who directs a tool deserves credit."
+      },
+      {
+       "t": "Separate the views",
+       "x": "Do not mix in the second view (\"not a mere instrument\"), which argues the opposite."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 3,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 3? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "A computer-checked proof shows a result is true but does not yet explain why.",
+      "Computers cannot verify a proof until humans have fully understood it.",
+      "Because no human understands the proof, it answers neither question at all.",
+      "Humans will soon understand the proof, which will answer the second question."
+     ],
+     "a": 0,
+     "why": "\"The first question\" = what is true and \"the second\" = why it is true (from the previous sentence); a computer-verified proof answers the first but leaves the second \"largely open\".",
+     "evidence": "answers the first question while leaving the second largely open",
+     "optWhy": [
+      "Correct. \"The first question\" = what is true and \"the second\" = why it is true (from the previous sentence); a computer-verified proof answers the first but leaves the second \"largely open\".",
+      "Wrong. Reversed: the computer has already verified the proof even though \"no human yet fully understands\" it.",
+      "Wrong. Contradiction: the sentence says the proof \"answers the first question\".",
+      "Wrong. Not stated: the sentence makes no prediction that humans will \"soon\" understand it."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Mathematics has traditionally been valued not only for establishing what is true but also for explaining why it is true.",
+       "hl": "what is true"
+      },
+      {
+       "para": 3,
+       "text": "A proof that a computer has verified, but that no human yet fully understands, answers the first question while leaving the second largely open.",
+       "hl": "answers the first question while leaving the second largely open"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Decode the references",
+       "x": "Use the previous sentence: the first question is what is true, the second is why it is true."
+      },
+      {
+       "t": "Keep the contrast",
+       "x": "The proof is verified by a computer but not yet understood by humans."
+      },
+      {
+       "t": "Check each option",
+       "x": "Reject options that reverse the order, deny the first answer, or add a prediction."
+      }
+     ],
+     "highlight": "A proof that a computer has verified, but that no human yet fully understands, answers the first question while leaving the second largely open."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261203-2-k1",
+     "tag": "The problem",
+     "fact": "The Riemann hypothesis (1859) concerns the hidden pattern of prime numbers and is a $1 million Millennium Prize Problem.",
+     "q": "What is the Riemann hypothesis about?",
+     "opts": [
+      "The distribution of prime numbers",
+      "The speed of computers",
+      "The shape of galaxies"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261203-2-k2",
+     "tag": "The proof",
+     "fact": "Alpöge's proof, developed with Claude, was written in Lean and certified by the Lean and Mathlib teams.",
+     "q": "Why was the proof written in Lean?",
+     "opts": [
+      "So it could be printed in a journal",
+      "So a computer could check every logical step",
+      "So it would be shorter"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261203-2-k3",
+     "tag": "Understanding",
+     "fact": "A computer has verified the proof, but no human yet fully understands it.",
+     "q": "Why did Maynard find the proof \"slightly unsatisfying\"?",
+     "opts": [
+      "He thought it was wrong",
+      "It took too many years",
+      "An AI produced it and humans do not yet understand why it works"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261203-2-k4",
+     "tag": "The prize",
+     "fact": "The Clay Institute's rules were written in a pre-AI era and say nothing about crediting a machine.",
+     "q": "Why has the Clay Institute not decided yet?",
+     "opts": [
+      "Alpöge refused the prize",
+      "The proof was rejected",
+      "Its rules never considered AI"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261203-2-k5",
+     "tag": "Credit debate",
+     "fact": "People disagree about crediting the human, the AI or neither; the Leiden Declaration asks researchers to disclose AI use.",
+     "q": "What does the Leiden Declaration ask for?",
+     "opts": [
+      "Disclosure of how AI was used",
+      "A ban on AI in mathematics",
+      "Prizes for AI companies"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "AI and a proof",
+    "question": "Who deserves credit for an AI-assisted discovery?",
+    "branches": [
+     {
+      "title": "The puzzle",
+      "paras": "1",
+      "blanks": [
+       "pattern behind prime numbers"
+      ],
+      "kps": [
+       "n20261203-2-k1"
+      ]
+     },
+     {
+      "title": "The proof",
+      "paras": "2",
+      "blanks": [
+       "checked by computer in Lean"
+      ],
+      "kps": [
+       "n20261203-2-k2"
+      ]
+     },
+     {
+      "title": "Understanding gap",
+      "paras": "3–4",
+      "blanks": [
+       "no human fully understands it",
+       "shorter versions narrow the gap"
+      ],
+      "kps": [
+       "n20261203-2-k3"
+      ]
+     },
+     {
+      "title": "Credit and prize",
+      "paras": "5–7",
+      "blanks": [
+       "rules from a pre-AI era",
+       "disclose how AI was used"
+      ],
+      "kps": [
+       "n20261203-2-k4",
+       "n20261203-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "Clay gave the prize to Anthropic",
+     "AI found a new prime number"
+    ]
+   },
+   "summary": {
+    "intro": "An AI-assisted proof of the Riemann hypothesis has raised new questions about credit and understanding.",
+    "model": "Alpöge and Claude produced a computer-verified proof of the Riemann hypothesis. However, because no human yet fully understands it and the prize rules predate AI, the Clay Institute is unsure who deserves the money, so the case may set a precedent.",
+    "options": [
+     {
+      "t": "A mathematician working with an AI released a proof that computer programs have verified.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the central event of paragraph 2.",
+      "para": 2,
+      "evidence": "issued a joint statement certifying that the code proves the standard version of the hypothesis"
+     },
+     {
+      "t": "Many mathematicians are uneasy because no human yet fully understands why the proof works.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraph 3 explains the key tension between truth and understanding.",
+      "para": 3,
+      "evidence": "no human yet fully understands"
+     },
+     {
+      "t": "The Clay Institute has not decided who should receive the prize, because its rules never considered AI.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraph 5 gives the newest development and the main controversy.",
+      "para": 5,
+      "evidence": "no decision had been made about the prize"
+     },
+     {
+      "t": "The shortest Lean version of the proof is about 113,000 lines long.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but a minor supporting number in paragraph 4.",
+      "para": 4,
+      "evidence": "the most compact of which is around 113,000 lines"
+     },
+     {
+      "t": "Anthropic has promised to give any prize money to charity.",
+      "ok": false,
+      "type": "not",
+      "why": "Nothing is said about what would happen to the money.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Alpöge says he completed the proof without any help from AI.",
+      "ok": false,
+      "type": "contra",
+      "why": "He admits that Claude \"outpaced\" him.",
+      "para": 4,
+      "evidence": "Alpöge has openly admitted that Claude \"outpaced\" him"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Imagine your group project was mostly completed with help from an AI tool. Do you think the group should receive the same grade as a group that did all the work themselves? Explain why, using specific reasons and examples.",
+    "hint": "Say yes or no clearly; give one reason about learning and one about fairness; add a short example, then conclude.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we discussed an AI-assisted proof of a famous math problem. As AI tools become more powerful, students also use them for homework, essays and projects. Should schools allow students to use AI for assignments as long as they clearly explain how they used it, or should most assignments be completed without AI? Explain your view.\nAisha: “Schools should allow AI with clear disclosure. Professional researchers already use it, as the Riemann proof shows, so students need to learn to use it honestly and well. Hiding AI from school only means students will use it secretly and badly.”\nTom: “I think most assignments should be done without AI. The point of homework is not the final answer but the thinking we practise. If an AI does the hard part, we end up like the mathematicians who cannot explain the proof: we have a result, but no real understanding.”",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact or example from the passage.",
+     "Respond to one student by name and add an idea they did not mention.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_michael"
+  },
+  {
+   "id": "n20261203-3",
+   "topic": "Space",
+   "title": "Gaia's Biggest Data Release Maps 2 Billion Stars and Finds 23 Hidden Black Holes",
+   "dek": "A spacecraft that spent years measuring the positions of stars has produced the most detailed map of our galaxy, but is mapping distant stars worth the money, and can humans keep up with so much data?",
+   "sources": [
+    {
+     "name": "EarthSky, Dec 2, 2026",
+     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/"
+    },
+    {
+     "name": "The Daily Galaxy, Dec 2, 2026",
+     "url": "https://dailygalaxy.com/2026/12/gaia-23-hidden-black-holes-alien-worlds/"
+    },
+    {
+     "name": "ESA Gaia Data Release 4 page",
+     "url": "https://www.cosmos.esa.int/en/web/gaia/data-release-4"
+    }
+   ],
+   "paras": [
+    "For more than a decade, a European spacecraft named Gaia quietly did one thing extraordinarily well: it measured where stars are and how they move. Launched in December 2013 and stationed about 1.5 million kilometres from Earth, Gaia scanned the whole sky again and again until it stopped observing in January 2025. On December 2, the European Space Agency (ESA) published the fourth and largest batch of its results, known as Data Release 4, or DR4. Built from 1.5 trillion individual observations of about 2.8 billion objects, and containing more than 400 terabytes of data, it is the most detailed map of our galaxy ever made.",
+    "Gaia's speciality is astrometry, the precise measurement of the positions, distances and motions of stars. ESA has compared the spacecraft's precision to measuring the width of a human hair from about 1,000 kilometres away. Distances come from parallax: as Gaia travels around the Sun with Earth, nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are. DR4 covers 66 months of observations, roughly half of the mission, and about 2 billion of the objects have high-quality measurements of their position, brightness and motion.",
+    "The most eye-catching result concerns black holes. Many black holes are \"dormant,\" meaning that they are not pulling in nearby gas, so they give off no light and are almost impossible to see directly. Gaia found them indirectly. When a visible star orbits an unseen massive companion, the star wobbles across the sky in a regular pattern, and the size and timing of that wobble reveal the companion's mass. Using this method, astronomers identified 23 new dormant black holes, each more than five times as massive as the Sun, adding to the three that Gaia had found earlier. One weighs about 37 times as much as the Sun, the heaviest dormant black hole of its kind known so far, while another, about 650 light-years away, is the closest known black hole to Earth.",
+    "The same wobble technique works for planets, although their much smaller mass makes the signal far weaker. DR4 contains thousands of candidate planets beyond our solar system, roughly 550 of which ESA describes as nearly confirmed. Most are giant planets in temperate orbits, between one and three times Earth's distance from the Sun, and together they form the first comprehensive census of such worlds. Among the more unusual finds are a possible planet orbiting two stars at once, like Tatooine in Star Wars, and a young system in which planets are still forming. Scientists stress, however, that candidates are not discoveries until other observations confirm them.",
+    "Beyond these headline discoveries, the data will reshape many areas of astronomy. Gaia measured more than 400 million variable stars, including Cepheids, whose regular pulsations reveal their true brightness. Because astronomers can compare that true brightness with how bright the stars appear, Cepheids serve as cosmic measuring sticks for the distances to other galaxies and the expansion of the universe. Gaia also resolved the warped disc of the Large Magellanic Cloud, a small neighbouring galaxy, and tracked tens of thousands of stars in the Andromeda galaxy. ESA project scientist Johannes Sahlmann said the release \"marks the point at which scientific exploration truly begins.\"",
+    "Such missions also raise questions. Critics of large space projects sometimes ask whether the money spent on mapping distant stars might be better used on problems closer to home, such as climate change or public health. Supporters reply that basic science often pays off in unexpected ways, and that Gaia's catalogue is free for anyone to use, from professional astronomers to students and amateurs. A further challenge is sheer scale. Because no team of humans could ever inspect billions of stars one by one, researchers increasingly depend on automated searches and AI, which can find patterns quickly but may also overlook unusual objects or report false signals.",
+    "DR4 is not the end of the story. A fifth and final release, covering the rest of Gaia's observations, is expected no earlier than the end of 2030 and should roughly double the amount of data. Gaia's legacy may ultimately be to show how patient, careful measurement can transform our picture of the universe. Some of the most exciting discoveries hidden in its catalogue may be ones that nobody has predicted yet, waiting for someone curious enough to look."
+   ],
+   "words": [
+    {
+     "w": "astrometry",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/əˈstrɒmətri/",
+     "syl": [
+      "as",
+      "trom",
+      "e",
+      "try"
+     ],
+     "def": "the science of precisely measuring the positions and movements of stars and other objects in space",
+     "ex": "Advances in astrometry have allowed scientists to measure the distances to millions of stars."
+    },
+    {
+     "w": "parallax",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈpærəlæks/",
+     "syl": [
+      "par",
+      "al",
+      "lax"
+     ],
+     "def": "the apparent change in the position of an object when it is viewed from two different places",
+     "ex": "Hold up a finger and close each eye in turn to see parallax in action."
+    },
+    {
+     "w": "dormant",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈdɔːmənt/",
+     "syl": [
+      "dor",
+      "mant"
+     ],
+     "def": "not active now but able to become active later",
+     "ex": "The volcano has been dormant for more than two hundred years."
+    },
+    {
+     "w": "wobble",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈwɒbl/",
+     "syl": [
+      "wob",
+      "ble"
+     ],
+     "def": "to move slightly from side to side in an unsteady way",
+     "ex": "The table began to wobble when I leaned on it."
+    },
+    {
+     "w": "census",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈsensəs/",
+     "syl": [
+      "cen",
+      "sus"
+     ],
+     "def": "an official count or survey of a population, such as people, animals or objects",
+     "ex": "The national census showed that the city's population had doubled."
+    },
+    {
+     "w": "temperate",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˈtempərət/",
+     "syl": [
+      "tem",
+      "per",
+      "ate"
+     ],
+     "def": "neither very hot nor very cold",
+     "ex": "Most of Europe has a temperate climate with mild summers."
+    },
+    {
+     "w": "comprehensive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌkɒmprɪˈhensɪv/",
+     "syl": [
+      "com",
+      "pre",
+      "hen",
+      "sive"
+     ],
+     "def": "including all or nearly all the details or parts of something",
+     "ex": "The report gives a comprehensive review of the city's transport problems."
+    },
+    {
+     "w": "resolve",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈzɒlv/",
+     "syl": [
+      "re",
+      "solve"
+     ],
+     "def": "(of a telescope or camera) to show the separate parts or details of something clearly",
+     "ex": "A larger telescope can resolve two stars that look like a single point to the naked eye."
+    },
+    {
+     "w": "legacy",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈleɡəsi/",
+     "syl": [
+      "leg",
+      "a",
+      "cy"
+     ],
+     "def": "something that remains or has an effect long after a person, event or project has ended",
+     "ex": "The scientist's greatest legacy was the students she trained."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Built from 1.5 trillion individual observations of about 2.8 billion objects, and containing more than 400 terabytes of data, it is the most detailed map of our galaxy ever made.",
+     "kind": "Main idea",
+     "note": "The long opening phrase stacks numbers before the main clause: \"it is the most detailed map of our galaxy ever made\"."
+    },
+    {
+     "para": 2,
+     "text": "Distances come from parallax: as Gaia travels around the Sun with Earth, nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are.",
+     "kind": "Cause → effect",
+     "note": "The colon introduces an explanation of a process, a common pattern in science passages."
+    },
+    {
+     "para": 3,
+     "text": "When a visible star orbits an unseen massive companion, the star wobbles across the sky in a regular pattern, and the size and timing of that wobble reveal the companion's mass.",
+     "kind": "Cause → effect",
+     "note": "This explains the indirect method behind the black-hole discovery; TOEFL often asks how something was detected."
+    },
+    {
+     "para": 4,
+     "text": "Scientists stress, however, that candidates are not discoveries until other observations confirm them.",
+     "kind": "Hedging",
+     "note": "\"However\" limits the claim: candidates are not yet proven planets, which supports an inference question."
+    },
+    {
+     "para": 6,
+     "text": "Because no team of humans could ever inspect billions of stars one by one, researchers increasingly depend on automated searches and AI, which can find patterns quickly but may also overlook unusual objects or report false signals.",
+     "kind": "Critical thinking",
+     "note": "The sentence shows a trade-off: AI is fast but imperfect. Notice cause (\"Because\") and contrast (\"but\")."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The word \"resolved\" in paragraph 5 is closest in meaning to",
+     "opts": [
+      "firmly decided to study",
+      "made out the details of",
+      "settled an argument about",
+      "repaired the damage to"
+     ],
+     "a": 1,
+     "why": "In astronomy, a telescope \"resolves\" something when it shows its details clearly; Gaia made out the shape of \"the warped disc\".",
+     "evidence": "Gaia also resolved the warped disc of the Large Magellanic Cloud",
+     "optWhy": [
+      "Wrong. Another meaning of the word: resolve can mean \"decide firmly\", but a spacecraft does not make decisions; here it is about observing.",
+      "Correct. In astronomy, a telescope \"resolves\" something when it shows its details clearly; Gaia made out the shape of \"the warped disc\".",
+      "Wrong. Another meaning of the word: resolve can mean settle a problem, but no argument about the galaxy is mentioned.",
+      "Wrong. Resolve does not mean repair, and nothing in the text was damaged."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Gaia also resolved the warped disc of the Large Magellanic Cloud, a small neighbouring galaxy, and tracked tens of thousands of stars in the Andromeda galaxy.",
+       "hl": "resolved the warped disc"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the sentence",
+       "x": "In paragraph 5, read \"Gaia also resolved the warped disc of the Large Magellanic Cloud\"."
+      },
+      {
+       "t": "Think about the subject",
+       "x": "The subject is a spacecraft that observes, so the meaning must be about seeing details."
+      },
+      {
+       "t": "Reject common meanings",
+       "x": "\"Decide\" and \"settle an argument\" are other meanings of resolve that do not fit a telescope."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, how does Gaia determine the distances to stars?",
+     "opts": [
+      "By comparing each star's brightness with that of the Sun",
+      "By measuring how nearby stars seem to shift against distant ones",
+      "By timing how long light takes to travel from each star",
+      "By recording the regular wobble caused by unseen companions"
+     ],
+     "a": 1,
+     "why": "\"nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are\" = measuring the apparent shift.",
+     "evidence": "nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are",
+     "optWhy": [
+      "Wrong. Paragraph 2 never mentions comparing brightness with the Sun; distances \"come from parallax\".",
+      "Correct. \"nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are\" = measuring the apparent shift.",
+      "Wrong. Timing light is not mentioned anywhere in the passage.",
+      "Wrong. Detail borrowed from paragraph 3: the wobble reveals \"the companion's mass\" and was used to find black holes, not distances."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Distances come from parallax: as Gaia travels around the Sun with Earth, nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are.",
+       "hl": "nearby stars appear to shift slightly against more distant ones"
+      },
+      {
+       "para": 3,
+       "text": "the size and timing of that wobble reveal the companion's mass",
+       "hl": "reveal the companion's mass"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key word",
+       "x": "Look for \"Distances come from parallax\" in paragraph 2."
+      },
+      {
+       "t": "Paraphrase the method",
+       "x": "Nearby stars seem to shift against distant ones; the size of the shift gives the distance."
+      },
+      {
+       "t": "Do not mix methods",
+       "x": "The wobble in paragraph 3 measures mass, not distance."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, which of the following is NOT true of the dormant black holes?",
+     "opts": [
+      "Each of the 23 new ones is more than five times as massive as the Sun.",
+      "They were spotted because the gas around them shines brightly.",
+      "One of them is the closest known black hole to Earth.",
+      "Gaia had found three of them before this data release."
+     ],
+     "a": 1,
+     "why": "This contradicts the text: dormant black holes \"are not pulling in nearby gas, so they give off no light\"; Gaia found them \"indirectly\" through the wobble of companion stars.",
+     "evidence": "they give off no light and are almost impossible to see directly",
+     "optWhy": [
+      "True, so not the answer: \"each more than five times as massive as the Sun\".",
+      "Correct. This contradicts the text: dormant black holes \"are not pulling in nearby gas, so they give off no light\"; Gaia found them \"indirectly\" through the wobble of companion stars.",
+      "True, so not the answer: one, \"about 650 light-years away, is the closest known black hole to Earth\".",
+      "True, so not the answer: the new ones were \"adding to the three that Gaia had found earlier\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Many black holes are \"dormant,\" meaning that they are not pulling in nearby gas, so they give off no light and are almost impossible to see directly.",
+       "hl": "give off no light"
+      },
+      {
+       "para": 3,
+       "text": "Gaia found them indirectly.",
+       "hl": "indirectly"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the definition",
+       "x": "Paragraph 3 defines dormant black holes as giving off no light."
+      },
+      {
+       "t": "Tick off true facts",
+       "x": "Check the mass (over five times the Sun), the closest one and the three found earlier."
+      },
+      {
+       "t": "Find the contradiction",
+       "x": "Shining gas contradicts \"give off no light\", so that option is NOT true."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the planet candidates in DR4?",
+     "opts": [
+      "Some of them may later turn out not to be planets at all.",
+      "Most of them are likely to have conditions suitable for life.",
+      "They were easier to detect than the black holes in paragraph 3.",
+      "All of them orbit stars in the Large Magellanic Cloud."
+     ],
+     "a": 0,
+     "why": "Only \"roughly 550\" are \"nearly confirmed\", and \"candidates are not discoveries until other observations confirm them\", so some may turn out to be something else.",
+     "evidence": "candidates are not discoveries until other observations confirm them",
+     "optWhy": [
+      "Correct. Only \"roughly 550\" are \"nearly confirmed\", and \"candidates are not discoveries until other observations confirm them\", so some may turn out to be something else.",
+      "Wrong. \"Temperate orbits\" describes their distance from their stars; the passage never discusses life.",
+      "Wrong. Contradiction: their \"much smaller mass makes the signal far weaker\", so planets are harder, not easier, to detect.",
+      "Wrong. Detail borrowed from paragraph 5; the Large Magellanic Cloud is not linked to the planet candidates."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "DR4 contains thousands of candidate planets beyond our solar system, roughly 550 of which ESA describes as nearly confirmed.",
+       "hl": "roughly 550 of which ESA describes as nearly confirmed"
+      },
+      {
+       "para": 4,
+       "text": "Scientists stress, however, that candidates are not discoveries until other observations confirm them.",
+       "hl": "candidates are not discoveries until other observations confirm them"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Notice the numbers",
+       "x": "Thousands of candidates, but only about 550 are nearly confirmed."
+      },
+      {
+       "t": "Use the warning",
+       "x": "The last sentence says candidates are not discoveries until confirmed."
+      },
+      {
+       "t": "Draw a careful conclusion",
+       "x": "So some candidates may not be real planets; reject options about life or easy detection."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention Cepheids in paragraph 5?",
+     "opts": [
+      "To show that Gaia studied mainly stars that change in brightness",
+      "To explain why the Large Magellanic Cloud has a warped disc",
+      "To show how Gaia's data can help measure distances in the universe",
+      "To compare the brightness of Cepheids with that of black holes"
+     ],
+     "a": 2,
+     "why": "Cepheids are mentioned because they \"serve as cosmic measuring sticks for the distances to other galaxies and the expansion of the universe\".",
+     "evidence": "Cepheids serve as cosmic measuring sticks for the distances to other galaxies and the expansion of the universe",
+     "optWhy": [
+      "Wrong. Too extreme: variable stars are one part of the data (\"Beyond these headline discoveries\"); the text never says Gaia studied them mainly.",
+      "Wrong. False link: the warped disc is a separate result in the next sentence, not something Cepheids explain.",
+      "Correct. Cepheids are mentioned because they \"serve as cosmic measuring sticks for the distances to other galaxies and the expansion of the universe\".",
+      "Wrong. No comparison with black holes is made; black holes \"give off no light\" (paragraph 3)."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Because astronomers can compare that true brightness with how bright the stars appear, Cepheids serve as cosmic measuring sticks for the distances to other galaxies and the expansion of the universe.",
+       "hl": "cosmic measuring sticks"
+      },
+      {
+       "para": 5,
+       "text": "Beyond these headline discoveries, the data will reshape many areas of astronomy.",
+       "hl": "reshape many areas of astronomy"
+      }
+     ],
+     "steps": [
+      {
+       "t": "See the paragraph's job",
+       "x": "Paragraph 5 shows how the data will \"reshape many areas of astronomy\"."
+      },
+      {
+       "t": "Find what Cepheids do",
+       "x": "They act as \"cosmic measuring sticks\" for distances."
+      },
+      {
+       "t": "Reject false links",
+       "x": "The warped disc and black holes are not connected to Cepheids in the text."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "AI is faster than humans, so it should replace astronomers who study stars.",
+      "Human teams check every star carefully, but AI often makes mistakes when searching.",
+      "Automated searches have found billions of stars that human teams had missed.",
+      "The data are too vast to check by hand, so scientists use fast but imperfect tools."
+     ],
+     "a": 3,
+     "why": "It keeps the cause (too much data for people to inspect), the result (dependence on automated searches and AI) and the trade-off (quick, but may \"overlook unusual objects or report false signals\").",
+     "evidence": "researchers increasingly depend on automated searches and AI",
+     "optWhy": [
+      "Wrong. Too extreme: the sentence says researchers \"depend on\" AI, not that AI \"should replace\" astronomers.",
+      "Wrong. Contradiction: \"no team of humans could ever inspect billions of stars one by one\".",
+      "Wrong. Not stated: the sentence is about how the data are searched, not about stars that humans missed.",
+      "Correct. It keeps the cause (too much data for people to inspect), the result (dependence on automated searches and AI) and the trade-off (quick, but may \"overlook unusual objects or report false signals\")."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Because no team of humans could ever inspect billions of stars one by one, researchers increasingly depend on automated searches and AI, which can find patterns quickly but may also overlook unusual objects or report false signals.",
+       "hl": "may also overlook unusual objects or report false signals"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Cause: humans cannot inspect billions of stars. Result: reliance on AI. Trade-off: fast but imperfect."
+      },
+      {
+       "t": "Keep all three parts",
+       "x": "The best option keeps the cause, the result and both sides of the trade-off."
+      },
+      {
+       "t": "Reject distortions",
+       "x": "Rule out \"replace astronomers\", \"humans check every star\" and invented discoveries."
+      }
+     ],
+     "highlight": "Because no team of humans could ever inspect billions of stars one by one, researchers increasingly depend on automated searches and AI, which can find patterns quickly but may also overlook unusual objects or report false signals."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261203-3-k1",
+     "tag": "The release",
+     "fact": "ESA's Gaia DR4 is built from 1.5 trillion observations of about 2.8 billion objects.",
+     "q": "What is DR4?",
+     "opts": [
+      "Gaia's fourth and largest data release",
+      "A new space telescope",
+      "The name of a black hole"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261203-3-k2",
+     "tag": "Parallax",
+     "fact": "Gaia measures distance with parallax: nearby stars seem to shift against distant ones.",
+     "q": "What does the size of the parallax shift tell astronomers?",
+     "opts": [
+      "A star's age",
+      "A star's temperature",
+      "How far away the star is"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261203-3-k3",
+     "tag": "Black holes",
+     "fact": "Gaia found 23 new dormant black holes by watching companion stars wobble; one is about 650 light-years away.",
+     "q": "How were the dormant black holes found?",
+     "opts": [
+      "By their bright glow",
+      "By the wobble of stars orbiting them",
+      "By radio signals"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261203-3-k4",
+     "tag": "Planets",
+     "fact": "DR4 lists thousands of planet candidates, about 550 nearly confirmed, mostly giants in temperate orbits.",
+     "q": "What are most of the planet candidates?",
+     "opts": [
+      "Giant planets in temperate orbits",
+      "Small rocky worlds like Earth",
+      "Moons of Jupiter"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261203-3-k5",
+     "tag": "Debate",
+     "fact": "Critics question the cost, and the huge data volume forces reliance on AI, which can miss objects or report false signals.",
+     "q": "Why do researchers rely on AI for Gaia's data?",
+     "opts": [
+      "AI is cheaper than telescopes",
+      "No human team could inspect billions of stars",
+      "The data are secret"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Gaia's galaxy map",
+    "question": "Is mapping the stars worth it?",
+    "branches": [
+     {
+      "title": "The mission",
+      "paras": "1–2",
+      "blanks": [
+       "1.5 trillion observations",
+       "distances from parallax"
+      ],
+      "kps": [
+       "n20261203-3-k1",
+       "n20261203-3-k2"
+      ]
+     },
+     {
+      "title": "Black holes",
+      "paras": "3",
+      "blanks": [
+       "found by star wobble"
+      ],
+      "kps": [
+       "n20261203-3-k3"
+      ]
+     },
+     {
+      "title": "Planets and more",
+      "paras": "4–5",
+      "blanks": [
+       "thousands of planet candidates",
+       "Cepheids measure distances"
+      ],
+      "kps": [
+       "n20261203-3-k4"
+      ]
+     },
+     {
+      "title": "Questions",
+      "paras": "6–7",
+      "blanks": [
+       "cost versus urgent problems",
+       "AI may miss objects"
+      ],
+      "kps": [
+       "n20261203-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "black holes photographed directly",
+     "Gaia will land on Mars"
+    ]
+   },
+   "summary": {
+    "intro": "ESA has released the fourth and largest batch of data from its Gaia spacecraft.",
+    "model": "Gaia's DR4 is the most detailed map of our galaxy, revealing 23 new dormant black holes and thousands of planet candidates. However, critics question the cost, and because the data are so vast, scientists must rely on imperfect automated tools.",
+    "options": [
+     {
+      "t": "Gaia's new release maps billions of objects in more detail than ever before.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the main news in paragraph 1.",
+      "para": 1,
+      "evidence": "it is the most detailed map of our galaxy ever made"
+     },
+     {
+      "t": "By measuring how stars wobble, Gaia revealed hidden black holes and thousands of possible planets.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 3 and 4 give the headline discoveries.",
+      "para": 3,
+      "evidence": "astronomers identified 23 new dormant black holes"
+     },
+     {
+      "t": "The mission raises questions about cost and about relying on AI to search enormous data sets.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraph 6 presents the critical side of the story.",
+      "para": 6,
+      "evidence": "researchers increasingly depend on automated searches and AI"
+     },
+     {
+      "t": "Gaia tracked tens of thousands of stars in the Andromeda galaxy.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but a minor example in paragraph 5.",
+      "para": 5,
+      "evidence": "tracked tens of thousands of stars in the Andromeda galaxy"
+     },
+     {
+      "t": "Gaia will be repaired and launched again in 2030.",
+      "ok": false,
+      "type": "not",
+      "why": "The passage mentions a final data release around 2030, not a relaunch.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The planet candidates were easier to detect than the black holes.",
+      "ok": false,
+      "type": "contra",
+      "why": "Planets give a far weaker signal.",
+      "para": 4,
+      "evidence": "makes the signal far weaker"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Gaia's data are free for anyone to explore. If you could use a huge scientific database to investigate one question about space, nature or society, what would you investigate and why?",
+    "hint": "Name one clear question; say what data you would use and what you might find; explain why the answer matters.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Space agencies spend billions of dollars on missions like Gaia, which map stars and galaxies but do not solve immediate problems on Earth. Some people believe governments should focus science funding on urgent issues such as climate change and disease. Others think that curiosity-driven research is essential in the long run. Which view do you agree with, and why?\nMei: “I think urgent problems should come first. When people are suffering from floods, heatwaves and disease, it is hard to justify spending so much on counting distant stars. Space research can wait until we have solved the problems that affect people's lives today.”\nDaniel: “I disagree. Many useful technologies came from research that seemed impractical at the time, such as satellite navigation. Projects like Gaia also inspire young people to study science, and the data are free for everyone. Cutting basic research would make us poorer in the long term.”",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact or example from the passage.",
+     "Respond to one student by name and add an idea they did not mention.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · C1 Advanced",
+  "intro": "Cambridge C1 Advanced (CAE) style practice built on today's three stories: collocations, grammar and word formation.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "Phones in school",
+    "task": "Read the text and decide which answer (A, B, C or D) best fits each gap.",
+    "text": "For many teachers, smartphones have become a constant {1} of distraction. A single notification can {2} a student's concentration, and teachers say they waste valuable time trying to make students {3} by the rules. That is why Massachusetts lawmakers have finally {4} an agreement to ban phones during the school day. Critics, however, point out that the evidence is far from {5}: studies of earlier bans have found only modest benefits. Others warn that age checks for social media could {6} young people's privacy. Supporters accept that the law {7} short of a perfect solution, but they believe it sends a clear message. In the {8} run, its success may depend on whether schools enforce it fairly.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "source",
+       "origin",
+       "root",
+       "basis"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "We say \"a source of distraction\" (where something comes from); origin, root and basis do not collocate with distraction in this way."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "snap",
+       "break",
+       "crack",
+       "split"
+      ],
+      "a": 1,
+      "focus": "Collocation",
+      "why": "\"Break someone's concentration\" is the fixed collocation; the other verbs describe physical damage."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "obey",
+       "follow",
+       "abide",
+       "respect"
+      ],
+      "a": 2,
+      "focus": "Dependent preposition",
+      "why": "Only \"abide\" is followed by \"by\" (abide by the rules); obey, follow and respect take a direct object."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "arrived",
+       "achieved",
+       "got",
+       "reached"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "\"Reach an agreement\" is the standard collocation; \"arrive\" would need \"at\"."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "clear-cut",
+       "clean-cut",
+       "cut-off",
+       "short-cut"
+      ],
+      "a": 0,
+      "focus": "Compound adjective",
+      "why": "\"Clear-cut\" means definite and easy to understand; \"clean-cut\" describes a neat appearance."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "concede",
+       "compromise",
+       "comprise",
+       "compose"
+      ],
+      "a": 1,
+      "focus": "Word meaning",
+      "why": "\"Compromise privacy\" means to put it at risk; concede, comprise and compose have unrelated meanings."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "drops",
+       "comes",
+       "falls",
+       "runs"
+      ],
+      "a": 2,
+      "focus": "Fixed phrase",
+      "why": "\"Fall short of\" means fail to reach a standard; \"run short of\" means have too little of something."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "far",
+       "wide",
+       "late",
+       "long"
+      ],
+      "a": 3,
+      "focus": "Fixed phrase",
+      "why": "\"In the long run\" means over a long period of time; the other words do not form this phrase."
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "An AI-assisted proof",
+    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+    "text": "In November, a mathematician announced a proof of the Riemann hypothesis, a problem {9} had defeated experts for more than 160 years. What made the news unusual was not only the result {10} also the way it was produced: much of the reasoning came from an AI model. The proof was written in a special computer language so {11} every step could be checked automatically. {12} the proof has been verified, very few people can explain why it works. Now the Clay Mathematics Institute must decide {13} the prize should go to the mathematician, to the company, or to no one at {14}. Its rules, written long {15} powerful AI existed, say nothing about machines. Whatever it decides, the case is {16} to influence other fields.",
+    "items": [
+     {
+      "n": 9,
+      "ans": [
+       "that",
+       "which"
+      ],
+      "focus": "Relative pronoun",
+      "why": "A defining relative pronoun is needed to refer back to \"a problem\"."
+     },
+     {
+      "n": 10,
+      "ans": [
+       "but"
+      ],
+      "focus": "Correlative conjunction",
+      "why": "\"Not only ... but also\" is a fixed paired structure."
+     },
+     {
+      "n": 11,
+      "ans": [
+       "that"
+      ],
+      "focus": "Purpose clause",
+      "why": "\"So that\" introduces a purpose: the language was used so that every step could be checked."
+     },
+     {
+      "n": 12,
+      "ans": [
+       "although",
+       "though",
+       "while",
+       "whilst"
+      ],
+      "focus": "Linking word (concession)",
+      "why": "A concession linker contrasts \"has been verified\" with \"few people can explain\"."
+     },
+     {
+      "n": 13,
+      "ans": [
+       "whether"
+      ],
+      "focus": "Conjunction",
+      "why": "\"Decide whether ... or ...\" introduces alternatives."
+     },
+     {
+      "n": 14,
+      "ans": [
+       "all"
+      ],
+      "focus": "Fixed phrase",
+      "why": "\"At all\" emphasises a negative: to no one at all."
+     },
+     {
+      "n": 15,
+      "ans": [
+       "before"
+      ],
+      "focus": "Time conjunction",
+      "why": "\"Long before\" means a long time earlier than powerful AI existed."
+     },
+     {
+      "n": 16,
+      "ans": [
+       "likely",
+       "bound",
+       "certain",
+       "sure"
+      ],
+      "focus": "Adjective + infinitive",
+      "why": "\"Be likely/bound/certain/sure to\" expresses probability about the future."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word formation",
+    "topic": "Gaia's map of the galaxy",
+    "task": "Use the word given in capitals to form a word that fits in each gap.",
+    "text": "Gaia was one of the most {17} space missions ever launched. Its task was to measure the positions of stars with remarkable {18}. The latest data release offers an {19} view of our galaxy. Among the most exciting findings are black holes that are almost {20} because they give off no light. Many of the planets it detected still require {21} by other telescopes. Critics question whether such large {22} on space science is justified when problems on Earth are urgent. Supporters reply that the data are freely {23} to anyone. In the end, Gaia's greatest {24} may be discoveries that nobody has predicted yet.",
+    "items": [
+     {
+      "n": 17,
+      "stem": "AMBITION",
+      "ans": [
+       "ambitious"
+      ],
+      "focus": "Noun → adjective",
+      "why": "An adjective is needed after \"the most\": ambition → ambitious."
+     },
+     {
+      "n": 18,
+      "stem": "PRECISE",
+      "ans": [
+       "precision"
+      ],
+      "focus": "Adjective → noun",
+      "why": "After \"with remarkable\" we need a noun: precise → precision."
+     },
+     {
+      "n": 19,
+      "stem": "PRECEDENT",
+      "ans": [
+       "unprecedented"
+      ],
+      "focus": "Prefix + suffix",
+      "why": "\"Unprecedented\" means never seen before; it needs both the prefix un- and the suffix -ed."
+     },
+     {
+      "n": 20,
+      "stem": "VISIBLE",
+      "ans": [
+       "invisible"
+      ],
+      "focus": "Negative prefix",
+      "why": "Objects that give off no light cannot be seen, so the negative prefix in- is needed."
+     },
+     {
+      "n": 21,
+      "stem": "CONFIRM",
+      "ans": [
+       "confirmation"
+      ],
+      "focus": "Verb → noun",
+      "why": "\"Require\" takes a noun object here: confirm → confirmation."
+     },
+     {
+      "n": 22,
+      "stem": "EXPEND",
+      "ans": [
+       "expenditure",
+       "expenditures"
+      ],
+      "focus": "Verb → noun",
+      "why": "\"Expenditure on\" means money spent on something."
+     },
+     {
+      "n": 23,
+      "stem": "ACCESS",
+      "ans": [
+       "accessible"
+      ],
+      "focus": "Noun → adjective",
+      "why": "An adjective follows \"are freely\": access → accessible."
+     },
+     {
+      "n": 24,
+      "stem": "ACHIEVE",
+      "ans": [
+       "achievement",
+       "achievements"
+      ],
+      "focus": "Verb → noun",
+      "why": "A noun is needed after \"greatest\": achieve → achievement."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Use between three and six words, including the word given.",
+    "items": [
+     {
+      "n": 25,
+      "s1": "Students may not use phones at any point during the school day.",
+      "key": "BANNED",
+      "pre": "Phones are",
+      "post": "the school day.",
+      "ans": [
+       "banned for the whole of",
+       "banned throughout the whole of",
+       "banned at all times during",
+       "banned for all of"
+      ],
+      "focus": "Passive + time expression",
+      "why": "The passive \"are banned\" plus a phrase meaning the entire time, e.g. \"for the whole of\"."
+     },
+     {
+      "n": 26,
+      "s1": "The evidence is less clear than supporters suggest.",
+      "key": "AS",
+      "pre": "The evidence is not",
+      "post": "supporters suggest.",
+      "ans": [
+       "as clear as"
+      ],
+      "focus": "Comparison",
+      "why": "\"Less clear than\" = \"not as clear as\"."
+     },
+     {
+      "n": 27,
+      "s1": "Nobody fully understands the proof yet.",
+      "key": "HAS",
+      "pre": "The proof",
+      "post": "by anyone.",
+      "ans": [
+       "has not been fully understood",
+       "has not yet been fully understood"
+      ],
+      "focus": "Present perfect passive",
+      "why": "The active sentence becomes a present perfect passive: has not (yet) been fully understood."
+     },
+     {
+      "n": 28,
+      "s1": "The Clay Institute has not decided who will receive the prize.",
+      "key": "MADE",
+      "pre": "No decision",
+      "post": "about who will receive the prize.",
+      "ans": [
+       "has been made",
+       "has yet been made",
+       "has so far been made"
+      ],
+      "focus": "Noun phrase + passive",
+      "why": "\"Decide\" becomes the noun \"decision\" with the passive \"has been made\"."
+     },
+     {
+      "n": 29,
+      "s1": "Gaia found the black holes by watching stars wobble.",
+      "key": "WERE",
+      "pre": "The black holes",
+      "post": "watching stars wobble.",
+      "ans": [
+       "were found by Gaia by",
+       "were discovered by Gaia by",
+       "were detected by Gaia by"
+      ],
+      "focus": "Passive voice",
+      "why": "Change to the passive: the black holes were found by Gaia, keeping \"by watching\" for the method."
+     },
+     {
+      "n": 30,
+      "s1": "It is possible that some planet candidates are not real planets.",
+      "key": "MAY",
+      "pre": "Some planet candidates",
+      "post": "real planets.",
+      "ans": [
+       "may not be",
+       "may turn out not to be"
+      ],
+      "focus": "Modal of possibility",
+      "why": "\"It is possible that ... are not\" = \"may not be\"."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Late on the night of November 30, after months of deadlock, lawmakers in the US state of Massachusetts announced that they had reached a preliminary agreement on two closely watched issues: smartphones in schools and children's use of social media. Under the deal, students would be barred from using their phones \"bell to bell,\" meaning from the first bell of the school day to the last. In addition, \"addictive social media platforms\" would no longer be allowed to let children under 14 open accounts, and companies could not require young users to rely on addictive design features. The full text of the bill has not yet been released, but the agreement signals that Massachusetts is ready to take a much firmer line on young people's screen time.": "audio/2026-12-03/a1-p1.mp3",
+  "The compromise had to bridge two quite different approaches. The state House of Representatives had passed a bill that combined a school phone ban with an outright prohibition on social media accounts for under-14s. The Senate, by contrast, preferred to change the platforms rather than exclude the users: its version would have forced apps to switch off features such as autoplay and infinite scrolling by default for minors, block notifications between midnight and 6 a.m., and remind young people how long they had been online. The final deal appears to borrow from both, keeping the House's age limit while adopting the Senate's focus on design.": "audio/2026-12-03/a1-p2.mp3",
+  "Supporters argue that the case for action is strong. Teachers in particular complain that phones fragment students' attention and that policing their use in every lesson wastes valuable time. The bill's lead negotiators, Senator Brendan Crighton and Representative Alice Peisch, said it would ensure that \"every student has the focus, support, and environment they need to thrive,\" while protecting young people from what they called \"the well-documented harms of addictive social media use.\" In August, the state's attorney general had also announced a settlement with Meta, the owner of Instagram and Facebook, that bars children under 13 from those apps and limits notifications for older teenagers, a sign that pressure on technology companies was already building.": "audio/2026-12-03/a1-p3.mp3",
+  "Yet the evidence behind such measures is less clear-cut than the political enthusiasm might suggest. Large studies of existing school phone restrictions have found only modest academic benefits, if any. Australia's experience offers a further warning. Its ban on social media for under-16s took effect a year ago, and although the government reported that millions of accounts had been removed, a study this summer found that most of the young people sampled were still using social media, often through borrowed accounts, fake profiles or VPNs, tools that hide a user's location. Critics described the policy as a \"massive failure\"; defenders replied that even an imperfect law changes what families regard as normal.": "audio/2026-12-03/a1-p4.mp3",
+  "Other objections concern privacy and freedom of expression. To keep 13-year-olds off a platform, a company must first know how old every user is. Civil liberties groups such as Fight for the Future warn that age verification could require people to hand over identity documents or submit to facial recognition, which is not always accurate, and that adults would be affected too. LGBTQ+ advocates have raised a different concern: young people who feel isolated at home or at school sometimes find their only supportive community online, and a blanket age limit could cut them off from it.": "audio/2026-12-03/a1-p5.mp3",
+  "Practical questions also remain unanswered. Earlier drafts did not explain how schools should enforce the phone ban, and neither chamber set aside new money for it. Lockable phone pouches, a popular solution, can cost a district tens of thousands of dollars. Earlier versions of the bill also included exceptions for students who need devices for translation or for disability support, as well as a way for parents and children to reach each other during the day. Families will be watching these details closely when the final text appears.": "audio/2026-12-03/a1-p6.mp3",
+  "Ultimately, the Massachusetts debate reflects a wider dilemma facing governments around the world. Few people dispute that smartphones and social media can harm young people's sleep, concentration and mood. The harder question is who should bear responsibility for reducing that harm: lawmakers who set age limits, companies that design addictive products, schools that make the rules, or families and teenagers themselves. Whether this law proves effective may depend less on the ban itself than on whether it is enforced fairly, respects privacy, and is matched by efforts to teach young people how to use technology wisely.": "audio/2026-12-03/a1-p7.mp3",
+  "deadlock": "audio/2026-12-03/a1-w-deadlock.mp3",
+  "After weeks of deadlock, the two teams finally agreed on a new schedule.": "audio/2026-12-03/a1-ex-deadlock.mp3",
+  "prohibition": "audio/2026-12-03/a1-w-prohibition.mp3",
+  "The school introduced a strict prohibition on bringing energy drinks to class.": "audio/2026-12-03/a1-ex-prohibition.mp3",
+  "fragment": "audio/2026-12-03/a1-w-fragment.mp3",
+  "Constant messages can fragment your focus when you are trying to study.": "audio/2026-12-03/a1-ex-fragment.mp3",
+  "settlement": "audio/2026-12-03/a1-w-settlement.mp3",
+  "The company paid millions of dollars as part of a settlement with the city.": "audio/2026-12-03/a1-ex-settlement.mp3",
+  "clear-cut": "audio/2026-12-03/a1-w-clear-cut.mp3",
+  "The results of the experiment were not as clear-cut as the scientists had hoped.": "audio/2026-12-03/a1-ex-clear-cut.mp3",
+  "verification": "audio/2026-12-03/a1-w-verification.mp3",
+  "The bank requires verification of your identity before opening an account.": "audio/2026-12-03/a1-ex-verification.mp3",
+  "addictive": "audio/2026-12-03/a1-w-addictive.mp3",
+  "Many players find the game's reward system highly addictive.": "audio/2026-12-03/a1-ex-addictive.mp3",
+  "blanket": "audio/2026-12-03/a1-w-blanket.mp3",
+  "The city rejected a blanket ban on scooters and chose stricter speed limits instead.": "audio/2026-12-03/a1-ex-blanket.mp3",
+  "enforce": "audio/2026-12-03/a1-w-enforce.mp3",
+  "It is difficult to enforce a dress code when teachers disagree about it.": "audio/2026-12-03/a1-ex-enforce.mp3",
+  "dilemma": "audio/2026-12-03/a1-w-dilemma.mp3",
+  "She faced a dilemma: tell her friend the truth or keep the secret.": "audio/2026-12-03/a1-ex-dilemma.mp3",
+  "Under the deal, students would be barred from using their phones \"bell to bell,\" meaning from the first bell of the school day to the last.": "audio/2026-12-03/a1-ks1.mp3",
+  "The final deal appears to borrow from both, keeping the House's age limit while adopting the Senate's focus on design.": "audio/2026-12-03/a1-ks2.mp3",
+  "Yet the evidence behind such measures is less clear-cut than the political enthusiasm might suggest.": "audio/2026-12-03/a1-ks3.mp3",
+  "To keep 13-year-olds off a platform, a company must first know how old every user is.": "audio/2026-12-03/a1-ks4.mp3",
+  "The harder question is who should bear responsibility for reducing that harm: lawmakers who set age limits, companies that design addictive products, schools that make the rules, or families and teenagers themselves.": "audio/2026-12-03/a1-ks5.mp3",
+  "In 1859, the German mathematician Bernhard Riemann made a bold guess about the prime numbers, the numbers such as 2, 3, 5 and 7 that can be divided only by 1 and themselves. Primes appear to be scattered almost randomly along the number line, yet Riemann suspected that their distribution is governed by a hidden pattern linked to what is now called the zeta function. For more than 160 years, his guess, known as the Riemann hypothesis, resisted every attempt to prove it. In 2000, the Clay Mathematics Institute listed it among seven \"Millennium Prize Problems,\" each carrying a reward of one million dollars.": "audio/2026-12-03/a2-p1.mp3",
+  "On November 20, Levent Alpöge, a mathematician who works at the AI company Anthropic, announced that he had found a proof, developed with the help of an unreleased version of the company's AI model, Claude. Rather than publishing a traditional paper, he released the argument as a library written in Lean, a programming language in which every logical step can be checked automatically by a computer. The original files ran to about 17.4 million lines. The next day, the teams behind Lean and its shared mathematics library, Mathlib, issued a joint statement certifying that the code proves the standard version of the hypothesis, after several independently built checking programs confirmed each deduction.": "audio/2026-12-03/a2-p2.mp3",
+  "For many mathematicians, the news was both thrilling and unsettling. James Maynard, an Oxford professor and Fields Medal winner, told the BBC that he was \"super excited\" the problem had been solved but found it \"slightly unsatisfying\" that an AI had produced the proof. His reaction captures a central tension. Mathematics has traditionally been valued not only for establishing what is true but also for explaining why it is true. A proof that a computer has verified, but that no human yet fully understands, answers the first question while leaving the second largely open.": "audio/2026-12-03/a2-p3.mp3",
+  "Researchers have already begun to narrow that gap. Colleagues at Anthropic produced much shorter Lean versions of the proof, the most compact of which is around 113,000 lines, and a new preprint presents a related argument in conventional mathematical language that people can read without the code. Meanwhile, Alpöge has openly admitted that Claude \"outpaced\" him toward the end of the work, although he supplied the initial ideas. That admission lies at the heart of the newest controversy.": "audio/2026-12-03/a2-p4.mp3",
+  "On December 2, Martin Bridson, the president of the Clay Mathematics Institute, said that no decision had been made about the prize, explaining that its rules \"were drawn up in a pre-AI era.\" Those rules normally require a solution to be published in a recognized journal, to wait at least two years, and to gain general acceptance among mathematicians before an expert committee is even formed. They allow the prize to be shared among several people, but they say nothing about crediting a machine. As a result, it is unclear whether the money should go to Alpöge, to Anthropic, to both, or to no one.": "audio/2026-12-03/a2-p5.mp3",
+  "Opinions are sharply divided. Some argue that the human who chose the problem, directed the work and takes responsibility for the result deserves the credit, just as scientists are credited for discoveries made with a telescope or a particle accelerator. Others reply that Claude was not a mere instrument: if it generated much of the reasoning, honoring a single person would misrepresent how the proof was actually produced. A third view, expressed by the mathematician David Holmes to Quanta Magazine, is that authorship means being able to explain the work and answer for its errors, roles that a language model cannot fulfil. In June, a group of mathematicians signed the Leiden Declaration, which calls on researchers to disclose how AI was used in their work.": "audio/2026-12-03/a2-p6.mp3",
+  "Whatever the Clay Institute decides, the case is likely to set a precedent far beyond mathematics. Journals, universities and funding bodies will increasingly face the same question whenever AI contributes substantially to a discovery. Bridson himself described mathematics as \"the canary in the coal mine,\" warning that breakthroughs once expected decades from now may arrive much sooner. The challenge is not only to reward progress fairly but also to make sure that human understanding keeps pace with results produced by machines.": "audio/2026-12-03/a2-p7.mp3",
+  "hypothesis": "audio/2026-12-03/a2-w-hypothesis.mp3",
+  "The students designed an experiment to test their hypothesis about plant growth.": "audio/2026-12-03/a2-ex-hypothesis.mp3",
+  "distribution": "audio/2026-12-03/a2-w-distribution.mp3",
+  "The map shows the distribution of rainfall across the country.": "audio/2026-12-03/a2-ex-distribution.mp3",
+  "deduction": "audio/2026-12-03/a2-w-deduction.mp3",
+  "Each deduction in the detective's argument followed clearly from the evidence.": "audio/2026-12-03/a2-ex-deduction.mp3",
+  "unsettling": "audio/2026-12-03/a2-w-unsettling.mp3",
+  "It was unsettling to hear that the bridge had not been inspected for years.": "audio/2026-12-03/a2-ex-unsettling.mp3",
+  "verify": "audio/2026-12-03/a2-w-verify.mp3",
+  "Journalists must verify a story with at least two sources before publishing it.": "audio/2026-12-03/a2-ex-verify.mp3",
+  "compact": "audio/2026-12-03/a2-w-compact.mp3",
+  "Her compact summary covered the main points in just three sentences.": "audio/2026-12-03/a2-ex-compact.mp3",
+  "outpace": "audio/2026-12-03/a2-w-outpace.mp3",
+  "Demand for electric cars may soon outpace the supply of batteries.": "audio/2026-12-03/a2-ex-outpace.mp3",
+  "precedent": "audio/2026-12-03/a2-w-precedent.mp3",
+  "The court's ruling set a precedent for similar cases in the future.": "audio/2026-12-03/a2-ex-precedent.mp3",
+  "disclose": "audio/2026-12-03/a2-w-disclose.mp3",
+  "Companies must disclose any risks that could affect their investors.": "audio/2026-12-03/a2-ex-disclose.mp3",
+  "substantially": "audio/2026-12-03/a2-w-substantially.mp3",
+  "The new design substantially reduced the amount of energy the building uses.": "audio/2026-12-03/a2-ex-substantially.mp3",
+  "For more than 160 years, his guess, known as the Riemann hypothesis, resisted every attempt to prove it.": "audio/2026-12-03/a2-ks1.mp3",
+  "Rather than publishing a traditional paper, he released the argument as a library written in Lean, a programming language in which every logical step can be checked automatically by a computer.": "audio/2026-12-03/a2-ks2.mp3",
+  "Mathematics has traditionally been valued not only for establishing what is true but also for explaining why it is true.": "audio/2026-12-03/a2-ks3.mp3",
+  "As a result, it is unclear whether the money should go to Alpöge, to Anthropic, to both, or to no one.": "audio/2026-12-03/a2-ks4.mp3",
+  "Whatever the Clay Institute decides, the case is likely to set a precedent far beyond mathematics.": "audio/2026-12-03/a2-ks5.mp3",
+  "For more than a decade, a European spacecraft named Gaia quietly did one thing extraordinarily well: it measured where stars are and how they move. Launched in December 2013 and stationed about 1.5 million kilometres from Earth, Gaia scanned the whole sky again and again until it stopped observing in January 2025. On December 2, the European Space Agency (ESA) published the fourth and largest batch of its results, known as Data Release 4, or DR4. Built from 1.5 trillion individual observations of about 2.8 billion objects, and containing more than 400 terabytes of data, it is the most detailed map of our galaxy ever made.": "audio/2026-12-03/a3-p1.mp3",
+  "Gaia's speciality is astrometry, the precise measurement of the positions, distances and motions of stars. ESA has compared the spacecraft's precision to measuring the width of a human hair from about 1,000 kilometres away. Distances come from parallax: as Gaia travels around the Sun with Earth, nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are. DR4 covers 66 months of observations, roughly half of the mission, and about 2 billion of the objects have high-quality measurements of their position, brightness and motion.": "audio/2026-12-03/a3-p2.mp3",
+  "The most eye-catching result concerns black holes. Many black holes are \"dormant,\" meaning that they are not pulling in nearby gas, so they give off no light and are almost impossible to see directly. Gaia found them indirectly. When a visible star orbits an unseen massive companion, the star wobbles across the sky in a regular pattern, and the size and timing of that wobble reveal the companion's mass. Using this method, astronomers identified 23 new dormant black holes, each more than five times as massive as the Sun, adding to the three that Gaia had found earlier. One weighs about 37 times as much as the Sun, the heaviest dormant black hole of its kind known so far, while another, about 650 light-years away, is the closest known black hole to Earth.": "audio/2026-12-03/a3-p3.mp3",
+  "The same wobble technique works for planets, although their much smaller mass makes the signal far weaker. DR4 contains thousands of candidate planets beyond our solar system, roughly 550 of which ESA describes as nearly confirmed. Most are giant planets in temperate orbits, between one and three times Earth's distance from the Sun, and together they form the first comprehensive census of such worlds. Among the more unusual finds are a possible planet orbiting two stars at once, like Tatooine in Star Wars, and a young system in which planets are still forming. Scientists stress, however, that candidates are not discoveries until other observations confirm them.": "audio/2026-12-03/a3-p4.mp3",
+  "Beyond these headline discoveries, the data will reshape many areas of astronomy. Gaia measured more than 400 million variable stars, including Cepheids, whose regular pulsations reveal their true brightness. Because astronomers can compare that true brightness with how bright the stars appear, Cepheids serve as cosmic measuring sticks for the distances to other galaxies and the expansion of the universe. Gaia also resolved the warped disc of the Large Magellanic Cloud, a small neighbouring galaxy, and tracked tens of thousands of stars in the Andromeda galaxy. ESA project scientist Johannes Sahlmann said the release \"marks the point at which scientific exploration truly begins.\"": "audio/2026-12-03/a3-p5.mp3",
+  "Such missions also raise questions. Critics of large space projects sometimes ask whether the money spent on mapping distant stars might be better used on problems closer to home, such as climate change or public health. Supporters reply that basic science often pays off in unexpected ways, and that Gaia's catalogue is free for anyone to use, from professional astronomers to students and amateurs. A further challenge is sheer scale. Because no team of humans could ever inspect billions of stars one by one, researchers increasingly depend on automated searches and AI, which can find patterns quickly but may also overlook unusual objects or report false signals.": "audio/2026-12-03/a3-p6.mp3",
+  "DR4 is not the end of the story. A fifth and final release, covering the rest of Gaia's observations, is expected no earlier than the end of 2030 and should roughly double the amount of data. Gaia's legacy may ultimately be to show how patient, careful measurement can transform our picture of the universe. Some of the most exciting discoveries hidden in its catalogue may be ones that nobody has predicted yet, waiting for someone curious enough to look.": "audio/2026-12-03/a3-p7.mp3",
+  "astrometry": "audio/2026-12-03/a3-w-astrometry.mp3",
+  "Advances in astrometry have allowed scientists to measure the distances to millions of stars.": "audio/2026-12-03/a3-ex-astrometry.mp3",
+  "parallax": "audio/2026-12-03/a3-w-parallax.mp3",
+  "Hold up a finger and close each eye in turn to see parallax in action.": "audio/2026-12-03/a3-ex-parallax.mp3",
+  "dormant": "audio/2026-12-03/a3-w-dormant.mp3",
+  "The volcano has been dormant for more than two hundred years.": "audio/2026-12-03/a3-ex-dormant.mp3",
+  "wobble": "audio/2026-12-03/a3-w-wobble.mp3",
+  "The table began to wobble when I leaned on it.": "audio/2026-12-03/a3-ex-wobble.mp3",
+  "census": "audio/2026-12-03/a3-w-census.mp3",
+  "The national census showed that the city's population had doubled.": "audio/2026-12-03/a3-ex-census.mp3",
+  "temperate": "audio/2026-12-03/a3-w-temperate.mp3",
+  "Most of Europe has a temperate climate with mild summers.": "audio/2026-12-03/a3-ex-temperate.mp3",
+  "comprehensive": "audio/2026-12-03/a3-w-comprehensive.mp3",
+  "The report gives a comprehensive review of the city's transport problems.": "audio/2026-12-03/a3-ex-comprehensive.mp3",
+  "resolve": "audio/2026-12-03/a3-w-resolve.mp3",
+  "A larger telescope can resolve two stars that look like a single point to the naked eye.": "audio/2026-12-03/a3-ex-resolve.mp3",
+  "legacy": "audio/2026-12-03/a3-w-legacy.mp3",
+  "The scientist's greatest legacy was the students she trained.": "audio/2026-12-03/a3-ex-legacy.mp3",
+  "Built from 1.5 trillion individual observations of about 2.8 billion objects, and containing more than 400 terabytes of data, it is the most detailed map of our galaxy ever made.": "audio/2026-12-03/a3-ks1.mp3",
+  "Distances come from parallax: as Gaia travels around the Sun with Earth, nearby stars appear to shift slightly against more distant ones, and the size of that shift reveals how far away they are.": "audio/2026-12-03/a3-ks2.mp3",
+  "When a visible star orbits an unseen massive companion, the star wobbles across the sky in a regular pattern, and the size and timing of that wobble reveal the companion's mass.": "audio/2026-12-03/a3-ks3.mp3",
+  "Scientists stress, however, that candidates are not discoveries until other observations confirm them.": "audio/2026-12-03/a3-ks4.mp3",
+  "Because no team of humans could ever inspect billions of stars one by one, researchers increasingly depend on automated searches and AI, which can find patterns quickly but may also overlook unusual objects or report false signals.": "audio/2026-12-03/a3-ks5.mp3"
+ }
+}
