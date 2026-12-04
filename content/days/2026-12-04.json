@@ -1,0 +1,2441 @@
+{
+ "date": "2026-12-04",
+ "headline": "Sleepy Teens, a Cosmic Slingshot and Cells That Pause to Survive",
+ "teaser": "Should school start later if younger kids pay the price? How can a spacecraft steal speed from Earth? And why do tardigrade cells prepare for drought before it comes?",
+ "articles": [
+  {
+   "id": "n20261204-1",
+   "topic": "Society",
+   "title": "Should School Start Later? Las Vegas Pushes Back the High School Bell",
+   "dek": "Las Vegas moved its high school bell ninety minutes later to protect teenage sleep, but someone else had to wake up earlier. Was it a fair trade?",
+   "sources": [
+    {
+     "name": "The Hechinger Report, Dec 2, 2026",
+     "url": "https://hechingerreport.org/are-schools-hitting-snooze-on-an-easy-academic-boost/"
+    },
+    {
+     "name": "The Nevada Independent, Jan 20, 2026",
+     "url": "https://thenevadaindependent.com/es/article/clark-county-schools-changing-start-times-to-benefit-sleepy-teens"
+    }
+   ],
+   "paras": [
+    "For years, many high school students in Las Vegas began their day in darkness. In the Clark County School District, the fifth-largest school system in the United States with roughly 280,000 students, the first bell at most high schools rang at about 7 a.m., which meant that some teenagers were waiting for buses well before sunrise. This school year, the district changed course. High schools now start at about 8:30 a.m., about ninety minutes later, while middle schools have moved earlier, from about 8 a.m. to 7:30 a.m., and elementary schools have shifted slightly later, to about 9:15 a.m. The decision, announced in January 2026, has turned a quiet question of timetables into a lively debate about sleep, money, and fairness.",
+    "The scientific case for later starts rests on how adolescent bodies keep time. During puberty, the brain begins releasing melatonin, the hormone that signals it is time to sleep, later in the evening. As a result, many teenagers do not feel sleepy until around 11 p.m., even if they go to bed earlier. Asking these students to be alert in a classroom at 7 a.m. is, in effect, asking them to work during what their bodies treat as the middle of the night. The problem is widespread: a 2024 poll by the National Sleep Foundation found that more than 80 percent of the teenagers surveyed did not get the recommended amount of sleep, and about three-quarters linked their lack of sleep to poorer emotional well-being.",
+    "Supporters say the evidence goes well beyond surveys. Since 2014, the American Academy of Pediatrics has recommended that middle and high schools begin no earlier than 8:30 a.m. Studies of districts that made the switch have linked later starts to less tardiness, fewer symptoms of depression, and lower caffeine use, and a 2026 working paper on California, which now bars most high schools from starting before 8:30 a.m., found improvements in academic outcomes. Early signs in Las Vegas also look encouraging. At Palo Verde High School, the number of late arrivals had fallen by 38 percent by early October, and some students report feeling more alert and having time for breakfast.",
+    "Yet the change has come at a price, and not only a financial one. Because about 120,000 students ride district buses, the same vehicles must complete several routes each morning. To push every school later, the district would have needed far more buses and drivers, which officials said it could not afford. Instead, it staggered the schedule, which still required close to $6 million for extra buses and more than $5 million a year in additional staffing and maintenance. This compromise placed much of the burden on younger students: eleven- to thirteen-year-olds now start earlier than before, even though many of them are also entering puberty.",
+    "Families have felt the effects in other ways too. In a district survey of about 48,000 people, a majority agreed that later start times could help students' sleep and mental health, but around half worried about clashes with parents' work schedules. Parents with inflexible jobs, often in lower-paid service work, now face awkward gaps between drop-off times or extra child-care costs. A later dismissal also squeezes the afternoon: athletes may miss lessons to travel to games, and students with part-time jobs or club commitments have less time before evening.",
+    "Skeptics raise a further, more basic objection. If school starts later, will teenagers simply stay up later, scrolling on their phones, and end up no better rested? Researchers acknowledge that the benefit is not automatic. However, advocates respond that even if some students push back their bedtimes, a later start gives many more of them the opportunity to sleep enough. Studies that measure how long students actually sleep, rather than how they feel, have generally found that total sleep increases when schools delay their start.",
+    "Las Vegas is far from alone. In the 2024–2025 school year, districts in seven states announced plans to delay their bell times, and lawmakers in at least 31 states and U.S. territories have introduced bills on the issue. The results of such laws have been mixed. Florida passed a start-time law in 2023 but later relaxed it after school districts complained about transportation costs.",
+    "Ultimately, the debate over school start times is a debate about priorities. The research on teenage sleep is unusually consistent, and few experts dispute that well-rested students learn better. But a school schedule is also a shared public system that must work for buses, budgets, younger children, and working parents. Las Vegas has chosen to put its oldest students' sleep first and to ask everyone else to adjust. Whether that trade-off proves worthwhile will depend less on a single year of attendance figures than on whether students, given the chance to sleep, actually take it."
+   ],
+   "words": [
+    {
+     "w": "adolescent",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌædəˈlesnt/",
+     "syl": [
+      "ad",
+      "o",
+      "les",
+      "cent"
+     ],
+     "ex": "Many adolescent athletes need more sleep than their coaches realize.",
+     "def": "relating to the period of life between childhood and adulthood"
+    },
+    {
+     "w": "melatonin",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌmeləˈtoʊnɪn/",
+     "syl": [
+      "mel",
+      "a",
+      "to",
+      "nin"
+     ],
+     "ex": "Bright screens at night can delay the release of melatonin.",
+     "def": "a hormone made in the brain that tells the body when it is time to sleep"
+    },
+    {
+     "w": "tardiness",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈtɑːrdinəs/",
+     "syl": [
+      "tar",
+      "di",
+      "ness"
+     ],
+     "ex": "The teacher warned that repeated tardiness would lower his participation grade.",
+     "def": "the habit or fact of arriving late"
+    },
+    {
+     "w": "stagger",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈstæɡər/",
+     "syl": [
+      "stag",
+      "ger"
+     ],
+     "ex": "The museum decided to stagger entry times to avoid long queues at the door.",
+     "def": "to arrange events so that they start or happen at different times"
+    },
+    {
+     "w": "compromise",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈkɑːmprəmaɪz/",
+     "syl": [
+      "com",
+      "pro",
+      "mise"
+     ],
+     "ex": "After a long discussion, the class reached a compromise on the trip date.",
+     "def": "an agreement in which each side gives up part of what it wants"
+    },
+    {
+     "w": "burden",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈbɜːrdn/",
+     "syl": [
+      "bur",
+      "den"
+     ],
+     "ex": "The new fee placed a heavy burden on low-income families.",
+     "def": "a duty, cost or difficulty that someone has to carry"
+    },
+    {
+     "w": "inflexible",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɪnˈfleksəbl/",
+     "syl": [
+      "in",
+      "flex",
+      "i",
+      "ble"
+     ],
+     "ex": "Her inflexible working hours made it hard to collect her son from school.",
+     "def": "not able to be changed or adapted to new situations"
+    },
+    {
+     "w": "acknowledge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əkˈnɑːlɪdʒ/",
+     "syl": [
+      "ac",
+      "knowl",
+      "edge"
+     ],
+     "ex": "The coach was quick to acknowledge that the team had played badly.",
+     "def": "to accept or admit that something is true"
+    },
+    {
+     "w": "advocate",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈædvəkət/",
+     "syl": [
+      "ad",
+      "vo",
+      "cate"
+     ],
+     "ex": "She has long been an advocate of free school meals.",
+     "def": "a person who publicly supports a particular idea or policy"
+    },
+    {
+     "w": "trade-off",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈtreɪd ɔːf/",
+     "syl": [
+      "trade",
+      "off"
+     ],
+     "ex": "Taking the cheaper flight is a trade-off between price and comfort.",
+     "def": "a situation in which you accept a disadvantage in order to gain an advantage"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "High schools now start at about 8:30 a.m., about ninety minutes later, while middle schools have moved earlier, from about 8 a.m. to 7:30 a.m., and elementary schools have shifted slightly later, to about 9:15 a.m.",
+     "kind": "Main idea",
+     "note": "This sentence gives the news itself; notice the contrast word \"while\" that shows not every group gained."
+    },
+    {
+     "para": 2,
+     "text": "The scientific case for later starts rests on how adolescent bodies keep time.",
+     "kind": "Topic sentence",
+     "note": "A classic topic sentence: it tells you the whole paragraph will explain the biology of teenage sleep."
+    },
+    {
+     "para": 4,
+     "text": "Yet the change has come at a price, and not only a financial one.",
+     "kind": "Topic sentence",
+     "note": "\"Yet\" signals a turn from benefits to costs; TOEFL often asks about such shifts in the author's direction."
+    },
+    {
+     "para": 6,
+     "text": "Researchers acknowledge that the benefit is not automatic.",
+     "kind": "Hedging",
+     "note": "Careful, limited language like this shows that the author presents both sides fairly."
+    },
+    {
+     "para": 8,
+     "text": "Ultimately, the debate over school start times is a debate about priorities.",
+     "kind": "Author's view",
+     "note": "The conclusion reframes the issue as a choice between values, which is useful for summary and writing tasks."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"staggered\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "walked unsteadily",
+      "shocked greatly",
+      "arranged at different times",
+      "reduced in length"
+     ],
+     "a": 2,
+     "why": "The district could not start every school later, so it gave different school levels different start times. To stagger a schedule means to arrange things so they happen at different times.",
+     "evidence": "Instead, it staggered the schedule",
+     "optWhy": [
+      "Wrong. \"Stagger\" can mean to walk unsteadily, but a schedule cannot walk; the context is about bus routes and start times.",
+      "Wrong. \"Staggered\" can also mean deeply surprised (\"I was staggered by the news\"), but that meaning does not fit \"staggered the schedule\".",
+      "Correct. The district \"staggered the schedule\" so that high schools, middle schools and elementary schools start at different times (7:30, 8:30, 9:15), letting the same buses run several routes.",
+      "Wrong. The school day was not made shorter; the start times were moved. Nothing in paragraph 4 says the schedule became shorter."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Instead, it staggered the schedule, which still required close to $6 million for extra buses and more than $5 million a year in additional staffing and maintenance.",
+       "hl": "staggered the schedule"
+      },
+      {
+       "para": 4,
+       "text": "Because about 120,000 students ride district buses, the same vehicles must complete several routes each morning.",
+       "hl": "the same vehicles must complete several routes"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Read the full sentence in paragraph 4 and the sentence before it about buses."
+      },
+      {
+       "t": "Use the context",
+       "x": "The same buses must run several routes, so schools must start at different times; that is what \"staggered\" describes."
+      },
+      {
+       "t": "Check the trap",
+       "x": "Reject the other dictionary meanings of stagger (walk unsteadily, shock); they do not fit a schedule."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why do many teenagers find it hard to be alert early in the morning?",
+     "opts": [
+      "Their brains start releasing a sleep hormone later in the evening.",
+      "They spend more time looking at phone screens than younger children.",
+      "Their bodies produce much less melatonin during puberty.",
+      "They usually go to bed too early and wake up during the night."
+     ],
+     "a": 0,
+     "why": "Paragraph 2 explains that during puberty melatonin is released later in the evening, so teenagers feel sleepy later and are not ready to be alert at 7 a.m.",
+     "evidence": "the brain begins releasing melatonin, the hormone that signals it is time to sleep, later in the evening",
+     "optWhy": [
+      "Correct. \"Begins releasing melatonin ... later in the evening\" is paraphrased as \"start releasing a sleep hormone later in the evening\".",
+      "Wrong. Phones are mentioned only in paragraph 6, as a skeptics' worry; paragraph 2 gives a biological reason, not a screen-time reason.",
+      "Wrong. The text says melatonin is released later, not that the body makes less of it. The timing is changed, not the amount.",
+      "Wrong. The text says teenagers do not feel sleepy \"until around 11 p.m., even if they go to bed earlier\"; nothing says they wake up during the night."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "During puberty, the brain begins releasing melatonin, the hormone that signals it is time to sleep, later in the evening.",
+       "hl": "begins releasing melatonin"
+      },
+      {
+       "para": 6,
+       "text": "If school starts later, will teenagers simply stay up later, scrolling on their phones, and end up no better rested?",
+       "hl": "scrolling on their phones"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Go to paragraph 2, which explains the science behind teenage sleep."
+      },
+      {
+       "t": "Locate the cause",
+       "x": "The key words are \"During puberty, the brain begins releasing melatonin ... later\"."
+      },
+      {
+       "t": "Check against the text",
+       "x": "Rule out \"less melatonin\" (amount, not timing) and the phone idea, which belongs to paragraph 6."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, all of the following have been linked to later school start times EXCEPT",
+     "opts": [
+      "fewer students arriving late",
+      "lower caffeine use",
+      "fewer symptoms of depression",
+      "more students entering top universities"
+     ],
+     "a": 3,
+     "why": "Paragraph 3 lists less tardiness, fewer depression symptoms, lower caffeine use and better academic outcomes. University admissions are never mentioned.",
+     "evidence": "linked later starts to less tardiness, fewer symptoms of depression, and lower caffeine use",
+     "optWhy": [
+      "Wrong. This is stated: \"less tardiness\" and Palo Verde's late arrivals \"had fallen by 38 percent\".",
+      "Wrong. This is stated directly: \"lower caffeine use\".",
+      "Wrong. This is stated directly: \"fewer symptoms of depression\".",
+      "Correct. The paragraph mentions \"improvements in academic outcomes\" but never university admissions; this option goes beyond the text."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Studies of districts that made the switch have linked later starts to less tardiness, fewer symptoms of depression, and lower caffeine use, and a 2026 working paper on California, which now bars most high schools from starting before 8:30 a.m., found improvements in academic outcomes.",
+       "hl": "less tardiness, fewer symptoms of depression, and lower caffeine use"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "Paragraph 3 lists the benefits in one long sentence."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "Match options A, B and C with \"less tardiness\", \"lower caffeine use\" and \"fewer symptoms of depression\"."
+      },
+      {
+       "t": "Spot the extra",
+       "x": "\"Academic outcomes\" is not the same as university admissions, so D is the one not mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the district's decision?",
+     "opts": [
+      "Officials believed younger students need much less sleep than teenagers.",
+      "Limited buses and money made it impractical to delay every school's start.",
+      "The district had to cancel several bus routes to pay for the change.",
+      "Parents of middle school students had asked for an earlier start time."
+     ],
+     "a": 1,
+     "why": "Because the same buses serve several routes and the district could not afford many more, it could not move every school later; it had to stagger the times instead.",
+     "evidence": "To push every school later, the district would have needed far more buses and drivers, which officials said it could not afford.",
+     "optWhy": [
+      "Wrong. The text never says officials thought younger students need less sleep; it even notes that many 11- to 13-year-olds \"are also entering puberty\".",
+      "Correct. \"Would have needed far more buses and drivers, which officials said it could not afford\" implies that delaying every school was not practical.",
+      "Wrong. The district bought \"extra buses\"; nothing says routes were cancelled. This is the opposite of what happened.",
+      "Wrong. Nothing in the passage says middle school parents wanted an earlier start; the change was a cost-driven compromise."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "To push every school later, the district would have needed far more buses and drivers, which officials said it could not afford.",
+       "hl": "could not afford"
+      },
+      {
+       "para": 4,
+       "text": "This compromise placed much of the burden on younger students: eleven- to thirteen-year-olds now start earlier than before, even though many of them are also entering puberty.",
+       "hl": "many of them are also entering puberty"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the reason",
+       "x": "In paragraph 4, look for why the district did not delay all schools."
+      },
+      {
+       "t": "Read between the lines",
+       "x": "\"Far more buses and drivers ... could not afford\" means it was not practical, even if it was not stated in those words."
+      },
+      {
+       "t": "Rule out",
+       "x": "Options A, C and D add ideas the paragraph never states, or contradict it (extra buses were bought)."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention teenagers \"scrolling on their phones\" in paragraph 6?",
+     "opts": [
+      "To illustrate a concern that a later start might not lead to more sleep",
+      "To argue that phones are the main cause of teenage sleep problems",
+      "To suggest that schools should ban phones in the evening",
+      "To explain why middle schools now start earlier than high schools"
+     ],
+     "a": 0,
+     "why": "The phone example makes the skeptics' objection concrete: teenagers might use the extra morning time to stay up later, so they would not sleep more.",
+     "evidence": "will teenagers simply stay up later, scrolling on their phones, and end up no better rested?",
+     "optWhy": [
+      "Correct. The phrase belongs to the skeptics' question \"will teenagers simply stay up later ... and end up no better rested?\", so it illustrates the worry that the extra time may not become extra sleep.",
+      "Wrong. Too extreme. The author does not claim phones are the main cause; paragraph 2 gives a biological cause (melatonin timing).",
+      "Wrong. Not mentioned. The passage never proposes an evening phone ban.",
+      "Wrong. Middle school start times are explained by bus costs in paragraph 4, not in paragraph 6."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Skeptics raise a further, more basic objection.",
+       "hl": "Skeptics raise a further, more basic objection."
+      },
+      {
+       "para": 6,
+       "text": "If school starts later, will teenagers simply stay up later, scrolling on their phones, and end up no better rested?",
+       "hl": "end up no better rested"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the function",
+       "x": "Ask what job the phone example does in paragraph 6, not what it says about phones."
+      },
+      {
+       "t": "Use the signal",
+       "x": "The paragraph opens with \"Skeptics raise a further ... objection\", so the example supports an objection."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject options that are too strong (\"main cause\") or that come from another paragraph."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 8,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 8? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "One year of attendance figures has already proved that the trade-off was worthwhile.",
+      "Students will sleep more only if attendance rules become much stricter.",
+      "The change will succeed mainly if students use the extra time to sleep, not because of one year's data.",
+      "Attendance figures show that students did not use the chance to sleep."
+     ],
+     "a": 2,
+     "why": "The sentence compares two things: one year of attendance figures (less important) and whether students really sleep more (more important).",
+     "evidence": "Whether that trade-off proves worthwhile will depend less on a single year of attendance figures than on whether students, given the chance to sleep, actually take it.",
+     "optWhy": [
+      "Wrong. Contradiction: the sentence says success depends less on one year of figures, and it has not been \"proved\" yet.",
+      "Wrong. Distortion: stricter attendance rules are not mentioned; the condition is whether students \"actually take\" the chance to sleep.",
+      "Correct. \"Depend less on a single year of attendance figures than on whether students ... actually take it\" = success depends mainly on students using the time to sleep, not on one year's data.",
+      "Wrong. The sentence does not report any result; it says the outcome is still uncertain."
+     ],
+     "ctx": [
+      {
+       "para": 8,
+       "text": "Whether that trade-off proves worthwhile will depend less on a single year of attendance figures than on whether students, given the chance to sleep, actually take it.",
+       "hl": "depend less on a single year of attendance figures than on"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the core",
+       "x": "Locate the comparison \"depend less on ... than on ...\"."
+      },
+      {
+       "t": "Keep both parts",
+       "x": "A correct answer must keep what matters more (students actually sleeping) and what matters less (one year of data)."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject answers that report results the sentence does not give or reverse the comparison."
+      }
+     ],
+     "highlight": "Whether that trade-off proves worthwhile will depend less on a single year of attendance figures than on whether students, given the chance to sleep, actually take it."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261204-1-k1",
+     "tag": "The change",
+     "fact": "Las Vegas high schools moved from about 7 a.m. to about 8:30 a.m., while middle schools moved earlier to 7:30 a.m.",
+     "q": "Which students now start school earlier than before?",
+     "opts": [
+      "High school students",
+      "Middle school students",
+      "Elementary school students"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261204-1-k2",
+     "tag": "The science",
+     "fact": "In puberty, the brain releases melatonin later in the evening, so teens feel sleepy later.",
+     "q": "What changes about melatonin during puberty?",
+     "opts": [
+      "It is released later in the evening",
+      "It stops being released",
+      "It is released only in the morning"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261204-1-k3",
+     "tag": "Evidence",
+     "fact": "Later starts have been linked to less tardiness, fewer depression symptoms and lower caffeine use; late arrivals at one school fell 38%.",
+     "q": "By how much did late arrivals fall at Palo Verde High School?",
+     "opts": [
+      "18 percent",
+      "38 percent",
+      "80 percent",
+      "100 percent"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261204-1-k4",
+     "tag": "Costs",
+     "fact": "Because buses serve several routes, the district staggered start times, costing millions and moving younger students earlier.",
+     "q": "Why could the district not delay every school?",
+     "opts": [
+      "Teachers refused",
+      "It could not afford enough buses and drivers",
+      "State law did not allow it"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261204-1-k5",
+     "tag": "Doubts",
+     "fact": "Skeptics worry teens will just stay up later, but studies measuring actual sleep generally find total sleep increases.",
+     "q": "What do studies that measure actual sleep usually find?",
+     "opts": [
+      "Total sleep increases",
+      "Total sleep decreases",
+      "There is no difference"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Later school starts",
+    "question": "Is a later bell worth its costs?",
+    "branches": [
+     {
+      "title": "The change",
+      "paras": "1",
+      "blanks": [
+       "high schools start at 8:30",
+       "middle schools start earlier"
+      ],
+      "kps": [
+       "n20261204-1-k1"
+      ]
+     },
+     {
+      "title": "Why later",
+      "paras": "2–3",
+      "blanks": [
+       "melatonin released later",
+       "less tardiness and caffeine"
+      ],
+      "kps": [
+       "n20261204-1-k2",
+       "n20261204-1-k3"
+      ]
+     },
+     {
+      "title": "The costs",
+      "paras": "4–5",
+      "blanks": [
+       "extra buses cost millions",
+       "child care for working parents"
+      ],
+      "kps": [
+       "n20261204-1-k4"
+      ]
+     },
+     {
+      "title": "Open questions",
+      "paras": "6–8",
+      "blanks": [
+       "teens may stay up later"
+      ],
+      "kps": [
+       "n20261204-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "teachers get longer holidays",
+     "high schools start at 6 a.m."
+    ]
+   },
+   "summary": {
+    "intro": "Las Vegas has moved high school start times later to help teenagers sleep.",
+    "model": "Las Vegas moved high school start times to 8:30 because teenagers' body clocks run late, and early results look positive. However, the change cost millions, moved younger students earlier and burdened working families, so its success depends on whether teens really sleep more.",
+    "options": [
+     {
+      "t": "Las Vegas delayed high school start times by about ninety minutes, while middle schools now start earlier.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the news and the central trade-off of the passage (paragraph 1).",
+      "para": 1,
+      "evidence": "High schools now start at about 8:30 a.m."
+     },
+     {
+      "t": "Biology and research suggest that teenagers benefit from starting school later.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 2 and 3 build the scientific case for the change.",
+      "para": 2,
+      "evidence": "The scientific case for later starts rests on how adolescent bodies keep time."
+     },
+     {
+      "t": "The change brings costs for budgets, younger students and working families, and its benefits are not guaranteed.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 4–6 develop the main objections.",
+      "para": 4,
+      "evidence": "Yet the change has come at a price, and not only a financial one."
+     },
+     {
+      "t": "At Palo Verde High School, late arrivals fell by 38 percent by early October.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but it is only one example supporting a main idea.",
+      "para": 3,
+      "evidence": "the number of late arrivals had fallen by 38 percent by early October"
+     },
+     {
+      "t": "Teachers in Las Vegas went on strike to protest the new schedule.",
+      "ok": false,
+      "type": "not",
+      "why": "No strike is mentioned anywhere in the passage.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Studies show that later start times make teenagers sleep less overall.",
+      "ok": false,
+      "type": "contra",
+      "why": "Paragraph 6 says studies generally find total sleep increases.",
+      "para": 6,
+      "evidence": "total sleep increases when schools delay their start"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think schools should start later in the morning so that students can sleep more. Others think an early start teaches discipline and leaves more time in the afternoon. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "State your view first; give one reason about health or learning and one about daily routine or family; end with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are looking at how schools organize the school day. Research suggests teenagers' body clocks make early mornings difficult, so some districts have moved high school start times later. However, these changes can be expensive and can make life harder for younger students and working parents. Should schools start later for teenagers, even if it causes problems for others? Why or why not?\nAmy: \"Yes. The research on teenage sleep is very strong, and tired students cannot learn well. Schools exist to help students learn, so their health should come first. Families and bus companies can adapt over time.\"\nDavid: \"I'm not sure. If middle schoolers have to start at 7:30 instead, we are just moving the problem to younger children. And many teenagers will just stay up later on their phones. I think schools should teach good sleep habits rather than change the timetable.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact from the passage, such as the melatonin research or the bus costs.",
+     "Respond to Amy or David by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261204-2",
+   "topic": "Space",
+   "title": "A Cosmic Slingshot: NASA's Europa Clipper Swings Past Earth on Its Way to Jupiter",
+   "dek": "NASA's biggest planetary spacecraft borrowed speed from Earth to reach Jupiter's icy moon. Is a five-billion-dollar search for a habitable ocean worth it?",
+   "sources": [
+    {
+     "name": "NASA Science, Dec 3, 2026",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+    },
+    {
+     "name": "BBC Sky at Night Magazine, Dec 3, 2026",
+     "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
+    },
+    {
+     "name": "Universe Today, Dec 2026",
+     "url": "https://www.universetoday.com/articles/slingshot-earth-nasas-europa-clipper-will-gain-speed-and-tests-its-instruments-during-its-earth-flyb"
+    }
+   ],
+   "paras": [
+    "On December 3, 2026, a spacecraft with solar panels wider than a basketball court passed over the Atlantic Ocean, west of Africa, at a height of about 3,228 kilometers. For a brief moment, NASA's Europa Clipper was closer to Earth than many communication satellites. Yet the probe, launched in October 2024, was not coming home. It was using our planet as a stepping stone. By borrowing a tiny amount of Earth's orbital energy, it gained the speed it needs to reach Jupiter, where it is due to arrive in April 2030 after a journey of roughly 2.9 billion kilometers. Shortly afterward, NASA reported that the spacecraft was \"in good shape, operating normally.\"",
+    "The maneuver, known as a gravity assist, is one of the cleverest tricks in space travel. As a spacecraft approaches a planet, the planet's gravity pulls it in and then flings it back out. Relative to the planet, the craft leaves with the same speed it arrived with. But because the planet itself is racing around the Sun, the spacecraft can come away with extra speed relative to the Sun, a little like a ball bouncing off the front of a moving train. The path must be calculated with extreme precision, since a small error during the approach could send the spacecraft far off course.",
+    "Why go to such trouble? The answer lies in fuel. A rocket powerful enough to send a six-ton spacecraft directly to Jupiter would be enormously expensive, and every extra kilogram of fuel adds to the weight that must be lifted off the ground. Europa Clipper had already swung past Mars in March 2025 to adjust its path, and the Earth flyby was its second and final planetary boost. About half of the spacecraft's launch mass was propellant, and much of it is being saved for one crucial moment: the long engine burn that will slow the craft enough to be captured into orbit around Jupiter.",
+    "The flyby also served as a dress rehearsal. Europa Clipper's team switched on its science instruments to test them on a familiar target: Earth itself. The magnetometer, mounted on a boom about 8.5 meters long, measured Earth's magnetic field, giving engineers their only chance after launch to calibrate it against a well-known reference. A thermal camera scanned the planet repeatedly during the approach, and an ultraviolet spectrograph also collected data. Comparing these readings with existing measurements tells scientists whether their tools can be trusted when the real work begins.",
+    "That real work concerns Europa, one of Jupiter's largest moons. Europa is slightly smaller than our own Moon and is covered by a thick shell of ice, but evidence from earlier missions suggests that beneath the ice lies a global ocean of salty liquid water, possibly holding more water than all of Earth's oceans combined. Because liquid water, chemical ingredients, and energy are thought to be the basic requirements for life as we know it, many scientists consider Europa one of the most promising places in the solar system to search for a habitable environment.",
+    "Europa Clipper will not land, and it is not designed to detect living things directly. Instead, it will orbit Jupiter and make 49 close flybys of Europa, beginning in 2031, with some passing as low as about 25 kilometers above the surface. Its instruments will estimate how thick the ice is, how salty the ocean might be, and which chemicals are found on the surface. The magnetometer is especially important: a salty ocean conducts electricity, so its presence would subtly alter the magnetic field around the moon as Jupiter's powerful field sweeps past.",
+    "Not everyone is convinced that the mission is the best use of limited funds. Its total cost is roughly five billion dollars, and critics of large space projects argue that such money could address pressing problems on Earth, or could pay for several smaller missions instead of one flagship. Others point out that even a positive result would show only that Europa could support life, not that it actually does. Supporters counter that missions like this drive advances in engineering, inspire young people to study science, and tackle one of the most profound questions humans can ask: are we alone?",
+    "For now, Europa Clipper is heading back into deep space with its instruments tested and its trajectory set. Jupiter's intense radiation will challenge the spacecraft's shielding, and the team faces years of patient waiting. But the brief encounter on December 3 was a reminder that exploring the outer solar system is a game of careful planning and borrowed energy. Whether the mission eventually finds a habitable ocean or a frozen disappointment, its journey depended, in part, on a quick swing past home."
+   ],
+   "words": [
+    {
+     "w": "gravity assist",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɡrævəti əˈsɪst/",
+     "syl": [
+      "grav",
+      "i",
+      "ty",
+      "as",
+      "sist"
+     ],
+     "ex": "The probe used a gravity assist from Venus to reach Mercury.",
+     "def": "a maneuver in which a spacecraft uses a planet's gravity to change its speed and direction"
+    },
+    {
+     "w": "trajectory",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/trəˈdʒektəri/",
+     "syl": [
+      "tra",
+      "jec",
+      "to",
+      "ry"
+     ],
+     "ex": "Engineers adjusted the rocket's trajectory to avoid a piece of space debris.",
+     "def": "the curved path that an object follows as it moves through the air or space"
+    },
+    {
+     "w": "propellant",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/prəˈpelənt/",
+     "syl": [
+      "pro",
+      "pel",
+      "lant"
+     ],
+     "ex": "Most of the rocket's weight at launch is propellant.",
+     "def": "fuel or gas that is burned or released to push a rocket or spacecraft forward"
+    },
+    {
+     "w": "calibrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkælɪbreɪt/",
+     "syl": [
+      "cal",
+      "i",
+      "brate"
+     ],
+     "ex": "Scientists must calibrate the thermometer before every experiment.",
+     "def": "to check and adjust an instrument so that its measurements are accurate"
+    },
+    {
+     "w": "habitable",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˈhæbɪtəbl/",
+     "syl": [
+      "hab",
+      "i",
+      "ta",
+      "ble"
+     ],
+     "ex": "Astronomers are searching for habitable planets around nearby stars.",
+     "def": "suitable for living things to live in"
+    },
+    {
+     "w": "precision",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/prɪˈsɪʒn/",
+     "syl": [
+      "pre",
+      "ci",
+      "sion"
+     ],
+     "ex": "Watchmakers work with great precision.",
+     "def": "the quality of being exact and accurate"
+    },
+    {
+     "w": "crucial",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈkruːʃl/",
+     "syl": [
+      "cru",
+      "cial"
+     ],
+     "ex": "Sleep is crucial for memory and learning.",
+     "def": "extremely important because many other things depend on it"
+    },
+    {
+     "w": "flagship",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈflæɡʃɪp/",
+     "syl": [
+      "flag",
+      "ship"
+     ],
+     "ex": "The company's new phone is its flagship for this year.",
+     "def": "the most important or largest product, project or service of an organization"
+    },
+    {
+     "w": "conduct",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kənˈdʌkt/",
+     "syl": [
+      "con",
+      "duct"
+     ],
+     "ex": "Copper is used in wires because it can conduct electricity very well.",
+     "def": "to allow heat or electricity to pass through"
+    },
+    {
+     "w": "profound",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prəˈfaʊnd/",
+     "syl": [
+      "pro",
+      "found"
+     ],
+     "ex": "The invention of the internet had a profound effect on education.",
+     "def": "very great, serious or deep in meaning"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "It was using our planet as a stepping stone.",
+     "kind": "Main idea",
+     "note": "A short metaphor that sums up the news: Earth was a point to push off from, not a destination."
+    },
+    {
+     "para": 2,
+     "text": "The maneuver, known as a gravity assist, is one of the cleverest tricks in space travel.",
+     "kind": "Topic sentence",
+     "note": "Introduces and names the key concept; TOEFL often tests terms defined this way."
+    },
+    {
+     "para": 3,
+     "text": "Why go to such trouble? The answer lies in fuel.",
+     "kind": "Cause → effect",
+     "note": "A question-and-answer pattern that sets up the cause (saving fuel) for the whole paragraph."
+    },
+    {
+     "para": 5,
+     "text": "That real work concerns Europa, one of Jupiter's largest moons.",
+     "kind": "Topic sentence",
+     "note": "\"That real work\" links back to paragraph 4, a cohesion device worth noticing."
+    },
+    {
+     "para": 7,
+     "text": "Not everyone is convinced that the mission is the best use of limited funds.",
+     "kind": "Critical thinking",
+     "note": "Signals the opposing view; questions about different opinions often come from paragraphs like this."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 6,
+     "q": "The word \"conducts\" in paragraph 6 is closest in meaning to",
+     "opts": [
+      "leads or directs",
+      "allows to pass through",
+      "behaves in a certain way",
+      "organizes and carries out"
+     ],
+     "a": 1,
+     "why": "In science, a material that conducts electricity lets electric current pass through it. A salty ocean does this, which is why it would change the magnetic field around Europa.",
+     "evidence": "a salty ocean conducts electricity",
+     "optWhy": [
+      "Wrong. \"Conduct\" can mean to lead or direct (an orchestra), but an ocean cannot direct electricity.",
+      "Correct. \"Conducts electricity\" means lets electricity pass through it; this is why the ocean \"would subtly alter the magnetic field\".",
+      "Wrong. \"Conduct oneself\" means to behave, but this meaning needs a person and does not fit \"conducts electricity\".",
+      "Wrong. \"Conduct a survey\" means to organize and carry it out; an ocean does not organize anything."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "The magnetometer is especially important: a salty ocean conducts electricity, so its presence would subtly alter the magnetic field around the moon as Jupiter's powerful field sweeps past.",
+       "hl": "conducts electricity"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Read the whole sentence about the magnetometer in paragraph 6."
+      },
+      {
+       "t": "Use the science context",
+       "x": "Electricity and a magnetic field tell you this is the physics meaning: letting current pass through."
+      },
+      {
+       "t": "Check the trap",
+       "x": "Reject the other meanings of conduct (lead, behave, carry out a survey)."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 1,
+     "q": "According to paragraph 1, which of the following is true about the flyby?",
+     "opts": [
+      "The spacecraft returned to Earth so that engineers could repair it.",
+      "It took place above the Pacific Ocean, east of Asia.",
+      "It marked the end of the spacecraft's long journey.",
+      "It gave the spacecraft extra speed for its trip to Jupiter."
+     ],
+     "a": 3,
+     "why": "Paragraph 1 says that by borrowing Earth's orbital energy, Europa Clipper \"gained the speed it needs to reach Jupiter\".",
+     "evidence": "it gained the speed it needs to reach Jupiter",
+     "optWhy": [
+      "Wrong. The text says the probe \"was not coming home\"; no repairs are mentioned.",
+      "Wrong. Detail swapped: the flyby was \"over the Atlantic Ocean, west of Africa\".",
+      "Wrong. The journey continues; the probe will arrive at Jupiter in April 2030.",
+      "Correct. \"Gained the speed it needs to reach Jupiter\" = gave it extra speed for its trip to Jupiter."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "By borrowing a tiny amount of Earth's orbital energy, it gained the speed it needs to reach Jupiter, where it is due to arrive in April 2030 after a journey of roughly 2.9 billion kilometers.",
+       "hl": "gained the speed it needs to reach Jupiter"
+      },
+      {
+       "para": 1,
+       "text": "Yet the probe, launched in October 2024, was not coming home.",
+       "hl": "was not coming home"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Scan paragraph 1 for what the flyby did for the spacecraft."
+      },
+      {
+       "t": "Match the key words",
+       "x": "\"Gained the speed it needs to reach Jupiter\" matches option D."
+      },
+      {
+       "t": "Rule out",
+       "x": "Check the details: Atlantic, not Pacific; \"not coming home\"; arrival in 2030."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following happened during the flyby EXCEPT:",
+     "opts": [
+      "The spacecraft took pictures of Europa's icy surface.",
+      "The magnetometer measured Earth's magnetic field.",
+      "A thermal camera scanned Earth several times.",
+      "An ultraviolet instrument collected data."
+     ],
+     "a": 0,
+     "why": "Paragraph 4 is about testing instruments on Earth. Europa is still years away, so no pictures of Europa were taken.",
+     "evidence": "The magnetometer, mounted on a boom about 8.5 meters long, measured Earth's magnetic field",
+     "optWhy": [
+      "Correct. Paragraph 4 describes tests on \"Earth itself\"; the spacecraft will not reach Europa until the 2030s, so it could not photograph Europa.",
+      "Wrong. Stated: \"The magnetometer ... measured Earth's magnetic field\".",
+      "Wrong. Stated: \"A thermal camera scanned the planet repeatedly\".",
+      "Wrong. Stated: \"an ultraviolet spectrograph also collected data\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Europa Clipper's team switched on its science instruments to test them on a familiar target: Earth itself.",
+       "hl": "Earth itself"
+      },
+      {
+       "para": 4,
+       "text": "A thermal camera scanned the planet repeatedly during the approach, and an ultraviolet spectrograph also collected data.",
+       "hl": "scanned the planet repeatedly"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "Paragraph 4 lists three instruments tested during the flyby."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "Match B, C and D with the magnetometer, thermal camera and ultraviolet spectrograph."
+      },
+      {
+       "t": "Spot the odd one",
+       "x": "The target was \"Earth itself\", so pictures of Europa are not mentioned and impossible."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from paragraph 3 about gravity assists?",
+     "opts": [
+      "They use up most of a spacecraft's fuel before it reaches its target.",
+      "They are only useful for missions that go to Mars.",
+      "Without them, the mission would need a far more powerful rocket or much more fuel.",
+      "They allow a spacecraft to refuel by passing close to a planet."
+     ],
+     "a": 2,
+     "why": "The paragraph explains that sending the craft directly would need a hugely expensive rocket and more fuel; gravity assists avoid this, so without them the mission would need much more power or fuel.",
+     "evidence": "A rocket powerful enough to send a six-ton spacecraft directly to Jupiter would be enormously expensive",
+     "optWhy": [
+      "Wrong. Reversed: gravity assists save fuel; much of the propellant \"is being saved for one crucial moment\".",
+      "Wrong. Too narrow: the craft used both Mars and Earth, and the text never limits the technique to Mars.",
+      "Correct. \"A rocket powerful enough to send a six-ton spacecraft directly to Jupiter would be enormously expensive\" implies that without the assists a bigger rocket or more fuel would be needed.",
+      "Wrong. Not mentioned and impossible: planets do not refuel spacecraft; the assist adds speed, not fuel."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "A rocket powerful enough to send a six-ton spacecraft directly to Jupiter would be enormously expensive, and every extra kilogram of fuel adds to the weight that must be lifted off the ground.",
+       "hl": "enormously expensive"
+      },
+      {
+       "para": 3,
+       "text": "About half of the spacecraft's launch mass was propellant, and much of it is being saved for one crucial moment: the long engine burn that will slow the craft enough to be captured into orbit around Jupiter.",
+       "hl": "much of it is being saved"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the reason",
+       "x": "Paragraph 3 answers the question \"Why go to such trouble?\""
+      },
+      {
+       "t": "Infer",
+       "x": "If going directly would need an enormously expensive rocket, the assists must be what makes a smaller launch possible."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject options that reverse the fuel idea or add things the text never says (refuelling)."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 2,
+     "q": "Why does the author mention \"a ball bouncing off the front of a moving train\" in paragraph 2?",
+     "opts": [
+      "To warn that gravity assists can damage a spacecraft",
+      "To compare the speeds of trains and spacecraft",
+      "To show that planets travel in straight lines",
+      "To help readers understand how a moving planet can add speed"
+     ],
+     "a": 3,
+     "why": "The comparison makes an abstract idea easy to picture: just as a moving train adds speed to a ball that bounces off it, a moving planet adds speed to a spacecraft.",
+     "evidence": "a little like a ball bouncing off the front of a moving train",
+     "optWhy": [
+      "Wrong. The comparison is not about danger; damage is never mentioned.",
+      "Wrong. The author is not comparing actual speeds; the train is an analogy, not data.",
+      "Wrong. The text says the planet is \"racing around the Sun\", a curved path; the analogy is not about the shape of the path.",
+      "Correct. The analogy follows \"because the planet itself is racing around the Sun, the spacecraft can come away with extra speed\" and makes that idea easy to picture."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "But because the planet itself is racing around the Sun, the spacecraft can come away with extra speed relative to the Sun, a little like a ball bouncing off the front of a moving train.",
+       "hl": "a little like a ball bouncing off the front of a moving train"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the example",
+       "x": "Read the full sentence that contains the train comparison."
+      },
+      {
+       "t": "Ask why",
+       "x": "\"A little like\" signals an analogy used to explain the idea just before it."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject answers that treat the analogy as a warning or as real speed data."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Scientists have proven that Europa contains living things because it has water and energy.",
+      "Because Europa may have the basic ingredients for life, many scientists see it as a top place to look for conditions that could support life.",
+      "Europa is the only place in the solar system with liquid water, chemicals and energy.",
+      "Many scientists believe life needs more than water, chemicals and energy, so Europa is unlikely to be habitable."
+     ],
+     "a": 1,
+     "why": "The sentence has a cause (water, chemicals and energy are thought to be needed for life) and a result (scientists see Europa as a promising place to search). It is about possibility, not proof.",
+     "evidence": "Because liquid water, chemical ingredients, and energy are thought to be the basic requirements for life as we know it, many scientists consider Europa one of the most promising places in the solar system to search for a habitable environment.",
+     "optWhy": [
+      "Wrong. Too extreme: the sentence talks about searching for a \"habitable environment\", not proof of living things.",
+      "Correct. It keeps the cause (\"basic requirements for life\") and the result (\"one of the most promising places ... to search\"), with the same cautious tone.",
+      "Wrong. \"One of the most promising places\" does not mean \"the only place\".",
+      "Wrong. Contradiction: the sentence says these are the basic requirements and that Europa is promising, not unlikely."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Because liquid water, chemical ingredients, and energy are thought to be the basic requirements for life as we know it, many scientists consider Europa one of the most promising places in the solar system to search for a habitable environment.",
+       "hl": "one of the most promising places"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Find the cause (\"Because ... requirements for life\") and the main clause (\"many scientists consider Europa ...\")."
+      },
+      {
+       "t": "Keep the tone",
+       "x": "The sentence is cautious: \"are thought to be\", \"one of\", \"search for\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject answers that turn possibility into proof or \"one of\" into \"the only\"."
+      }
+     ],
+     "highlight": "Because liquid water, chemical ingredients, and energy are thought to be the basic requirements for life as we know it, many scientists consider Europa one of the most promising places in the solar system to search for a habitable environment."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261204-2-k1",
+     "tag": "The flyby",
+     "fact": "On Dec 3, 2026, Europa Clipper flew about 3,228 km above Earth, west of Africa, to gain speed for Jupiter.",
+     "q": "Why did Europa Clipper fly close to Earth?",
+     "opts": [
+      "To be repaired",
+      "To gain speed for its trip to Jupiter",
+      "To take pictures of Europa"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261204-2-k2",
+     "tag": "Gravity assist",
+     "fact": "A moving planet can add speed to a passing spacecraft, like a ball bouncing off a moving train.",
+     "q": "What makes a gravity assist add speed?",
+     "opts": [
+      "The planet is moving around the Sun",
+      "The spacecraft fires extra fuel",
+      "The Moon pushes the spacecraft"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261204-2-k3",
+     "tag": "Fuel",
+     "fact": "About half of the launch mass was propellant, much of it saved for the burn into orbit around Jupiter.",
+     "q": "What is most of the saved propellant for?",
+     "opts": [
+      "Landing on Europa",
+      "Slowing down to enter orbit around Jupiter",
+      "Returning to Earth"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261204-2-k4",
+     "tag": "Europa",
+     "fact": "Europa may hide a global salty ocean under its ice, possibly with more water than all of Earth's oceans.",
+     "q": "What may lie beneath Europa's ice?",
+     "opts": [
+      "A rocky desert",
+      "A global ocean of salty water",
+      "Frozen methane lakes"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261204-2-k5",
+     "tag": "The mission",
+     "fact": "The spacecraft will make 49 close flybys of Europa from 2031; it will not land or look for living things directly.",
+     "q": "How many close flybys of Europa are planned?",
+     "opts": [
+      "9",
+      "25",
+      "49",
+      "100"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261204-2-k6",
+     "tag": "Debate",
+     "fact": "The mission costs about $5 billion; critics question the spending, supporters cite science and inspiration.",
+     "q": "About how much does the mission cost in total?",
+     "opts": [
+      "$5 million",
+      "$500 million",
+      "$5 billion"
+     ],
+     "a": 2
+    }
+   ],
+   "mindmap": {
+    "center": "Europa Clipper flyby",
+    "question": "Is searching for a habitable ocean worth it?",
+    "branches": [
+     {
+      "title": "The flyby",
+      "paras": "1–2",
+      "blanks": [
+       "borrowed Earth's orbital energy",
+       "like a bouncing ball"
+      ],
+      "kps": [
+       "n20261204-2-k1",
+       "n20261204-2-k2"
+      ]
+     },
+     {
+      "title": "Why bother",
+      "paras": "3–4",
+      "blanks": [
+       "saves fuel for Jupiter",
+       "instruments tested on Earth"
+      ],
+      "kps": [
+       "n20261204-2-k3"
+      ]
+     },
+     {
+      "title": "Europa's ocean",
+      "paras": "5–6",
+      "blanks": [
+       "salty water under ice",
+       "49 close flybys"
+      ],
+      "kps": [
+       "n20261204-2-k4",
+       "n20261204-2-k5"
+      ]
+     },
+     {
+      "title": "The debate",
+      "paras": "7–8",
+      "blanks": [
+       "five billion dollars"
+      ],
+      "kps": [
+       "n20261204-2-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "lands on Europa in 2030",
+     "returned to Earth for repairs"
+    ]
+   },
+   "summary": {
+    "intro": "NASA's Europa Clipper flew past Earth on its way to Jupiter.",
+    "model": "Europa Clipper used Earth's gravity to gain speed and tested its instruments, because the trick saves fuel for its arrival at Jupiter. It will study whether Europa's hidden ocean could be habitable; however, critics question its five-billion-dollar cost.",
+    "options": [
+     {
+      "t": "Europa Clipper used a gravity assist from Earth to gain the speed it needs to reach Jupiter.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the news and the central idea of paragraphs 1–3.",
+      "para": 1,
+      "evidence": "it gained the speed it needs to reach Jupiter"
+     },
+     {
+      "t": "The spacecraft will study whether Europa's hidden ocean could provide a habitable environment.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 5–6 explain the mission's purpose.",
+      "para": 5,
+      "evidence": "one of the most promising places in the solar system to search for a habitable environment"
+     },
+     {
+      "t": "People disagree about whether such an expensive mission is the best use of money.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraph 7 presents the debate.",
+      "para": 7,
+      "evidence": "Not everyone is convinced that the mission is the best use of limited funds."
+     },
+     {
+      "t": "The magnetometer is mounted on a boom about 8.5 meters long.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but only a minor technical detail.",
+      "para": 4,
+      "evidence": "mounted on a boom about 8.5 meters long"
+     },
+     {
+      "t": "A second spacecraft will be sent to land on Europa in 2030.",
+      "ok": false,
+      "type": "not",
+      "why": "No second spacecraft or landing is mentioned.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Europa Clipper will land on Europa to search for living things.",
+      "ok": false,
+      "type": "contra",
+      "why": "Paragraph 6 says it will not land and is not designed to detect living things.",
+      "para": 6,
+      "evidence": "Europa Clipper will not land, and it is not designed to detect living things directly."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people believe governments should spend money on exploring space, such as searching for life on other worlds. Others believe the money should be spent on solving problems on Earth. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "Choose a side; give one reason about science or technology and one about society; mention Europa Clipper as an example.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: NASA's Europa Clipper mission, which will study whether Jupiter's moon Europa has a habitable ocean, costs about five billion dollars. Some people say this is an inspiring investment in knowledge; others say the money would be better spent on problems on Earth, such as health or climate. What do you think? Should governments fund expensive missions to search for life beyond Earth?\nSophie: \"Yes. Space missions push engineers to invent new technologies that later help us on Earth, and they inspire students to study science. Finding out whether life exists elsewhere would change how we see ourselves.\"\nKevin: \"I disagree. Five billion dollars could build hospitals or protect communities from floods. Even if Europa Clipper succeeds, it will only show that life is possible there, not that it exists. We should solve problems at home first.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact from the passage, such as the cost or the search for a habitable environment.",
+     "Respond to Sophie or Kevin by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261204-3",
+   "topic": "Animals",
+   "title": "Packed and Paused: How Tardigrade Cells Prepare to Survive Drying Out",
+   "dek": "Tiny tardigrades survive drying out because their cells are prepared before danger arrives. Could their secret one day help store medicines without a fridge?",
+   "sources": [
+    {
+     "name": "Nature (Nogales Moral et al.), Dec 2026",
+     "url": "https://www.nature.com/articles/s41586-026-11365-y"
+    },
+    {
+     "name": "GSM Global News, Dec 3, 2026",
+     "url": "https://gsmglobalnews.com/article/d20261203-sub9779-tardigrade1.html"
+    }
+   ],
+   "paras": [
+    "Tardigrades, often nicknamed \"water bears,\" are among the toughest animals known to science. Usually less than a millimeter long, these eight-legged creatures live in moss, soil, and ponds almost everywhere on Earth. When their surroundings dry up, many species can lose almost all of their body water, curl into a lifeless-looking ball called a \"tun,\" and wait for months or even years until water returns. Then they rehydrate and carry on as if nothing had happened. This ability, called anhydrobiosis, or \"life without water,\" has puzzled biologists for more than two centuries.",
+    "To see why it is so remarkable, consider what water does inside a living cell. It allows proteins to fold into the right shapes, lets molecules move around, and helps hold membranes together. When most cells dry out, these structures collapse, proteins clump together, and the damage is usually permanent. Human cells are no exception: if you dried them completely and then added water, they would not recover. So how do tardigrade cells avoid this fate?",
+    "A study published in the journal Nature in December 2026 offers part of the answer. A team led by the biologist Alwin Köhler at the Max Perutz Labs in Vienna examined individual cells from the tardigrade species Ramazzottius varieornatus, rather than whole animals. The researchers dried the cells completely and then rehydrated them. About half of the tardigrade cells survived. Under the same conditions, none of the human cells they tested did.",
+    "To understand why, the team used a technique called cryo-electron tomography, which freezes cells rapidly and builds detailed three-dimensional images of their interior. What they saw was surprising. Even before any drying began, the tardigrade cells were extraordinarily crowded. They contained nearly three times as much dry material per unit of volume as human cells, packed with granules, droplets of fat, and ribosomes, the tiny machines that build proteins. The researchers suggest that this dense packing may help the cell's contents enter a glass-like state as water disappears. In such a state, molecules are held in place rather than drifting and colliding, which could protect delicate structures in much the same way that amber preserves an ancient insect.",
+    "The second discovery concerned the ribosomes themselves. In a normal, well-fed cell, many ribosomes are busy making proteins. Yet in the tardigrade cells, about 83 percent of the ribosomes examined were inactive, even when the cells had plenty of water and nutrients. The team identified five molecular factors that sit on the ribosomes and block their working centers. The authors propose that keeping most ribosomes switched off in advance protects them during drying, so that when water returns, the cell can restart protein production quickly instead of having to rebuild its machinery from scratch.",
+    "Taken together, the findings suggest that tardigrade cells do not wait for an emergency before defending themselves. Instead, they appear to live in a permanent state of readiness, a strategy that may cost them some efficiency in good times but pays off when conditions turn harsh. This idea fits with earlier research showing that tardigrades produce unusual proteins that may form protective gels when their bodies lose water. Rather than relying on a single trick, the animals seem to combine several layers of defense.",
+    "It is tempting to imagine practical uses. If scientists could copy the tardigrade's strategies, they might one day store vaccines, medicines, or other biological products without refrigeration, which would be especially valuable in regions where electricity is unreliable. The study's authors, however, are more cautious. They describe their work as laying the groundwork for studying tardigrade defenses at the level of single cells, and they note that possible applications, such as preserving proteins or designing resilient biological materials, remain speculative.",
+    "There are also limits to what the experiment shows. Cells studied outside the body do not necessarily behave like cells inside a living animal, where tissues, organs, and whole-body chemistry all play a role. Moreover, crowded cells and paused ribosomes are probably only two pieces of a larger puzzle. Still, the research highlights a valuable lesson in biology: survival is not always about reacting quickly to danger. Sometimes it depends on being prepared long before the danger arrives."
+   ],
+   "words": [
+    {
+     "w": "anhydrobiosis",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ænˌhaɪdroʊbaɪˈoʊsɪs/",
+     "syl": [
+      "an",
+      "hy",
+      "dro",
+      "bi",
+      "o",
+      "sis"
+     ],
+     "ex": "Some seeds and tiny animals can survive for years in anhydrobiosis.",
+     "def": "a state in which an organism survives losing almost all its water and stops normal life processes until water returns"
+    },
+    {
+     "w": "rehydrate",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˌriːˈhaɪdreɪt/",
+     "syl": [
+      "re",
+      "hy",
+      "drate"
+     ],
+     "ex": "Runners should rehydrate with water and salts after a long race.",
+     "def": "to add water again to something that has dried out"
+    },
+    {
+     "w": "ribosome",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈraɪbəsoʊm/",
+     "syl": [
+      "ri",
+      "bo",
+      "some"
+     ],
+     "ex": "Every ribosome reads genetic instructions to build a protein.",
+     "def": "a tiny structure inside a cell that builds proteins"
+    },
+    {
+     "w": "collapse",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kəˈlæps/",
+     "syl": [
+      "col",
+      "lapse"
+     ],
+     "ex": "The old bridge could collapse if heavy trucks keep using it.",
+     "def": "to fall down or fail suddenly because of weakness or lack of support"
+    },
+    {
+     "w": "dense",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/dens/",
+     "syl": [
+      "dense"
+     ],
+     "ex": "The city center is dense with shops and offices.",
+     "def": "containing a lot of things or material packed closely together"
+    },
+    {
+     "w": "delicate",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈdelɪkət/",
+     "syl": [
+      "del",
+      "i",
+      "cate"
+     ],
+     "ex": "Wrap the delicate glasses in paper before you move them.",
+     "def": "easily damaged or broken and needing careful handling"
+    },
+    {
+     "w": "propose",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/prəˈpoʊz/",
+     "syl": [
+      "pro",
+      "pose"
+     ],
+     "ex": "Some scientists propose that the comet brought water to Earth.",
+     "def": "to suggest an idea or explanation for others to consider"
+    },
+    {
+     "w": "efficiency",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ɪˈfɪʃnsi/",
+     "syl": [
+      "ef",
+      "fi",
+      "cien",
+      "cy"
+     ],
+     "ex": "The new engine improves fuel efficiency by twenty percent.",
+     "def": "the ability to do something well without wasting time, energy or materials"
+    },
+    {
+     "w": "resilient",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/rɪˈzɪliənt/",
+     "syl": [
+      "re",
+      "sil",
+      "ient"
+     ],
+     "ex": "Coral reefs that are more resilient recover faster after a heat wave.",
+     "def": "able to recover quickly from damage or difficult conditions"
+    },
+    {
+     "w": "speculative",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈspekjələtɪv/",
+     "syl": [
+      "spec",
+      "u",
+      "la",
+      "tive"
+     ],
+     "ex": "Claims that the drug can cure the disease are still speculative.",
+     "def": "based on guesses or ideas rather than on proven facts"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Tardigrades, often nicknamed \"water bears,\" are among the toughest animals known to science.",
+     "kind": "Topic sentence",
+     "note": "Introduces the subject with a strong claim the rest of the passage supports."
+    },
+    {
+     "para": 2,
+     "text": "Human cells are no exception: if you dried them completely and then added water, they would not recover.",
+     "kind": "Key details",
+     "note": "A contrast that makes the tardigrade result meaningful; note the colon introducing an explanation."
+    },
+    {
+     "para": 4,
+     "text": "Even before any drying began, the tardigrade cells were extraordinarily crowded.",
+     "kind": "Main idea",
+     "note": "The first key finding; \"Even before\" stresses that the cells are prepared in advance."
+    },
+    {
+     "para": 5,
+     "text": "The second discovery concerned the ribosomes themselves.",
+     "kind": "Topic sentence",
+     "note": "\"The second discovery\" signals the passage's organization: a list of findings."
+    },
+    {
+     "para": 7,
+     "text": "The study's authors, however, are more cautious.",
+     "kind": "Hedging",
+     "note": "Shows the difference between hopeful ideas and what the evidence supports."
+    },
+    {
+     "para": 8,
+     "text": "Sometimes it depends on being prepared long before the danger arrives.",
+     "kind": "Author's view",
+     "note": "The final lesson the author draws; useful for summary questions about the passage's main point."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 7,
+     "q": "The word \"speculative\" in paragraph 7 is closest in meaning to",
+     "opts": [
+      "based on ideas that have not been proven",
+      "risky and done mainly to make a profit",
+      "carefully tested in many experiments",
+      "impossible to achieve in the future"
+     ],
+     "a": 0,
+     "why": "The authors are cautious: possible uses such as preserving proteins are ideas, not proven results. \"Speculative\" means based on guesses rather than evidence.",
+     "evidence": "remain speculative",
+     "optWhy": [
+      "Correct. The authors are \"more cautious\" and call the applications \"possible\", so \"remain speculative\" = still unproven ideas.",
+      "Wrong. In finance, \"speculative\" can mean risky investment for profit (a speculative investment), but money is not discussed here.",
+      "Wrong. Opposite meaning: the applications have not been tested; that is why the authors are cautious.",
+      "Wrong. Too extreme: speculative means not yet proven, not impossible; the text says scientists \"might one day\" use them."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "The study's authors, however, are more cautious.",
+       "hl": "more cautious"
+      },
+      {
+       "para": 7,
+       "text": "They describe their work as laying the groundwork for studying tardigrade defenses at the level of single cells, and they note that possible applications, such as preserving proteins or designing resilient biological materials, remain speculative.",
+       "hl": "remain speculative"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Read the last sentence of paragraph 7 and the sentence before it."
+      },
+      {
+       "t": "Use the context",
+       "x": "\"More cautious\" and \"possible applications\" tell you the uses are not yet proven."
+      },
+      {
+       "t": "Check the trap",
+       "x": "Reject the money meaning (speculative investment) and the too-strong \"impossible\"."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what happened when the researchers dried the cells and then added water again?",
+     "opts": [
+      "All of the tardigrade cells recovered completely.",
+      "The human cells survived better than the tardigrade cells.",
+      "About half of the tardigrade cells survived, but no human cells did.",
+      "The cells survived only when they stayed inside whole animals."
+     ],
+     "a": 2,
+     "why": "Paragraph 3 reports that about half of the tardigrade cells survived drying and rehydration, while none of the human cells did.",
+     "evidence": "About half of the tardigrade cells survived.",
+     "optWhy": [
+      "Wrong. Too extreme: only \"about half\" survived, not all.",
+      "Wrong. Reversed: \"none of the human cells they tested did\" survive.",
+      "Correct. \"About half of the tardigrade cells survived. Under the same conditions, none of the human cells ... did.\"",
+      "Wrong. Contradiction: the team studied \"individual cells ... rather than whole animals\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "About half of the tardigrade cells survived.",
+       "hl": "About half"
+      },
+      {
+       "para": 3,
+       "text": "Under the same conditions, none of the human cells they tested did.",
+       "hl": "none of the human cells"
+      },
+      {
+       "para": 3,
+       "text": "A team led by the biologist Alwin Köhler at the Max Perutz Labs in Vienna examined individual cells from the tardigrade species Ramazzottius varieornatus, rather than whole animals.",
+       "hl": "rather than whole animals"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the result",
+       "x": "Paragraph 3 reports the experiment's result near the end."
+      },
+      {
+       "t": "Compare the two groups",
+       "x": "Tardigrade cells: about half survived. Human cells: none survived."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject \"all\" (too extreme), the reversed comparison, and \"whole animals\"."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, the tardigrade cells were packed with all of the following EXCEPT",
+     "opts": [
+      "granules",
+      "large stores of extra water",
+      "droplets of fat",
+      "ribosomes"
+     ],
+     "a": 1,
+     "why": "Paragraph 4 lists granules, droplets of fat and ribosomes. It stresses dry material, not stored water.",
+     "evidence": "packed with granules, droplets of fat, and ribosomes",
+     "optWhy": [
+      "Wrong. Stated: \"packed with granules\".",
+      "Correct. Water is not in the list; the cells held \"three times as much dry material\", so extra water is the opposite of what the text describes.",
+      "Wrong. Stated: \"droplets of fat\".",
+      "Wrong. Stated: \"and ribosomes, the tiny machines that build proteins\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "They contained nearly three times as much dry material per unit of volume as human cells, packed with granules, droplets of fat, and ribosomes, the tiny machines that build proteins.",
+       "hl": "packed with granules, droplets of fat, and ribosomes"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "Locate \"packed with ...\" in paragraph 4."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "Granules, droplets of fat and ribosomes are all in the list."
+      },
+      {
+       "t": "Spot the odd one",
+       "x": "The text stresses \"dry material\", so stored water is not mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about the inactive ribosomes?",
+     "opts": [
+      "They are permanently damaged once the cell dries out.",
+      "They work harder than the ribosomes in normal cells.",
+      "They can never make proteins again.",
+      "Keeping them switched off may help the cell recover faster after drying."
+     ],
+     "a": 3,
+     "why": "The authors propose that switching ribosomes off in advance protects them, so the cell can restart protein production quickly without rebuilding.",
+     "evidence": "so that when water returns, the cell can restart protein production quickly",
+     "optWhy": [
+      "Wrong. Contradiction: switching them off \"protects them during drying\".",
+      "Wrong. Reversed: about 83 percent were \"inactive\", so they are less busy, not working harder.",
+      "Wrong. Too extreme: the cell can \"restart protein production quickly\".",
+      "Correct. \"Protects them during drying, so that when water returns, the cell can restart protein production quickly\" = recover faster after drying."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "The authors propose that keeping most ribosomes switched off in advance protects them during drying, so that when water returns, the cell can restart protein production quickly instead of having to rebuild its machinery from scratch.",
+       "hl": "restart protein production quickly"
+      },
+      {
+       "para": 5,
+       "text": "Yet in the tardigrade cells, about 83 percent of the ribosomes examined were inactive, even when the cells had plenty of water and nutrients.",
+       "hl": "inactive"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the explanation",
+       "x": "Read the last sentence of paragraph 5, which gives the authors' explanation."
+      },
+      {
+       "t": "Infer the benefit",
+       "x": "\"Restart ... quickly instead of having to rebuild\" means faster recovery."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject options that say the ribosomes are damaged, overactive, or never work again."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 2,
+     "q": "Why does the author describe what happens to human cells when they dry out in paragraph 2?",
+     "opts": [
+      "To show by contrast how unusual the tardigrade's ability is",
+      "To argue that human cells could be trained to survive drying",
+      "To explain how the Vienna team prepared its samples",
+      "To suggest that water is less important to cells than once thought"
+     ],
+     "a": 0,
+     "why": "By showing that ordinary cells, including human ones, are destroyed by drying, the author makes the tardigrade's survival look remarkable and sets up the question \"So how do tardigrade cells avoid this fate?\"",
+     "evidence": "Human cells are no exception: if you dried them completely and then added water, they would not recover.",
+     "optWhy": [
+      "Correct. The paragraph opens \"To see why it is so remarkable\" and ends \"So how do tardigrade cells avoid this fate?\", so the human example creates a contrast.",
+      "Wrong. Not mentioned: no one suggests training human cells.",
+      "Wrong. Wrong paragraph: the experiment's methods are described in paragraphs 3 and 4.",
+      "Wrong. Contradiction: the paragraph shows that water is essential; losing it makes structures \"collapse\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "To see why it is so remarkable, consider what water does inside a living cell.",
+       "hl": "so remarkable"
+      },
+      {
+       "para": 2,
+       "text": "Human cells are no exception: if you dried them completely and then added water, they would not recover.",
+       "hl": "they would not recover"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the function",
+       "x": "Ask what job the human-cell example does in paragraph 2."
+      },
+      {
+       "t": "Use the signals",
+       "x": "\"To see why it is so remarkable\" and \"So how do tardigrade cells avoid this fate?\" frame a contrast."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject options from other paragraphs or that contradict the importance of water."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Tardigrade cells become efficient only when conditions turn harsh.",
+      "Because tardigrade cells are inefficient, they often fail in harsh conditions.",
+      "By always staying prepared, tardigrade cells may lose some efficiency but gain protection in hard times.",
+      "Tardigrade cells prepare for danger only during good times."
+     ],
+     "a": 2,
+     "why": "The sentence describes a trade-off: constant readiness costs a little efficiency when life is easy but helps survival when it is hard.",
+     "evidence": "Instead, they appear to live in a permanent state of readiness, a strategy that may cost them some efficiency in good times but pays off when conditions turn harsh.",
+     "optWhy": [
+      "Wrong. Distortion: the sentence does not say they become efficient in harsh conditions; it says readiness \"pays off\" then.",
+      "Wrong. Contradiction: the strategy \"pays off when conditions turn harsh\"; the cells do not fail.",
+      "Correct. \"Permanent state of readiness\" = always staying prepared; \"cost them some efficiency ... pays off when conditions turn harsh\" = lose some efficiency but gain protection.",
+      "Wrong. \"Permanent\" means all the time, not only in good times; this leaves out the key idea."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Instead, they appear to live in a permanent state of readiness, a strategy that may cost them some efficiency in good times but pays off when conditions turn harsh.",
+       "hl": "may cost them some efficiency in good times but pays off"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Main idea: \"a permanent state of readiness\". Extra: a cost (\"some efficiency\") and a benefit (\"pays off\")."
+      },
+      {
+       "t": "Keep the contrast",
+       "x": "A correct answer must keep both the cost and the benefit."
+      },
+      {
+       "t": "Rule out",
+       "x": "Reject answers that reverse the result or change \"permanent\" to \"only sometimes\"."
+      }
+     ],
+     "highlight": "Instead, they appear to live in a permanent state of readiness, a strategy that may cost them some efficiency in good times but pays off when conditions turn harsh."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261204-3-k1",
+     "tag": "Anhydrobiosis",
+     "fact": "Tardigrades can lose almost all their body water, curl into a \"tun\" and revive when water returns.",
+     "q": "What is the dried-out, ball-shaped form of a tardigrade called?",
+     "opts": [
+      "A tun",
+      "A spore",
+      "A shell"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261204-3-k2",
+     "tag": "The experiment",
+     "fact": "About half of dried tardigrade cells survived rehydration; none of the human cells did.",
+     "q": "How many human cells survived drying and rehydration?",
+     "opts": [
+      "About half",
+      "Almost all",
+      "None"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261204-3-k3",
+     "tag": "Crowded cells",
+     "fact": "Tardigrade cells hold nearly three times as much dry material per volume as human cells, which may help them turn glass-like.",
+     "q": "What may the dense packing help the cell's contents do?",
+     "opts": [
+      "Enter a glass-like state",
+      "Absorb more water",
+      "Divide faster"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261204-3-k4",
+     "tag": "Paused ribosomes",
+     "fact": "About 83% of tardigrade ribosomes were inactive even with plenty of water, blocked by five molecular factors.",
+     "q": "About what share of the ribosomes were inactive?",
+     "opts": [
+      "13 percent",
+      "50 percent",
+      "83 percent"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261204-3-k5",
+     "tag": "Limits",
+     "fact": "Applications such as storing medicines without refrigeration remain speculative, and isolated cells may differ from whole animals.",
+     "q": "How do the authors describe possible applications?",
+     "opts": [
+      "Already in use",
+      "Speculative",
+      "Impossible"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Tardigrade survival",
+    "question": "How do cells survive without water?",
+    "branches": [
+     {
+      "title": "Water bears",
+      "paras": "1–2",
+      "blanks": [
+       "curl into a tun",
+       "human cells do not recover"
+      ],
+      "kps": [
+       "n20261204-3-k1"
+      ]
+     },
+     {
+      "title": "The experiment",
+      "paras": "3",
+      "blanks": [
+       "about half survived"
+      ],
+      "kps": [
+       "n20261204-3-k2"
+      ]
+     },
+     {
+      "title": "Two discoveries",
+      "paras": "4–5",
+      "blanks": [
+       "three times more dry material",
+       "83 percent of ribosomes inactive"
+      ],
+      "kps": [
+       "n20261204-3-k3",
+       "n20261204-3-k4"
+      ]
+     },
+     {
+      "title": "Meaning and limits",
+      "paras": "6–8",
+      "blanks": [
+       "permanent state of readiness",
+       "applications remain speculative"
+      ],
+      "kps": [
+       "n20261204-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "cells store extra water",
+     "whole tardigrades frozen in space"
+    ]
+   },
+   "summary": {
+    "intro": "A new study explains part of how tardigrade cells survive drying out.",
+    "model": "Tardigrade cells survive drying because they are prepared in advance: they are densely packed and keep most ribosomes switched off. However, the study used isolated cells, so practical uses such as storing medicines remain speculative.",
+    "options": [
+     {
+      "t": "Tardigrades can survive losing almost all their water, something most cells, including human cells, cannot do.",
+      "ok": true,
+      "type": "main",
+      "why": "This sets up the whole passage (paragraphs 1–3).",
+      "para": 2,
+      "evidence": "if you dried them completely and then added water, they would not recover"
+     },
+     {
+      "t": "The study found that tardigrade cells are crowded and keep most ribosomes switched off even before drying.",
+      "ok": true,
+      "type": "main",
+      "why": "These are the two key discoveries (paragraphs 4–5).",
+      "para": 4,
+      "evidence": "Even before any drying began, the tardigrade cells were extraordinarily crowded."
+     },
+     {
+      "t": "Practical uses are still speculative, and results from isolated cells may not apply to whole animals.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 7–8 explain the limits of the research.",
+      "para": 8,
+      "evidence": "There are also limits to what the experiment shows."
+     },
+     {
+      "t": "The researchers used a technique called cryo-electron tomography.",
+      "ok": false,
+      "type": "detail",
+      "why": "True, but only a detail about method.",
+      "para": 4,
+      "evidence": "the team used a technique called cryo-electron tomography"
+     },
+     {
+      "t": "Tardigrades have already been used to make vaccines that need no refrigeration.",
+      "ok": false,
+      "type": "not",
+      "why": "This has not happened; the passage only imagines such uses.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Tardigrade cells start defending themselves only after drying begins.",
+      "ok": false,
+      "type": "contra",
+      "why": "Paragraph 6 says the cells do not wait for an emergency.",
+      "para": 6,
+      "evidence": "tardigrade cells do not wait for an emergency before defending themselves"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think scientists should focus on research with clear practical uses, such as new medicines. Others think it is just as important to study unusual things, like how tiny animals survive drying out, even if there is no obvious use yet. Which view do you agree with? Explain why.",
+    "hint": "Pick a side; use the tardigrade study as an example; mention one possible long-term benefit or one risk.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Scientists recently discovered that tardigrade cells survive drying out because they are prepared in advance. The researchers say practical uses, such as storing medicines without refrigeration, are still speculative. Some people argue that public money should go mainly to research with clear practical benefits. Others say curiosity-driven research is just as valuable. Which kind of research should governments support more, and why?\nNina: \"Curiosity-driven research is essential. Many great inventions came from studying things that seemed useless at first. If no one had studied tiny animals, we would never know their tricks.\"\nTom: \"I understand that, but money is limited. People are sick right now and need new treatments. Governments should fund research that solves urgent problems and leave pure curiosity to universities and private donors.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with one fact from the passage, such as the speculative applications.",
+     "Respond to Nina or Tom by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · C1 Advanced",
+  "intro": "Practise C1 grammar and vocabulary with four short texts built on today's three stories.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "Later school start times",
+    "task": "Read the text and decide which answer (A, B, C or D) best fits each gap.",
+    "text": "When the Las Vegas school district announced later start times, few people expected the decision to {1} such a heated debate. Sleep scientists had long {2} for a change, arguing that teenagers' body clocks are simply out of {3} with early timetables. Parents, however, were quick to point out the practical difficulties. Many of them work shifts and cannot easily {4} their schedules. Others worried that younger children would {5} the cost, since middle schools now open earlier. Officials insisted that the plan was the best they could do {6} a limited budget. Early results are encouraging, but it is too soon to {7} conclusions. Whether the change {8} off will depend on whether students actually use the extra time to sleep.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "spark",
+       "light",
+       "burn",
+       "flash"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "We say a decision can 'spark a debate'. 'Light', 'burn' and 'flash' do not collocate with 'debate'."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "demanded",
+       "called",
+       "insisted",
+       "requested"
+      ],
+      "a": 1,
+      "focus": "Dependent preposition",
+      "why": "'Call for' means to publicly ask for something. 'Demand' and 'request' take a direct object without 'for'; 'insist' takes 'on'."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "line",
+       "touch",
+       "step",
+       "place"
+      ],
+      "a": 2,
+      "focus": "Fixed phrase",
+      "why": "'Out of step with' means not matching or in harmony with something. 'Out of line' means behaving badly; 'out of touch with' means lacking knowledge; 'out of place' means not suitable."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "shape",
+       "fit",
+       "suit",
+       "adjust"
+      ],
+      "a": 3,
+      "focus": "Meaning in context",
+      "why": "'Adjust their schedules' means change them slightly. 'Fit' and 'suit' need a different structure, and 'shape' is not used with schedules this way."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "bear",
+       "afford",
+       "raise",
+       "hold"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "'Bear the cost' means accept or suffer it. 'Afford the cost' means have enough money, which does not fit children."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "despite",
+       "given",
+       "although",
+       "unless"
+      ],
+      "a": 1,
+      "focus": "Linking word",
+      "why": "'Given' means 'considering', and it can be followed by a noun phrase. 'Although' and 'unless' need a clause; 'despite' gives the wrong meaning."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "make",
+       "take",
+       "draw",
+       "pull"
+      ],
+      "a": 2,
+      "focus": "Collocation",
+      "why": "The fixed collocation is 'draw conclusions'."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "turns",
+       "works",
+       "sets",
+       "pays"
+      ],
+      "a": 3,
+      "focus": "Phrasal verb",
+      "why": "'Pay off' means to be successful or worth the effort. 'Turn off', 'work off' and 'set off' have different meanings."
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "Europa Clipper's gravity assist",
+    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+    "text": "Europa Clipper is not the first spacecraft to borrow speed from a planet, {9} it is one of the largest. {10} than carrying enormous amounts of fuel, mission planners designed a path {11} took the probe past Mars and then Earth. Each flyby added speed without a single drop of propellant {12} burned. Only {13} the spacecraft reaches Jupiter will it fire its main engine for a long time. Scientists hope the mission will shed light {14} whether Europa's hidden ocean could support life. Even {15} no living things are found, the data will tell us a great deal about {16} ice-covered worlds form and change.",
+    "items": [
+     {
+      "n": 9,
+      "ans": [
+       "but",
+       "though",
+       "although"
+      ],
+      "focus": "Linking word",
+      "why": "A contrast is needed: it is not the first, 'but' it is one of the largest."
+     },
+     {
+      "n": 10,
+      "ans": [
+       "rather"
+      ],
+      "focus": "Fixed phrase",
+      "why": "'Rather than' means 'instead of'."
+     },
+     {
+      "n": 11,
+      "ans": [
+       "that",
+       "which"
+      ],
+      "focus": "Relative pronoun",
+      "why": "A relative pronoun introduces a clause describing 'a path'."
+     },
+     {
+      "n": 12,
+      "ans": [
+       "being"
+      ],
+      "focus": "Passive -ing form",
+      "why": "After 'without', we use an -ing form; the passive is 'without ... being burned'."
+     },
+     {
+      "n": 13,
+      "ans": [
+       "when",
+       "once"
+      ],
+      "focus": "Inversion",
+      "why": "'Only when/once' at the start of a sentence causes inversion: 'will it fire'."
+     },
+     {
+      "n": 14,
+      "ans": [
+       "on"
+      ],
+      "focus": "Dependent preposition",
+      "why": "The fixed phrase is 'shed light on' something."
+     },
+     {
+      "n": 15,
+      "ans": [
+       "if",
+       "though"
+      ],
+      "focus": "Linking word",
+      "why": "'Even if' introduces a possible situation that does not change the result."
+     },
+     {
+      "n": 16,
+      "ans": [
+       "how"
+      ],
+      "focus": "Question word",
+      "why": "'How ice-covered worlds form' is an indirect question meaning 'the way in which'."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word formation",
+    "topic": "How tardigrades survive drying out",
+    "task": "Use the word given in capitals to form a word that fits in the gap.",
+    "text": "Tardigrades are famous for their {17} toughness. When their homes dry out, they enter a state of {18} that can last for years. A recent study found that their cells are {19} crowded even before drying begins. Most of their ribosomes are kept {20}, which may protect them until water returns. This constant {21} may reduce the animals' {22} in good times, but it greatly improves their chances of survival. Scientists warn that it would be {23} to promise new medical products too soon, since the cells were studied in {24} from the animal.",
+    "items": [
+     {
+      "n": 17,
+      "stem": "REMARK",
+      "ans": [
+       "remarkable"
+      ],
+      "focus": "Adjective suffix -able",
+      "why": "An adjective is needed before the noun 'toughness'."
+     },
+     {
+      "n": 18,
+      "stem": "ACTIVE",
+      "ans": [
+       "inactivity"
+      ],
+      "focus": "Negative prefix + noun",
+      "why": "A noun with a negative meaning is needed after 'a state of'."
+     },
+     {
+      "n": 19,
+      "stem": "ORDINARY",
+      "ans": [
+       "extraordinarily"
+      ],
+      "focus": "Prefix + adverb",
+      "why": "An adverb is needed to modify the adjective 'crowded', with the prefix extra-."
+     },
+     {
+      "n": 20,
+      "stem": "ACTIVE",
+      "ans": [
+       "inactive"
+      ],
+      "focus": "Negative prefix",
+      "why": "'Kept inactive' means kept switched off; the prefix in- makes it negative."
+     },
+     {
+      "n": 21,
+      "stem": "READY",
+      "ans": [
+       "readiness"
+      ],
+      "focus": "Noun suffix -ness",
+      "why": "A noun is needed after the adjective 'constant'; y changes to i before -ness."
+     },
+     {
+      "n": 22,
+      "stem": "EFFICIENT",
+      "ans": [
+       "efficiency"
+      ],
+      "focus": "Noun suffix -cy",
+      "why": "A noun is needed after the possessive 'animals''."
+     },
+     {
+      "n": 23,
+      "stem": "RESPONSIBLE",
+      "ans": [
+       "irresponsible"
+      ],
+      "focus": "Negative prefix ir-",
+      "why": "Promising products too soon would be wrong, so a negative adjective is needed."
+     },
+     {
+      "n": 24,
+      "stem": "ISOLATE",
+      "ans": [
+       "isolation"
+      ],
+      "focus": "Noun suffix -ion",
+      "why": "'In isolation from' means separately from; a noun is needed after 'in'."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. Use between three and six words, including the word given.",
+    "items": [
+     {
+      "n": 25,
+      "s1": "The district could not afford to delay every school's start time.",
+      "key": "TOO",
+      "pre": "Delaying every school's start time",
+      "post": "for the district.",
+      "ans": [
+       "would have been too expensive",
+       "was too expensive",
+       "would be too expensive",
+       "would have cost too much",
+       "was too costly"
+      ],
+      "focus": "too + adjective",
+      "why": "'Could not afford' becomes 'too expensive' (too + adjective)."
+     },
+     {
+      "n": 26,
+      "s1": "Teenagers do not feel sleepy until around 11 p.m.",
+      "key": "ONLY",
+      "pre": "Teenagers",
+      "post": "around 11 p.m.",
+      "ans": [
+       "only feel sleepy at",
+       "only start to feel sleepy",
+       "only begin to feel sleepy",
+       "feel sleepy only at",
+       "only get sleepy at"
+      ],
+      "focus": "not ... until = only",
+      "why": "'Not ... until' can be rephrased with 'only' + the time."
+     },
+     {
+      "n": 27,
+      "s1": "The spacecraft gained speed without using any fuel.",
+      "key": "NEED",
+      "pre": "The spacecraft gained speed",
+      "post": "use any fuel.",
+      "ans": [
+       "without the need to",
+       "with no need to",
+       "without any need to",
+       "and did not need to"
+      ],
+      "focus": "Noun phrase with need",
+      "why": "'Without using' becomes 'without the need to use'."
+     },
+     {
+      "n": 28,
+      "s1": "It is possible that the mission will discover a habitable ocean.",
+      "key": "MAY",
+      "pre": "A habitable ocean",
+      "post": "by the mission.",
+      "ans": [
+       "may be discovered",
+       "may well be discovered",
+       "may be found",
+       "may well be found"
+      ],
+      "focus": "Modal + passive",
+      "why": "'It is possible that' becomes the modal 'may', and the active verb becomes passive: 'may be discovered by'."
+     },
+     {
+      "n": 29,
+      "s1": "The researchers said that nobody had proven any practical uses yet.",
+      "key": "REMAIN",
+      "pre": "The researchers said that practical uses",
+      "post": "proven.",
+      "ans": [
+       "remain to be",
+       "still remain to be"
+      ],
+      "focus": "remain to be + past participle",
+      "why": "'Nobody had proven ... yet' becomes 'practical uses remain to be proven', meaning they still need to be proven."
+     },
+     {
+      "n": 30,
+      "s1": "Tardigrade cells prepare for danger long before it arrives.",
+      "key": "WAIT",
+      "pre": "Tardigrade cells",
+      "post": "arrive before they prepare.",
+      "ans": [
+       "do not wait for danger to",
+       "don't wait for danger to",
+       "never wait for danger to"
+      ],
+      "focus": "wait for + object + to-infinitive",
+      "why": "'Prepare long before it arrives' means they do not wait for danger to arrive."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "For years, many high school students in Las Vegas began their day in darkness. In the Clark County School District, the fifth-largest school system in the United States with roughly 280,000 students, the first bell at most high schools rang at about 7 a.m., which meant that some teenagers were waiting for buses well before sunrise. This school year, the district changed course. High schools now start at about 8:30 a.m., about ninety minutes later, while middle schools have moved earlier, from about 8 a.m. to 7:30 a.m., and elementary schools have shifted slightly later, to about 9:15 a.m. The decision, announced in January 2026, has turned a quiet question of timetables into a lively debate about sleep, money, and fairness.": "audio/2026-12-04/a1-p1.mp3",
+  "The scientific case for later starts rests on how adolescent bodies keep time. During puberty, the brain begins releasing melatonin, the hormone that signals it is time to sleep, later in the evening. As a result, many teenagers do not feel sleepy until around 11 p.m., even if they go to bed earlier. Asking these students to be alert in a classroom at 7 a.m. is, in effect, asking them to work during what their bodies treat as the middle of the night. The problem is widespread: a 2024 poll by the National Sleep Foundation found that more than 80 percent of the teenagers surveyed did not get the recommended amount of sleep, and about three-quarters linked their lack of sleep to poorer emotional well-being.": "audio/2026-12-04/a1-p2.mp3",
+  "Supporters say the evidence goes well beyond surveys. Since 2014, the American Academy of Pediatrics has recommended that middle and high schools begin no earlier than 8:30 a.m. Studies of districts that made the switch have linked later starts to less tardiness, fewer symptoms of depression, and lower caffeine use, and a 2026 working paper on California, which now bars most high schools from starting before 8:30 a.m., found improvements in academic outcomes. Early signs in Las Vegas also look encouraging. At Palo Verde High School, the number of late arrivals had fallen by 38 percent by early October, and some students report feeling more alert and having time for breakfast.": "audio/2026-12-04/a1-p3.mp3",
+  "Yet the change has come at a price, and not only a financial one. Because about 120,000 students ride district buses, the same vehicles must complete several routes each morning. To push every school later, the district would have needed far more buses and drivers, which officials said it could not afford. Instead, it staggered the schedule, which still required close to $6 million for extra buses and more than $5 million a year in additional staffing and maintenance. This compromise placed much of the burden on younger students: eleven- to thirteen-year-olds now start earlier than before, even though many of them are also entering puberty.": "audio/2026-12-04/a1-p4.mp3",
+  "Families have felt the effects in other ways too. In a district survey of about 48,000 people, a majority agreed that later start times could help students' sleep and mental health, but around half worried about clashes with parents' work schedules. Parents with inflexible jobs, often in lower-paid service work, now face awkward gaps between drop-off times or extra child-care costs. A later dismissal also squeezes the afternoon: athletes may miss lessons to travel to games, and students with part-time jobs or club commitments have less time before evening.": "audio/2026-12-04/a1-p5.mp3",
+  "Skeptics raise a further, more basic objection. If school starts later, will teenagers simply stay up later, scrolling on their phones, and end up no better rested? Researchers acknowledge that the benefit is not automatic. However, advocates respond that even if some students push back their bedtimes, a later start gives many more of them the opportunity to sleep enough. Studies that measure how long students actually sleep, rather than how they feel, have generally found that total sleep increases when schools delay their start.": "audio/2026-12-04/a1-p6.mp3",
+  "Las Vegas is far from alone. In the 2024–2025 school year, districts in seven states announced plans to delay their bell times, and lawmakers in at least 31 states and U.S. territories have introduced bills on the issue. The results of such laws have been mixed. Florida passed a start-time law in 2023 but later relaxed it after school districts complained about transportation costs.": "audio/2026-12-04/a1-p7.mp3",
+  "Ultimately, the debate over school start times is a debate about priorities. The research on teenage sleep is unusually consistent, and few experts dispute that well-rested students learn better. But a school schedule is also a shared public system that must work for buses, budgets, younger children, and working parents. Las Vegas has chosen to put its oldest students' sleep first and to ask everyone else to adjust. Whether that trade-off proves worthwhile will depend less on a single year of attendance figures than on whether students, given the chance to sleep, actually take it.": "audio/2026-12-04/a1-p8.mp3",
+  "adolescent": "audio/2026-12-04/a1-w-adolescent.mp3",
+  "Many adolescent athletes need more sleep than their coaches realize.": "audio/2026-12-04/a1-ex-adolescent.mp3",
+  "melatonin": "audio/2026-12-04/a1-w-melatonin.mp3",
+  "Bright screens at night can delay the release of melatonin.": "audio/2026-12-04/a1-ex-melatonin.mp3",
+  "tardiness": "audio/2026-12-04/a1-w-tardiness.mp3",
+  "The teacher warned that repeated tardiness would lower his participation grade.": "audio/2026-12-04/a1-ex-tardiness.mp3",
+  "stagger": "audio/2026-12-04/a1-w-stagger.mp3",
+  "The museum decided to stagger entry times to avoid long queues at the door.": "audio/2026-12-04/a1-ex-stagger.mp3",
+  "compromise": "audio/2026-12-04/a1-w-compromise.mp3",
+  "After a long discussion, the class reached a compromise on the trip date.": "audio/2026-12-04/a1-ex-compromise.mp3",
+  "burden": "audio/2026-12-04/a1-w-burden.mp3",
+  "The new fee placed a heavy burden on low-income families.": "audio/2026-12-04/a1-ex-burden.mp3",
+  "inflexible": "audio/2026-12-04/a1-w-inflexible.mp3",
+  "Her inflexible working hours made it hard to collect her son from school.": "audio/2026-12-04/a1-ex-inflexible.mp3",
+  "acknowledge": "audio/2026-12-04/a1-w-acknowledge.mp3",
+  "The coach was quick to acknowledge that the team had played badly.": "audio/2026-12-04/a1-ex-acknowledge.mp3",
+  "advocate": "audio/2026-12-04/a1-w-advocate.mp3",
+  "She has long been an advocate of free school meals.": "audio/2026-12-04/a1-ex-advocate.mp3",
+  "trade-off": "audio/2026-12-04/a1-w-trade-off.mp3",
+  "Taking the cheaper flight is a trade-off between price and comfort.": "audio/2026-12-04/a1-ex-trade-off.mp3",
+  "High schools now start at about 8:30 a.m., about ninety minutes later, while middle schools have moved earlier, from about 8 a.m. to 7:30 a.m., and elementary schools have shifted slightly later, to about 9:15 a.m.": "audio/2026-12-04/a1-ks1.mp3",
+  "The scientific case for later starts rests on how adolescent bodies keep time.": "audio/2026-12-04/a1-ks2.mp3",
+  "Yet the change has come at a price, and not only a financial one.": "audio/2026-12-04/a1-ks3.mp3",
+  "Researchers acknowledge that the benefit is not automatic.": "audio/2026-12-04/a1-ks4.mp3",
+  "Ultimately, the debate over school start times is a debate about priorities.": "audio/2026-12-04/a1-ks5.mp3",
+  "On December 3, 2026, a spacecraft with solar panels wider than a basketball court passed over the Atlantic Ocean, west of Africa, at a height of about 3,228 kilometers. For a brief moment, NASA's Europa Clipper was closer to Earth than many communication satellites. Yet the probe, launched in October 2024, was not coming home. It was using our planet as a stepping stone. By borrowing a tiny amount of Earth's orbital energy, it gained the speed it needs to reach Jupiter, where it is due to arrive in April 2030 after a journey of roughly 2.9 billion kilometers. Shortly afterward, NASA reported that the spacecraft was \"in good shape, operating normally.\"": "audio/2026-12-04/a2-p1.mp3",
+  "The maneuver, known as a gravity assist, is one of the cleverest tricks in space travel. As a spacecraft approaches a planet, the planet's gravity pulls it in and then flings it back out. Relative to the planet, the craft leaves with the same speed it arrived with. But because the planet itself is racing around the Sun, the spacecraft can come away with extra speed relative to the Sun, a little like a ball bouncing off the front of a moving train. The path must be calculated with extreme precision, since a small error during the approach could send the spacecraft far off course.": "audio/2026-12-04/a2-p2.mp3",
+  "Why go to such trouble? The answer lies in fuel. A rocket powerful enough to send a six-ton spacecraft directly to Jupiter would be enormously expensive, and every extra kilogram of fuel adds to the weight that must be lifted off the ground. Europa Clipper had already swung past Mars in March 2025 to adjust its path, and the Earth flyby was its second and final planetary boost. About half of the spacecraft's launch mass was propellant, and much of it is being saved for one crucial moment: the long engine burn that will slow the craft enough to be captured into orbit around Jupiter.": "audio/2026-12-04/a2-p3.mp3",
+  "The flyby also served as a dress rehearsal. Europa Clipper's team switched on its science instruments to test them on a familiar target: Earth itself. The magnetometer, mounted on a boom about 8.5 meters long, measured Earth's magnetic field, giving engineers their only chance after launch to calibrate it against a well-known reference. A thermal camera scanned the planet repeatedly during the approach, and an ultraviolet spectrograph also collected data. Comparing these readings with existing measurements tells scientists whether their tools can be trusted when the real work begins.": "audio/2026-12-04/a2-p4.mp3",
+  "That real work concerns Europa, one of Jupiter's largest moons. Europa is slightly smaller than our own Moon and is covered by a thick shell of ice, but evidence from earlier missions suggests that beneath the ice lies a global ocean of salty liquid water, possibly holding more water than all of Earth's oceans combined. Because liquid water, chemical ingredients, and energy are thought to be the basic requirements for life as we know it, many scientists consider Europa one of the most promising places in the solar system to search for a habitable environment.": "audio/2026-12-04/a2-p5.mp3",
+  "Europa Clipper will not land, and it is not designed to detect living things directly. Instead, it will orbit Jupiter and make 49 close flybys of Europa, beginning in 2031, with some passing as low as about 25 kilometers above the surface. Its instruments will estimate how thick the ice is, how salty the ocean might be, and which chemicals are found on the surface. The magnetometer is especially important: a salty ocean conducts electricity, so its presence would subtly alter the magnetic field around the moon as Jupiter's powerful field sweeps past.": "audio/2026-12-04/a2-p6.mp3",
+  "Not everyone is convinced that the mission is the best use of limited funds. Its total cost is roughly five billion dollars, and critics of large space projects argue that such money could address pressing problems on Earth, or could pay for several smaller missions instead of one flagship. Others point out that even a positive result would show only that Europa could support life, not that it actually does. Supporters counter that missions like this drive advances in engineering, inspire young people to study science, and tackle one of the most profound questions humans can ask: are we alone?": "audio/2026-12-04/a2-p7.mp3",
+  "For now, Europa Clipper is heading back into deep space with its instruments tested and its trajectory set. Jupiter's intense radiation will challenge the spacecraft's shielding, and the team faces years of patient waiting. But the brief encounter on December 3 was a reminder that exploring the outer solar system is a game of careful planning and borrowed energy. Whether the mission eventually finds a habitable ocean or a frozen disappointment, its journey depended, in part, on a quick swing past home.": "audio/2026-12-04/a2-p8.mp3",
+  "gravity assist": "audio/2026-12-04/a2-w-gravity-assist.mp3",
+  "The probe used a gravity assist from Venus to reach Mercury.": "audio/2026-12-04/a2-ex-gravity-assist.mp3",
+  "trajectory": "audio/2026-12-04/a2-w-trajectory.mp3",
+  "Engineers adjusted the rocket's trajectory to avoid a piece of space debris.": "audio/2026-12-04/a2-ex-trajectory.mp3",
+  "propellant": "audio/2026-12-04/a2-w-propellant.mp3",
+  "Most of the rocket's weight at launch is propellant.": "audio/2026-12-04/a2-ex-propellant.mp3",
+  "calibrate": "audio/2026-12-04/a2-w-calibrate.mp3",
+  "Scientists must calibrate the thermometer before every experiment.": "audio/2026-12-04/a2-ex-calibrate.mp3",
+  "habitable": "audio/2026-12-04/a2-w-habitable.mp3",
+  "Astronomers are searching for habitable planets around nearby stars.": "audio/2026-12-04/a2-ex-habitable.mp3",
+  "precision": "audio/2026-12-04/a2-w-precision.mp3",
+  "Watchmakers work with great precision.": "audio/2026-12-04/a2-ex-precision.mp3",
+  "crucial": "audio/2026-12-04/a2-w-crucial.mp3",
+  "Sleep is crucial for memory and learning.": "audio/2026-12-04/a2-ex-crucial.mp3",
+  "flagship": "audio/2026-12-04/a2-w-flagship.mp3",
+  "The company's new phone is its flagship for this year.": "audio/2026-12-04/a2-ex-flagship.mp3",
+  "conduct": "audio/2026-12-04/a2-w-conduct.mp3",
+  "Copper is used in wires because it can conduct electricity very well.": "audio/2026-12-04/a2-ex-conduct.mp3",
+  "profound": "audio/2026-12-04/a2-w-profound.mp3",
+  "The invention of the internet had a profound effect on education.": "audio/2026-12-04/a2-ex-profound.mp3",
+  "It was using our planet as a stepping stone.": "audio/2026-12-04/a2-ks1.mp3",
+  "The maneuver, known as a gravity assist, is one of the cleverest tricks in space travel.": "audio/2026-12-04/a2-ks2.mp3",
+  "Why go to such trouble? The answer lies in fuel.": "audio/2026-12-04/a2-ks3.mp3",
+  "That real work concerns Europa, one of Jupiter's largest moons.": "audio/2026-12-04/a2-ks4.mp3",
+  "Not everyone is convinced that the mission is the best use of limited funds.": "audio/2026-12-04/a2-ks5.mp3",
+  "Tardigrades, often nicknamed \"water bears,\" are among the toughest animals known to science. Usually less than a millimeter long, these eight-legged creatures live in moss, soil, and ponds almost everywhere on Earth. When their surroundings dry up, many species can lose almost all of their body water, curl into a lifeless-looking ball called a \"tun,\" and wait for months or even years until water returns. Then they rehydrate and carry on as if nothing had happened. This ability, called anhydrobiosis, or \"life without water,\" has puzzled biologists for more than two centuries.": "audio/2026-12-04/a3-p1.mp3",
+  "To see why it is so remarkable, consider what water does inside a living cell. It allows proteins to fold into the right shapes, lets molecules move around, and helps hold membranes together. When most cells dry out, these structures collapse, proteins clump together, and the damage is usually permanent. Human cells are no exception: if you dried them completely and then added water, they would not recover. So how do tardigrade cells avoid this fate?": "audio/2026-12-04/a3-p2.mp3",
+  "A study published in the journal Nature in December 2026 offers part of the answer. A team led by the biologist Alwin Köhler at the Max Perutz Labs in Vienna examined individual cells from the tardigrade species Ramazzottius varieornatus, rather than whole animals. The researchers dried the cells completely and then rehydrated them. About half of the tardigrade cells survived. Under the same conditions, none of the human cells they tested did.": "audio/2026-12-04/a3-p3.mp3",
+  "To understand why, the team used a technique called cryo-electron tomography, which freezes cells rapidly and builds detailed three-dimensional images of their interior. What they saw was surprising. Even before any drying began, the tardigrade cells were extraordinarily crowded. They contained nearly three times as much dry material per unit of volume as human cells, packed with granules, droplets of fat, and ribosomes, the tiny machines that build proteins. The researchers suggest that this dense packing may help the cell's contents enter a glass-like state as water disappears. In such a state, molecules are held in place rather than drifting and colliding, which could protect delicate structures in much the same way that amber preserves an ancient insect.": "audio/2026-12-04/a3-p4.mp3",
+  "The second discovery concerned the ribosomes themselves. In a normal, well-fed cell, many ribosomes are busy making proteins. Yet in the tardigrade cells, about 83 percent of the ribosomes examined were inactive, even when the cells had plenty of water and nutrients. The team identified five molecular factors that sit on the ribosomes and block their working centers. The authors propose that keeping most ribosomes switched off in advance protects them during drying, so that when water returns, the cell can restart protein production quickly instead of having to rebuild its machinery from scratch.": "audio/2026-12-04/a3-p5.mp3",
+  "Taken together, the findings suggest that tardigrade cells do not wait for an emergency before defending themselves. Instead, they appear to live in a permanent state of readiness, a strategy that may cost them some efficiency in good times but pays off when conditions turn harsh. This idea fits with earlier research showing that tardigrades produce unusual proteins that may form protective gels when their bodies lose water. Rather than relying on a single trick, the animals seem to combine several layers of defense.": "audio/2026-12-04/a3-p6.mp3",
+  "It is tempting to imagine practical uses. If scientists could copy the tardigrade's strategies, they might one day store vaccines, medicines, or other biological products without refrigeration, which would be especially valuable in regions where electricity is unreliable. The study's authors, however, are more cautious. They describe their work as laying the groundwork for studying tardigrade defenses at the level of single cells, and they note that possible applications, such as preserving proteins or designing resilient biological materials, remain speculative.": "audio/2026-12-04/a3-p7.mp3",
+  "There are also limits to what the experiment shows. Cells studied outside the body do not necessarily behave like cells inside a living animal, where tissues, organs, and whole-body chemistry all play a role. Moreover, crowded cells and paused ribosomes are probably only two pieces of a larger puzzle. Still, the research highlights a valuable lesson in biology: survival is not always about reacting quickly to danger. Sometimes it depends on being prepared long before the danger arrives.": "audio/2026-12-04/a3-p8.mp3",
+  "anhydrobiosis": "audio/2026-12-04/a3-w-anhydrobiosis.mp3",
+  "Some seeds and tiny animals can survive for years in anhydrobiosis.": "audio/2026-12-04/a3-ex-anhydrobiosis.mp3",
+  "rehydrate": "audio/2026-12-04/a3-w-rehydrate.mp3",
+  "Runners should rehydrate with water and salts after a long race.": "audio/2026-12-04/a3-ex-rehydrate.mp3",
+  "ribosome": "audio/2026-12-04/a3-w-ribosome.mp3",
+  "Every ribosome reads genetic instructions to build a protein.": "audio/2026-12-04/a3-ex-ribosome.mp3",
+  "collapse": "audio/2026-12-04/a3-w-collapse.mp3",
+  "The old bridge could collapse if heavy trucks keep using it.": "audio/2026-12-04/a3-ex-collapse.mp3",
+  "dense": "audio/2026-12-04/a3-w-dense.mp3",
+  "The city center is dense with shops and offices.": "audio/2026-12-04/a3-ex-dense.mp3",
+  "delicate": "audio/2026-12-04/a3-w-delicate.mp3",
+  "Wrap the delicate glasses in paper before you move them.": "audio/2026-12-04/a3-ex-delicate.mp3",
+  "propose": "audio/2026-12-04/a3-w-propose.mp3",
+  "Some scientists propose that the comet brought water to Earth.": "audio/2026-12-04/a3-ex-propose.mp3",
+  "efficiency": "audio/2026-12-04/a3-w-efficiency.mp3",
+  "The new engine improves fuel efficiency by twenty percent.": "audio/2026-12-04/a3-ex-efficiency.mp3",
+  "resilient": "audio/2026-12-04/a3-w-resilient.mp3",
+  "Coral reefs that are more resilient recover faster after a heat wave.": "audio/2026-12-04/a3-ex-resilient.mp3",
+  "speculative": "audio/2026-12-04/a3-w-speculative.mp3",
+  "Claims that the drug can cure the disease are still speculative.": "audio/2026-12-04/a3-ex-speculative.mp3",
+  "Tardigrades, often nicknamed \"water bears,\" are among the toughest animals known to science.": "audio/2026-12-04/a3-ks1.mp3",
+  "Human cells are no exception: if you dried them completely and then added water, they would not recover.": "audio/2026-12-04/a3-ks2.mp3",
+  "Even before any drying began, the tardigrade cells were extraordinarily crowded.": "audio/2026-12-04/a3-ks3.mp3",
+  "The second discovery concerned the ribosomes themselves.": "audio/2026-12-04/a3-ks4.mp3",
+  "The study's authors, however, are more cautious.": "audio/2026-12-04/a3-ks5.mp3",
+  "Sometimes it depends on being prepared long before the danger arrives.": "audio/2026-12-04/a3-ks6.mp3"
+ }
+}
