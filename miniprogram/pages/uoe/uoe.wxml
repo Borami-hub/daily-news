@@ -23,7 +23,7 @@
       </block>
       <view wx:else class="urow">
         <text class="unum">{{it.n}}</text>
-        <input class="uin flex1 {{it.st}}" value="{{it.val}}" data-n="{{it.n}}" disabled="{{chk}}" placeholder="{{part.type === 'open' ? 'one word' : 'form of ' + it.stem}}" bindinput="onInput" bindblur="onBlur"/>
+        <input class="uin flex1 {{it.st}}" value="{{it.val}}" data-n="{{it.n}}" disabled="{{chk}}" placeholder="{{part.type === 'open' ? 'one word' : part.type === 'ctw' ? 'missing letters' : 'form of ' + it.stem}}" bindinput="onInput" bindblur="onBlur"/>
         <text wx:if="{{it.stem}}" class="ustem">{{it.stem}}</text>
       </view>
       <view wx:if="{{chk}}" class="uwhy">

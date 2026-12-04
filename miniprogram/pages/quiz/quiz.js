@@ -7,6 +7,10 @@ const blankOut = (ex, w) => ex.replace(new RegExp('\\b' + w + '\\b', 'i'), '____
 const kpQ = k => ({ id: k.id, type: 'mc', tag: k.tag, prompt: k.q, opts: k.opts, a: k.a, fact: k.fact });
 function wordQ(aid, w, pool, spell) {
   const id = `${aid}-w-${w.w}`;
+  const forms = (w.forms || []).filter(f => f.w && f.ex && !/\s/.test(f.w));
+  if (forms.length && Math.random() < .35) { const f = forms[Math.floor(Math.random() * forms.length)];
+    return { id, type: 'spell', tag: 'Word family', prompt: `Change ${w.w} (${w.pos}) into the ${f.pos}:`, def: `${w.w} — ${w.def}`, sub: blankOut(f.ex, f.w), answer: f.w,
+      family: [`${w.w} (${w.pos})`].concat((w.forms || []).map(x => `${x.w} (${x.pos})`)).join(' · ') }; }
   if (spell && !/\s/.test(w.w)) return { id, type: 'spell', tag: 'Word', prompt: 'Spell the word:', def: `${w.def} (${w.pos})`, sub: blankOut(w.ex, w.w), answer: w.w };
   const opts = util.shuffle([w.w].concat(util.shuffle(pool.filter(x => x.w !== w.w)).slice(0, 3).map(x => x.w)));
   return { id, type: 'mc', tag: 'Word', prompt: 'Choose the word that fills the blank:', sub: blankOut(w.ex, w.w), opts, a: opts.indexOf(w.w), fact: `${w.w} ${w.ipa} — ${w.def}` };
@@ -88,7 +92,7 @@ Page({
       opts: q.type === 'mc' ? q.opts.map((o, i) => ({ L: L[i], o, cls: s.answered && i === q.a ? 'right' : s.answered && i === s.picked ? 'wrong' : '' })) : [],
       ex });
   },
-  qView(q) { return { tag: q.tag, prompt: q.prompt, highlight: q.highlight || '', type: q.type, def: q.def || '', sub: q.sub || '', answer: q.answer || '' }; },
+  qView(q) { return { tag: q.tag, prompt: q.prompt, highlight: q.highlight || '', type: q.type, def: q.def || '', sub: q.sub || '', answer: q.answer || '', family: q.family || '' }; },
 
   style(e) { this.s.style = e.currentTarget.dataset.v; this.s.t0 = Date.now(); if (this.s.style === 'test') this.startTimer(); this.render(); },
   togglep() { this.s.showP = !this.s.showP; this.render(); },

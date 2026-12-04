@@ -4,7 +4,7 @@ const store = require('../../utils/store.js');
 const L = 'ABCD';
 const norm = x => String(x == null ? '' : x).toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:]+$/, '').replace(/\s+/g, ' ').trim();
 const okOf = (p, it, v) => p.type === 'mc' ? v === it.a : it.ans.some(a => norm(a) === norm(v));
-const right = (p, it) => p.type === 'mc' ? `${L[it.a]} ${it.opts[it.a]}` : it.ans.join(' / ');
+const right = (p, it) => p.type === 'mc' ? `${L[it.a]} ${it.opts[it.a]}` : p.type === 'ctw' ? it.word : it.ans.join(' / ');
 function rec(date) { const P = store.load(); P.uoe = P.uoe || {}; return P.uoe[date] || (P.uoe[date] = {}); }
 
 Page({
@@ -28,7 +28,7 @@ Page({
         if (m.index > last) segs.push({ t: p.text.slice(last, m.index) });
         const it = p.items.find(x => x.n === +m[1]), v = s.ans[it.n];
         const fill = p.type === 'mc' ? (v != null ? it.opts[v] : '______') : (v ? v : '______');
-        segs.push({ gap: true, n: it.n, t: ` (${it.n}) ${fill} `, st: chk ? (okOf(p, it, v) ? 'ok' : 'no') : '' });
+        segs.push({ gap: true, n: it.n, t: p.type === 'ctw' ? `${v ? v : '____'}(${it.n})` : ` (${it.n}) ${fill} `, st: chk ? (okOf(p, it, v) ? 'ok' : 'no') : '' });
         last = m.index + m[0].length;
       }
       if (last < p.text.length) segs.push({ t: p.text.slice(last) });

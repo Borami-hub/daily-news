@@ -21,7 +21,7 @@
     <text class="go" style="color:var(--accent)">›</text>
   </view>
   <view class="panel" wx:if="{{uoe}}">
-    <view><view class="eyebrow">Bonus · Cambridge C1 Advanced</view><view class="h2">Use of English</view><view class="meta">{{uoe.intro}}</view></view>
+    <view><view class="eyebrow">Bonus · CAE &amp; TOEFL</view><view class="h2">Use of English</view><view class="meta">{{uoe.intro}}</view></view>
     <view class="spread meta"><text>{{uoe.line}}</text><text>{{uoe.status}}</text></view>
     <view class="{{uoe.all ? 'ghost' : 'btn'}}" bindtap="openUoe">{{uoe.btn}}</view>
   </view>

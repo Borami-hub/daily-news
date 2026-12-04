@@ -2,3 +2,5 @@ node_modules/
 *.onnx
 voices-*.bin
 __pycache__/
+tts-model/
+_tmp.wav

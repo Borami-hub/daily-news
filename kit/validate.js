@@ -33,6 +33,12 @@ const letters = { 0: 0, 1: 0, 2: 0, 3: 0 };
     need(new RegExp('\\b' + w.w + '\\b', 'i').test(w.ex), `${tag}: example for "${w.w}" must contain the exact word`);
     need(!/[一-鿿]/.test(JSON.stringify(w)), `${tag}: word ${w.w} contains Chinese (app is English-only)`);
   });
+  // word forms (word families for the daily review), required from 2026-12-05
+  if (day.date >= '2026-12-05') {
+    need(a.words.filter(w => Array.isArray(w.forms) && w.forms.length).length >= 5, `${tag}: at least 5 words need "forms" (other members of the word family)`);
+    a.words.forEach(w => (w.forms || []).forEach(f => need(f.w && f.pos && f.ex && new RegExp('\\b' + f.w + '\\b', 'i').test(f.ex) && f.w.toLowerCase() !== w.w.toLowerCase(),
+      `${tag}: form "${f.w}" of "${w.w}" needs w, pos and an example ex that contains it exactly`)));
+  }
   // key sentences
   need(a.keySentences.length >= 4 && a.keySentences.length <= 6, `${tag}: need 4–6 key sentences`);
   a.keySentences.forEach(k => need(a.paras[k.para - 1] && a.paras[k.para - 1].includes(k.text), `${tag}: key sentence not found verbatim in paragraph ${k.para}: "${(k.text || '').slice(0, 50)}"`));
@@ -74,27 +80,41 @@ const letters = { 0: 0, 1: 0, 2: 0, 3: 0 };
 // use of english (C1 Advanced)
 if (!day.uoe) warn.push('uoe (Use of English) missing');
 else {
-  const parts = day.uoe.parts || [];
-  // Part 5 (word families for TOEFL & CAE, added 2026-12-04) is required from 2026-12-04 on
-  const nParts = day.date >= '2026-12-04' ? 5 : 4;
-  need(parts.length === nParts || (nParts === 4 && parts.length === 5), `uoe: need ${nParts} parts`);
-  // by part number: [type, min items, max items, first item number]
-  const want = { 1: ['mc', 8, 8, 1], 2: ['open', 8, 8, 9], 3: ['wf', 8, 8, 17], 4: ['kwt', 6, 6, 25], 5: ['wf', 8, 10, 31] }, ul = [0, 0, 0, 0];
+  const parts = day.uoe.parts || [], ul = [0, 0, 0, 0];
+  const { plan, PARTS, ROTATION_START } = require('./uoe_plan.js');
+  const rotating = day.date >= ROTATION_START;
+  let next = 1;  // rotating days: item numbers run 1, 2, 3 … through both parts
+  if (rotating) {
+    const want = plan(day.date);
+    need(JSON.stringify(parts.map(p => p.part)) === JSON.stringify(want), `uoe: ${day.date} needs exactly parts ${want.join(' + ')} in that order (see node kit/uoe_plan.js ${day.date})`);
+  } else need(parts.length === 4 || parts.length === 5, 'uoe: need 4 parts (5 on 2026-12-04)');
+  // legacy (before rotation): fixed numbering
+  const legacy = { 1: ['mc', 8, 8, 1], 2: ['open', 8, 8, 9], 3: ['wf', 8, 8, 17], 4: ['kwt', 6, 6, 25], 5: ['wf', 8, 10, 31] };
   parts.forEach(p => {
-    const ww = want[p.part]; need(ww && ww[0] === p.type, `uoe part ${p.part}: bad part number or type ${p.type}`); if (!ww || ww[0] !== p.type) return;
-    const w = [ww[1], ww[3]], n = (p.items || []).length;
-    need(p.title && p.task && p.items && n >= ww[1] && n <= ww[2], `uoe part ${p.part}: need title, task and ${ww[1] === ww[2] ? ww[1] : ww[1] + '–' + ww[2]} items`);
-    if (p.part === 5) (p.items || []).forEach(it => need(it.family && /\(/.test(it.family), `uoe item ${it.n}: part 5 needs "family", e.g. "precise (adj) · precisely (adv) · precision (n)"`));
+    const spec = rotating ? (PARTS[p.part] && [PARTS[p.part].type, PARTS[p.part].items[0], PARTS[p.part].items[1], next]) : legacy[p.part];
+    need(spec && spec[0] === p.type, `uoe part ${p.part}: bad part number or type ${p.type}`); if (!spec || spec[0] !== p.type) return;
+    const first = spec[3], n = (p.items || []).length;
+    need(p.title && p.task && p.items && n >= spec[1] && n <= spec[2], `uoe part ${p.part}: need title, task and ${spec[1] === spec[2] ? spec[1] : spec[1] + '–' + spec[2]} items`);
+    const needFamily = rotating ? p.part === 3 : p.part === 5;
+    if (needFamily) (p.items || []).forEach(it => need(it.family && /\(/.test(it.family) && /^Word family: /.test(it.why || ''), `uoe item ${it.n}: needs "family", e.g. "precise (adj) · precisely (adv) · precision (n)", and why starting "Word family: "`));
     (p.items || []).forEach((it, i) => {
-      need(it.n === w[1] + i, `uoe part ${p.part}: item numbers should run ${w[1]}…`);
+      need(it.n === first + i, `uoe part ${p.part}: item numbers should run ${first}…`);
       need(it.why && it.focus, `uoe item ${it.n}: missing why/focus`);
       if (p.type === 'mc') { need(it.opts && it.opts.length === 4 && it.a >= 0 && it.a <= 3, `uoe item ${it.n}: need 4 opts and a`); ul[it.a]++; }
       else need(Array.isArray(it.ans) && it.ans.length, `uoe item ${it.n}: ans must be a non-empty array`);
       if (p.type === 'wf') need(it.stem, `uoe item ${it.n}: stem missing`);
       if (p.type === 'kwt') { need(it.s1 && it.key && it.pre != null && it.post != null, `uoe item ${it.n}: need s1, key, pre, post`);
-        (it.ans || []).forEach(a => { const n = a.trim().split(/\s+/).length; need(n >= 3 && n <= 6 && new RegExp('\\b' + it.key + '\\b', 'i').test(a), `uoe item ${it.n}: answer "${a}" must be 3–6 words incl. ${it.key}`); }); }
+        if (rotating) need((it.ans || []).length >= 3, `uoe item ${it.n}: list at least 3 acceptable answers (contractions, word order, synonyms)`);
+        (it.ans || []).forEach(a => { const n = a.trim().split(/\s+/).length; need(n >= 2 && n <= 6 && new RegExp('\\b' + it.key + '(s|es|ed|d|ing)?\\b', 'i').test(a), `uoe item ${it.n}: answer "${a}" must be 2–6 words incl. ${it.key}`); }); }
+      if (p.type === 'ctw') {
+        need(it.word && it.ans && it.ans.length === 2 && it.ans[1] === it.word.toLowerCase() && it.word.toLowerCase().endsWith(it.ans[0]) && it.ans[0].length < it.word.length,
+          `uoe item ${it.n}: ctw needs word and ans = [missing letters, whole word], e.g. word "clock", ans ["ock", "clock"]`);
+        if (it.word && it.ans) { const given = it.word.slice(0, it.word.length - it.ans[0].length);
+          need((p.text || '').includes(given + `{${it.n}}`), `uoe item ${it.n}: text must show the first letters right before the gap: "${given}{${it.n}}"`); }
+      }
       if (p.type !== 'kwt') need((p.text || '').includes(`{${it.n}}`), `uoe item ${it.n}: gap {${it.n}} not in text`);
     });
+    next = first + n;
   });
   if (Math.max(...ul) - Math.min(...ul) > 2) warn.push(`uoe part 1 answer letters unbalanced: A${ul[0]} B${ul[1]} C${ul[2]} D${ul[3]}`);
   if (/[一-鿿]/.test(JSON.stringify(day.uoe))) warn.push('Chinese characters found in uoe (app is English-only)');

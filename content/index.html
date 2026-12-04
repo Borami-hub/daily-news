@@ -450,6 +450,10 @@ const blankOut = (ex, w) => ex.replace(new RegExp('\\b' + w + '\\b', 'i'), '____
 const kpQ = k => ({ id: k.id, type: 'mc', tag: k.tag, prompt: k.q, opts: k.opts, a: k.a, fact: k.fact });
 function wordQ(aid, w, pool, spell) {
   const id = `${aid}-w-${w.w}`;
+  const forms = (w.forms || []).filter(f => f.w && f.ex && !/\s/.test(f.w));
+  if (forms.length && Math.random() < .35) { const f = forms[Math.floor(Math.random() * forms.length)];
+    return { id, type: 'spell', tag: 'Word family', prompt: `Change ${w.w} (${w.pos}) into the ${f.pos}:`, def: `${w.w} — ${w.def}`, sub: blankOut(f.ex, f.w), answer: f.w,
+      family: [`${w.w} (${w.pos})`].concat((w.forms || []).map(x => `${x.w} (${x.pos})`)).join(' · ') }; }
   if (spell && !/\s/.test(w.w)) return { id, type: 'spell', tag: 'Word', prompt: 'Spell the word:', def: `${w.def} (${w.pos})`, sub: blankOut(w.ex, w.w), answer: w.w };
   const opts = shuffle([w.w].concat(shuffle(pool.filter(x => x.w !== w.w)).slice(0, 3).map(x => x.w)));
   return { id, type: 'mc', tag: 'Word', prompt: 'Choose the word that fills the blank:', sub: blankOut(w.ex, w.w), opts, a: opts.indexOf(w.w), fact: `${w.w} ${w.ipa} — ${w.def}` };
@@ -630,7 +634,7 @@ const PAGES = {
         ${q.type === 'mc' && s.answered && rich(q) ? '' : q.type === 'mc' ? `<div style="display:flex;flex-direction:column;gap:8px">${q.opts.map((o, i) => `<button class="opt ${s.answered && i === q.a ? 'right' : ''} ${s.answered && i === s.picked && i !== q.a ? 'wrong' : ''}" data-act="pick" data-i="${i}" ${s.answered ? 'disabled' : ''}><b class="ol">${'ABCD'[i]}</b>${esc(o)}</button>`).join('')}</div>`
           : `<form class="row" data-act="spell" style="flex-wrap:nowrap"><input class="input" id="spellIn" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(s.typed)}" ${s.answered ? 'disabled' : 'data-autofocus'} placeholder="Type the word"><button class="btn ${s.answered ? 'dim' : ''}" ${s.answered ? 'disabled' : ''}>Check</button></form>`}
         ${s.answered ? (q.type === 'spell'
-            ? `<div class="fb ${s.ok ? 'ok' : 'no'}">${s.ok ? 'Correct' : 'Answer: ' + esc(q.answer)} <button class="say" data-act="speak" data-t="${esc(q.answer)}">🔊</button></div>`
+            ? `<div class="fb ${s.ok ? 'ok' : 'no'}">${s.ok ? 'Correct' : 'Answer: ' + esc(q.answer)} <button class="say" data-act="speak" data-t="${esc(q.answer)}">🔊</button></div>${q.family ? `<div class="fact">Word family: ${esc(q.family)}</div>` : ''}`
             : `${rich(q) ? '' : `<div class="fb ${s.ok ? 'ok' : 'no'}">${s.ok ? 'Correct' : 'Not quite.'}</div>`}${q.optWhy ? explain(q, s.picked, a0) : `<div class="fact">${esc(q.fact)}</div>`}`)
           + `<button class="btn" data-act="next" data-autofocus>${s.i === n - 1 ? 'Finish' : 'Next'}</button>` : ''}
       </div>${pasg}</div>`;
@@ -890,17 +894,18 @@ function answer(st, ok, picked) {
 const uNorm = x => String(x || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:]+$/, '').replace(/\s+/g, ' ').trim();
 const uRec = d => (P.uoe || (P.uoe = {}))[d] || (P.uoe[d] = {});
 const uOk = (p, it, v) => p.type === 'mc' ? v === it.a : it.ans.some(a => uNorm(a) === uNorm(v));
-const uRight = (p, it) => p.type === 'mc' ? `${'ABCD'[it.a]} ${it.opts[it.a]}` : it.ans.join(' / ');
+const uRight = (p, it) => p.type === 'mc' ? `${'ABCD'[it.a]} ${it.opts[it.a]}` : p.type === 'ctw' ? it.word : it.ans.join(' / ');
 function uoeCard(d) {
   const u = d.uoe, r = (P.uoe || {})[d.date] || {}, n = u.parts.filter(p => r[p.part]).length;
   const c = u.parts.reduce((x, p) => x + (r[p.part] ? r[p.part].c : 0), 0), t = u.parts.reduce((x, p) => x + p.items.length, 0);
-  return `<div class="panel"><div><div class="eyebrow">Bonus · Cambridge C1 Advanced</div><div class="h2">Use of English</div>
+  return `<div class="panel"><div><div class="eyebrow">Bonus · CAE &amp; TOEFL</div><div class="h2">Use of English</div>
     <div class="meta">${esc(u.intro || '')}</div></div>
     <div class="spread meta"><span>${u.parts.length} parts · ${t} items</span><span class="num">${n ? `${n}/${u.parts.length} parts · ${c} correct` : 'Not started'}</span></div>
     <button class="${n === u.parts.length ? 'ghost' : 'btn'}" data-act="uoe" data-d="${d.date}">${n ? (n === u.parts.length ? 'Practise again' : 'Continue') : 'Start'}</button></div>`;
 }
-function uGapHtml(p, it, s, chk) {
+function uGapHtml(p, it, s, chk, pre) {
   const v = s.ans[it.n], cls = chk ? (uOk(p, it, v) ? 'u-ok' : 'u-no') : '';
+  if (p.type === 'ctw') return `<span class="ugapw" style="gap:0">${pre || ''}<input class="uin ctw ${cls}" data-n="${it.n}" value="${esc(v || '')}" ${chk ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap ${it.n}: missing letters" style="width:${Math.max(3, it.ans[0].length + 2)}ch;padding:1px 2px"><b>${it.n}</b></span>`;
   if (p.type === 'mc') return `<button class="ugap ${cls} ${s.focus === it.n ? 'sel' : ''}" data-act="ufocus" data-n="${it.n}"><b>${it.n}</b>${v != null ? esc(it.opts[v]) : '&nbsp;______&nbsp;'}</button>`;
   return `<span class="ugapw"><b>${it.n}</b><input class="uin ${cls}" data-n="${it.n}" value="${esc(v || '')}" ${chk ? 'disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap ${it.n}">${p.type === 'wf' ? `<span class="ustem">${esc(it.stem)}</span>` : ''}</span>`;
 }
@@ -921,7 +926,7 @@ PAGES.uoe = {
         ${chk ? uWhy(p, it, s) : ''}</div>`).join('')}</div>`;
     } else {
       let txt = esc(p.text);
-      p.items.forEach(it => { txt = txt.replace(`{${it.n}}`, uGapHtml(p, it, s, chk)); });
+      p.items.forEach(it => { txt = p.type === 'ctw' ? txt.replace(new RegExp('([A-Za-z]*)\\{' + it.n + '\\}'), (m, pre) => uGapHtml(p, it, s, chk, pre)) : txt.replace(`{${it.n}}`, uGapHtml(p, it, s, chk)); });
       body = `<div class="panel"><div class="utext">${txt}</div></div>`;
       if (p.type === 'mc') body += `<div class="panel">${p.items.map(it => `<div class="uitem" id="ui${it.n}"><div class="h3">${it.n}</div><div class="uopts">${it.opts.map((o, i) => {
         const c = chk ? (i === it.a ? 'u-ok' : s.ans[it.n] === i ? 'u-no' : '') : (s.ans[it.n] === i ? 'on' : '');

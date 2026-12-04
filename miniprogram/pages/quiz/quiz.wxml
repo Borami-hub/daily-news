@@ -53,6 +53,7 @@
     </view>
     <block wx:if="{{answered}}">
       <view wx:if="{{q.type === 'spell'}}" class="fb {{ok ? 'ok' : 'no'}}">{{ok ? 'Correct' : 'Answer: ' + q.answer}} <text class="say" bindtap="sayAnswer">🔊</text></view>
+      <view wx:if="{{q.type === 'spell' && q.family}}" class="fact">Word family: {{q.family}}</view>
       <block wx:else>
         <view wx:if="{{!ex.rich}}" class="fb {{ok ? 'ok' : 'no'}}">{{ok ? 'Correct' : 'Not quite.'}}</view>
         <template is="explain" data="{{ex}}"/>
