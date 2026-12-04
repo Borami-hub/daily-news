@@ -75,11 +75,16 @@ const letters = { 0: 0, 1: 0, 2: 0, 3: 0 };
 if (!day.uoe) warn.push('uoe (Use of English) missing');
 else {
   const parts = day.uoe.parts || [];
-  need(parts.length === 4, 'uoe: need 4 parts');
-  const want = { mc: [8, 1], open: [8, 9], wf: [8, 17], kwt: [6, 25] }, ul = [0, 0, 0, 0];
+  // Part 5 (word families for TOEFL & CAE, added 2026-12-04) is required from 2026-12-04 on
+  const nParts = day.date >= '2026-12-04' ? 5 : 4;
+  need(parts.length === nParts || (nParts === 4 && parts.length === 5), `uoe: need ${nParts} parts`);
+  // by part number: [type, min items, max items, first item number]
+  const want = { 1: ['mc', 8, 8, 1], 2: ['open', 8, 8, 9], 3: ['wf', 8, 8, 17], 4: ['kwt', 6, 6, 25], 5: ['wf', 8, 10, 31] }, ul = [0, 0, 0, 0];
   parts.forEach(p => {
-    const w = want[p.type]; need(w, `uoe part ${p.part}: bad type ${p.type}`); if (!w) return;
-    need(p.title && p.task && p.items && p.items.length === w[0], `uoe part ${p.part}: need title, task and ${w[0]} items`);
+    const ww = want[p.part]; need(ww && ww[0] === p.type, `uoe part ${p.part}: bad part number or type ${p.type}`); if (!ww || ww[0] !== p.type) return;
+    const w = [ww[1], ww[3]], n = (p.items || []).length;
+    need(p.title && p.task && p.items && n >= ww[1] && n <= ww[2], `uoe part ${p.part}: need title, task and ${ww[1] === ww[2] ? ww[1] : ww[1] + '–' + ww[2]} items`);
+    if (p.part === 5) (p.items || []).forEach(it => need(it.family && /\(/.test(it.family), `uoe item ${it.n}: part 5 needs "family", e.g. "precise (adj) · precisely (adv) · precision (n)"`));
     (p.items || []).forEach((it, i) => {
       need(it.n === w[1] + i, `uoe part ${p.part}: item numbers should run ${w[1]}…`);
       need(it.why && it.focus, `uoe item ${it.n}: missing why/focus`);

@@ -86,13 +86,27 @@ stories (app only: not in the PDF or the podcast). Students open it from the hom
       "text": "gaps {17}…{24}", "items": [{ "n": 17, "stem": "ELUDE", "ans": ["elusive"], "focus": "...", "why": "..." }, … 8] },
     { "part": 4, "type": "kwt",  "title": "Key word transformation", "topic": "All three stories", "task": "...",
       "items": [{ "n": 25, "s1": "first sentence", "key": "AS", "pre": "start of 2nd sentence", "post": "end of 2nd sentence",
-                  "ans": ["hiring as many beginners as"], "focus": "...", "why": "..." }, … 6 items, n 25–30] }
+                  "ans": ["hiring as many beginners as"], "focus": "...", "why": "..." }, … 6 items, n 25–30] },
+    { "part": 5, "type": "wf",   "title": "Word families · TOEFL & CAE", "topic": "Today's key words", "task": "...",
+      "text": "~150-word recap of all three stories with gaps {31}…{40}",
+      "items": [{ "n": 31, "stem": "PRECISION", "ans": ["precisely"], "focus": "Noun → adverb · TOEFL & CAE",
+                  "family": "precise (adj) · precisely (adv) · precision (n) · imprecise (adj)",
+                  "why": "Word family: <same as family>. <1 sentence on why this form fits the gap>" }, … 8–10 items, n 31–40] }
   ]
 }
 ```
 
+Part 5 — word families (词性转换, added 2026-12-04, required from that date): helps students memorise today's
+vocabulary in all its forms, as tested by CAE Part 3 word formation and by TOEFL (academic word families in reading,
+the "Complete the Words" task and writing). Every `stem` must be one of today's `words` (any article) or a member of its
+family, and the answer must be a DIFFERENT form (noun ↔ verb ↔ adjective ↔ adverb, negative prefixes such as un-/in-/ir-/im-,
+suffixes such as -tion/-ment/-ity/-ence/-acy/-ly). Spread the items over all three articles, mix the word classes, and
+include at least one prefix trap (e.g. inhabitable = habitable). Do not reuse a stem/answer pair already used in Part 3.
+`family` lists the main members with their word class in brackets; start `why` with "Word family: " + the same list so
+the app shows it after checking.
+
 Rules: genuine C1/CAE level, testing collocations, fixed phrases, phrasal verbs, dependent prepositions, linking
 words, relative pronouns, inversion, prefixes/suffixes and grammar transformations. Part 1 must have exactly one
-defensible option per gap (check that no distractor also fits). Parts 2–3: list every acceptable answer in `ans`
+defensible option per gap (check that no distractor also fits). Parts 2, 3 and 5: list every acceptable answer in `ans`
 (lower case; checking ignores case, extra spaces and final punctuation). Part 4 answers are 3–6 words and contain
 the key word. Balance Part 1 answer letters. `why` = 1–2 English sentences explaining the rule. All English.

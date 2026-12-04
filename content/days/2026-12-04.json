@@ -1967,7 +1967,7 @@
  ],
  "uoe": {
   "title": "Use of English · C1 Advanced",
-  "intro": "Practise C1 grammar and vocabulary with four short texts built on today's three stories.",
+  "intro": "Practise C1 grammar and vocabulary with five short tasks built on today's three stories, ending with word families from today's key words.",
   "parts": [
    {
     "part": 1,
@@ -2331,6 +2331,118 @@
       ],
       "focus": "wait for + object + to-infinitive",
       "why": "'Prepare long before it arrives' means they do not wait for danger to arrive."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "wf",
+    "title": "Word families · TOEFL & CAE",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "During {31}, the body clock shifts later, which is why many scientists support later school start times. The Las Vegas district's {32} that early mornings harm teenagers came after years of {33} by sleep researchers. In space, timing matters just as much. Engineers had to plan Europa Clipper's path {34}, and the Earth flyby allowed the {35} of its instruments. Europa's frozen surface is {36} for humans, but finding life in its hidden ocean would {37} change how we see ourselves. Meanwhile, despite much {38} about medical uses, the latest tardigrade study focused on basic biology. It found that the high {39} of tardigrade cells may help them turn glass-like, which could explain their remarkable {40}.",
+    "items": [
+     {
+      "n": 31,
+      "stem": "ADOLESCENT",
+      "ans": [
+       "adolescence"
+      ],
+      "focus": "Noun suffix -ence · TOEFL & CAE",
+      "family": "adolescent (n / adj) · adolescence (n)",
+      "why": "Word family: adolescent (n / adj) · adolescence (n). After the preposition 'During' we need a noun naming a period of life: adolescence."
+     },
+     {
+      "n": 32,
+      "stem": "ACKNOWLEDGE",
+      "ans": [
+       "acknowledgement",
+       "acknowledgment"
+      ],
+      "focus": "Verb → noun -ment · TOEFL & CAE",
+      "family": "acknowledge (v) · acknowledgement (n) · acknowledged (adj) · unacknowledged (adj)",
+      "why": "Word family: acknowledge (v) · acknowledgement (n) · acknowledged (adj) · unacknowledged (adj). After the possessive 'district's' we need a noun. Both British 'acknowledgement' and American 'acknowledgment' are correct."
+     },
+     {
+      "n": 33,
+      "stem": "ADVOCATE",
+      "ans": [
+       "advocacy"
+      ],
+      "focus": "Noun suffix -acy · TOEFL & CAE",
+      "family": "advocate (v) · advocate (n, a person) · advocacy (n, the activity)",
+      "why": "Word family: advocate (v) · advocate (n, a person) · advocacy (n, the activity). 'Years of ...' needs an uncountable noun for the activity, not the person: advocacy. Note that the verb advocate ends in /eɪt/ and the noun in /ət/."
+     },
+     {
+      "n": 34,
+      "stem": "PRECISION",
+      "ans": [
+       "precisely"
+      ],
+      "focus": "Noun → adverb · TOEFL & CAE",
+      "family": "precise (adj) · precisely (adv) · precision (n) · imprecise (adj)",
+      "why": "Word family: precise (adj) · precisely (adv) · precision (n) · imprecise (adj). The gap describes how engineers planned the path, so we need an adverb: precisely."
+     },
+     {
+      "n": 35,
+      "stem": "CALIBRATE",
+      "ans": [
+       "calibration"
+      ],
+      "focus": "Verb → noun -ion · TOEFL & CAE",
+      "family": "calibrate (v) · calibration (n) · calibrated (adj)",
+      "why": "Word family: calibrate (v) · calibration (n) · calibrated (adj). After 'the' and before 'of' we need a noun: the calibration of its instruments."
+     },
+     {
+      "n": 36,
+      "stem": "HABITABLE",
+      "ans": [
+       "uninhabitable"
+      ],
+      "focus": "Negative prefix un- + in- · TOEFL & CAE",
+      "family": "inhabit (v) · inhabitant (n) · habitable (adj) · uninhabitable (adj) · habitat (n)",
+      "why": "Word family: inhabit (v) · inhabitant (n) · habitable (adj) · uninhabitable (adj) · habitat (n). The meaning must be negative (humans cannot live on the frozen surface): uninhabitable. Trap: 'inhabitable' means the same as habitable, not the opposite."
+     },
+     {
+      "n": 37,
+      "stem": "PROFOUND",
+      "ans": [
+       "profoundly"
+      ],
+      "focus": "Adjective → adverb · TOEFL & CAE",
+      "family": "profound (adj) · profoundly (adv) · profundity (n)",
+      "why": "Word family: profound (adj) · profoundly (adv) · profundity (n). The gap modifies the verb 'change', so we need an adverb: profoundly."
+     },
+     {
+      "n": 38,
+      "stem": "SPECULATE",
+      "ans": [
+       "speculation"
+      ],
+      "focus": "Verb → noun -ion · TOEFL & CAE",
+      "family": "speculate (v) · speculation (n) · speculative (adj) · speculatively (adv)",
+      "why": "Word family: speculate (v) · speculation (n) · speculative (adj) · speculatively (adv). After 'much' we need an uncountable noun: much speculation."
+     },
+     {
+      "n": 39,
+      "stem": "DENSE",
+      "ans": [
+       "density"
+      ],
+      "focus": "Adjective → noun -ity · TOEFL & CAE",
+      "family": "dense (adj) · densely (adv) · density (n)",
+      "why": "Word family: dense (adj) · densely (adv) · density (n). After 'the high' we need a noun: the high density of the cells."
+     },
+     {
+      "n": 40,
+      "stem": "RESILIENT",
+      "ans": [
+       "resilience",
+       "resiliency"
+      ],
+      "focus": "Adjective → noun -ence · TOEFL & CAE",
+      "family": "resilient (adj) · resilience (n) · resiliently (adv)",
+      "why": "Word family: resilient (adj) · resilience (n) · resiliently (adv). After the adjective 'remarkable' we need a noun: resilience."
      }
     ]
    }
