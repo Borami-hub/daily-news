@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-/* Which Use of English parts a day carries (rotation from 2026-12-05).
+/* Which Use of English parts a day carries (rotation from 2026-12-04).
    Usage: node kit/uoe_plan.js 2026-12-05   → prints the two parts for that date.
    Vocabulary slot alternates: Part 3 word families (CAE) / Part 5 Complete the Words (TOEFL).
    Grammar slot cycles: Part 1 multiple-choice cloze → Part 2 open cloze → Part 4 key word transformation. */
-const ROTATION_START = '2026-12-05';
+const ROTATION_START = '2026-12-04';
 const PARTS = {
   1: { type: 'mc', title: 'Multiple-choice cloze', exam: 'CAE', items: [8, 8] },
   2: { type: 'open', title: 'Open cloze', exam: 'CAE', items: [8, 8] },

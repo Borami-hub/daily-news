@@ -41,7 +41,14 @@
       "cent"
      ],
      "ex": "Many adolescent athletes need more sleep than their coaches realize.",
-     "def": "relating to the period of life between childhood and adulthood"
+     "def": "relating to the period of life between childhood and adulthood",
+     "forms": [
+      {
+       "w": "adolescence",
+       "pos": "noun",
+       "ex": "Adolescence is a time of rapid physical and emotional change."
+      }
+     ]
     },
     {
      "w": "melatonin",
@@ -55,7 +62,8 @@
       "nin"
      ],
      "ex": "Bright screens at night can delay the release of melatonin.",
-     "def": "a hormone made in the brain that tells the body when it is time to sleep"
+     "def": "a hormone made in the brain that tells the body when it is time to sleep",
+     "forms": []
     },
     {
      "w": "tardiness",
@@ -68,7 +76,14 @@
       "ness"
      ],
      "ex": "The teacher warned that repeated tardiness would lower his participation grade.",
-     "def": "the habit or fact of arriving late"
+     "def": "the habit or fact of arriving late",
+     "forms": [
+      {
+       "w": "tardy",
+       "pos": "adjective",
+       "ex": "Tardy students must sign in at the front office."
+      }
+     ]
     },
     {
      "w": "stagger",
@@ -80,7 +95,14 @@
       "ger"
      ],
      "ex": "The museum decided to stagger entry times to avoid long queues at the door.",
-     "def": "to arrange events so that they start or happen at different times"
+     "def": "to arrange events so that they start or happen at different times",
+     "forms": [
+      {
+       "w": "staggered",
+       "pos": "adjective",
+       "ex": "The company introduced staggered lunch breaks to reduce crowding."
+      }
+     ]
     },
     {
      "w": "compromise",
@@ -93,7 +115,14 @@
       "mise"
      ],
      "ex": "After a long discussion, the class reached a compromise on the trip date.",
-     "def": "an agreement in which each side gives up part of what it wants"
+     "def": "an agreement in which each side gives up part of what it wants",
+     "forms": [
+      {
+       "w": "uncompromising",
+       "pos": "adjective",
+       "ex": "The coach was uncompromising about arriving on time."
+      }
+     ]
     },
     {
      "w": "burden",
@@ -105,7 +134,14 @@
       "den"
      ],
      "ex": "The new fee placed a heavy burden on low-income families.",
-     "def": "a duty, cost or difficulty that someone has to carry"
+     "def": "a duty, cost or difficulty that someone has to carry",
+     "forms": [
+      {
+       "w": "burdensome",
+       "pos": "adjective",
+       "ex": "Many families find the extra fees burdensome."
+      }
+     ]
     },
     {
      "w": "inflexible",
@@ -119,7 +155,19 @@
       "ble"
      ],
      "ex": "Her inflexible working hours made it hard to collect her son from school.",
-     "def": "not able to be changed or adapted to new situations"
+     "def": "not able to be changed or adapted to new situations",
+     "forms": [
+      {
+       "w": "inflexibility",
+       "pos": "noun",
+       "ex": "The inflexibility of the timetable frustrated many parents."
+      },
+      {
+       "w": "flexible",
+       "pos": "adjective",
+       "ex": "A flexible schedule makes life easier for working parents."
+      }
+     ]
     },
     {
      "w": "acknowledge",
@@ -132,7 +180,14 @@
       "edge"
      ],
      "ex": "The coach was quick to acknowledge that the team had played badly.",
-     "def": "to accept or admit that something is true"
+     "def": "to accept or admit that something is true",
+     "forms": [
+      {
+       "w": "acknowledgement",
+       "pos": "noun",
+       "ex": "The award was an acknowledgement of her years of hard work."
+      }
+     ]
     },
     {
      "w": "advocate",
@@ -145,7 +200,14 @@
       "cate"
      ],
      "ex": "She has long been an advocate of free school meals.",
-     "def": "a person who publicly supports a particular idea or policy"
+     "def": "a person who publicly supports a particular idea or policy",
+     "forms": [
+      {
+       "w": "advocacy",
+       "pos": "noun",
+       "ex": "Years of advocacy by parents finally changed the law."
+      }
+     ]
     },
     {
      "w": "trade-off",
@@ -157,7 +219,8 @@
       "off"
      ],
      "ex": "Taking the cheaper flight is a trade-off between price and comfort.",
-     "def": "a situation in which you accept a disadvantage in order to gain an advantage"
+     "def": "a situation in which you accept a disadvantage in order to gain an advantage",
+     "forms": []
     }
    ],
    "keySentences": [
@@ -692,7 +755,8 @@
       "sist"
      ],
      "ex": "The probe used a gravity assist from Venus to reach Mercury.",
-     "def": "a maneuver in which a spacecraft uses a planet's gravity to change its speed and direction"
+     "def": "a maneuver in which a spacecraft uses a planet's gravity to change its speed and direction",
+     "forms": []
     },
     {
      "w": "trajectory",
@@ -706,7 +770,8 @@
       "ry"
      ],
      "ex": "Engineers adjusted the rocket's trajectory to avoid a piece of space debris.",
-     "def": "the curved path that an object follows as it moves through the air or space"
+     "def": "the curved path that an object follows as it moves through the air or space",
+     "forms": []
     },
     {
      "w": "propellant",
@@ -719,7 +784,14 @@
       "lant"
      ],
      "ex": "Most of the rocket's weight at launch is propellant.",
-     "def": "fuel or gas that is burned or released to push a rocket or spacecraft forward"
+     "def": "fuel or gas that is burned or released to push a rocket or spacecraft forward",
+     "forms": [
+      {
+       "w": "propel",
+       "pos": "verb",
+       "ex": "Powerful engines propel the rocket into space."
+      }
+     ]
     },
     {
      "w": "calibrate",
@@ -732,7 +804,14 @@
       "brate"
      ],
      "ex": "Scientists must calibrate the thermometer before every experiment.",
-     "def": "to check and adjust an instrument so that its measurements are accurate"
+     "def": "to check and adjust an instrument so that its measurements are accurate",
+     "forms": [
+      {
+       "w": "calibration",
+       "pos": "noun",
+       "ex": "Regular calibration keeps the laboratory scales accurate."
+      }
+     ]
     },
     {
      "w": "habitable",
@@ -746,7 +825,19 @@
       "ble"
      ],
      "ex": "Astronomers are searching for habitable planets around nearby stars.",
-     "def": "suitable for living things to live in"
+     "def": "suitable for living things to live in",
+     "forms": [
+      {
+       "w": "uninhabitable",
+       "pos": "adjective",
+       "ex": "The desert is almost uninhabitable in summer."
+      },
+      {
+       "w": "inhabit",
+       "pos": "verb",
+       "ex": "Thousands of species inhabit the rainforest."
+      }
+     ]
     },
     {
      "w": "precision",
@@ -759,7 +850,19 @@
       "sion"
      ],
      "ex": "Watchmakers work with great precision.",
-     "def": "the quality of being exact and accurate"
+     "def": "the quality of being exact and accurate",
+     "forms": [
+      {
+       "w": "precise",
+       "pos": "adjective",
+       "ex": "Please give precise instructions so nobody gets lost."
+      },
+      {
+       "w": "precisely",
+       "pos": "adverb",
+       "ex": "The train left at precisely nine o'clock."
+      }
+     ]
     },
     {
      "w": "crucial",
@@ -771,7 +874,14 @@
       "cial"
      ],
      "ex": "Sleep is crucial for memory and learning.",
-     "def": "extremely important because many other things depend on it"
+     "def": "extremely important because many other things depend on it",
+     "forms": [
+      {
+       "w": "crucially",
+       "pos": "adverb",
+       "ex": "Crucially, the experiment was repeated three times."
+      }
+     ]
     },
     {
      "w": "flagship",
@@ -783,7 +893,8 @@
       "ship"
      ],
      "ex": "The company's new phone is its flagship for this year.",
-     "def": "the most important or largest product, project or service of an organization"
+     "def": "the most important or largest product, project or service of an organization",
+     "forms": []
     },
     {
      "w": "conduct",
@@ -795,7 +906,14 @@
       "duct"
      ],
      "ex": "Copper is used in wires because it can conduct electricity very well.",
-     "def": "to allow heat or electricity to pass through"
+     "def": "to allow heat or electricity to pass through",
+     "forms": [
+      {
+       "w": "conductor",
+       "pos": "noun",
+       "ex": "Copper is an excellent conductor of electricity."
+      }
+     ]
     },
     {
      "w": "profound",
@@ -807,7 +925,14 @@
       "found"
      ],
      "ex": "The invention of the internet had a profound effect on education.",
-     "def": "very great, serious or deep in meaning"
+     "def": "very great, serious or deep in meaning",
+     "forms": [
+      {
+       "w": "profoundly",
+       "pos": "adverb",
+       "ex": "The trip profoundly changed the way she saw the world."
+      }
+     ]
     }
    ],
    "keySentences": [
@@ -1347,7 +1472,8 @@
       "sis"
      ],
      "ex": "Some seeds and tiny animals can survive for years in anhydrobiosis.",
-     "def": "a state in which an organism survives losing almost all its water and stops normal life processes until water returns"
+     "def": "a state in which an organism survives losing almost all its water and stops normal life processes until water returns",
+     "forms": []
     },
     {
      "w": "rehydrate",
@@ -1360,7 +1486,19 @@
       "drate"
      ],
      "ex": "Runners should rehydrate with water and salts after a long race.",
-     "def": "to add water again to something that has dried out"
+     "def": "to add water again to something that has dried out",
+     "forms": [
+      {
+       "w": "rehydration",
+       "pos": "noun",
+       "ex": "Rehydration is important after a long run in the heat."
+      },
+      {
+       "w": "dehydrate",
+       "pos": "verb",
+       "ex": "Hot weather can dehydrate you very quickly."
+      }
+     ]
     },
     {
      "w": "ribosome",
@@ -1373,7 +1511,8 @@
       "some"
      ],
      "ex": "Every ribosome reads genetic instructions to build a protein.",
-     "def": "a tiny structure inside a cell that builds proteins"
+     "def": "a tiny structure inside a cell that builds proteins",
+     "forms": []
     },
     {
      "w": "collapse",
@@ -1385,7 +1524,14 @@
       "lapse"
      ],
      "ex": "The old bridge could collapse if heavy trucks keep using it.",
-     "def": "to fall down or fail suddenly because of weakness or lack of support"
+     "def": "to fall down or fail suddenly because of weakness or lack of support",
+     "forms": [
+      {
+       "w": "collapsible",
+       "pos": "adjective",
+       "ex": "We packed a collapsible chair for the camping trip."
+      }
+     ]
     },
     {
      "w": "dense",
@@ -1396,7 +1542,19 @@
       "dense"
      ],
      "ex": "The city center is dense with shops and offices.",
-     "def": "containing a lot of things or material packed closely together"
+     "def": "containing a lot of things or material packed closely together",
+     "forms": [
+      {
+       "w": "density",
+       "pos": "noun",
+       "ex": "Hong Kong has a very high population density."
+      },
+      {
+       "w": "densely",
+       "pos": "adverb",
+       "ex": "The forest is densely packed with tall trees."
+      }
+     ]
     },
     {
      "w": "delicate",
@@ -1409,7 +1567,14 @@
       "cate"
      ],
      "ex": "Wrap the delicate glasses in paper before you move them.",
-     "def": "easily damaged or broken and needing careful handling"
+     "def": "easily damaged or broken and needing careful handling",
+     "forms": [
+      {
+       "w": "delicately",
+       "pos": "adverb",
+       "ex": "She delicately removed the splinter from his finger."
+      }
+     ]
     },
     {
      "w": "propose",
@@ -1421,7 +1586,14 @@
       "pose"
      ],
      "ex": "Some scientists propose that the comet brought water to Earth.",
-     "def": "to suggest an idea or explanation for others to consider"
+     "def": "to suggest an idea or explanation for others to consider",
+     "forms": [
+      {
+       "w": "proposal",
+       "pos": "noun",
+       "ex": "The council rejected the proposal to close the library."
+      }
+     ]
     },
     {
      "w": "efficiency",
@@ -1435,7 +1607,19 @@
       "cy"
      ],
      "ex": "The new engine improves fuel efficiency by twenty percent.",
-     "def": "the ability to do something well without wasting time, energy or materials"
+     "def": "the ability to do something well without wasting time, energy or materials",
+     "forms": [
+      {
+       "w": "efficient",
+       "pos": "adjective",
+       "ex": "LED lights are far more efficient than old bulbs."
+      },
+      {
+       "w": "inefficient",
+       "pos": "adjective",
+       "ex": "The old heating system is noisy and inefficient."
+      }
+     ]
     },
     {
      "w": "resilient",
@@ -1448,7 +1632,14 @@
       "ient"
      ],
      "ex": "Coral reefs that are more resilient recover faster after a heat wave.",
-     "def": "able to recover quickly from damage or difficult conditions"
+     "def": "able to recover quickly from damage or difficult conditions",
+     "forms": [
+      {
+       "w": "resilience",
+       "pos": "noun",
+       "ex": "The town showed great resilience after the flood."
+      }
+     ]
     },
     {
      "w": "speculative",
@@ -1462,7 +1653,19 @@
       "tive"
      ],
      "ex": "Claims that the drug can cure the disease are still speculative.",
-     "def": "based on guesses or ideas rather than on proven facts"
+     "def": "based on guesses or ideas rather than on proven facts",
+     "forms": [
+      {
+       "w": "speculate",
+       "pos": "verb",
+       "ex": "Scientists can only speculate about what caused the change."
+      },
+      {
+       "w": "speculation",
+       "pos": "noun",
+       "ex": "There was a lot of speculation about the final result."
+      }
+     ]
     }
    ],
    "keySentences": [
@@ -1966,8 +2169,8 @@
   }
  ],
  "uoe": {
-  "title": "Use of English · C1 Advanced",
-  "intro": "Practise C1 grammar and vocabulary with five short tasks built on today's three stories, ending with word families from today's key words.",
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Two short tasks on today's stories: a multiple-choice cloze and word families built from today's key words.",
   "parts": [
    {
     "part": 1,
@@ -2076,371 +2279,112 @@
     ]
    },
    {
-    "part": 2,
-    "type": "open",
-    "title": "Open cloze",
-    "topic": "Europa Clipper's gravity assist",
-    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
-    "text": "Europa Clipper is not the first spacecraft to borrow speed from a planet, {9} it is one of the largest. {10} than carrying enormous amounts of fuel, mission planners designed a path {11} took the probe past Mars and then Earth. Each flyby added speed without a single drop of propellant {12} burned. Only {13} the spacecraft reaches Jupiter will it fire its main engine for a long time. Scientists hope the mission will shed light {14} whether Europa's hidden ocean could support life. Even {15} no living things are found, the data will tell us a great deal about {16} ice-covered worlds form and change.",
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "During {9}, the body clock shifts later, which is why many scientists support later school start times. The Las Vegas district's {10} that early mornings harm teenagers came after years of {11} by sleep researchers. In space, timing matters just as much. Engineers had to plan Europa Clipper's path {12}, and the Earth flyby allowed the {13} of its instruments. Europa's frozen surface is {14} for humans, but finding life in its hidden ocean would {15} change how we see ourselves. Meanwhile, despite much {16} about medical uses, the latest tardigrade study focused on basic biology. It found that the high {17} of tardigrade cells may help them turn glass-like, which could explain their remarkable {18}.",
     "items": [
      {
       "n": 9,
-      "ans": [
-       "but",
-       "though",
-       "although"
-      ],
-      "focus": "Linking word",
-      "why": "A contrast is needed: it is not the first, 'but' it is one of the largest."
-     },
-     {
-      "n": 10,
-      "ans": [
-       "rather"
-      ],
-      "focus": "Fixed phrase",
-      "why": "'Rather than' means 'instead of'."
-     },
-     {
-      "n": 11,
-      "ans": [
-       "that",
-       "which"
-      ],
-      "focus": "Relative pronoun",
-      "why": "A relative pronoun introduces a clause describing 'a path'."
-     },
-     {
-      "n": 12,
-      "ans": [
-       "being"
-      ],
-      "focus": "Passive -ing form",
-      "why": "After 'without', we use an -ing form; the passive is 'without ... being burned'."
-     },
-     {
-      "n": 13,
-      "ans": [
-       "when",
-       "once"
-      ],
-      "focus": "Inversion",
-      "why": "'Only when/once' at the start of a sentence causes inversion: 'will it fire'."
-     },
-     {
-      "n": 14,
-      "ans": [
-       "on"
-      ],
-      "focus": "Dependent preposition",
-      "why": "The fixed phrase is 'shed light on' something."
-     },
-     {
-      "n": 15,
-      "ans": [
-       "if",
-       "though"
-      ],
-      "focus": "Linking word",
-      "why": "'Even if' introduces a possible situation that does not change the result."
-     },
-     {
-      "n": 16,
-      "ans": [
-       "how"
-      ],
-      "focus": "Question word",
-      "why": "'How ice-covered worlds form' is an indirect question meaning 'the way in which'."
-     }
-    ]
-   },
-   {
-    "part": 3,
-    "type": "wf",
-    "title": "Word formation",
-    "topic": "How tardigrades survive drying out",
-    "task": "Use the word given in capitals to form a word that fits in the gap.",
-    "text": "Tardigrades are famous for their {17} toughness. When their homes dry out, they enter a state of {18} that can last for years. A recent study found that their cells are {19} crowded even before drying begins. Most of their ribosomes are kept {20}, which may protect them until water returns. This constant {21} may reduce the animals' {22} in good times, but it greatly improves their chances of survival. Scientists warn that it would be {23} to promise new medical products too soon, since the cells were studied in {24} from the animal.",
-    "items": [
-     {
-      "n": 17,
-      "stem": "REMARK",
-      "ans": [
-       "remarkable"
-      ],
-      "focus": "Adjective suffix -able",
-      "why": "An adjective is needed before the noun 'toughness'."
-     },
-     {
-      "n": 18,
-      "stem": "ACTIVE",
-      "ans": [
-       "inactivity"
-      ],
-      "focus": "Negative prefix + noun",
-      "why": "A noun with a negative meaning is needed after 'a state of'."
-     },
-     {
-      "n": 19,
-      "stem": "ORDINARY",
-      "ans": [
-       "extraordinarily"
-      ],
-      "focus": "Prefix + adverb",
-      "why": "An adverb is needed to modify the adjective 'crowded', with the prefix extra-."
-     },
-     {
-      "n": 20,
-      "stem": "ACTIVE",
-      "ans": [
-       "inactive"
-      ],
-      "focus": "Negative prefix",
-      "why": "'Kept inactive' means kept switched off; the prefix in- makes it negative."
-     },
-     {
-      "n": 21,
-      "stem": "READY",
-      "ans": [
-       "readiness"
-      ],
-      "focus": "Noun suffix -ness",
-      "why": "A noun is needed after the adjective 'constant'; y changes to i before -ness."
-     },
-     {
-      "n": 22,
-      "stem": "EFFICIENT",
-      "ans": [
-       "efficiency"
-      ],
-      "focus": "Noun suffix -cy",
-      "why": "A noun is needed after the possessive 'animals''."
-     },
-     {
-      "n": 23,
-      "stem": "RESPONSIBLE",
-      "ans": [
-       "irresponsible"
-      ],
-      "focus": "Negative prefix ir-",
-      "why": "Promising products too soon would be wrong, so a negative adjective is needed."
-     },
-     {
-      "n": 24,
-      "stem": "ISOLATE",
-      "ans": [
-       "isolation"
-      ],
-      "focus": "Noun suffix -ion",
-      "why": "'In isolation from' means separately from; a noun is needed after 'in'."
-     }
-    ]
-   },
-   {
-    "part": 4,
-    "type": "kwt",
-    "title": "Key word transformation",
-    "topic": "All three stories",
-    "task": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. Use between three and six words, including the word given.",
-    "items": [
-     {
-      "n": 25,
-      "s1": "The district could not afford to delay every school's start time.",
-      "key": "TOO",
-      "pre": "Delaying every school's start time",
-      "post": "for the district.",
-      "ans": [
-       "would have been too expensive",
-       "was too expensive",
-       "would be too expensive",
-       "would have cost too much",
-       "was too costly"
-      ],
-      "focus": "too + adjective",
-      "why": "'Could not afford' becomes 'too expensive' (too + adjective)."
-     },
-     {
-      "n": 26,
-      "s1": "Teenagers do not feel sleepy until around 11 p.m.",
-      "key": "ONLY",
-      "pre": "Teenagers",
-      "post": "around 11 p.m.",
-      "ans": [
-       "only feel sleepy at",
-       "only start to feel sleepy",
-       "only begin to feel sleepy",
-       "feel sleepy only at",
-       "only get sleepy at"
-      ],
-      "focus": "not ... until = only",
-      "why": "'Not ... until' can be rephrased with 'only' + the time."
-     },
-     {
-      "n": 27,
-      "s1": "The spacecraft gained speed without using any fuel.",
-      "key": "NEED",
-      "pre": "The spacecraft gained speed",
-      "post": "use any fuel.",
-      "ans": [
-       "without the need to",
-       "with no need to",
-       "without any need to",
-       "and did not need to"
-      ],
-      "focus": "Noun phrase with need",
-      "why": "'Without using' becomes 'without the need to use'."
-     },
-     {
-      "n": 28,
-      "s1": "It is possible that the mission will discover a habitable ocean.",
-      "key": "MAY",
-      "pre": "A habitable ocean",
-      "post": "by the mission.",
-      "ans": [
-       "may be discovered",
-       "may well be discovered",
-       "may be found",
-       "may well be found"
-      ],
-      "focus": "Modal + passive",
-      "why": "'It is possible that' becomes the modal 'may', and the active verb becomes passive: 'may be discovered by'."
-     },
-     {
-      "n": 29,
-      "s1": "The researchers said that nobody had proven any practical uses yet.",
-      "key": "REMAIN",
-      "pre": "The researchers said that practical uses",
-      "post": "proven.",
-      "ans": [
-       "remain to be",
-       "still remain to be"
-      ],
-      "focus": "remain to be + past participle",
-      "why": "'Nobody had proven ... yet' becomes 'practical uses remain to be proven', meaning they still need to be proven."
-     },
-     {
-      "n": 30,
-      "s1": "Tardigrade cells prepare for danger long before it arrives.",
-      "key": "WAIT",
-      "pre": "Tardigrade cells",
-      "post": "arrive before they prepare.",
-      "ans": [
-       "do not wait for danger to",
-       "don't wait for danger to",
-       "never wait for danger to"
-      ],
-      "focus": "wait for + object + to-infinitive",
-      "why": "'Prepare long before it arrives' means they do not wait for danger to arrive."
-     }
-    ]
-   },
-   {
-    "part": 5,
-    "type": "wf",
-    "title": "Word families · TOEFL & CAE",
-    "topic": "Today's key words",
-    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
-    "text": "During {31}, the body clock shifts later, which is why many scientists support later school start times. The Las Vegas district's {32} that early mornings harm teenagers came after years of {33} by sleep researchers. In space, timing matters just as much. Engineers had to plan Europa Clipper's path {34}, and the Earth flyby allowed the {35} of its instruments. Europa's frozen surface is {36} for humans, but finding life in its hidden ocean would {37} change how we see ourselves. Meanwhile, despite much {38} about medical uses, the latest tardigrade study focused on basic biology. It found that the high {39} of tardigrade cells may help them turn glass-like, which could explain their remarkable {40}.",
-    "items": [
-     {
-      "n": 31,
       "stem": "ADOLESCENT",
       "ans": [
        "adolescence"
       ],
-      "focus": "Noun suffix -ence · TOEFL & CAE",
+      "focus": "Noun suffix -ence · CAE & TOEFL",
       "family": "adolescent (n / adj) · adolescence (n)",
       "why": "Word family: adolescent (n / adj) · adolescence (n). After the preposition 'During' we need a noun naming a period of life: adolescence."
      },
      {
-      "n": 32,
+      "n": 10,
       "stem": "ACKNOWLEDGE",
       "ans": [
        "acknowledgement",
        "acknowledgment"
       ],
-      "focus": "Verb → noun -ment · TOEFL & CAE",
+      "focus": "Verb → noun -ment · CAE & TOEFL",
       "family": "acknowledge (v) · acknowledgement (n) · acknowledged (adj) · unacknowledged (adj)",
       "why": "Word family: acknowledge (v) · acknowledgement (n) · acknowledged (adj) · unacknowledged (adj). After the possessive 'district's' we need a noun. Both British 'acknowledgement' and American 'acknowledgment' are correct."
      },
      {
-      "n": 33,
+      "n": 11,
       "stem": "ADVOCATE",
       "ans": [
        "advocacy"
       ],
-      "focus": "Noun suffix -acy · TOEFL & CAE",
+      "focus": "Noun suffix -acy · CAE & TOEFL",
       "family": "advocate (v) · advocate (n, a person) · advocacy (n, the activity)",
       "why": "Word family: advocate (v) · advocate (n, a person) · advocacy (n, the activity). 'Years of ...' needs an uncountable noun for the activity, not the person: advocacy. Note that the verb advocate ends in /eɪt/ and the noun in /ət/."
      },
      {
-      "n": 34,
+      "n": 12,
       "stem": "PRECISION",
       "ans": [
        "precisely"
       ],
-      "focus": "Noun → adverb · TOEFL & CAE",
+      "focus": "Noun → adverb · CAE & TOEFL",
       "family": "precise (adj) · precisely (adv) · precision (n) · imprecise (adj)",
       "why": "Word family: precise (adj) · precisely (adv) · precision (n) · imprecise (adj). The gap describes how engineers planned the path, so we need an adverb: precisely."
      },
      {
-      "n": 35,
+      "n": 13,
       "stem": "CALIBRATE",
       "ans": [
        "calibration"
       ],
-      "focus": "Verb → noun -ion · TOEFL & CAE",
+      "focus": "Verb → noun -ion · CAE & TOEFL",
       "family": "calibrate (v) · calibration (n) · calibrated (adj)",
       "why": "Word family: calibrate (v) · calibration (n) · calibrated (adj). After 'the' and before 'of' we need a noun: the calibration of its instruments."
      },
      {
-      "n": 36,
+      "n": 14,
       "stem": "HABITABLE",
       "ans": [
        "uninhabitable"
       ],
-      "focus": "Negative prefix un- + in- · TOEFL & CAE",
+      "focus": "Negative prefix un- + in- · CAE & TOEFL",
       "family": "inhabit (v) · inhabitant (n) · habitable (adj) · uninhabitable (adj) · habitat (n)",
       "why": "Word family: inhabit (v) · inhabitant (n) · habitable (adj) · uninhabitable (adj) · habitat (n). The meaning must be negative (humans cannot live on the frozen surface): uninhabitable. Trap: 'inhabitable' means the same as habitable, not the opposite."
      },
      {
-      "n": 37,
+      "n": 15,
       "stem": "PROFOUND",
       "ans": [
        "profoundly"
       ],
-      "focus": "Adjective → adverb · TOEFL & CAE",
+      "focus": "Adjective → adverb · CAE & TOEFL",
       "family": "profound (adj) · profoundly (adv) · profundity (n)",
       "why": "Word family: profound (adj) · profoundly (adv) · profundity (n). The gap modifies the verb 'change', so we need an adverb: profoundly."
      },
      {
-      "n": 38,
+      "n": 16,
       "stem": "SPECULATE",
       "ans": [
        "speculation"
       ],
-      "focus": "Verb → noun -ion · TOEFL & CAE",
+      "focus": "Verb → noun -ion · CAE & TOEFL",
       "family": "speculate (v) · speculation (n) · speculative (adj) · speculatively (adv)",
       "why": "Word family: speculate (v) · speculation (n) · speculative (adj) · speculatively (adv). After 'much' we need an uncountable noun: much speculation."
      },
      {
-      "n": 39,
+      "n": 17,
       "stem": "DENSE",
       "ans": [
        "density"
       ],
-      "focus": "Adjective → noun -ity · TOEFL & CAE",
+      "focus": "Adjective → noun -ity · CAE & TOEFL",
       "family": "dense (adj) · densely (adv) · density (n)",
       "why": "Word family: dense (adj) · densely (adv) · density (n). After 'the high' we need a noun: the high density of the cells."
      },
      {
-      "n": 40,
+      "n": 18,
       "stem": "RESILIENT",
       "ans": [
        "resilience",
        "resiliency"
       ],
-      "focus": "Adjective → noun -ence · TOEFL & CAE",
+      "focus": "Adjective → noun -ence · CAE & TOEFL",
       "family": "resilient (adj) · resilience (n) · resiliently (adv)",
       "why": "Word family: resilient (adj) · resilience (n) · resiliently (adv). After the adjective 'remarkable' we need a noun: resilience."
      }

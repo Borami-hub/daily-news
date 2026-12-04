@@ -33,8 +33,8 @@ const letters = { 0: 0, 1: 0, 2: 0, 3: 0 };
     need(new RegExp('\\b' + w.w + '\\b', 'i').test(w.ex), `${tag}: example for "${w.w}" must contain the exact word`);
     need(!/[一-鿿]/.test(JSON.stringify(w)), `${tag}: word ${w.w} contains Chinese (app is English-only)`);
   });
-  // word forms (word families for the daily review), required from 2026-12-05
-  if (day.date >= '2026-12-05') {
+  // word forms (word families for the daily review), required from the rotation start (2026-12-04)
+  if (day.date >= require('./uoe_plan.js').ROTATION_START) {
     need(a.words.filter(w => Array.isArray(w.forms) && w.forms.length).length >= 5, `${tag}: at least 5 words need "forms" (other members of the word family)`);
     a.words.forEach(w => (w.forms || []).forEach(f => need(f.w && f.pos && f.ex && new RegExp('\\b' + f.w + '\\b', 'i').test(f.ex) && f.w.toLowerCase() !== w.w.toLowerCase(),
       `${tag}: form "${f.w}" of "${w.w}" needs w, pos and an example ex that contains it exactly`)));
@@ -87,15 +87,15 @@ else {
   if (rotating) {
     const want = plan(day.date);
     need(JSON.stringify(parts.map(p => p.part)) === JSON.stringify(want), `uoe: ${day.date} needs exactly parts ${want.join(' + ')} in that order (see node kit/uoe_plan.js ${day.date})`);
-  } else need(parts.length === 4 || parts.length === 5, 'uoe: need 4 parts (5 on 2026-12-04)');
+  } else need(parts.length === 4, 'uoe: need 4 parts');
   // legacy (before rotation): fixed numbering
-  const legacy = { 1: ['mc', 8, 8, 1], 2: ['open', 8, 8, 9], 3: ['wf', 8, 8, 17], 4: ['kwt', 6, 6, 25], 5: ['wf', 8, 10, 31] };
+  const legacy = { 1: ['mc', 8, 8, 1], 2: ['open', 8, 8, 9], 3: ['wf', 8, 8, 17], 4: ['kwt', 6, 6, 25] };
   parts.forEach(p => {
     const spec = rotating ? (PARTS[p.part] && [PARTS[p.part].type, PARTS[p.part].items[0], PARTS[p.part].items[1], next]) : legacy[p.part];
     need(spec && spec[0] === p.type, `uoe part ${p.part}: bad part number or type ${p.type}`); if (!spec || spec[0] !== p.type) return;
     const first = spec[3], n = (p.items || []).length;
     need(p.title && p.task && p.items && n >= spec[1] && n <= spec[2], `uoe part ${p.part}: need title, task and ${spec[1] === spec[2] ? spec[1] : spec[1] + '–' + spec[2]} items`);
-    const needFamily = rotating ? p.part === 3 : p.part === 5;
+    const needFamily = rotating && p.part === 3;
     if (needFamily) (p.items || []).forEach(it => need(it.family && /\(/.test(it.family) && /^Word family: /.test(it.why || ''), `uoe item ${it.n}: needs "family", e.g. "precise (adj) · precisely (adv) · precision (n)", and why starting "Word family: "`));
     (p.items || []).forEach((it, i) => {
       need(it.n === first + i, `uoe part ${p.part}: item numbers should run ${first}…`);
