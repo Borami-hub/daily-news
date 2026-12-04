@@ -63,19 +63,22 @@ Voices (teacher's rule): words and their example sentences always use `af_heart`
 ## Use of English (CAE & TOEFL) — day-level `uoe` (added 2026-11-24, rotating from 2026-12-04)
 
 The day file carries a short Use of English set built on the day's three stories (app only: not in the PDF or the
-podcast). From 2026-12-04 each day has **exactly two parts** chosen by a fixed rotation, so the load stays at about
-15 items. Run `node kit/uoe_plan.js <date>` to see which two parts today needs; the validator enforces it.
+podcast). From 2026-12-04 each day has **exactly three parts**, so every day practises both exams:
 
-- Grammar slot, cycling: Part 1 multiple-choice cloze → Part 2 open cloze → Part 4 key word transformation.
-- Vocabulary slot, alternating: Part 3 word families (CAE word formation from today's key words) / Part 5 Complete the Words (TOEFL).
+- CAE slot, cycling: Part 1 multiple-choice cloze → Part 2 open cloze → Part 4 key word transformation.
+- Word families, every day: Part 3 (CAE word formation from today's key words; also builds TOEFL vocabulary).
+- TOEFL slot, alternating: Part 5 Complete the Words / Part 6 Vocabulary in context.
 
-Number the items 1, 2, 3 … straight through both parts in part order (item numbers must be unique within the day).
+The pattern repeats every 6 days (about 22–28 items a day). Run `node kit/uoe_plan.js <date>` to see today's three
+parts; the validator enforces it.
+
+Number the items 1, 2, 3 … straight through all three parts in part order (item numbers must be unique within the day).
 
 ```
 "uoe": {
   "title": "Use of English · CAE & TOEFL",
   "intro": "one sentence",
-  "parts": [ PART, PART ]          // the two parts from uoe_plan.js, in part order
+  "parts": [ PART, PART, PART ]    // the three parts from uoe_plan.js, in part order
 }
 PART 1  { "part": 1, "type": "mc",   "title": "Multiple-choice cloze", "topic": "...", "task": "...",
           "text": "~150-word original text with gaps {1}…{8}",
@@ -93,10 +96,14 @@ PART 5  { "part": 5, "type": "ctw",  "title": "Complete the Words", "topic": "Al
           "task": "Fill in the missing letters to complete the words in the paragraph.",
           "text": "Scientists say the body cl{n} of most teen{n+1} runs late. …",
           "items": [{ "n", "word": "clock", "ans": ["ock", "clock"], "focus": "Noun · spelling in context", "why": "..." }, … 8–10] }
+PART 6  { "part": 6, "type": "mc",   "title": "Vocabulary in context", "topic": "All three stories",
+          "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+          "text": "… the district STAGGERED {n} its timetable so that … CONDUCTS {n+1} electricity …",
+          "items": [{ "n", "opts": [4 short meanings], "a": 0-3, "focus": "Polysemy · TOEFL vocabulary", "why": "..." }, … 6–8] }
 ```
 
 Rules (all parts): genuine C1/CAE level; all English; `why` = 1–2 sentences explaining the rule.
-- Part 1: exactly one defensible option per gap (check that no distractor also fits); balance the answer letters.
+- Parts 1 and 6: exactly one defensible option per gap (check that no distractor also fits, including near-synonyms such as despite/given); balance the answer letters.
 - Parts 2, 3 and 5: list every acceptable answer in `ans` (lower case; checking ignores case, extra spaces and final punctuation).
 - Part 3 (word families, 词性转换): every `stem` is one of today's `words` (any article) or a member of its family, and the
   answer is a DIFFERENT form (noun ↔ verb ↔ adjective ↔ adverb, prefixes un-/in-/ir-/im-/dis-, suffixes -tion/-ment/-ity/-ence/-acy/-ly).
@@ -108,3 +115,7 @@ Rules (all parts): genuine C1/CAE level; all English; `why` = 1–2 sentences ex
   delete the second half of 8–10 words (for an odd number of letters, keep the shorter half: "clock" → "cl" + "ock"), choosing
   content words, many of them from today's word lists. In `text`, write the given letters immediately before the gap: `cl{9}`.
   `ans` = [missing letters, whole word], both lower case.
+- Part 6 (TOEFL Vocabulary in context): a ~100-word recap paragraph in which each tested word (one of today's words or
+  another useful C1 word from the passages) is written in CAPITALS and followed immediately by its gap `{n}`. Options are
+  short meanings, as in TOEFL reading vocabulary questions; for words with several meanings include the dictionary
+  meaning that does not fit the context as a distractor.

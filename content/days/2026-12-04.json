@@ -2170,7 +2170,7 @@
  ],
  "uoe": {
   "title": "Use of English · CAE & TOEFL",
-  "intro": "Two short tasks on today's stories: a multiple-choice cloze and word families built from today's key words.",
+  "intro": "Three short tasks on today's stories: a CAE multiple-choice cloze, word families from today's key words, and TOEFL Complete the Words.",
   "parts": [
    {
     "part": 1,
@@ -2243,14 +2243,14 @@
      {
       "n": 6,
       "opts": [
-       "despite",
+       "since",
        "given",
        "although",
        "unless"
       ],
       "a": 1,
-      "focus": "Linking word",
-      "why": "'Given' means 'considering', and it can be followed by a noun phrase. 'Although' and 'unless' need a clause; 'despite' gives the wrong meaning."
+      "focus": "Linking word + noun phrase",
+      "why": "'Given' means 'considering' and can be followed by a noun phrase ('given a limited budget'). 'Since', 'although' and 'unless' are conjunctions, so they would need a full clause with a verb."
      },
      {
       "n": 7,
@@ -2387,6 +2387,106 @@
       "focus": "Adjective → noun -ence · CAE & TOEFL",
       "family": "resilient (adj) · resilience (n) · resiliently (adv)",
       "why": "Word family: resilient (adj) · resilience (n) · resiliently (adv). After the adjective 'remarkable' we need a noun: resilience."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "TOEFL task: fill in the missing letters to complete the words in the paragraph.",
+    "text": "Scientists and engineers often succeed by planning ahead. In Las Vegas, high schools now start later because teen{19} have body clocks that run late. Far from Earth, NASA's Europa Clipper borr{20} energy from our planet to gain sp{21} for its long jou{22} to Jupiter, where it will st{23} an icy moon. Back on Earth, tiny tardigrades sur{24} drying out because their ce{25} are densely packed and most of their ribo{26} are switched off in adv{27}.",
+    "items": [
+     {
+      "n": 19,
+      "word": "teenagers",
+      "ans": [
+       "agers",
+       "teenagers"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Plural noun after 'because': teenagers (people aged 13–19)."
+     },
+     {
+      "n": 20,
+      "word": "borrowed",
+      "ans": [
+       "owed",
+       "borrowed"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Past-tense verb, matching the story: the probe borrowed energy from Earth."
+     },
+     {
+      "n": 21,
+      "word": "speed",
+      "ans": [
+       "eed",
+       "speed"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after 'gain': gain speed."
+     },
+     {
+      "n": 22,
+      "word": "journey",
+      "ans": [
+       "rney",
+       "journey"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after 'its long': a long journey."
+     },
+     {
+      "n": 23,
+      "word": "study",
+      "ans": [
+       "udy",
+       "study"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Base verb after 'will': will study."
+     },
+     {
+      "n": 24,
+      "word": "survive",
+      "ans": [
+       "vive",
+       "survive"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Present-tense verb with the plural subject 'tardigrades': survive."
+     },
+     {
+      "n": 25,
+      "word": "cells",
+      "ans": [
+       "lls",
+       "cells"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Plural noun after 'their', matching 'are densely packed'."
+     },
+     {
+      "n": 26,
+      "word": "ribosomes",
+      "ans": [
+       "somes",
+       "ribosomes"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Plural noun from the article: the tiny machines that build proteins."
+     },
+     {
+      "n": 27,
+      "word": "advance",
+      "ans": [
+       "ance",
+       "advance"
+      ],
+      "focus": "Fixed phrase · spelling in context · TOEFL",
+      "why": "Fixed phrase 'in advance' = before something happens."
      }
     ]
    }

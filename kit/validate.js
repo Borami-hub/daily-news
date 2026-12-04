@@ -83,7 +83,7 @@ else {
   const parts = day.uoe.parts || [], ul = [0, 0, 0, 0];
   const { plan, PARTS, ROTATION_START } = require('./uoe_plan.js');
   const rotating = day.date >= ROTATION_START;
-  let next = 1;  // rotating days: item numbers run 1, 2, 3 … through both parts
+  let next = 1;  // rotating days: item numbers run 1, 2, 3 … through all parts
   if (rotating) {
     const want = plan(day.date);
     need(JSON.stringify(parts.map(p => p.part)) === JSON.stringify(want), `uoe: ${day.date} needs exactly parts ${want.join(' + ')} in that order (see node kit/uoe_plan.js ${day.date})`);
@@ -116,7 +116,7 @@ else {
     });
     next = first + n;
   });
-  if (Math.max(...ul) - Math.min(...ul) > 2) warn.push(`uoe part 1 answer letters unbalanced: A${ul[0]} B${ul[1]} C${ul[2]} D${ul[3]}`);
+  if (ul.reduce((x, y) => x + y, 0) >= 8 && Math.max(...ul) - Math.min(...ul) > 2) warn.push(`uoe multiple-choice answer letters unbalanced: A${ul[0]} B${ul[1]} C${ul[2]} D${ul[3]}`);
   if (/[一-鿿]/.test(JSON.stringify(day.uoe))) warn.push('Chinese characters found in uoe (app is English-only)');
 }
 const lv = Object.values(letters);
