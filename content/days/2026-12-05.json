@@ -1,0 +1,2540 @@
+{
+ "date": "2026-12-05",
+ "headline": "Ships, Secret Code and a Living Ladder: When Should We Work Together?",
+ "teaser": "Should ships pay for the pollution they cause? Should the most powerful AI be shared with everyone? And can two gorillas who are not friends still make a great team?",
+ "articles": [
+  {
+   "id": "n20261205-1",
+   "topic": "Environment",
+   "title": "Countries Delay the World's First Carbon Fee on Shipping — Again",
+   "dek": "Ships produce nearly 3% of the world's greenhouse gases. Should they pay for it now, or is a slower deal that more countries accept the wiser path?",
+   "sources": [
+    {
+     "name": "AP (via KSAT), 4 Dec 2026",
+     "url": "https://www.ksat.com/business/2026/12/04/countries-again-delay-decision-on-global-fee-for-shipping-emissions/"
+    },
+    {
+     "name": "Reuters (via MarineLink), 4 Dec 2026",
+     "url": "https://www.marinelink.com/news/us-threatens-shipping-sanctions-global-544788"
+    }
+   ],
+   "paras": [
+    "From the phone in your pocket to the bananas in the supermarket, much of what you own travelled on a ship. Global shipping carries most of the world's traded goods, and it does so mainly by burning heavy fossil fuels. As a result, the world's fleet produces nearly 3 percent of global greenhouse gas emissions. On Friday, December 4, governments meeting at the International Maritime Organization (IMO) in London had a chance to start changing that. Instead, for the second time in just over a year, they postponed a decision.",
+    "The plan on the table, known as the Net Zero Framework, was approved in draft form in April 2025. It has two main parts. The first is a marine fuel standard that would become stricter over time, pushing shipowners toward cleaner fuels. The second, and more controversial, is a fee: ships would pay for each ton of greenhouse gases they emit above an allowable limit. If adopted, it would be the world's first global carbon fee. Supporters say the money, which could reach tens of billions of dollars a year, would help pay for cleaner ships and support the countries most exposed to climate change.",
+    "The obstacles are largely political. In October 2025, after the United States threatened sanctions and visa restrictions against countries that backed the fee, governments approved a motion from Saudi Arabia, a major oil producer, to delay adoption by a year. This week, according to Reuters, the head of the US Federal Maritime Commission warned major flag states, the countries where large numbers of ships are registered, that supporting the original proposal could cost them \"billions of dollars.\" Saudi Arabia, meanwhile, has offered an alternative: instead of paying a fee, shipowners could invest directly in projects that cut emissions. A decision has now been pushed into next year, so the rules could not take effect before 2029, two years later than planned.",
+    "For many small island nations, the delay feels like a betrayal. Simon Kofe, the transport minister of Tuvalu, a Pacific nation of low-lying islands threatened by rising seas, called the week disappointing and said his country refused to be \"held hostage to the profits and interests of petrostates.\" He said Tuvalu might take the fight elsewhere, including to the International Court of Justice. Fanny Devaux of the campaign group Transport & Environment pointed out that large ships last about 25 years, so vessels ordered today will still be sailing close to 2050, the IMO's target date for net-zero emissions. Every year of delay, she argued, risks locking the fleet into fossil fuels for another generation.",
+    "Opponents of the fee see the issue differently. Some argue that a global charge would raise transport costs, and that those costs would eventually be passed on to consumers, including people in poorer countries that import much of their food and fuel. Others question whether an international body like the IMO should be able to impose what they describe as a global tax. From this perspective, letting companies choose their own emission-cutting investments is a more flexible and less costly route to the same goal.",
+    "Parts of the shipping industry, however, are not afraid of rules. Håkan Agnevall, chief executive of the Finnish engine maker Wärtsilä, said the technology needed already exists and keeps improving, so the delay affects the speed of progress more than its direction. As of June 2026, more than 100 large cargo ships had been fitted with sails, rotors or other equipment that harnesses the wind. Yet Jan Rindbo, head of the Danish shipping company Norden, warned that without real incentives to move away from business as usual, the necessary change may not happen.",
+    "The case for a single global rule rests partly on how shipping works. A ship may refuel in Rotterdam, unload in Singapore and pick up new cargo in Brazil. If each region sets its own standards, a shipowner who pays extra for cleaner fuel in one port might receive no credit in the next. Fuel producers face a similar problem: before they build expensive plants for low-carbon fuels, they need long-term contracts from buyers, and those buyers want certainty about the rules. In other words, uncertainty is itself a cost.",
+    "IMO Secretary-General Arsenio Dominguez insisted that the talks had made \"tangible progress\" and brought the world \"one step closer\" to a framework. Whether that is reassurance or wishful thinking depends on whom you ask. The delay came only weeks after the COP31 climate talks in Turkey ended without a breakthrough. Seen one way, a slower deal that most countries accept may last longer than a rushed one. Seen another, as one campaigner put it, \"Delay is the new denial.\" The real test will come next year, when governments must decide whether the first global price on carbon will finally set sail."
+   ],
+   "words": [
+    {
+     "w": "postpone",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/poʊstˈpoʊn/",
+     "syl": [
+      "post",
+      "pone"
+     ],
+     "def": "to move an event or decision to a later time",
+     "ex": "The school had to postpone the sports day because of heavy rain.",
+     "forms": [
+      {
+       "w": "postponement",
+       "pos": "noun",
+       "ex": "The postponement of the exam gave us an extra week to revise."
+      }
+     ]
+    },
+    {
+     "w": "controversial",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌkɑːntrəˈvɜːrʃl/",
+     "syl": [
+      "con",
+      "tro",
+      "ver",
+      "sial"
+     ],
+     "def": "causing a lot of public disagreement",
+     "ex": "Banning phones at lunchtime was a controversial decision at our school.",
+     "forms": [
+      {
+       "w": "controversy",
+       "pos": "noun",
+       "ex": "The new rule caused a lot of controversy among parents."
+      }
+     ]
+    },
+    {
+     "w": "sanction",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsæŋkʃn/",
+     "syl": [
+      "sanc",
+      "tion"
+     ],
+     "def": "an official penalty, often economic, used to force a country to obey a rule",
+     "ex": "The government warned that it would introduce a new sanction on imported steel.",
+     "forms": []
+    },
+    {
+     "w": "impose",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪmˈpoʊz/",
+     "syl": [
+      "im",
+      "pose"
+     ],
+     "def": "to officially force a rule, tax or punishment on people",
+     "ex": "The city decided to impose a charge on cars entering the centre.",
+     "forms": [
+      {
+       "w": "imposition",
+       "pos": "noun",
+       "ex": "Many shop owners saw the new tax as an unfair imposition."
+      }
+     ]
+    },
+    {
+     "w": "incentive",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ɪnˈsentɪv/",
+     "syl": [
+      "in",
+      "cen",
+      "tive"
+     ],
+     "def": "something that encourages a person or company to do something",
+     "ex": "Free bus passes are an incentive for students to leave their bikes at home.",
+     "forms": [
+      {
+       "w": "incentivize",
+       "pos": "verb",
+       "ex": "Lower prices could incentivize families to buy electric cars."
+      }
+     ]
+    },
+    {
+     "w": "obstacle",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈɑːbstəkl/",
+     "syl": [
+      "ob",
+      "sta",
+      "cle"
+     ],
+     "def": "something that blocks progress or makes it difficult",
+     "ex": "Cost is the biggest obstacle to building more solar farms.",
+     "forms": []
+    },
+    {
+     "w": "emission",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/iˈmɪʃn/",
+     "syl": [
+      "e",
+      "mis",
+      "sion"
+     ],
+     "def": "gas or other material sent into the air, especially pollution",
+     "ex": "Planting trees alone cannot cancel out every emission from a factory.",
+     "forms": [
+      {
+       "w": "emit",
+       "pos": "verb",
+       "ex": "Old cars emit far more smoke than new ones."
+      }
+     ]
+    },
+    {
+     "w": "fleet",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/fliːt/",
+     "syl": [
+      "fleet"
+     ],
+     "def": "all the ships, planes or vehicles owned by a country or company",
+     "ex": "The taxi company is replacing its whole fleet with electric cars.",
+     "forms": []
+    },
+    {
+     "w": "harness",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈhɑːrnɪs/",
+     "syl": [
+      "har",
+      "ness"
+     ],
+     "def": "to control and use the energy of something natural, such as wind or water",
+     "ex": "Engineers want to harness the power of ocean waves to make electricity.",
+     "forms": []
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "As a result, the world's fleet produces nearly 3 percent of global greenhouse gas emissions.",
+     "kind": "Cause → effect",
+     "note": "\"As a result\" links burning fossil fuels to the key number; TOEFL often tests cause-effect signals like this."
+    },
+    {
+     "para": 2,
+     "text": "The second, and more controversial, is a fee: ships would pay for each ton of greenhouse gases they emit above an allowable limit.",
+     "kind": "Key details",
+     "note": "The colon introduces a definition. Notice the condition \"above an allowable limit\": ships would not pay for every ton."
+    },
+    {
+     "para": 3,
+     "text": "The obstacles are largely political.",
+     "kind": "Topic sentence",
+     "note": "A short topic sentence that controls the whole paragraph: every detail after it is an example of political pressure."
+    },
+    {
+     "para": 5,
+     "text": "From this perspective, letting companies choose their own emission-cutting investments is a more flexible and less costly route to the same goal.",
+     "kind": "Author's view",
+     "note": "\"From this perspective\" signals the opponents' view, not the author's own; TOEFL inference questions test whose opinion is being reported."
+    },
+    {
+     "para": 7,
+     "text": "In other words, uncertainty is itself a cost.",
+     "kind": "Interpretation",
+     "note": "\"In other words\" restates the paragraph's argument in one short line, a perfect sentence for a summary."
+    },
+    {
+     "para": 8,
+     "text": "Seen one way, a slower deal that most countries accept may last longer than a rushed one.",
+     "kind": "Critical thinking",
+     "note": "\"Seen one way… Seen another…\" presents two sides; the modal \"may\" shows hedging."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word \"backed\" in paragraph 3 is closest in meaning to",
+     "opts": [
+      "moved away from",
+      "bet money on",
+      "supported",
+      "paid for"
+     ],
+     "a": 2,
+     "why": "The United States threatened countries that \"backed the fee\", meaning countries that supported it. Threats only make sense against supporters of the plan.",
+     "evidence": "countries that backed the fee",
+     "optWhy": [
+      "Wrong. \"Back away\" or \"back off\" means to move away, but \"backed the fee\" has no \"away\"; the US would not threaten countries that were retreating from the plan it opposed.",
+      "Wrong. \"Back\" can mean to bet on a horse or team, but no gambling is involved; the countries were taking a political position on the fee.",
+      "Correct. To back a plan is to support it: the US threatened \"countries that backed the fee\" because they were in favour of it.",
+      "Wrong. Under the plan, ships, not countries, would pay the fee (paragraph 2: \"ships would pay for each ton\"), so \"paid for\" does not fit."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "In October 2025, after the United States threatened sanctions and visa restrictions against countries that backed the fee, governments approved a motion from Saudi Arabia, a major oil producer, to delay adoption by a year.",
+       "hl": "countries that backed the fee"
+      },
+      {
+       "para": 2,
+       "text": "The second, and more controversial, is a fee: ships would pay for each ton of greenhouse gases they emit above an allowable limit.",
+       "hl": "ships would pay"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Read the whole sentence in paragraph 3 about the US threats in October 2025."
+      },
+      {
+       "t": "Use the context",
+       "x": "The US opposed the fee, so it threatened the countries that were in favour of it."
+      },
+      {
+       "t": "Check the traps",
+       "x": "Reject other meanings of \"back\" (move away, bet on) and \"paid for\", because ships, not countries, would pay."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what would the Net Zero Framework do?",
+     "opts": [
+      "Charge ships for gases above a permitted level and slowly tighten fuel rules",
+      "Charge ships for every ton of greenhouse gas they produce, starting in April 2025",
+      "Require shipowners to replace their engines with wind-powered equipment right away",
+      "Allow the countries most exposed to climate change to pay a lower fee than others"
+     ],
+     "a": 0,
+     "why": "Paragraph 2 lists two parts: a fuel standard that \"would become stricter over time\" and a fee for greenhouse gases emitted \"above an allowable limit\".",
+     "evidence": "ships would pay for each ton of greenhouse gases they emit above an allowable limit",
+     "optWhy": [
+      "Correct. \"Greenhouse gases they emit above an allowable limit\" = \"gases above a permitted level\", and \"would become stricter over time\" = \"slowly tighten fuel rules\".",
+      "Wrong (detail changed). Ships would pay only for emissions \"above an allowable limit\", not for every ton, and April 2025 is when the draft was approved, not when charges start.",
+      "Wrong (not stated / too extreme). Wind equipment appears in paragraph 6 as something some ships already use; the framework does not require it, and nothing says \"right away\".",
+      "Wrong (detail twisted). The exposed countries would receive support from the money (\"support the countries most exposed\"); nothing says they would pay a lower fee."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The first is a marine fuel standard that would become stricter over time, pushing shipowners toward cleaner fuels.",
+       "hl": "would become stricter over time"
+      },
+      {
+       "para": 2,
+       "text": "The second, and more controversial, is a fee: ships would pay for each ton of greenhouse gases they emit above an allowable limit.",
+       "hl": "above an allowable limit"
+      },
+      {
+       "para": 6,
+       "text": "As of June 2026, more than 100 large cargo ships had been fitted with sails, rotors or other equipment that harnesses the wind.",
+       "hl": "sails, rotors or other equipment"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the two parts",
+       "x": "Paragraph 2 says the plan \"has two main parts\": a fuel standard and a fee."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Look for an option that keeps the condition \"above an allowable limit\" and the idea of rules growing stricter."
+      },
+      {
+       "t": "Rule out",
+       "x": "B drops the limit, C borrows wind power from paragraph 6, D reverses who gets help."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following are true EXCEPT:",
+     "opts": [
+      "Tuvalu is a Pacific country whose land is at risk from rising seas.",
+      "Simon Kofe raised the possibility of bringing the issue before an international court.",
+      "Large ships usually stay in service for roughly a quarter of a century.",
+      "Fanny Devaux expects ships ordered today to be retired long before 2050."
+     ],
+     "a": 3,
+     "why": "Devaux said ships last about 25 years, so vessels ordered today \"will still be sailing close to 2050\". Option D says the opposite.",
+     "evidence": "vessels ordered today will still be sailing close to 2050",
+     "optWhy": [
+      "True, so not the answer: \"a Pacific nation of low-lying islands threatened by rising seas\".",
+      "True, so not the answer: Kofe \"said Tuvalu might take the fight elsewhere, including to the International Court of Justice\".",
+      "True, so not the answer: \"large ships last about 25 years\", and 25 years is a quarter of a century.",
+      "Correct (this is the false statement). Devaux said ships ordered today \"will still be sailing close to 2050\", the opposite of being retired long before then."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Fanny Devaux of the campaign group Transport & Environment pointed out that large ships last about 25 years, so vessels ordered today will still be sailing close to 2050, the IMO's target date for net-zero emissions.",
+       "hl": "will still be sailing close to 2050"
+      },
+      {
+       "para": 4,
+       "text": "He said Tuvalu might take the fight elsewhere, including to the International Court of Justice.",
+       "hl": "International Court of Justice"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Check each option",
+       "x": "For an EXCEPT question, find each option in paragraph 4 and tick the ones that are stated."
+      },
+      {
+       "t": "Watch the numbers",
+       "x": "\"About 25 years\" = \"a quarter of a century\"; ships ordered now will still sail near 2050."
+      },
+      {
+       "t": "Pick the contradiction",
+       "x": "Only D contradicts the text, so D is the answer."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about Håkan Agnevall's view of the delay?",
+     "opts": [
+      "He thinks it will stop the industry from cutting emissions at all.",
+      "He thinks cleaner shipping will still come, though maybe more slowly.",
+      "He thinks wind power is the only realistic option for large cargo ships.",
+      "He agrees with Jan Rindbo that change will not happen without incentives."
+     ],
+     "a": 1,
+     "why": "Agnevall said the delay \"affects the speed of progress more than its direction\": the industry is still heading the same way, just possibly more slowly.",
+     "evidence": "the delay affects the speed of progress more than its direction",
+     "optWhy": [
+      "Wrong (contradiction). He said the delay affects speed, not direction, and that the technology \"already exists and keeps improving\", so progress will not stop.",
+      "Correct. \"Affects the speed of progress more than its direction\" = the change continues (same direction) but perhaps more slowly (speed).",
+      "Wrong (wrong speaker, too extreme). The wind-ship figure is a fact given by the author, not Agnevall's opinion, and nobody calls wind \"the only\" option.",
+      "Wrong (wrong person). The warning about incentives comes from Rindbo and is introduced with \"Yet\", which signals a contrast with Agnevall."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Håkan Agnevall, chief executive of the Finnish engine maker Wärtsilä, said the technology needed already exists and keeps improving, so the delay affects the speed of progress more than its direction.",
+       "hl": "affects the speed of progress more than its direction"
+      },
+      {
+       "para": 6,
+       "text": "Yet Jan Rindbo, head of the Danish shipping company Norden, warned that without real incentives to move away from business as usual, the necessary change may not happen.",
+       "hl": "Yet Jan Rindbo"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find Agnevall",
+       "x": "Locate his sentence in paragraph 6 and separate it from Rindbo's."
+      },
+      {
+       "t": "Infer from speed vs direction",
+       "x": "If direction is unchanged but speed is affected, progress continues more slowly."
+      },
+      {
+       "t": "Rule out",
+       "x": "A contradicts him, C uses the author's fact, D belongs to Rindbo (\"Yet\" shows contrast)."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 7,
+     "q": "Why does the author mention Rotterdam, Singapore and Brazil in paragraph 7?",
+     "opts": [
+      "To show how rules that differ by region could cause problems for shipowners",
+      "To name the ports that would be responsible for collecting the new carbon fee",
+      "To suggest that cleaner fuel is already sold in most of the world's ports",
+      "To compare the amount of pollution caused by ships on three continents"
+     ],
+     "a": 0,
+     "why": "The three places show that one ship visits many regions, which leads to the point that different regional standards might give \"no credit in the next\" port.",
+     "evidence": "A ship may refuel in Rotterdam, unload in Singapore and pick up new cargo in Brazil.",
+     "optWhy": [
+      "Correct. The example of one voyage through three regions sets up the next sentence: if each region has its own standards, a shipowner \"might receive no credit in the next\" port.",
+      "Wrong (not mentioned). The passage never says which ports would collect the fee.",
+      "Wrong (not stated). The paragraph says fuel producers still need long-term contracts before building plants, which suggests cleaner fuel is not yet widely available.",
+      "Wrong (not the purpose). No pollution figures for Europe, Asia or South America are given."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "A ship may refuel in Rotterdam, unload in Singapore and pick up new cargo in Brazil.",
+       "hl": "Rotterdam, unload in Singapore"
+      },
+      {
+       "para": 7,
+       "text": "If each region sets its own standards, a shipowner who pays extra for cleaner fuel in one port might receive no credit in the next.",
+       "hl": "might receive no credit in the next"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read around the example",
+       "x": "Look at the sentence before (topic: why one global rule) and after (different regional standards)."
+      },
+      {
+       "t": "Ask what it proves",
+       "x": "One voyage crosses several regions, so different rules would clash."
+      },
+      {
+       "t": "Rule out",
+       "x": "B, C and D add ideas the paragraph never discusses."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 3,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 3? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "This week, according to Reuters, the head of the US Federal Maritime Commission warned major flag states, the countries where large numbers of ships are registered, that supporting the original proposal could cost them \"billions of dollars.\"",
+     "opts": [
+      "Reuters reported that major flag states had warned the United States that the original proposal would cost it billions of dollars.",
+      "The US Federal Maritime Commission said it would spend billions of dollars to help more ships register in major flag states.",
+      "A senior US official reportedly told countries where many ships are registered that backing the plan could be very costly.",
+      "According to Reuters, the original proposal would raise billions of dollars for the countries where large numbers of ships are registered."
+     ],
+     "a": 2,
+     "why": "The essential meaning: a US official (head of the FMC) warned flag states that supporting the plan could cost them billions. Option C keeps the speaker, the listener and the warning.",
+     "evidence": "supporting the original proposal could cost them \"billions of dollars.\"",
+     "optWhy": [
+      "Wrong (roles reversed). The US official warned the flag states, not the other way round, and the cost would fall on the flag states, not on the US.",
+      "Wrong (meaning changed). Nobody offered to spend money; the \"billions\" is a possible cost used as a threat.",
+      "Correct. \"The head of the US Federal Maritime Commission\" = \"a senior US official\", \"warned\" = \"told… could be very costly\", \"supporting the original proposal\" = \"backing the plan\".",
+      "Wrong (meaning changed). The billions are a cost to the flag states, not money they would receive."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "This week, according to Reuters, the head of the US Federal Maritime Commission warned major flag states, the countries where large numbers of ships are registered, that supporting the original proposal could cost them \"billions of dollars.\"",
+       "hl": "could cost them \"billions of dollars.\""
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find who warns whom",
+       "x": "Subject: the head of the US FMC; object: major flag states."
+      },
+      {
+       "t": "Keep the core message",
+       "x": "Supporting the proposal could cost the flag states billions; the phrase between commas only explains \"flag states\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "A reverses the roles, B and D turn a cost into money spent or received."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261205-1-k1",
+     "tag": "The numbers",
+     "fact": "Shipping produces nearly 3% of global greenhouse gas emissions.",
+     "q": "About how much of the world's greenhouse gas emissions come from shipping?",
+     "opts": [
+      "Nearly 3%",
+      "About 13%",
+      "Almost 30%"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261205-1-k2",
+     "tag": "The plan",
+     "fact": "The Net Zero Framework combines a stricter fuel standard with a fee on emissions above an allowable limit.",
+     "q": "What would ships pay for under the plan?",
+     "opts": [
+      "Every ton of fuel they buy",
+      "Greenhouse gases above an allowable limit",
+      "Each port they visit"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-1-k3",
+     "tag": "The delay",
+     "fact": "After US pressure and a Saudi alternative, the decision was pushed into next year, so the rules cannot start before 2029.",
+     "q": "What is the earliest year the rules could now take effect?",
+     "opts": [
+      "2027",
+      "2029",
+      "2050"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-1-k4",
+     "tag": "Why hurry",
+     "fact": "Large ships last about 25 years, so ships ordered today will still sail near 2050.",
+     "q": "Why do campaigners say delay is dangerous?",
+     "opts": [
+      "Fuel will run out by 2030",
+      "Ships ordered now will still be sailing around 2050",
+      "Ports will close without the fee"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-1-k5",
+     "tag": "Global rules",
+     "fact": "Different regional rules could mean a shipowner gets no credit for cleaner fuel in the next port.",
+     "q": "What problem would different regional rules cause?",
+     "opts": [
+      "Ships would sail more slowly",
+      "Cleaner fuel might earn no credit in the next port",
+      "Ships could not refuel abroad"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Shipping carbon fee",
+    "question": "Should ships pay for their emissions now?",
+    "branches": [
+     {
+      "title": "The plan",
+      "paras": "1–2",
+      "blanks": [
+       "nearly 3% of emissions",
+       "fee above an allowable limit"
+      ],
+      "kps": [
+       "n20261205-1-k1",
+       "n20261205-1-k2"
+      ]
+     },
+     {
+      "title": "The delay",
+      "paras": "3",
+      "blanks": [
+       "US threatened sanctions",
+       "Saudi direct-investment alternative"
+      ],
+      "kps": [
+       "n20261205-1-k3"
+      ]
+     },
+     {
+      "title": "Two sides",
+      "paras": "4–6",
+      "blanks": [
+       "ships last about 25 years",
+       "costs passed on to consumers"
+      ],
+      "kps": [
+       "n20261205-1-k4"
+      ]
+     },
+     {
+      "title": "Why global",
+      "paras": "7–8",
+      "blanks": [
+       "no credit in the next port"
+      ],
+      "kps": [
+       "n20261205-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "fee charged on every passenger",
+     "rules adopted this week"
+    ]
+   },
+   "summary": {
+    "intro": "Governments at the IMO have again delayed a global fee on shipping emissions.",
+    "model": "Governments again delayed the first global carbon fee on shipping because of political pressure and a rival Saudi plan. While island nations and campaigners warn that delay locks in fossil fuels, opponents fear higher costs, so the real decision now comes next year.",
+    "options": [
+     {
+      "t": "A plan to charge ships for emissions above a limit and to tighten fuel rules has been postponed for a second time.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the news and the content of the plan (paragraphs 1–2).",
+      "para": 2,
+      "evidence": "known as the Net Zero Framework"
+     },
+     {
+      "t": "Political pressure from the United States and an alternative from Saudi Arabia have slowed the agreement.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraph 3 explains why the plan was delayed.",
+      "para": 3,
+      "evidence": "The obstacles are largely political."
+     },
+     {
+      "t": "Supporters say delay locks ships into fossil fuels, while opponents worry about costs and an international tax.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 4–5 give the two main sides of the debate.",
+      "para": 5,
+      "evidence": "Opponents of the fee see the issue differently."
+     },
+     {
+      "t": "A ship may refuel in Rotterdam and unload in Singapore.",
+      "ok": false,
+      "type": "detail",
+      "why": "This is only an example used in paragraph 7, too minor for a summary.",
+      "para": 7,
+      "evidence": "A ship may refuel in Rotterdam"
+     },
+     {
+      "t": "Most shipping companies have already switched to low-carbon fuels.",
+      "ok": false,
+      "type": "not",
+      "why": "The passage never says this; it says fuel producers still need contracts before building plants.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The IMO adopted the fee but delayed collecting the money until 2029.",
+      "ok": false,
+      "type": "contra",
+      "why": "The fee was not adopted; the decision itself was pushed into next year.",
+      "para": 3,
+      "evidence": "A decision has now been pushed into next year"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think every country should follow the same strict global rules to fight climate change, even if it is costly for some. Others think each country should be free to choose its own way and its own speed. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "State your view; give one reason about fairness (rich vs poor countries) and one about effectiveness (global rules vs regional rules); finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we have been discussing how the world can cut emissions from industries that cross borders, such as shipping. At the International Maritime Organization, countries have again delayed a global fee on ships' greenhouse gases. Supporters say a global price is the only way to change the industry quickly. Opponents say it would raise costs, especially for poorer countries. Should the world introduce a global carbon fee on shipping now, even if not every country agrees? Why or why not?\nMaya: \"Yes. Ships last about 25 years, so every year we wait means more ships running on fossil fuels until 2050. Some countries will always complain, but the money could help the islands that are suffering most from rising seas.\"\nLucas: \"I'm not so sure. If the fee raises the price of food and fuel, poor families in importing countries will pay the most. A deal that most countries accept, even if it is slower, is better than one that falls apart.\"",
+    "steps": [
+     "State your position in your first sentence.",
+     "Support it with a fact from the passage, such as the 25-year life of ships or the 3% figure.",
+     "Respond to Maya or Lucas by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "n20261205-2",
+   "topic": "Technology",
+   "title": "DeepSeek Says It May Stop Giving Away Its Most Powerful AI Models",
+   "dek": "Open AI models help researchers everywhere, but once they are released they can never be taken back. Who should decide when sharing becomes too dangerous?",
+   "sources": [
+    {
+     "name": "Bloomberg (via The Star), 4 Dec 2026",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues"
+    },
+    {
+     "name": "Bloomberg, 3 Dec 2026",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+    }
+   ],
+   "paras": [
+    "When the Chinese start-up DeepSeek released its R1 model in January 2025, it did something that surprised much of the technology world: it gave the model away. Anyone could download the model's \"weights,\" the billions of numerical settings an AI system learns during training, and run it on their own computers under a permissive open licence. That openness helped turn DeepSeek into a household name and made it a symbol of what is called open-weight AI. Now the company says that, for its most capable future models, the door may stay closed.",
+    "On December 3, DeepSeek published a summary of a new policy for managing what it calls systemic risks. The document identifies four categories of serious danger: cyber-offence, meaning help with hacking and cyberattacks; chemical and biological threats; harmful manipulation of people; and loss of control, the risk that humans can no longer reliably guide, modify or shut down a system. Each new model is to be tested in each area and placed in one of three tiers. For a model in the highest tier, open-weight release \"may not proceed unless the red-line analysis concludes with an internally documented margin of safety.\" In other words, showing that a model falls just short of being dangerous would not be enough; the company wants a clear buffer.",
+    "The reason for this caution lies in what happens after a model is downloaded. When people use an AI through a company's website or app, the company can add filters that refuse harmful requests and can watch for misuse. Downloaded weights, however, travel without those safeguards. A skilled user can run the model privately, change its settings and even remove its built-in refusals. For that reason, DeepSeek says it will test every candidate for open release with its service-level protections switched off, evaluating, in effect, the bare model that an attacker would actually receive.",
+    "DeepSeek is not acting alone. Other leading Chinese developers, including Alibaba and Tencent, have recently released advanced models with reduced offensive cyber capabilities and have described their own measures against misuse. The shift is notable because Chinese companies had become some of the most important suppliers of open-weight AI; Alibaba's Qwen family, for example, is among the most downloaded open-weight model families in the world. DeepSeek's policy also gives a central role to an internal ethics committee, whose approval is required before stronger models can be released openly.",
+    "Supporters of open AI argue that this trend carries real costs. Open weights allow university researchers, small companies and developers in poorer countries to study and build on advanced systems without paying a large company for access. They also allow outside experts to inspect a model for flaws, which can make AI safer rather than more dangerous. Organisations that handle sensitive information, such as hospitals, often prefer to run models on their own computers so that private data never leaves the building. DeepSeek itself lists faster research, transparency and local control of data among the reasons it remains committed to open release.",
+    "Those who welcome the change reply that some abilities are simply too risky to hand to everyone. Once weights are published, they cannot be recalled: if a dangerous ability is discovered later, there is no way to take the model back from the thousands of people who have copied it. A company running a model as an online service, by contrast, can update its filters or withdraw access overnight. Seen this way, keeping the strongest models behind a controlled gate is less about secrecy than about keeping the power to correct mistakes.",
+    "Still, the policy raises difficult questions about who decides. The summary does not publish the test scores or threshold values behind each tier, and the company admits that its red lines \"rest principally on expert judgment in frontier safety and on emerging international discussion\" rather than on settled law. Critics may worry that safety could become a convenient excuse to keep the most valuable models private, concentrating power in the hands of a few large firms. Others point out that, without global rules, voluntary commitments by companies may be the best protection currently available.",
+    "For now, nothing has actually been withheld. DeepSeek has not named any model it has decided to keep closed, and it says it will publish a \"model card\" explaining the safety testing and the release decision for each general-purpose model. The first real test will come when the company builds a model close to the frontier of what AI can do. At that moment, the tension at the heart of modern AI, between sharing knowledge widely and preventing its misuse, will no longer be a debate on paper but a decision with consequences."
+   ],
+   "words": [
+    {
+     "w": "permissive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/pərˈmɪsɪv/",
+     "syl": [
+      "per",
+      "mis",
+      "sive"
+     ],
+     "def": "allowing a lot of freedom, with few rules or limits",
+     "ex": "The park has a permissive policy that lets visitors walk on the grass.",
+     "forms": [
+      {
+       "w": "permission",
+       "pos": "noun",
+       "ex": "You need your parents' permission to join the trip."
+      },
+      {
+       "w": "permit",
+       "pos": "verb",
+       "ex": "The rules do not permit phones during the exam."
+      }
+     ]
+    },
+    {
+     "w": "manipulation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/məˌnɪpjuˈleɪʃn/",
+     "syl": [
+      "ma",
+      "nip",
+      "u",
+      "la",
+      "tion"
+     ],
+     "def": "the act of controlling or influencing people in a clever or dishonest way",
+     "ex": "The advert was a clear example of manipulation, playing on young people's fears.",
+     "forms": [
+      {
+       "w": "manipulate",
+       "pos": "verb",
+       "ex": "Some apps are designed to manipulate users into scrolling for hours."
+      }
+     ]
+    },
+    {
+     "w": "evaluate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪˈvæljueɪt/",
+     "syl": [
+      "e",
+      "val",
+      "u",
+      "ate"
+     ],
+     "def": "to judge how good, useful or dangerous something is after examining it",
+     "ex": "Teachers will evaluate each project on creativity and accuracy.",
+     "forms": [
+      {
+       "w": "evaluation",
+       "pos": "noun",
+       "ex": "The new medicine passed a careful evaluation before it went on sale."
+      }
+     ]
+    },
+    {
+     "w": "safeguard",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈseɪfɡɑːrd/",
+     "syl": [
+      "safe",
+      "guard"
+     ],
+     "def": "a rule or system that protects people from harm or loss",
+     "ex": "Two-step login is a simple safeguard against stolen passwords.",
+     "forms": []
+    },
+    {
+     "w": "recall",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈkɔːl/",
+     "syl": [
+      "re",
+      "call"
+     ],
+     "def": "to officially ask for something to be returned, often because it is faulty or dangerous",
+     "ex": "The company had to recall thousands of toys with loose parts.",
+     "forms": []
+    },
+    {
+     "w": "threshold",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈθreʃhoʊld/",
+     "syl": [
+      "thresh",
+      "old"
+     ],
+     "def": "the level or point at which something starts to happen or change",
+     "ex": "Pain has a different threshold for every person.",
+     "forms": []
+    },
+    {
+     "w": "voluntary",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvɑːlənteri/",
+     "syl": [
+      "vol",
+      "un",
+      "tar",
+      "y"
+     ],
+     "def": "done because you choose to, not because a law forces you",
+     "ex": "Joining the school choir is voluntary, but most students take part.",
+     "forms": [
+      {
+       "w": "voluntarily",
+       "pos": "adverb",
+       "ex": "He voluntarily gave up his seat to an older passenger."
+      },
+      {
+       "w": "volunteer",
+       "pos": "noun",
+       "ex": "Every volunteer at the beach clean-up received a free T-shirt."
+      }
+     ]
+    },
+    {
+     "w": "transparency",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/trænsˈpærənsi/",
+     "syl": [
+      "trans",
+      "par",
+      "en",
+      "cy"
+     ],
+     "def": "the quality of being open and honest about how decisions are made",
+     "ex": "Students asked for more transparency about how prizes are chosen.",
+     "forms": [
+      {
+       "w": "transparent",
+       "pos": "adjective",
+       "ex": "The club tried to be transparent about how it spent its money."
+      }
+     ]
+    },
+    {
+     "w": "misuse",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌmɪsˈjuːs/",
+     "syl": [
+      "mis",
+      "use"
+     ],
+     "def": "the use of something in a wrong, harmful or dishonest way",
+     "ex": "The website bans the misuse of other people's photos.",
+     "forms": []
+    },
+    {
+     "w": "frontier",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/frʌnˈtɪr/",
+     "syl": [
+      "fron",
+      "tier"
+     ],
+     "def": "the most advanced point of knowledge or technology in a field",
+     "ex": "Quantum computing is at the frontier of modern science.",
+     "forms": []
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Now the company says that, for its most capable future models, the door may stay closed.",
+     "kind": "Main idea",
+     "note": "The contrast word \"Now\" turns the history in paragraph 1 into the news: open in the past, possibly closed in the future."
+    },
+    {
+     "para": 2,
+     "text": "In other words, showing that a model falls just short of being dangerous would not be enough; the company wants a clear buffer.",
+     "kind": "Interpretation",
+     "note": "\"In other words\" explains a difficult quotation in simple language; TOEFL often tests this restating move."
+    },
+    {
+     "para": 3,
+     "text": "Downloaded weights, however, travel without those safeguards.",
+     "kind": "Cause → effect",
+     "note": "The key reason for the whole policy; \"however\" contrasts website use (with filters) with downloads (without them)."
+    },
+    {
+     "para": 5,
+     "text": "Supporters of open AI argue that this trend carries real costs.",
+     "kind": "Topic sentence",
+     "note": "Signals the first side of the debate; the paragraph then lists three benefits of open weights."
+    },
+    {
+     "para": 6,
+     "text": "Once weights are published, they cannot be recalled: if a dangerous ability is discovered later, there is no way to take the model back from the thousands of people who have copied it.",
+     "kind": "Cause → effect",
+     "note": "The strongest argument for caution: release cannot be undone. The colon introduces the explanation."
+    },
+    {
+     "para": 7,
+     "text": "Still, the policy raises difficult questions about who decides.",
+     "kind": "Critical thinking",
+     "note": "\"Still\" introduces a concession; the author now questions self-regulation by companies."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 6,
+     "q": "The word \"recalled\" in paragraph 6 is closest in meaning to",
+     "opts": [
+      "remembered",
+      "taken back",
+      "repeated",
+      "reported"
+     ],
+     "a": 1,
+     "why": "The sentence explains itself: weights \"cannot be recalled\" because \"there is no way to take the model back\".",
+     "evidence": "they cannot be recalled",
+     "optWhy": [
+      "Wrong (other meaning of the word). \"Recall\" often means remember, but people do not \"remember\" weights; the next words explain \"no way to take the model back\".",
+      "Correct. After the colon the author restates it: \"there is no way to take the model back from the thousands of people who have copied it\".",
+      "Wrong. Nothing about repeating a release is mentioned; the problem is that a release cannot be undone.",
+      "Wrong. Reporting a model is not the issue; the paragraph contrasts published weights with a service that can \"withdraw access overnight\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Once weights are published, they cannot be recalled: if a dangerous ability is discovered later, there is no way to take the model back from the thousands of people who have copied it.",
+       "hl": "no way to take the model back"
+      },
+      {
+       "para": 6,
+       "text": "A company running a model as an online service, by contrast, can update its filters or withdraw access overnight.",
+       "hl": "withdraw access overnight"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Read the full sentence in paragraph 6, including the part after the colon."
+      },
+      {
+       "t": "Use the restatement",
+       "x": "The colon introduces an explanation: \"no way to take the model back\"."
+      },
+      {
+       "t": "Check the trap",
+       "x": "Reject \"remembered\", the common meaning of recall that does not fit here."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, why will DeepSeek test models for open release with its service-level protections switched off?",
+     "opts": [
+      "Because filters slow a model down and make test results less accurate",
+      "Because government regulators in China now require every new model to be tested this way",
+      "Because most users prefer models that have no built-in refusals",
+      "Because those who download the weights get the model without these protections"
+     ],
+     "a": 3,
+     "why": "Paragraph 3 says downloaded weights \"travel without those safeguards\", so DeepSeek tests \"the bare model that an attacker would actually receive\".",
+     "evidence": "Downloaded weights, however, travel without those safeguards.",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph says nothing about speed or the accuracy of tests.",
+      "Wrong (not mentioned). No government rule is given as the reason; this is DeepSeek's own policy.",
+      "Wrong (detail twisted). The text says a skilled user \"can\" remove refusals, not that most users prefer models without them.",
+      "Correct. \"Travel without those safeguards\" = \"get the model without these protections\"; testing the \"bare model\" copies what downloaders get."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Downloaded weights, however, travel without those safeguards.",
+       "hl": "travel without those safeguards"
+      },
+      {
+       "para": 3,
+       "text": "For that reason, DeepSeek says it will test every candidate for open release with its service-level protections switched off, evaluating, in effect, the bare model that an attacker would actually receive.",
+       "hl": "the bare model that an attacker would actually receive"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the reason",
+       "x": "\"For that reason\" in paragraph 3 points back to the sentence before it."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Safeguards do not travel with downloads, so testing without them shows the real risk."
+      },
+      {
+       "t": "Rule out",
+       "x": "A and B are not in the text; C changes \"can remove\" into \"prefer\"."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 2,
+     "q": "According to paragraph 2, which of the following is NOT one of the four categories of danger in DeepSeek's policy?",
+     "opts": [
+      "Collecting users' private data without their permission",
+      "Giving people help with breaking into computer systems",
+      "Influencing people's thinking or behaviour in harmful ways",
+      "Humans becoming unable to switch off or guide a system"
+     ],
+     "a": 0,
+     "why": "The four categories are cyber-offence, chemical and biological threats, harmful manipulation and loss of control. Private data is not one of them.",
+     "evidence": "The document identifies four categories of serious danger",
+     "optWhy": [
+      "Correct (not in the list). Privacy is not one of the four categories; private data is mentioned only in paragraph 5, as a reason hospitals like running models locally.",
+      "In the list: \"cyber-offence, meaning help with hacking and cyberattacks\".",
+      "In the list: \"harmful manipulation of people\".",
+      "In the list: \"loss of control, the risk that humans can no longer reliably guide, modify or shut down a system\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The document identifies four categories of serious danger: cyber-offence, meaning help with hacking and cyberattacks; chemical and biological threats; harmful manipulation of people; and loss of control, the risk that humans can no longer reliably guide, modify or shut down a system.",
+       "hl": "four categories of serious danger"
+      },
+      {
+       "para": 5,
+       "text": "Organisations that handle sensitive information, such as hospitals, often prefer to run models on their own computers so that private data never leaves the building.",
+       "hl": "private data never leaves the building"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the four",
+       "x": "Write down the four categories from paragraph 2."
+      },
+      {
+       "t": "Match each option",
+       "x": "B = cyber-offence, C = harmful manipulation, D = loss of control."
+      },
+      {
+       "t": "Spot the borrowed idea",
+       "x": "A borrows \"private data\" from paragraph 5, so it is the one NOT listed."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about DeepSeek's new policy?",
+     "opts": [
+      "It was forced on the company by the Chinese government.",
+      "It will probably make Alibaba's Qwen models less popular.",
+      "It reflects a wider change in how major Chinese AI firms handle risk.",
+      "It allows the ethics committee to release any model that it chooses to."
+     ],
+     "a": 2,
+     "why": "\"DeepSeek is not acting alone\": Alibaba and Tencent have taken similar steps, and the author calls it \"the shift\". So the policy is part of a broader trend.",
+     "evidence": "DeepSeek is not acting alone.",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph names other companies, not the government, and gives no sign that the policy was forced.",
+      "Wrong (unsupported). Qwen is mentioned only to show how important Chinese open models are; nothing predicts its popularity.",
+      "Correct. \"Not acting alone\" plus \"other leading Chinese developers… have recently released\" similar measures = a wider change across Chinese AI firms.",
+      "Wrong (meaning reversed). The committee's approval is \"required before\" release, which is a limit, not unlimited freedom."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "DeepSeek is not acting alone.",
+       "hl": "not acting alone"
+      },
+      {
+       "para": 4,
+       "text": "Other leading Chinese developers, including Alibaba and Tencent, have recently released advanced models with reduced offensive cyber capabilities and have described their own measures against misuse.",
+       "hl": "Other leading Chinese developers"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the first sentence",
+       "x": "\"DeepSeek is not acting alone\" tells you the paragraph is about a trend."
+      },
+      {
+       "t": "Combine the clues",
+       "x": "Alibaba and Tencent are doing similar things, and the author calls it \"the shift\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "A is not stated, B over-predicts, D reverses the committee's role."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention hospitals in paragraph 5?",
+     "opts": [
+      "To show that open-weight models have already been used to steal patients' medical records",
+      "To argue that hospitals should avoid using artificial intelligence at all",
+      "To explain why DeepSeek decided to set up an internal ethics committee",
+      "To give an example of users who gain from running models on their own computers"
+     ],
+     "a": 3,
+     "why": "Hospitals are an example (\"such as hospitals\") of organisations that benefit from open weights because they can keep private data inside the building.",
+     "evidence": "such as hospitals",
+     "optWhy": [
+      "Wrong (reversed). Hospitals are mentioned as protecting data, not as victims of theft.",
+      "Wrong (contradiction). Hospitals \"prefer to run models on their own computers\"; they are users of AI, not avoiding it.",
+      "Wrong (wrong paragraph). The ethics committee is in paragraph 4 and is not linked to hospitals.",
+      "Correct. \"Such as hospitals\" introduces an example of a benefit of open weights: running models locally so \"private data never leaves the building\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Organisations that handle sensitive information, such as hospitals, often prefer to run models on their own computers so that private data never leaves the building.",
+       "hl": "such as hospitals"
+      },
+      {
+       "para": 5,
+       "text": "Supporters of open AI argue that this trend carries real costs.",
+       "hl": "this trend carries real costs"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the signal",
+       "x": "\"Such as\" introduces an example; ask what it is an example of."
+      },
+      {
+       "t": "Connect to the topic sentence",
+       "x": "Paragraph 5 lists benefits of open AI; hospitals show the benefit of local control of data."
+      },
+      {
+       "t": "Rule out",
+       "x": "A and B reverse the point, C belongs to paragraph 4."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "Seen this way, keeping the strongest models behind a controlled gate is less about secrecy than about keeping the power to correct mistakes.",
+     "opts": [
+      "Companies that keep their best models secret usually make fewer mistakes than companies that share them openly.",
+      "From this view, limiting access to the strongest models is mainly about fixing problems, not hiding things.",
+      "Keeping models behind a gate is a kind of secrecy that stops companies from correcting their mistakes.",
+      "The most powerful models are dangerous mainly because the companies that make them keep them secret."
+     ],
+     "a": 1,
+     "why": "\"Less about X than about Y\" means the main purpose is Y. Restricting access is mainly about keeping the power to correct mistakes, not about secrecy.",
+     "evidence": "is less about secrecy than about keeping the power to correct mistakes",
+     "optWhy": [
+      "Wrong (new claim). The sentence does not compare how many mistakes companies make.",
+      "Correct. \"Keeping the strongest models behind a controlled gate\" = \"limiting access to the strongest models\"; \"less about secrecy than about… correct mistakes\" = \"mainly about fixing problems, not hiding things\".",
+      "Wrong (reversed). The sentence says controlled access keeps the power to correct mistakes; it does not stop correction.",
+      "Wrong (cause changed). The sentence is not about why models are dangerous, and it says the gate is not mainly about secrecy."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Seen this way, keeping the strongest models behind a controlled gate is less about secrecy than about keeping the power to correct mistakes.",
+       "hl": "less about secrecy than about keeping the power to correct mistakes"
+      },
+      {
+       "para": 6,
+       "text": "A company running a model as an online service, by contrast, can update its filters or withdraw access overnight.",
+       "hl": "update its filters or withdraw access overnight"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the structure",
+       "x": "\"Less about A than about B\" means B is the main point."
+      },
+      {
+       "t": "Keep the essentials",
+       "x": "Restricting access → keeping the ability to fix mistakes, not hiding things."
+      },
+      {
+       "t": "Rule out",
+       "x": "A adds a comparison, C reverses the meaning, D changes the topic to why models are dangerous."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261205-2-k1",
+     "tag": "Open weights",
+     "fact": "A model's weights are the billions of numerical settings it learns in training; publishing them lets anyone run the model.",
+     "q": "What are a model's \"weights\"?",
+     "opts": [
+      "Its electricity use",
+      "The numerical settings it learns in training",
+      "Its price per user"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-2-k2",
+     "tag": "Four risks",
+     "fact": "DeepSeek's policy names four dangers: cyber-offence, chemical and biological threats, harmful manipulation and loss of control.",
+     "q": "Which is one of DeepSeek's four risk categories?",
+     "opts": [
+      "Loss of control",
+      "Copyright",
+      "High energy use"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261205-2-k3",
+     "tag": "Bare model",
+     "fact": "Downloaded weights travel without website filters, so DeepSeek tests models with protections switched off.",
+     "q": "Why does DeepSeek test models with protections off?",
+     "opts": [
+      "To make them faster",
+      "Because downloads come without those protections",
+      "Because the law says so"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-2-k4",
+     "tag": "Benefits",
+     "fact": "Open weights help researchers, small firms and poorer countries, and let outside experts inspect models.",
+     "q": "Who benefits most from open weights, according to supporters?",
+     "opts": [
+      "Only large tech companies",
+      "Researchers, small firms and outside experts",
+      "Nobody outside China"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-2-k5",
+     "tag": "No undo",
+     "fact": "Published weights cannot be recalled, while an online service can update filters or withdraw access overnight.",
+     "q": "What advantage does an online service have over open weights?",
+     "opts": [
+      "It is always free",
+      "It can be changed or withdrawn quickly",
+      "It never makes mistakes"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Open vs closed AI",
+    "question": "When is sharing AI too risky?",
+    "branches": [
+     {
+      "title": "The policy",
+      "paras": "1–2",
+      "blanks": [
+       "R1 released in 2025",
+       "documented margin of safety"
+      ],
+      "kps": [
+       "n20261205-2-k1",
+       "n20261205-2-k2"
+      ]
+     },
+     {
+      "title": "Why worry",
+      "paras": "3–4",
+      "blanks": [
+       "weights travel without safeguards"
+      ],
+      "kps": [
+       "n20261205-2-k3"
+      ]
+     },
+     {
+      "title": "For openness",
+      "paras": "5",
+      "blanks": [
+       "outside experts inspect flaws",
+       "private data stays local"
+      ],
+      "kps": [
+       "n20261205-2-k4"
+      ]
+     },
+     {
+      "title": "For caution",
+      "paras": "6–8",
+      "blanks": [
+       "weights cannot be recalled",
+       "who decides the red lines"
+      ],
+      "kps": [
+       "n20261205-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "government bans all AI",
+     "DeepSeek has withheld three models"
+    ]
+   },
+   "summary": {
+    "intro": "DeepSeek, famous for sharing its AI models, says it may keep its most powerful future models closed.",
+    "model": "DeepSeek may stop openly releasing its strongest models because downloaded weights lose their safeguards and cannot be recalled. However, open models help researchers and outside experts, so critics ask who should decide where the red lines are.",
+    "options": [
+     {
+      "t": "DeepSeek's new policy says its most capable models may not be released openly without a clear margin of safety.",
+      "ok": true,
+      "type": "main",
+      "why": "This is the news (paragraphs 1–2).",
+      "para": 2,
+      "evidence": "internally documented margin of safety"
+     },
+     {
+      "t": "Caution is needed because downloaded models lose their safeguards and cannot be taken back once released.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 3 and 6 explain the main reasons for the policy.",
+      "para": 3,
+      "evidence": "Downloaded weights, however, travel without those safeguards."
+     },
+     {
+      "t": "Supporters of openness stress its benefits, and critics question whether companies should set the rules themselves.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 5 and 7 give the other side of the debate.",
+      "para": 7,
+      "evidence": "the policy raises difficult questions about who decides"
+     },
+     {
+      "t": "Alibaba's Qwen family is among the most downloaded open-weight model families.",
+      "ok": false,
+      "type": "detail",
+      "why": "A minor supporting example from paragraph 4.",
+      "para": 4,
+      "evidence": "Alibaba's Qwen family"
+     },
+     {
+      "t": "DeepSeek plans to charge users a monthly fee to download its models.",
+      "ok": false,
+      "type": "not",
+      "why": "Fees for downloads are never mentioned.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "DeepSeek has already refused to release several of its newest models.",
+      "ok": false,
+      "type": "contra",
+      "why": "Paragraph 8 says nothing has been withheld yet.",
+      "para": 8,
+      "evidence": "For now, nothing has actually been withheld."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people believe powerful new technologies, such as advanced AI, should be shared freely with everyone so that more people can benefit. Others believe they should be controlled carefully by the companies that make them. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "Give your opinion; one reason about benefits (research, fairness) and one about risks (misuse, no way to take it back); end with a conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are discussing who should control powerful technologies. The Chinese AI company DeepSeek, famous for letting anyone download its models, now says it may keep its most capable models closed because of safety risks such as cyberattacks. Supporters of open AI say sharing makes research faster, fairer and even safer. Others say some abilities are too dangerous to give to everyone. Should the most powerful AI models be freely available to download? Why or why not?\nSofia: \"Yes, I think so. If only a few big companies control the best AI, they will have too much power. Open models let students, small companies and scientists in poorer countries use the same tools, and outside experts can find problems that the company missed.\"\nKevin: \"I disagree. Once a model is published, nobody can take it back. If someone discovers later that it can help hackers, it's too late. A company that runs the model online can at least fix mistakes quickly.\"",
+    "steps": [
+     "State your position in your first sentence.",
+     "Support it with a fact from the passage, such as the missing safeguards or the fact that weights cannot be recalled.",
+     "Respond to Sofia or Kevin by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_sarah"
+  },
+  {
+   "id": "n20261205-3",
+   "topic": "Animals",
+   "title": "Two Gorillas Build a \"Living Ladder\" to Reach Food",
+   "dek": "Two half-sisters who rarely spend time together still worked as a team. Was it true cooperation, and what does it tell us about the roots of human teamwork?",
+   "sources": [
+    {
+     "name": "Tel Aviv University (EurekAlert!), Nov 2026",
+     "url": "https://www.eurekalert.org/news-releases/1152042"
+    },
+    {
+     "name": "ScienceDaily, 3 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+    },
+    {
+     "name": "Sci.News, 16 Nov 2026",
+     "url": "https://www.sci.news/biology/gorilla-cooperation-15201.html"
+    }
+   ],
+   "paras": [
+    "The branch was about 4.5 metres above the ground, far beyond the reach of any gorilla standing on its own. The tree it grew on was surrounded by an electric barrier, so climbing the trunk was out of the question. Yet in September 2024, keepers at the Ramat Gan Safari in Israel found two adult female western lowland gorillas, Amelia and Lisha, calmly eating bark and leaves from that very branch. Security camera footage soon revealed how they had done it: Lisha had stood on all fours on a rock, and Amelia had climbed onto her back, stood upright and broken the branch off.",
+    "The incident was not a one-off. Researchers from Tel Aviv University, led by Michael Levitzky and Professor Israel Hershkovitz, documented the same \"living ladder\" on three occasions, in 2021, 2024 and 2025. No one had trained the gorillas to do it. Their study, published in the journal Primates, describes the behaviour as a rare example of spontaneous cooperation between adult gorillas with a clear division of roles: one animal provides a stable platform while the other climbs and collects the food.",
+    "The key question is whether this was truly cooperation or simply one gorilla using the other as an object, much as she might use a rock or a box. Footage from June 2025 helped to answer it. In that video, Lisha approached Amelia on her own initiative and positioned her back for the climb, and Amelia did not push or force her. To Levitzky, this matters a great deal. \"This is the difference between using another individual as a tool and true cooperation,\" he said. Lisha, in his view, was not a passive step but an active and willing partner in solving the problem.",
+    "The finding is striking partly because of gorillas' reputation. Chimpanzees and orangutans are famous for using tools and solving puzzles, but for years gorillas were considered less cognitively sophisticated than other great apes. Observations such as this one suggest that scientists may have underestimated them. Yehonatan Samocha, head of the primate section at the safari, said the team was \"thrilled, though not necessarily surprised,\" and added a thought worth remembering: \"Sometimes, our surprise tells us more about our expectations of animals than their actual abilities.\"",
+    "The gorillas' relationship adds another twist. Amelia and Lisha are half-sisters, but they are not especially close. They sleep in separate night quarters and rarely groom each other, and grooming is one of the main ways primates build and maintain friendships. Amelia is also the dominant female of the pair. Many people would assume that cooperation depends on strong social bonds, yet these two worked together repeatedly despite their distance. This suggests that teamwork can emerge from a shared goal, even between animals that do not normally choose each other's company.",
+    "Cooperating, however, did not always mean sharing. After the 2024 event, keepers saw the two females feeding peacefully together. After the 2025 climb, by contrast, Amelia alone ate the leaves. The researchers conclude that working together to obtain a resource and dividing it afterwards are separate parts of social behaviour. Humans, too, sometimes cooperate on a task and then disagree about the reward, so the gorillas' behaviour may hint at how cooperation and fairness developed separately in evolution.",
+    "Hershkovitz believes the observations may also shed light on our own past. He suggests that social support and cooperation, possibly without language or advance planning, may have helped early humans survive on the open savanna, although he calls this only a partial explanation. If gorillas can divide roles without words, perhaps the roots of human teamwork are older than language itself.",
+    "The researchers are careful about the limits of their evidence. The study involves just two individuals and three documented events, all in captivity, where animals are fed regularly and have plenty of time to experiment. The footage also cannot show whether the gorillas communicated through quiet sounds or subtle gestures, or whether they planned their actions in advance. Levitzky hopes that future studies with systematic recording, including audio, will reveal how the sisters coordinate. Until then, the living ladder remains a small but intriguing window into the minds of one of our closest relatives."
+   ],
+   "words": [
+    {
+     "w": "spontaneous",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/spɑːnˈteɪniəs/",
+     "syl": [
+      "spon",
+      "ta",
+      "ne",
+      "ous"
+     ],
+     "def": "happening naturally, without being planned, trained or forced",
+     "ex": "The crowd broke into spontaneous applause when the goal was scored.",
+     "forms": [
+      {
+       "w": "spontaneously",
+       "pos": "adverb",
+       "ex": "The children spontaneously started to sing along."
+      },
+      {
+       "w": "spontaneity",
+       "pos": "noun",
+       "ex": "Her speech had a spontaneity that made everyone laugh."
+      }
+     ]
+    },
+    {
+     "w": "cooperation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/koʊˌɑːpəˈreɪʃn/",
+     "syl": [
+      "co",
+      "op",
+      "er",
+      "a",
+      "tion"
+     ],
+     "def": "working together with someone to reach a shared goal",
+     "ex": "The science fair was a success thanks to the cooperation of all the teachers.",
+     "forms": [
+      {
+       "w": "cooperate",
+       "pos": "verb",
+       "ex": "Neighbours had to cooperate to clear the snow from the road."
+      },
+      {
+       "w": "uncooperative",
+       "pos": "adjective",
+       "ex": "The uncooperative witness refused to answer any questions."
+      }
+     ]
+    },
+    {
+     "w": "initiative",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ɪˈnɪʃətɪv/",
+     "syl": [
+      "i",
+      "ni",
+      "tia",
+      "tive"
+     ],
+     "def": "the ability or decision to act on your own without being told",
+     "ex": "She showed initiative by organising the class trip herself.",
+     "forms": [
+      {
+       "w": "initiate",
+       "pos": "verb",
+       "ex": "The club plans to initiate a recycling scheme next term."
+      }
+     ]
+    },
+    {
+     "w": "passive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈpæsɪv/",
+     "syl": [
+      "pas",
+      "sive"
+     ],
+     "def": "accepting what happens without taking action or making choices",
+     "ex": "Watching videos is a passive way to learn compared with doing experiments.",
+     "forms": [
+      {
+       "w": "passively",
+       "pos": "adverb",
+       "ex": "He sat passively at the back while the others debated."
+      }
+     ]
+    },
+    {
+     "w": "sophisticated",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/səˈfɪstɪkeɪtɪd/",
+     "syl": [
+      "so",
+      "phis",
+      "ti",
+      "cat",
+      "ed"
+     ],
+     "def": "complex and advanced, showing a high level of skill or understanding",
+     "ex": "Octopuses have surprisingly sophisticated ways of escaping from tanks.",
+     "forms": [
+      {
+       "w": "sophistication",
+       "pos": "noun",
+       "ex": "The sophistication of the robot's movements impressed the judges."
+      }
+     ]
+    },
+    {
+     "w": "underestimate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌʌndərˈestɪmeɪt/",
+     "syl": [
+      "un",
+      "der",
+      "es",
+      "ti",
+      "mate"
+     ],
+     "def": "to think that something is smaller, weaker or less able than it really is",
+     "ex": "Never underestimate how long a big project will take.",
+     "forms": [
+      {
+       "w": "overestimate",
+       "pos": "verb",
+       "ex": "Many people overestimate how much sleep they can lose without problems."
+      }
+     ]
+    },
+    {
+     "w": "dominant",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˈdɑːmɪnənt/",
+     "syl": [
+      "dom",
+      "i",
+      "nant"
+     ],
+     "def": "having more power or influence than others in a group",
+     "ex": "The dominant wolf eats first while the others wait.",
+     "forms": [
+      {
+       "w": "dominate",
+       "pos": "verb",
+       "ex": "Large companies dominate the market for smartphones."
+      },
+      {
+       "w": "dominance",
+       "pos": "noun",
+       "ex": "The team's dominance in the league lasted five years."
+      }
+     ]
+    },
+    {
+     "w": "groom",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ɡruːm/",
+     "syl": [
+      "groom"
+     ],
+     "def": "(of animals) to clean the fur or skin of another animal, often to build a bond",
+     "ex": "Monkeys groom each other for hours to keep the peace in the group.",
+     "forms": []
+    },
+    {
+     "w": "captivity",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/kæpˈtɪvəti/",
+     "syl": [
+      "cap",
+      "tiv",
+      "i",
+      "ty"
+     ],
+     "def": "the state of being kept in a zoo, cage or other closed place",
+     "ex": "Pandas born in captivity are sometimes released into the wild.",
+     "forms": [
+      {
+       "w": "captive",
+       "pos": "adjective",
+       "ex": "Captive dolphins often swim in circles because their pools are small."
+      }
+     ]
+    },
+    {
+     "w": "subtle",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈsʌtl/",
+     "syl": [
+      "sub",
+      "tle"
+     ],
+     "def": "small and not obvious, so it is difficult to notice",
+     "ex": "There is a subtle difference between the two shades of blue.",
+     "forms": [
+      {
+       "w": "subtly",
+       "pos": "adverb",
+       "ex": "The colour of the sky changed subtly as the sun went down."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Security camera footage soon revealed how they had done it: Lisha had stood on all fours on a rock, and Amelia had climbed onto her back, stood upright and broken the branch off.",
+     "kind": "Key details",
+     "note": "The colon introduces the answer to the puzzle in the paragraph; past perfect (had stood, had climbed) shows these actions came first."
+    },
+    {
+     "para": 3,
+     "text": "The key question is whether this was truly cooperation or simply one gorilla using the other as an object, much as she might use a rock or a box.",
+     "kind": "Main idea",
+     "note": "The passage's central question; TOEFL purpose questions often ask why an author compares one thing to another (here, a rock or a box)."
+    },
+    {
+     "para": 4,
+     "text": "Observations such as this one suggest that scientists may have underestimated them.",
+     "kind": "Hedging",
+     "note": "\"Suggest\" and \"may have\" show careful, hedged claims; notice how scientists avoid saying \"prove\"."
+    },
+    {
+     "para": 5,
+     "text": "This suggests that teamwork can emerge from a shared goal, even between animals that do not normally choose each other's company.",
+     "kind": "Interpretation",
+     "note": "The writer draws a conclusion from the evidence that the gorillas are not close."
+    },
+    {
+     "para": 6,
+     "text": "The researchers conclude that working together to obtain a resource and dividing it afterwards are separate parts of social behaviour.",
+     "kind": "Cause → effect",
+     "note": "A conclusion based on the contrast between 2024 (sharing) and 2025 (no sharing)."
+    },
+    {
+     "para": 8,
+     "text": "The researchers are careful about the limits of their evidence.",
+     "kind": "Topic sentence",
+     "note": "Introduces the study's limitations: a common final move in science passages."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"striking\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "remarkable and surprising",
+      "hitting with force",
+      "refusing to work as a protest",
+      "attractive in appearance"
+     ],
+     "a": 0,
+     "why": "The finding is \"striking\" because gorillas were thought to be less clever, so the result is surprising and noteworthy.",
+     "evidence": "The finding is striking partly because of gorillas' reputation.",
+     "optWhy": [
+      "Correct. The finding is surprising \"because of gorillas' reputation\" as less clever apes; \"striking\" = remarkable, catching attention.",
+      "Wrong (other meaning). \"Strike\" can mean hit, but a finding cannot hit anything.",
+      "Wrong (other meaning). Workers \"on strike\" refuse to work, but that meaning has nothing to do with a scientific finding.",
+      "Wrong (other meaning). \"Striking\" can describe a beautiful face or design, but the paragraph is about how surprising the result is, not about looks."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "The finding is striking partly because of gorillas' reputation.",
+       "hl": "striking"
+      },
+      {
+       "para": 4,
+       "text": "Chimpanzees and orangutans are famous for using tools and solving puzzles, but for years gorillas were considered less cognitively sophisticated than other great apes.",
+       "hl": "less cognitively sophisticated"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Read the sentence with \"striking\" and the reason after \"because of\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "Gorillas had a reputation as less clever, so the finding is surprising."
+      },
+      {
+       "t": "Check the traps",
+       "x": "Hitting, protesting and good looks are other dictionary meanings that do not fit a finding."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 1,
+     "q": "According to paragraph 1, why could the gorillas not simply climb the tree?",
+     "opts": [
+      "Its trunk was too smooth for gorillas to grip.",
+      "Keepers were watching it closely through cameras.",
+      "An electrified fence had been placed around it.",
+      "Its branches were too thin to hold their weight."
+     ],
+     "a": 2,
+     "why": "\"The tree it grew on was surrounded by an electric barrier, so climbing the trunk was out of the question.\"",
+     "evidence": "The tree it grew on was surrounded by an electric barrier",
+     "optWhy": [
+      "Wrong (not mentioned). Nothing is said about the bark being smooth.",
+      "Wrong (true detail, wrong reason). Security cameras recorded what happened, but they did not stop the climbing; the cameras explain how keepers learned the method.",
+      "Correct. \"Surrounded by an electric barrier\" = \"an electrified fence had been placed around it\".",
+      "Wrong (not mentioned). Amelia broke the branch off; its thickness is never discussed."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "The tree it grew on was surrounded by an electric barrier, so climbing the trunk was out of the question.",
+       "hl": "surrounded by an electric barrier"
+      },
+      {
+       "para": 1,
+       "text": "Security camera footage soon revealed how they had done it: Lisha had stood on all fours on a rock, and Amelia had climbed onto her back, stood upright and broken the branch off.",
+       "hl": "Security camera footage"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the cause",
+       "x": "Look for \"so\" in paragraph 1: the barrier, so climbing was impossible."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Electric barrier = electrified fence; surrounded = placed around."
+      },
+      {
+       "t": "Rule out",
+       "x": "A and D are not mentioned; B uses the cameras, which only recorded the event."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 5,
+     "q": "According to paragraph 5, all of the following are true of Amelia and Lisha EXCEPT:",
+     "opts": [
+      "They have one parent in common.",
+      "They often groom each other to keep their bond strong.",
+      "They spend the night in different places.",
+      "One of them has a higher social rank than the other one in the pair."
+     ],
+     "a": 1,
+     "why": "Paragraph 5 says they \"rarely groom each other\", so B is false.",
+     "evidence": "rarely groom each other",
+     "optWhy": [
+      "True, so not the answer: they are \"half-sisters\", who share one parent.",
+      "Correct (this is the false statement). The text says they \"rarely groom each other\", the opposite of \"often\".",
+      "True, so not the answer: \"They sleep in separate night quarters\".",
+      "True, so not the answer: \"Amelia is also the dominant female of the pair\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "They sleep in separate night quarters and rarely groom each other, and grooming is one of the main ways primates build and maintain friendships.",
+       "hl": "rarely groom each other"
+      },
+      {
+       "para": 5,
+       "text": "Amelia is also the dominant female of the pair.",
+       "hl": "dominant female"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Check each option",
+       "x": "Find each statement in paragraph 5."
+      },
+      {
+       "t": "Paraphrase carefully",
+       "x": "Half-sisters = one parent in common; dominant = higher rank; separate night quarters = sleep apart."
+      },
+      {
+       "t": "Pick the contradiction",
+       "x": "\"Rarely\" vs \"often\": B is false."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6?",
+     "opts": [
+      "Amelia shared the leaves in 2025 to thank Lisha for her help.",
+      "The two gorillas always fought over the food after climbing.",
+      "The researchers think gorillas understand fairness just as humans do.",
+      "Successful teamwork does not guarantee that the reward is shared."
+     ],
+     "a": 3,
+     "why": "In 2024 they fed together, but in 2025 \"Amelia alone ate the leaves\", so cooperating did not always lead to sharing.",
+     "evidence": "Cooperating, however, did not always mean sharing.",
+     "optWhy": [
+      "Wrong (contradiction). In 2025 \"Amelia alone ate the leaves\"; she did not share.",
+      "Wrong (too extreme). In 2024 they fed \"peacefully together\", and no fighting is mentioned.",
+      "Wrong (overstated). The text only says the behaviour \"may hint at\" how fairness developed; it does not claim gorillas understand fairness as humans do.",
+      "Correct. \"Did not always mean sharing\" and the 2025 example = successful teamwork does not guarantee a shared reward."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Cooperating, however, did not always mean sharing.",
+       "hl": "did not always mean sharing"
+      },
+      {
+       "para": 6,
+       "text": "After the 2025 climb, by contrast, Amelia alone ate the leaves.",
+       "hl": "Amelia alone ate the leaves"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Compare the two events",
+       "x": "2024: they fed together; 2025: only Amelia ate."
+      },
+      {
+       "t": "Draw the inference",
+       "x": "Teamwork happened both times, but sharing happened only once."
+      },
+      {
+       "t": "Rule out",
+       "x": "A contradicts 2025, B is extreme, C overstates the cautious \"may hint\"."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "q": "Why does the author mention \"a rock or a box\" in paragraph 3?",
+     "opts": [
+      "To describe the idea that Lisha was used as an object, not a partner",
+      "To explain exactly what the gorillas stood on during the 2024 event",
+      "To suggest that the gorillas also used tools to reach other food",
+      "To show that Amelia preferred objects to the company of other gorillas"
+     ],
+     "a": 0,
+     "why": "The rock or box illustrates the alternative explanation: that Amelia simply used Lisha \"as an object\", like a tool, rather than cooperating with her.",
+     "evidence": "much as she might use a rock or a box",
+     "optWhy": [
+      "Correct. The comparison explains the idea of \"using the other as an object\", the explanation the researchers wanted to test.",
+      "Wrong (true detail, wrong purpose). A rock is mentioned in paragraph 1, but here \"a rock or a box\" is a comparison, not a description of the event.",
+      "Wrong (not mentioned). No other tool use by these gorillas is described.",
+      "Wrong (not mentioned). Nothing suggests Amelia prefers objects to other gorillas."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The key question is whether this was truly cooperation or simply one gorilla using the other as an object, much as she might use a rock or a box.",
+       "hl": "using the other as an object"
+      },
+      {
+       "para": 1,
+       "text": "Security camera footage soon revealed how they had done it: Lisha had stood on all fours on a rock, and Amelia had climbed onto her back, stood upright and broken the branch off.",
+       "hl": "on a rock"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the whole sentence",
+       "x": "\"A rock or a box\" follows \"using the other as an object, much as…\"."
+      },
+      {
+       "t": "Ask what it illustrates",
+       "x": "It shows the alternative idea: Lisha as a tool, not a partner."
+      },
+      {
+       "t": "Rule out",
+       "x": "B borrows the rock from paragraph 1; C and D are not in the text."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 8,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 8? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "The footage also cannot show whether the gorillas communicated through quiet sounds or subtle gestures, or whether they planned their actions in advance.",
+     "opts": [
+      "The footage proves that the gorillas planned their actions by using quiet sounds and gestures.",
+      "The gorillas did not communicate at all, so they could not have planned their actions.",
+      "The cameras could not record sound, so the gorillas' gestures were too small to see.",
+      "The video leaves it unclear whether the gorillas signalled to each other or planned ahead."
+     ],
+     "a": 3,
+     "why": "The sentence says the footage cannot answer two questions: did they communicate, and did they plan? D keeps both unknowns.",
+     "evidence": "The footage also cannot show whether the gorillas communicated",
+     "optWhy": [
+      "Wrong (reversed). The footage \"cannot show\" these things; it proves nothing about planning.",
+      "Wrong (too extreme). The text leaves the question open; it does not say they did not communicate.",
+      "Wrong (adds information). The sentence does not explain why the footage is limited or say the gestures were invisible.",
+      "Correct. \"Cannot show whether\" = \"leaves it unclear whether\"; \"communicated through quiet sounds or subtle gestures\" = \"signalled to each other\"; \"planned their actions in advance\" = \"planned ahead\"."
+     ],
+     "ctx": [
+      {
+       "para": 8,
+       "text": "The footage also cannot show whether the gorillas communicated through quiet sounds or subtle gestures, or whether they planned their actions in advance.",
+       "hl": "cannot show whether"
+      },
+      {
+       "para": 8,
+       "text": "Levitzky hopes that future studies with systematic recording, including audio, will reveal how the sisters coordinate.",
+       "hl": "including audio"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key verb",
+       "x": "\"Cannot show whether\" means the answer is unknown."
+      },
+      {
+       "t": "Keep both questions",
+       "x": "The sentence leaves two things open: communication and planning."
+      },
+      {
+       "t": "Rule out",
+       "x": "A and B turn an open question into a certain answer; C adds a cause."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261205-3-k1",
+     "tag": "The trick",
+     "fact": "Lisha stood on all fours while Amelia climbed on her back to reach a branch about 4.5 metres high.",
+     "q": "How high was the branch the gorillas reached?",
+     "opts": [
+      "About 1.5 metres",
+      "About 4.5 metres",
+      "About 15 metres"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-3-k2",
+     "tag": "Not trained",
+     "fact": "The \"living ladder\" was seen three times (2021, 2024, 2025), and nobody had trained the gorillas.",
+     "q": "How many times was the living ladder documented?",
+     "opts": [
+      "Once",
+      "Three times",
+      "Every day"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-3-k3",
+     "tag": "Partner, not tool",
+     "fact": "In 2025 Lisha approached Amelia on her own and positioned herself, which suggests true cooperation.",
+     "q": "What evidence suggests Lisha was a willing partner?",
+     "opts": [
+      "She was pushed into place",
+      "She approached and positioned herself on her own",
+      "She ate all the leaves"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261205-3-k4",
+     "tag": "Not close",
+     "fact": "The half-sisters sleep apart and rarely groom each other, yet they cooperated.",
+     "q": "Why is the gorillas' teamwork surprising?",
+     "opts": [
+      "They are not especially close",
+      "They are from different species",
+      "They had never met before"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261205-3-k5",
+     "tag": "Limits",
+     "fact": "The study has only two gorillas and three events, all in captivity.",
+     "q": "What is one limit of the study?",
+     "opts": [
+      "It used too many gorillas",
+      "It has only two gorillas and three events",
+      "It took place in the wild"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Gorilla living ladder",
+    "question": "Was it true cooperation?",
+    "branches": [
+     {
+      "title": "What happened",
+      "paras": "1–2",
+      "blanks": [
+       "branch 4.5 metres up",
+       "seen three times"
+      ],
+      "kps": [
+       "n20261205-3-k1",
+       "n20261205-3-k2"
+      ]
+     },
+     {
+      "title": "Tool or partner",
+      "paras": "3–4",
+      "blanks": [
+       "Lisha approached on her own"
+      ],
+      "kps": [
+       "n20261205-3-k3"
+      ]
+     },
+     {
+      "title": "Bonds and sharing",
+      "paras": "5–6",
+      "blanks": [
+       "rarely groom each other",
+       "Amelia alone ate"
+      ],
+      "kps": [
+       "n20261205-3-k4"
+      ]
+     },
+     {
+      "title": "Limits",
+      "paras": "7–8",
+      "blanks": [
+       "two gorillas in captivity"
+      ],
+      "kps": [
+       "n20261205-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "keepers trained them for months",
+     "the gorillas always shared food"
+    ]
+   },
+   "summary": {
+    "intro": "Two gorillas in an Israeli safari park formed a \"living ladder\" to reach food.",
+    "model": "Two gorilla half-sisters repeatedly formed a living ladder, and one joined in willingly, which suggests real cooperation. However, they are not close and did not always share, and because the study is small, its lessons for human evolution remain uncertain.",
+    "options": [
+     {
+      "t": "Without any training, two gorillas repeatedly worked together so that one could climb on the other to reach food.",
+      "ok": true,
+      "type": "main",
+      "why": "The central event (paragraphs 1–2).",
+      "para": 2,
+      "evidence": "No one had trained the gorillas to do it."
+     },
+     {
+      "t": "Evidence that Lisha took part willingly suggests true cooperation, which challenges the view that gorillas are less clever than other apes.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 3–4 interpret the behaviour.",
+      "para": 3,
+      "evidence": "Lisha approached Amelia on her own initiative"
+     },
+     {
+      "t": "The teamwork happened without a close bond and did not always lead to sharing, and the study's small size limits its conclusions.",
+      "ok": true,
+      "type": "main",
+      "why": "Paragraphs 5–8 add the twists and the limitations.",
+      "para": 8,
+      "evidence": "The researchers are careful about the limits of their evidence."
+     },
+     {
+      "t": "The tree's branch was about 4.5 metres above the ground.",
+      "ok": false,
+      "type": "detail",
+      "why": "A minor detail from paragraph 1.",
+      "para": 1,
+      "evidence": "about 4.5 metres above the ground"
+     },
+     {
+      "t": "Wild gorillas in Africa have been filmed building living ladders too.",
+      "ok": false,
+      "type": "not",
+      "why": "The passage only describes two gorillas in captivity.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The two sisters are especially close and groom each other every day.",
+      "ok": false,
+      "type": "contra",
+      "why": "Paragraph 5 says they are not especially close and rarely groom each other.",
+      "para": 5,
+      "evidence": "but they are not especially close"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people say you can only work well in a team with people you like. Others believe you can work well with anyone if you share the same goal. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "Give your opinion; use one example from school (a group project) and one from the gorilla story; finish with a conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we read about two gorillas that formed a \"living ladder\" to reach food. They are half-sisters, but they rarely spend time together, and after one climb only one of them ate. Researchers say this may tell us something about how cooperation developed, even in humans. Do you think people need to be friends to work well together? Why or why not?\nEmma: \"Not really. The gorillas show that a shared goal is enough. In a school project, I've worked well with classmates I barely knew, because we all wanted a good grade.\"\nJason: \"I think friendship matters more than it seems. Without trust, people may stop helping once they see someone else taking the reward, just like Amelia ate the leaves alone. Long-term teamwork needs a real bond.\"",
+    "steps": [
+     "State your position in your first sentence.",
+     "Support it with a fact from the passage, such as the sisters rarely grooming each other or Amelia eating alone.",
+     "Respond to Emma or Jason by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks on today's stories: a CAE open cloze, word families from today's key words, and TOEFL vocabulary in context.",
+  "parts": [
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "Cooperation and its limits",
+    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+    "text": "When governments met in London this week, many campaigners hoped they would finally agree {1} a global fee on shipping emissions. Instead, the decision was put {2} until next year. Supporters of the fee argue that the longer the world waits, {3} harder it will be to clean up the fleet, because ships ordered today will still be sailing in 2050. Opponents, on the {4} hand, worry about higher costs for poorer countries. A similar debate is taking place in the world of AI. DeepSeek, {5} models were once free for anyone to download, now says it may keep its most powerful systems closed. Not {6} agrees with this decision: some believe open models make research faster and fairer. Meanwhile, in an Israeli safari park, two gorillas have shown that cooperation does not depend {7} close friendship. Although they rarely spend time together, they worked as a team, with one acting {8} a living ladder for the other.",
+    "items": [
+     {
+      "n": 1,
+      "ans": [
+       "on",
+       "upon",
+       "to"
+      ],
+      "focus": "Dependent preposition",
+      "why": "\"Agree on\" means reach a shared decision about something; \"agree to\" a proposal (accept it) is also possible."
+     },
+     {
+      "n": 2,
+      "ans": [
+       "off",
+       "back"
+      ],
+      "focus": "Phrasal verb",
+      "why": "\"Put off\" (or \"put back\") means postpone, which matches \"until next year\"."
+     },
+     {
+      "n": 3,
+      "ans": [
+       "the"
+      ],
+      "focus": "Comparative structure",
+      "why": "The double comparative \"the longer…, the harder…\" shows that one thing changes with another."
+     },
+     {
+      "n": 4,
+      "ans": [
+       "other"
+      ],
+      "focus": "Linking phrase",
+      "why": "\"On the other hand\" introduces the opposing side of an argument."
+     },
+     {
+      "n": 5,
+      "ans": [
+       "whose"
+      ],
+      "focus": "Relative pronoun",
+      "why": "\"Whose\" shows possession: the models belong to DeepSeek."
+     },
+     {
+      "n": 6,
+      "ans": [
+       "everyone",
+       "everybody"
+      ],
+      "focus": "Quantifier",
+      "why": "\"Not everyone agrees\" means some people disagree; the next clause gives their view."
+     },
+     {
+      "n": 7,
+      "ans": [
+       "on",
+       "upon"
+      ],
+      "focus": "Dependent preposition",
+      "why": "The verb \"depend\" is followed by \"on\" (or the more formal \"upon\")."
+     },
+     {
+      "n": 8,
+      "ans": [
+       "as"
+      ],
+      "focus": "Preposition of role",
+      "why": "\"Act as\" means to do the job or play the role of something."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "The {9} of the IMO's decision on a carbon fee has disappointed many island nations. The fee has long been a source of {10}, because it would charge ships that {11} more greenhouse gases than an allowable limit. Supporters say only firm rules can {12} shipowners to switch to cleaner fuels. In the world of AI, DeepSeek's open licence meant that developers needed no special {13} to download its models, but the company now says it may keep its strongest systems closed. Critics want it to be more {14} about the scores behind its decisions, even though it has limited its releases {15}. Meanwhile, two gorillas in Israel {16} formed a living ladder to reach food. Although the half-sisters are not close, neither was {17}, and their teamwork shows a level of {18} that scientists had underestimated.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "POSTPONE",
+      "ans": [
+       "postponement"
+      ],
+      "focus": "Verb → noun -ment · CAE & TOEFL",
+      "family": "postpone (v) · postponement (n) · postponed (adj)",
+      "why": "Word family: postpone (v) · postponement (n) · postponed (adj). After \"The\" and before \"of\" we need a noun: postponement."
+     },
+     {
+      "n": 10,
+      "stem": "CONTROVERSIAL",
+      "ans": [
+       "controversy"
+      ],
+      "focus": "Adjective → noun · CAE & TOEFL",
+      "family": "controversy (n) · controversial (adj) · controversially (adv) · uncontroversial (adj)",
+      "why": "Word family: controversy (n) · controversial (adj) · controversially (adv) · uncontroversial (adj). \"A source of\" needs a noun: controversy."
+     },
+     {
+      "n": 11,
+      "stem": "EMISSION",
+      "ans": [
+       "emit"
+      ],
+      "focus": "Noun → verb · CAE & TOEFL",
+      "family": "emit (v) · emission (n) · emitter (n)",
+      "why": "Word family: emit (v) · emission (n) · emitter (n). After \"ships that\" we need a plural present verb: emit."
+     },
+     {
+      "n": 12,
+      "stem": "INCENTIVE",
+      "ans": [
+       "incentivize",
+       "incentivise"
+      ],
+      "focus": "Noun → verb -ize · CAE & TOEFL",
+      "family": "incentive (n) · incentivize / incentivise (v) · disincentive (n)",
+      "why": "Word family: incentive (n) · incentivize / incentivise (v) · disincentive (n). After \"can\" we need a base verb: incentivize."
+     },
+     {
+      "n": 13,
+      "stem": "PERMISSIVE",
+      "ans": [
+       "permission"
+      ],
+      "focus": "Adjective → noun -ion · CAE & TOEFL",
+      "family": "permit (v) · permission (n) · permissive (adj) · permissible (adj)",
+      "why": "Word family: permit (v) · permission (n) · permissive (adj) · permissible (adj). \"No special …\" needs an uncountable noun: permission."
+     },
+     {
+      "n": 14,
+      "stem": "TRANSPARENCY",
+      "ans": [
+       "transparent"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "transparency (n) · transparent (adj) · transparently (adv)",
+      "why": "Word family: transparency (n) · transparent (adj) · transparently (adv). After \"more\" and before \"about\" we need an adjective: transparent."
+     },
+     {
+      "n": 15,
+      "stem": "VOLUNTARY",
+      "ans": [
+       "voluntarily"
+      ],
+      "focus": "Adjective → adverb -ly · CAE & TOEFL",
+      "family": "volunteer (n / v) · voluntary (adj) · voluntarily (adv) · involuntary (adj)",
+      "why": "Word family: volunteer (n / v) · voluntary (adj) · voluntarily (adv) · involuntary (adj). The gap describes how it limited its releases, so we need an adverb: voluntarily."
+     },
+     {
+      "n": 16,
+      "stem": "SPONTANEOUS",
+      "ans": [
+       "spontaneously"
+      ],
+      "focus": "Adjective → adverb -ly · CAE & TOEFL",
+      "family": "spontaneous (adj) · spontaneously (adv) · spontaneity (n)",
+      "why": "Word family: spontaneous (adj) · spontaneously (adv) · spontaneity (n). The gap describes the verb \"formed\", so we need an adverb: spontaneously."
+     },
+     {
+      "n": 17,
+      "stem": "COOPERATION",
+      "ans": [
+       "uncooperative"
+      ],
+      "focus": "Prefix un- (negative) · CAE & TOEFL",
+      "family": "cooperate (v) · cooperation (n) · cooperative (adj) · uncooperative (adj)",
+      "why": "Word family: cooperate (v) · cooperation (n) · cooperative (adj) · uncooperative (adj). \"Although they are not close, neither was…\" needs a negative adjective: uncooperative."
+     },
+     {
+      "n": 18,
+      "stem": "SOPHISTICATED",
+      "ans": [
+       "sophistication"
+      ],
+      "focus": "Adjective → noun -ion · CAE & TOEFL",
+      "family": "sophisticated (adj) · sophistication (n) · unsophisticated (adj)",
+      "why": "Word family: sophisticated (adj) · sophistication (n) · unsophisticated (adj). \"A level of\" needs a noun: sophistication."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "In London, governments failed to SETTLE {19} the question of a global shipping fee. Without one rule, a shipowner who buys cleaner fuel in one port may get no CREDIT {20} for it in the next. In the AI world, DeepSeek will test the BARE {21} model that an attacker would receive, and critics fear that power could become CONCENTRATED {22} in a few firms. Meanwhile, two gorillas surprised scientists. Their teamwork offers a WINDOW {23} into ape minds and may SHED {24} light on human evolution, although cameras could not catch any SUBTLE {25} gestures between them.",
+    "items": [
+     {
+      "n": 19,
+      "opts": [
+       "move to a new home",
+       "resolve or decide",
+       "pay a bill",
+       "sink slowly"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "To settle a question means to decide it finally. The other options are different meanings of \"settle\" (move somewhere, pay, sink)."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "a loan from a bank",
+       "a unit of a university course",
+       "a name listed at the end of a film",
+       "recognition that counts in your favour"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Here \"credit\" means official recognition that the cleaner fuel counts toward the rules. The other options are other meanings of the word."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "without added protections",
+       "without clothing",
+       "empty of furniture",
+       "only just enough"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "The \"bare\" model is the model without its website filters and safeguards. \"Without clothing\" and \"empty\" are physical meanings that do not fit software."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "thought very hard",
+       "made stronger by removing water",
+       "gathered together in one place",
+       "focused on a single task"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Power \"concentrated in a few firms\" is gathered in one small group. \"Thought hard\" and \"focused\" describe people's attention, and \"removing water\" describes liquids."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "a glass opening in a wall",
+       "a way of seeing or understanding",
+       "a short period of opportunity",
+       "an area on a computer screen"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "\"A window into ape minds\" is a way to see or understand them. \"A window of opportunity\" is a different use."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "get rid of",
+       "lose naturally, like leaves",
+       "cast or provide",
+       "a small storage hut"
+      ],
+      "a": 2,
+      "focus": "Collocation · TOEFL vocabulary",
+      "why": "\"Shed light on\" means provide light, so help to explain. \"Get rid of\" and \"lose naturally\" are other verb meanings; a shed is also a hut."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "small and hard to notice",
+       "clever in a hidden way",
+       "delicate and pleasant in taste",
+       "kind and gentle"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "\"Subtle gestures\" are small movements that are hard to notice. \"Subtle\" can also describe clever methods or delicate flavours, which do not fit here."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "From the phone in your pocket to the bananas in the supermarket, much of what you own travelled on a ship. Global shipping carries most of the world's traded goods, and it does so mainly by burning heavy fossil fuels. As a result, the world's fleet produces nearly 3 percent of global greenhouse gas emissions. On Friday, December 4, governments meeting at the International Maritime Organization (IMO) in London had a chance to start changing that. Instead, for the second time in just over a year, they postponed a decision.": "audio/2026-12-05/a1-p1.mp3",
+  "The plan on the table, known as the Net Zero Framework, was approved in draft form in April 2025. It has two main parts. The first is a marine fuel standard that would become stricter over time, pushing shipowners toward cleaner fuels. The second, and more controversial, is a fee: ships would pay for each ton of greenhouse gases they emit above an allowable limit. If adopted, it would be the world's first global carbon fee. Supporters say the money, which could reach tens of billions of dollars a year, would help pay for cleaner ships and support the countries most exposed to climate change.": "audio/2026-12-05/a1-p2.mp3",
+  "The obstacles are largely political. In October 2025, after the United States threatened sanctions and visa restrictions against countries that backed the fee, governments approved a motion from Saudi Arabia, a major oil producer, to delay adoption by a year. This week, according to Reuters, the head of the US Federal Maritime Commission warned major flag states, the countries where large numbers of ships are registered, that supporting the original proposal could cost them \"billions of dollars.\" Saudi Arabia, meanwhile, has offered an alternative: instead of paying a fee, shipowners could invest directly in projects that cut emissions. A decision has now been pushed into next year, so the rules could not take effect before 2029, two years later than planned.": "audio/2026-12-05/a1-p3.mp3",
+  "For many small island nations, the delay feels like a betrayal. Simon Kofe, the transport minister of Tuvalu, a Pacific nation of low-lying islands threatened by rising seas, called the week disappointing and said his country refused to be \"held hostage to the profits and interests of petrostates.\" He said Tuvalu might take the fight elsewhere, including to the International Court of Justice. Fanny Devaux of the campaign group Transport & Environment pointed out that large ships last about 25 years, so vessels ordered today will still be sailing close to 2050, the IMO's target date for net-zero emissions. Every year of delay, she argued, risks locking the fleet into fossil fuels for another generation.": "audio/2026-12-05/a1-p4.mp3",
+  "Opponents of the fee see the issue differently. Some argue that a global charge would raise transport costs, and that those costs would eventually be passed on to consumers, including people in poorer countries that import much of their food and fuel. Others question whether an international body like the IMO should be able to impose what they describe as a global tax. From this perspective, letting companies choose their own emission-cutting investments is a more flexible and less costly route to the same goal.": "audio/2026-12-05/a1-p5.mp3",
+  "Parts of the shipping industry, however, are not afraid of rules. Håkan Agnevall, chief executive of the Finnish engine maker Wärtsilä, said the technology needed already exists and keeps improving, so the delay affects the speed of progress more than its direction. As of June 2026, more than 100 large cargo ships had been fitted with sails, rotors or other equipment that harnesses the wind. Yet Jan Rindbo, head of the Danish shipping company Norden, warned that without real incentives to move away from business as usual, the necessary change may not happen.": "audio/2026-12-05/a1-p6.mp3",
+  "The case for a single global rule rests partly on how shipping works. A ship may refuel in Rotterdam, unload in Singapore and pick up new cargo in Brazil. If each region sets its own standards, a shipowner who pays extra for cleaner fuel in one port might receive no credit in the next. Fuel producers face a similar problem: before they build expensive plants for low-carbon fuels, they need long-term contracts from buyers, and those buyers want certainty about the rules. In other words, uncertainty is itself a cost.": "audio/2026-12-05/a1-p7.mp3",
+  "IMO Secretary-General Arsenio Dominguez insisted that the talks had made \"tangible progress\" and brought the world \"one step closer\" to a framework. Whether that is reassurance or wishful thinking depends on whom you ask. The delay came only weeks after the COP31 climate talks in Turkey ended without a breakthrough. Seen one way, a slower deal that most countries accept may last longer than a rushed one. Seen another, as one campaigner put it, \"Delay is the new denial.\" The real test will come next year, when governments must decide whether the first global price on carbon will finally set sail.": "audio/2026-12-05/a1-p8.mp3",
+  "postpone": "audio/2026-12-05/a1-w-postpone.mp3",
+  "The school had to postpone the sports day because of heavy rain.": "audio/2026-12-05/a1-ex-postpone.mp3",
+  "controversial": "audio/2026-12-05/a1-w-controversial.mp3",
+  "Banning phones at lunchtime was a controversial decision at our school.": "audio/2026-12-05/a1-ex-controversial.mp3",
+  "sanction": "audio/2026-12-05/a1-w-sanction.mp3",
+  "The government warned that it would introduce a new sanction on imported steel.": "audio/2026-12-05/a1-ex-sanction.mp3",
+  "impose": "audio/2026-12-05/a1-w-impose.mp3",
+  "The city decided to impose a charge on cars entering the centre.": "audio/2026-12-05/a1-ex-impose.mp3",
+  "incentive": "audio/2026-12-05/a1-w-incentive.mp3",
+  "Free bus passes are an incentive for students to leave their bikes at home.": "audio/2026-12-05/a1-ex-incentive.mp3",
+  "obstacle": "audio/2026-12-05/a1-w-obstacle.mp3",
+  "Cost is the biggest obstacle to building more solar farms.": "audio/2026-12-05/a1-ex-obstacle.mp3",
+  "emission": "audio/2026-12-05/a1-w-emission.mp3",
+  "Planting trees alone cannot cancel out every emission from a factory.": "audio/2026-12-05/a1-ex-emission.mp3",
+  "fleet": "audio/2026-12-05/a1-w-fleet.mp3",
+  "The taxi company is replacing its whole fleet with electric cars.": "audio/2026-12-05/a1-ex-fleet.mp3",
+  "harness": "audio/2026-12-05/a1-w-harness.mp3",
+  "Engineers want to harness the power of ocean waves to make electricity.": "audio/2026-12-05/a1-ex-harness.mp3",
+  "As a result, the world's fleet produces nearly 3 percent of global greenhouse gas emissions.": "audio/2026-12-05/a1-ks1.mp3",
+  "The second, and more controversial, is a fee: ships would pay for each ton of greenhouse gases they emit above an allowable limit.": "audio/2026-12-05/a1-ks2.mp3",
+  "The obstacles are largely political.": "audio/2026-12-05/a1-ks3.mp3",
+  "From this perspective, letting companies choose their own emission-cutting investments is a more flexible and less costly route to the same goal.": "audio/2026-12-05/a1-ks4.mp3",
+  "In other words, uncertainty is itself a cost.": "audio/2026-12-05/a1-ks5.mp3",
+  "Seen one way, a slower deal that most countries accept may last longer than a rushed one.": "audio/2026-12-05/a1-ks6.mp3",
+  "When the Chinese start-up DeepSeek released its R1 model in January 2025, it did something that surprised much of the technology world: it gave the model away. Anyone could download the model's \"weights,\" the billions of numerical settings an AI system learns during training, and run it on their own computers under a permissive open licence. That openness helped turn DeepSeek into a household name and made it a symbol of what is called open-weight AI. Now the company says that, for its most capable future models, the door may stay closed.": "audio/2026-12-05/a2-p1.mp3",
+  "On December 3, DeepSeek published a summary of a new policy for managing what it calls systemic risks. The document identifies four categories of serious danger: cyber-offence, meaning help with hacking and cyberattacks; chemical and biological threats; harmful manipulation of people; and loss of control, the risk that humans can no longer reliably guide, modify or shut down a system. Each new model is to be tested in each area and placed in one of three tiers. For a model in the highest tier, open-weight release \"may not proceed unless the red-line analysis concludes with an internally documented margin of safety.\" In other words, showing that a model falls just short of being dangerous would not be enough; the company wants a clear buffer.": "audio/2026-12-05/a2-p2.mp3",
+  "The reason for this caution lies in what happens after a model is downloaded. When people use an AI through a company's website or app, the company can add filters that refuse harmful requests and can watch for misuse. Downloaded weights, however, travel without those safeguards. A skilled user can run the model privately, change its settings and even remove its built-in refusals. For that reason, DeepSeek says it will test every candidate for open release with its service-level protections switched off, evaluating, in effect, the bare model that an attacker would actually receive.": "audio/2026-12-05/a2-p3.mp3",
+  "DeepSeek is not acting alone. Other leading Chinese developers, including Alibaba and Tencent, have recently released advanced models with reduced offensive cyber capabilities and have described their own measures against misuse. The shift is notable because Chinese companies had become some of the most important suppliers of open-weight AI; Alibaba's Qwen family, for example, is among the most downloaded open-weight model families in the world. DeepSeek's policy also gives a central role to an internal ethics committee, whose approval is required before stronger models can be released openly.": "audio/2026-12-05/a2-p4.mp3",
+  "Supporters of open AI argue that this trend carries real costs. Open weights allow university researchers, small companies and developers in poorer countries to study and build on advanced systems without paying a large company for access. They also allow outside experts to inspect a model for flaws, which can make AI safer rather than more dangerous. Organisations that handle sensitive information, such as hospitals, often prefer to run models on their own computers so that private data never leaves the building. DeepSeek itself lists faster research, transparency and local control of data among the reasons it remains committed to open release.": "audio/2026-12-05/a2-p5.mp3",
+  "Those who welcome the change reply that some abilities are simply too risky to hand to everyone. Once weights are published, they cannot be recalled: if a dangerous ability is discovered later, there is no way to take the model back from the thousands of people who have copied it. A company running a model as an online service, by contrast, can update its filters or withdraw access overnight. Seen this way, keeping the strongest models behind a controlled gate is less about secrecy than about keeping the power to correct mistakes.": "audio/2026-12-05/a2-p6.mp3",
+  "Still, the policy raises difficult questions about who decides. The summary does not publish the test scores or threshold values behind each tier, and the company admits that its red lines \"rest principally on expert judgment in frontier safety and on emerging international discussion\" rather than on settled law. Critics may worry that safety could become a convenient excuse to keep the most valuable models private, concentrating power in the hands of a few large firms. Others point out that, without global rules, voluntary commitments by companies may be the best protection currently available.": "audio/2026-12-05/a2-p7.mp3",
+  "For now, nothing has actually been withheld. DeepSeek has not named any model it has decided to keep closed, and it says it will publish a \"model card\" explaining the safety testing and the release decision for each general-purpose model. The first real test will come when the company builds a model close to the frontier of what AI can do. At that moment, the tension at the heart of modern AI, between sharing knowledge widely and preventing its misuse, will no longer be a debate on paper but a decision with consequences.": "audio/2026-12-05/a2-p8.mp3",
+  "permissive": "audio/2026-12-05/a2-w-permissive.mp3",
+  "The park has a permissive policy that lets visitors walk on the grass.": "audio/2026-12-05/a2-ex-permissive.mp3",
+  "manipulation": "audio/2026-12-05/a2-w-manipulation.mp3",
+  "The advert was a clear example of manipulation, playing on young people's fears.": "audio/2026-12-05/a2-ex-manipulation.mp3",
+  "evaluate": "audio/2026-12-05/a2-w-evaluate.mp3",
+  "Teachers will evaluate each project on creativity and accuracy.": "audio/2026-12-05/a2-ex-evaluate.mp3",
+  "safeguard": "audio/2026-12-05/a2-w-safeguard.mp3",
+  "Two-step login is a simple safeguard against stolen passwords.": "audio/2026-12-05/a2-ex-safeguard.mp3",
+  "recall": "audio/2026-12-05/a2-w-recall.mp3",
+  "The company had to recall thousands of toys with loose parts.": "audio/2026-12-05/a2-ex-recall.mp3",
+  "threshold": "audio/2026-12-05/a2-w-threshold.mp3",
+  "Pain has a different threshold for every person.": "audio/2026-12-05/a2-ex-threshold.mp3",
+  "voluntary": "audio/2026-12-05/a2-w-voluntary.mp3",
+  "Joining the school choir is voluntary, but most students take part.": "audio/2026-12-05/a2-ex-voluntary.mp3",
+  "transparency": "audio/2026-12-05/a2-w-transparency.mp3",
+  "Students asked for more transparency about how prizes are chosen.": "audio/2026-12-05/a2-ex-transparency.mp3",
+  "misuse": "audio/2026-12-05/a2-w-misuse.mp3",
+  "The website bans the misuse of other people's photos.": "audio/2026-12-05/a2-ex-misuse.mp3",
+  "frontier": "audio/2026-12-05/a2-w-frontier.mp3",
+  "Quantum computing is at the frontier of modern science.": "audio/2026-12-05/a2-ex-frontier.mp3",
+  "Now the company says that, for its most capable future models, the door may stay closed.": "audio/2026-12-05/a2-ks1.mp3",
+  "In other words, showing that a model falls just short of being dangerous would not be enough; the company wants a clear buffer.": "audio/2026-12-05/a2-ks2.mp3",
+  "Downloaded weights, however, travel without those safeguards.": "audio/2026-12-05/a2-ks3.mp3",
+  "Supporters of open AI argue that this trend carries real costs.": "audio/2026-12-05/a2-ks4.mp3",
+  "Once weights are published, they cannot be recalled: if a dangerous ability is discovered later, there is no way to take the model back from the thousands of people who have copied it.": "audio/2026-12-05/a2-ks5.mp3",
+  "Still, the policy raises difficult questions about who decides.": "audio/2026-12-05/a2-ks6.mp3",
+  "The branch was about 4.5 metres above the ground, far beyond the reach of any gorilla standing on its own. The tree it grew on was surrounded by an electric barrier, so climbing the trunk was out of the question. Yet in September 2024, keepers at the Ramat Gan Safari in Israel found two adult female western lowland gorillas, Amelia and Lisha, calmly eating bark and leaves from that very branch. Security camera footage soon revealed how they had done it: Lisha had stood on all fours on a rock, and Amelia had climbed onto her back, stood upright and broken the branch off.": "audio/2026-12-05/a3-p1.mp3",
+  "The incident was not a one-off. Researchers from Tel Aviv University, led by Michael Levitzky and Professor Israel Hershkovitz, documented the same \"living ladder\" on three occasions, in 2021, 2024 and 2025. No one had trained the gorillas to do it. Their study, published in the journal Primates, describes the behaviour as a rare example of spontaneous cooperation between adult gorillas with a clear division of roles: one animal provides a stable platform while the other climbs and collects the food.": "audio/2026-12-05/a3-p2.mp3",
+  "The key question is whether this was truly cooperation or simply one gorilla using the other as an object, much as she might use a rock or a box. Footage from June 2025 helped to answer it. In that video, Lisha approached Amelia on her own initiative and positioned her back for the climb, and Amelia did not push or force her. To Levitzky, this matters a great deal. \"This is the difference between using another individual as a tool and true cooperation,\" he said. Lisha, in his view, was not a passive step but an active and willing partner in solving the problem.": "audio/2026-12-05/a3-p3.mp3",
+  "The finding is striking partly because of gorillas' reputation. Chimpanzees and orangutans are famous for using tools and solving puzzles, but for years gorillas were considered less cognitively sophisticated than other great apes. Observations such as this one suggest that scientists may have underestimated them. Yehonatan Samocha, head of the primate section at the safari, said the team was \"thrilled, though not necessarily surprised,\" and added a thought worth remembering: \"Sometimes, our surprise tells us more about our expectations of animals than their actual abilities.\"": "audio/2026-12-05/a3-p4.mp3",
+  "The gorillas' relationship adds another twist. Amelia and Lisha are half-sisters, but they are not especially close. They sleep in separate night quarters and rarely groom each other, and grooming is one of the main ways primates build and maintain friendships. Amelia is also the dominant female of the pair. Many people would assume that cooperation depends on strong social bonds, yet these two worked together repeatedly despite their distance. This suggests that teamwork can emerge from a shared goal, even between animals that do not normally choose each other's company.": "audio/2026-12-05/a3-p5.mp3",
+  "Cooperating, however, did not always mean sharing. After the 2024 event, keepers saw the two females feeding peacefully together. After the 2025 climb, by contrast, Amelia alone ate the leaves. The researchers conclude that working together to obtain a resource and dividing it afterwards are separate parts of social behaviour. Humans, too, sometimes cooperate on a task and then disagree about the reward, so the gorillas' behaviour may hint at how cooperation and fairness developed separately in evolution.": "audio/2026-12-05/a3-p6.mp3",
+  "Hershkovitz believes the observations may also shed light on our own past. He suggests that social support and cooperation, possibly without language or advance planning, may have helped early humans survive on the open savanna, although he calls this only a partial explanation. If gorillas can divide roles without words, perhaps the roots of human teamwork are older than language itself.": "audio/2026-12-05/a3-p7.mp3",
+  "The researchers are careful about the limits of their evidence. The study involves just two individuals and three documented events, all in captivity, where animals are fed regularly and have plenty of time to experiment. The footage also cannot show whether the gorillas communicated through quiet sounds or subtle gestures, or whether they planned their actions in advance. Levitzky hopes that future studies with systematic recording, including audio, will reveal how the sisters coordinate. Until then, the living ladder remains a small but intriguing window into the minds of one of our closest relatives.": "audio/2026-12-05/a3-p8.mp3",
+  "spontaneous": "audio/2026-12-05/a3-w-spontaneous.mp3",
+  "The crowd broke into spontaneous applause when the goal was scored.": "audio/2026-12-05/a3-ex-spontaneous.mp3",
+  "cooperation": "audio/2026-12-05/a3-w-cooperation.mp3",
+  "The science fair was a success thanks to the cooperation of all the teachers.": "audio/2026-12-05/a3-ex-cooperation.mp3",
+  "initiative": "audio/2026-12-05/a3-w-initiative.mp3",
+  "She showed initiative by organising the class trip herself.": "audio/2026-12-05/a3-ex-initiative.mp3",
+  "passive": "audio/2026-12-05/a3-w-passive.mp3",
+  "Watching videos is a passive way to learn compared with doing experiments.": "audio/2026-12-05/a3-ex-passive.mp3",
+  "sophisticated": "audio/2026-12-05/a3-w-sophisticated.mp3",
+  "Octopuses have surprisingly sophisticated ways of escaping from tanks.": "audio/2026-12-05/a3-ex-sophisticated.mp3",
+  "underestimate": "audio/2026-12-05/a3-w-underestimate.mp3",
+  "Never underestimate how long a big project will take.": "audio/2026-12-05/a3-ex-underestimate.mp3",
+  "dominant": "audio/2026-12-05/a3-w-dominant.mp3",
+  "The dominant wolf eats first while the others wait.": "audio/2026-12-05/a3-ex-dominant.mp3",
+  "groom": "audio/2026-12-05/a3-w-groom.mp3",
+  "Monkeys groom each other for hours to keep the peace in the group.": "audio/2026-12-05/a3-ex-groom.mp3",
+  "captivity": "audio/2026-12-05/a3-w-captivity.mp3",
+  "Pandas born in captivity are sometimes released into the wild.": "audio/2026-12-05/a3-ex-captivity.mp3",
+  "subtle": "audio/2026-12-05/a3-w-subtle.mp3",
+  "There is a subtle difference between the two shades of blue.": "audio/2026-12-05/a3-ex-subtle.mp3",
+  "Security camera footage soon revealed how they had done it: Lisha had stood on all fours on a rock, and Amelia had climbed onto her back, stood upright and broken the branch off.": "audio/2026-12-05/a3-ks1.mp3",
+  "The key question is whether this was truly cooperation or simply one gorilla using the other as an object, much as she might use a rock or a box.": "audio/2026-12-05/a3-ks2.mp3",
+  "Observations such as this one suggest that scientists may have underestimated them.": "audio/2026-12-05/a3-ks3.mp3",
+  "This suggests that teamwork can emerge from a shared goal, even between animals that do not normally choose each other's company.": "audio/2026-12-05/a3-ks4.mp3",
+  "The researchers conclude that working together to obtain a resource and dividing it afterwards are separate parts of social behaviour.": "audio/2026-12-05/a3-ks5.mp3",
+  "The researchers are careful about the limits of their evidence.": "audio/2026-12-05/a3-ks6.mp3"
+ }
+}
