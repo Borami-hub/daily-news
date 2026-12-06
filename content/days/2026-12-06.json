@@ -1,0 +1,2599 @@
+{
+ "date": "2026-12-06",
+ "headline": "Mutating Viruses, Breakable Codes and Buried Treasure: Who Do We Trust?",
+ "teaser": "Should schools bring back masks when flu arrives early? Can a warning about AI really crash Bitcoin? And how did continents drifting apart 2 billion years ago create the metals in today's electric cars?",
+ "articles": [
+  {
+   "id": "n20261206-1",
+   "topic": "Health",
+   "title": "Flu Arrives Early — and Masks Return to Some US Schools and Hospitals",
+   "dek": "A changed flu virus has arrived weeks early. Are short mask rules a sensible way to protect the vulnerable, or do they cost more in learning and trust than they save?",
+   "sources": [
+    {
+     "name": "The Independent (via Newswav), 4 Dec 2026",
+     "url": "https://newswav.com/article/mask-mandates-are-returning-in-the-us-as-flu-cases-surge-A2612_eMYJTC"
+    },
+    {
+     "name": "CDC FluView, week ending 28 Nov 2026",
+     "url": "https://www.cdc.gov/fluview/surveillance/2026-week-47.html"
+    }
+   ],
+   "paras": [
+    "Every winter, doctors in the United States prepare for a wave of influenza, the contagious respiratory illness most people simply call the flu. This year, however, the wave has arrived ahead of schedule. Infections normally climb between December and February, yet by the end of November the Centers for Disease Control and Prevention (CDC) estimated that the season had already caused at least 6.4 million illnesses, 85,000 hospital stays and 4,800 deaths. Ten children have died. In response, a number of hospitals and at least one school district have done something many Americans had not seen since the COVID-19 pandemic: they have asked people to put masks back on.",
+    "The main reason for the early surge is a familiar virus that has changed its appearance. Almost every flu sample examined by public health laboratories in late November was influenza A(H1N1), the same type that caused the 2009 \"swine flu\" pandemic. Over time, viruses copy themselves with small errors, and some of these mutations alter the proteins on the virus's surface. A newer branch of H1N1, which scientists call subclade E, has collected several such changes. When the surface of a virus shifts, the immune system may not recognise it as quickly, so people who caught the flu in earlier years can become infected again. Hospital data suggest the effect is real: the rate at which flu patients were admitted to hospital by late November was the highest for that point in the season since the winter of 2010 to 2011.",
+    "Several health systems have reacted by tightening their rules. Penn Medicine, in the Philadelphia area, now requires visitors and staff to wear surgical masks in waiting rooms, clinics and treatment centres. Brown University Health, which runs hospitals in Rhode Island and Massachusetts, has introduced similar requirements, citing \"high community transmission rates.\" One hospital system in North Carolina has limited visits from children under 12, while in northwestern Mississippi, students and staff must wear masks inside school buildings and on buses until further notice. In Detroit, an infectious disease specialist reported \"a marked increase in flu positivity in pediatric patients,\" meaning that a growing share of the children being tested were carrying the virus.",
+    "Supporters of these measures argue that they are a sensible, temporary precaution. Hospitals contain many patients whose bodies are already weak, such as older people, newborn babies and people receiving cancer treatment, and a single infected visitor could make them seriously ill. Masks, supporters point out, are cheap and reduce the number of virus particles that travel through the air when someone coughs, talks or sneezes. Schools are a particular concern because children spread flu easily and then carry it home to parents and grandparents. From this perspective, asking people to wear a mask for a few weeks is a small price to pay for protecting the most vulnerable.",
+    "Critics, however, question whether mandates are necessary or effective. Some parents argue that young students find masks uncomfortable and that covering faces can make communication in class harder, especially for children who are learning to read or who rely on lip-reading. Others note that the CDC currently classifies the season's severity as low, suggesting that most cases are mild. In addition, after years of argument during the COVID-19 pandemic, many people feel \"mandate fatigue\"; if they believe the rules are too strict, they may follow them less carefully or lose trust in health officials altogether. These critics prefer voluntary measures, such as staying home when sick and washing hands frequently.",
+    "Nearly all experts agree on one point: vaccination remains the best protection against severe illness. Encouragingly, the CDC reports that most of the viruses it has tested still closely resemble the strains used to design this year's vaccine, which means the shot should still help the body recognise the virus. Yet millions of Americans skip it every year, often because they believe the flu is no more serious than a cold. Dr. William Schaffner of Vanderbilt Health warned that flu cases will likely continue \"probably a bit through March and April, so don't put it off.\"",
+    "Ultimately, the debate over masks reflects a broader question that every society faces during an outbreak: how much should individuals change their behaviour to protect others? In my view, short, targeted rules in hospitals are reasonable, because patients there have no choice about being exposed. Requirements in schools are harder to justify unless an outbreak is severe, since the costs to learning are real. Either way, the early arrival of this year's flu season is a reminder that viruses keep evolving, and that public health decisions must constantly balance safety, freedom and trust."
+   ],
+   "words": [
+    {
+     "w": "surge",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/sɜːrdʒ/",
+     "syl": [
+      "surge"
+     ],
+     "def": "a sudden and large increase in the amount or number of something",
+     "ex": "The heatwave caused a surge in demand for electricity.",
+     "forms": [
+      {
+       "w": "surging",
+       "pos": "adjective",
+       "ex": "Surging food prices have made life harder for many families."
+      }
+     ]
+    },
+    {
+     "w": "contagious",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/kənˈteɪdʒəs/",
+     "syl": [
+      "con",
+      "ta",
+      "gious"
+     ],
+     "def": "(of a disease) able to pass from one person to another through contact or the air",
+     "ex": "Chickenpox is very contagious, so my brother had to stay home for a week.",
+     "forms": [
+      {
+       "w": "contagion",
+       "pos": "noun",
+       "ex": "Health workers tried to stop the contagion from reaching other villages."
+      }
+     ]
+    },
+    {
+     "w": "mutation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/mjuːˈteɪʃən/",
+     "syl": [
+      "mu",
+      "ta",
+      "tion"
+     ],
+     "def": "a change in the genetic material of a living thing or virus, which can change how it looks or behaves",
+     "ex": "A single mutation can change the shape of a protein.",
+     "forms": [
+      {
+       "w": "mutate",
+       "pos": "verb",
+       "ex": "Viruses mutate constantly as they copy themselves."
+      },
+      {
+       "w": "mutant",
+       "pos": "noun",
+       "ex": "The scientists studied a mutant that could survive without oxygen."
+      }
+     ]
+    },
+    {
+     "w": "immune system",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪˈmjuːn ˌsɪstəm/",
+     "syl": [
+      "im",
+      "mune",
+      "sys",
+      "tem"
+     ],
+     "def": "the cells and organs in the body that recognise and fight infections",
+     "ex": "Enough sleep helps your immune system fight off colds.",
+     "forms": [
+      {
+       "w": "immunity",
+       "pos": "noun",
+       "ex": "Vaccines give the body immunity against some serious diseases."
+      }
+     ]
+    },
+    {
+     "w": "transmission",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/trænzˈmɪʃən/",
+     "syl": [
+      "trans",
+      "mis",
+      "sion"
+     ],
+     "def": "the passing of a disease from one person or animal to another",
+     "ex": "Washing your hands reduces the transmission of germs in the classroom.",
+     "forms": [
+      {
+       "w": "transmit",
+       "pos": "verb",
+       "ex": "Mosquitoes can transmit malaria to people."
+      }
+     ]
+    },
+    {
+     "w": "precaution",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/prɪˈkɔːʃən/",
+     "syl": [
+      "pre",
+      "cau",
+      "tion"
+     ],
+     "def": "an action taken in advance to prevent something bad from happening",
+     "ex": "As a precaution, the hikers carried extra water and a map.",
+     "forms": [
+      {
+       "w": "precautionary",
+       "pos": "adjective",
+       "ex": "The beach was closed as a precautionary measure."
+      }
+     ]
+    },
+    {
+     "w": "vulnerable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvʌlnərəbəl/",
+     "syl": [
+      "vul",
+      "ner",
+      "a",
+      "ble"
+     ],
+     "def": "easily harmed, hurt or attacked",
+     "ex": "Very young children are especially vulnerable to extreme heat.",
+     "forms": [
+      {
+       "w": "vulnerability",
+       "pos": "noun",
+       "ex": "The storm exposed the vulnerability of the town's old bridges."
+      }
+     ]
+    },
+    {
+     "w": "mandate",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈmændeɪt/",
+     "syl": [
+      "man",
+      "date"
+     ],
+     "def": "an official order that requires people to do something",
+     "ex": "The city introduced a mandate requiring all cyclists to wear helmets.",
+     "forms": [
+      {
+       "w": "mandatory",
+       "pos": "adjective",
+       "ex": "Swimming lessons are mandatory for all first-year students."
+      }
+     ]
+    },
+    {
+     "w": "voluntary",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvɑːlənteri/",
+     "syl": [
+      "vol",
+      "un",
+      "tar",
+      "y"
+     ],
+     "def": "done by choice, not because a rule or law requires it",
+     "ex": "Joining the school orchestra is completely voluntary.",
+     "forms": [
+      {
+       "w": "voluntarily",
+       "pos": "adverb",
+       "ex": "She voluntarily gave up her seat to an elderly passenger."
+      },
+      {
+       "w": "volunteer",
+       "pos": "noun",
+       "ex": "Every volunteer at the food bank received a thank-you card."
+      }
+     ]
+    },
+    {
+     "w": "resemble",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈzembəl/",
+     "syl": [
+      "re",
+      "sem",
+      "ble"
+     ],
+     "def": "to look like or be similar to someone or something",
+     "ex": "Many new phones resemble each other so closely that it is hard to tell them apart.",
+     "forms": [
+      {
+       "w": "resemblance",
+       "pos": "noun",
+       "ex": "There is a strong resemblance between the two sisters."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "This year, however, the wave has arrived ahead of schedule.",
+     "kind": "Main idea",
+     "note": "\"However\" contrasts the usual pattern with this year's news; the rest of the passage explains and debates this early arrival."
+    },
+    {
+     "para": 2,
+     "text": "When the surface of a virus shifts, the immune system may not recognise it as quickly, so people who caught the flu in earlier years can become infected again.",
+     "kind": "Cause → effect",
+     "note": "A clear cause-effect chain (surface changes → slower recognition → reinfection); TOEFL factual questions often target chains like this."
+    },
+    {
+     "para": 4,
+     "text": "Supporters of these measures argue that they are a sensible, temporary precaution.",
+     "kind": "Topic sentence",
+     "note": "The topic sentence introduces the first viewpoint; the details that follow are the supporters' reasons."
+    },
+    {
+     "para": 5,
+     "text": "Critics, however, question whether mandates are necessary or effective.",
+     "kind": "Topic sentence",
+     "note": "\"Critics, however\" signals the opposing view; track who holds each opinion for NOT and inference questions."
+    },
+    {
+     "para": 6,
+     "text": "Encouragingly, the CDC reports that most of the viruses it has tested still closely resemble the strains used to design this year's vaccine, which means the shot should still help the body recognise the virus.",
+     "kind": "Hedging",
+     "note": "\"Most\" and \"should still help\" are careful, hedged claims: the vaccine is expected to work, but not guaranteed."
+    },
+    {
+     "para": 7,
+     "text": "In my view, short, targeted rules in hospitals are reasonable, because patients there have no choice about being exposed.",
+     "kind": "Author's view",
+     "note": "The author's own judgement appears only at the end; it separates hospitals from schools rather than choosing one side completely."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word \"marked\" in paragraph 3 is closest in meaning to",
+     "opts": [
+      "officially recorded",
+      "clearly noticeable",
+      "labelled with a sign",
+      "graded by a teacher"
+     ],
+     "a": 1,
+     "why": "A \"marked increase\" is a clear, noticeable rise. The specialist is describing how much more often children are testing positive, not how the increase was written down.",
+     "evidence": "a marked increase in flu positivity in pediatric patients",
+     "optWhy": [
+      "Wrong (another meaning of the word / not the point). The data may be recorded, but \"marked\" describes the size of the increase, and the sentence says nothing about official records.",
+      "Correct. \"A marked increase\" = \"a clearly noticeable increase\": the specialist means the rise in positive tests among children is obvious.",
+      "Wrong (another meaning of the word). \"Marked\" can mean having a mark or label on it, as in a marked box, but an increase cannot carry a sign.",
+      "Wrong (another meaning of the word). A teacher \"marks\" homework, but nothing is being graded in a sentence about flu tests in children."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "In Detroit, an infectious disease specialist reported \"a marked increase in flu positivity in pediatric patients,\" meaning that a growing share of the children being tested were carrying the virus.",
+       "hl": "a marked increase"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 3, last sentence: \"a marked increase in flu positivity\"."
+      },
+      {
+       "t": "Use the explanation",
+       "x": "The writer adds \"a growing share of the children… were carrying the virus\", so the increase is obvious."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Labelled, graded and recorded are other senses of \"mark\" that do not fit an increase."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why can people who had the flu in earlier years become infected again?",
+     "opts": [
+      "Because the virus that caused the 2009 pandemic has completely disappeared.",
+      "Because this year's vaccine was designed for a very different virus.",
+      "Because laboratories examined fewer flu samples than usual in November.",
+      "Because changes on the virus's surface can slow the body's recognition of it."
+     ],
+     "a": 3,
+     "why": "Paragraph 2 says that when the surface of the virus shifts, the immune system may not recognise it as quickly, so earlier infections give less protection.",
+     "evidence": "the immune system may not recognise it as quickly",
+     "optWhy": [
+      "Wrong (contradiction). The passage says the current virus is \"the same type that caused the 2009 'swine flu' pandemic\", so it has not disappeared.",
+      "Wrong (contradicts another paragraph). Paragraph 6 says most viruses \"still closely resemble the strains used to design this year's vaccine\".",
+      "Wrong (detail twisted). Paragraph 2 mentions \"every flu sample examined\" but never says fewer samples were examined, and testing cannot cause reinfection.",
+      "Correct. \"When the surface of a virus shifts\" = \"changes on the virus's surface\"; \"may not recognise it as quickly\" = \"slow the body's recognition\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "When the surface of a virus shifts, the immune system may not recognise it as quickly, so people who caught the flu in earlier years can become infected again.",
+       "hl": "may not recognise it as quickly"
+      },
+      {
+       "para": 6,
+       "text": "Encouragingly, the CDC reports that most of the viruses it has tested still closely resemble the strains used to design this year's vaccine, which means the shot should still help the body recognise the virus.",
+       "hl": "still closely resemble the strains used to design this year's vaccine"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key words",
+       "x": "Look for \"caught the flu in earlier years\" near the end of paragraph 2."
+      },
+      {
+       "t": "Read the cause",
+       "x": "The cause comes first: the surface shifts, so the immune system is slower to recognise it."
+      },
+      {
+       "t": "Check the traps",
+       "x": "A and B contradict paragraphs 2 and 6; C invents a detail about samples."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, all of the following are measures that hospitals or schools have taken EXCEPT",
+     "opts": [
+      "closing school buildings until the number of cases falls",
+      "requiring staff and visitors to wear masks in waiting rooms",
+      "restricting visits to hospitals by young children",
+      "requiring students to wear masks on school buses"
+     ],
+     "a": 0,
+     "why": "Paragraph 3 mentions masks in waiting rooms (Penn Medicine), limits on visits by children under 12 (North Carolina) and masks on buses (Mississippi). No school has closed; students must wear masks inside school buildings.",
+     "evidence": "students and staff must wear masks inside school buildings and on buses until further notice",
+     "optWhy": [
+      "Correct. This is not mentioned: the schools stay open, and students \"must wear masks inside school buildings\". The phrase \"until further notice\" refers to the mask rule, not to closures.",
+      "Wrong (stated). Penn Medicine \"requires visitors and staff to wear surgical masks in waiting rooms\".",
+      "Wrong (stated). \"One hospital system in North Carolina has limited visits from children under 12.\"",
+      "Wrong (stated). In northwestern Mississippi students must wear masks \"inside school buildings and on buses\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Penn Medicine, in the Philadelphia area, now requires visitors and staff to wear surgical masks in waiting rooms, clinics and treatment centres.",
+       "hl": "wear surgical masks in waiting rooms"
+      },
+      {
+       "para": 3,
+       "text": "One hospital system in North Carolina has limited visits from children under 12, while in northwestern Mississippi, students and staff must wear masks inside school buildings and on buses until further notice.",
+       "hl": "must wear masks inside school buildings and on buses until further notice"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the measures",
+       "x": "Scan paragraph 3 for each rule: masks in waiting rooms, limits on children's visits, masks in schools and on buses."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "B, C and D each match a sentence in paragraph 3."
+      },
+      {
+       "t": "Find the one not there",
+       "x": "No school building is closed; \"until further notice\" belongs to the mask rule."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about \"mandate fatigue\"?",
+     "opts": [
+      "It mainly affects young children who are still learning to read.",
+      "It proves that masks do not reduce the spread of the flu.",
+      "Rules that seem too strict may weaken public cooperation with health advice.",
+      "It will disappear once the CDC changes its rating of the season."
+     ],
+     "a": 2,
+     "why": "Critics say people who feel the rules are too strict may follow them less carefully or lose trust in health officials, so overly strict rules can reduce cooperation.",
+     "evidence": "if they believe the rules are too strict, they may follow them less carefully or lose trust in health officials altogether",
+     "optWhy": [
+      "Wrong (detail swapped). Children who are \"learning to read\" are mentioned in a different argument, about communication in class, not about mandate fatigue, which affects \"many people\".",
+      "Wrong (too extreme). Critics \"question whether mandates are necessary or effective\", but nothing is \"proved\"; paragraph 4 even says masks \"reduce the number of virus particles\".",
+      "Correct. \"Too strict\" = \"seem too strict\"; \"follow them less carefully or lose trust in health officials\" = \"weaken public cooperation with health advice\".",
+      "Wrong (not mentioned). The CDC's \"low\" severity rating is a separate point, and the paragraph never says the fatigue would end if the rating changed."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "In addition, after years of argument during the COVID-19 pandemic, many people feel \"mandate fatigue\"; if they believe the rules are too strict, they may follow them less carefully or lose trust in health officials altogether.",
+       "hl": "they may follow them less carefully or lose trust in health officials altogether"
+      },
+      {
+       "para": 4,
+       "text": "Masks, supporters point out, are cheap and reduce the number of virus particles that travel through the air when someone coughs, talks or sneezes.",
+       "hl": "reduce the number of virus particles"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "\"Mandate fatigue\" is in the fourth sentence of paragraph 5."
+      },
+      {
+       "t": "Read what follows",
+       "x": "The semicolon introduces the result: people follow rules less carefully and lose trust."
+      },
+      {
+       "t": "Generalise carefully",
+       "x": "Choose the option that restates this result without adding \"proves\" or new details."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 4,
+     "q": "Why does the author mention \"older people, newborn babies and people receiving cancer treatment\" in paragraph 4?",
+     "opts": [
+      "To give examples of patients who could be badly harmed by an infected visitor",
+      "To identify the groups that spread the flu most easily in schools",
+      "To explain why hospitals have stopped allowing any visitors",
+      "To argue that these groups should receive the flu vaccine first"
+     ],
+     "a": 0,
+     "why": "The list gives examples of patients \"whose bodies are already weak\", supporting the supporters' point that a single infected visitor could make them seriously ill.",
+     "evidence": "Hospitals contain many patients whose bodies are already weak",
+     "optWhy": [
+      "Correct. The groups illustrate \"patients whose bodies are already weak\", and the same sentence says \"a single infected visitor could make them seriously ill\".",
+      "Wrong (detail swapped). The paragraph says \"children spread flu easily\", but the listed groups are hospital patients, not school spreaders.",
+      "Wrong (too extreme). Hospitals require masks and limit some visits; paragraph 3 shows they have not stopped all visitors.",
+      "Wrong (not mentioned). Vaccines are discussed in paragraph 6, and no order of vaccination is suggested anywhere."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Hospitals contain many patients whose bodies are already weak, such as older people, newborn babies and people receiving cancer treatment, and a single infected visitor could make them seriously ill.",
+       "hl": "a single infected visitor could make them seriously ill"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the list",
+       "x": "Paragraph 4, second sentence, after \"such as\"."
+      },
+      {
+       "t": "Ask what it supports",
+       "x": "\"Such as\" signals examples of \"patients whose bodies are already weak\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "B swaps in schoolchildren, C exaggerates the rules, D brings in vaccines from paragraph 6."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "In my view, short, targeted rules in hospitals are reasonable, because patients there have no choice about being exposed.",
+     "opts": [
+      "The author believes hospital patients should be allowed to decide whether visitors wear masks.",
+      "Because hospital rules are short and targeted, patients are rarely exposed to the flu there.",
+      "The author thinks hospitals should shorten all their rules so that patients can understand them.",
+      "The author supports limited mask rules in hospitals since patients cannot avoid possible infection."
+     ],
+     "a": 3,
+     "why": "The sentence gives the author's opinion (limited hospital rules are reasonable) and the reason (patients cannot choose whether they are exposed). Option D keeps both.",
+     "evidence": "patients there have no choice about being exposed.",
+     "optWhy": [
+      "Wrong (meaning changed). The author says patients have \"no choice\"; the sentence does not suggest giving them a vote on visitors' masks.",
+      "Wrong (cause and effect reversed). The reason in the sentence is that patients cannot avoid exposure, not that the rules keep exposure rare.",
+      "Wrong (another meaning of the word). \"Short\" means lasting a short time, not written in fewer words, and nothing is said about understanding rules.",
+      "Correct. \"Short, targeted rules… are reasonable\" = \"supports limited mask rules\"; \"have no choice about being exposed\" = \"cannot avoid possible infection\"."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "In my view, short, targeted rules in hospitals are reasonable, because patients there have no choice about being exposed.",
+       "hl": "have no choice about being exposed"
+      },
+      {
+       "para": 7,
+       "text": "Requirements in schools are harder to justify unless an outbreak is severe, since the costs to learning are real.",
+       "hl": "harder to justify"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Opinion: short, targeted hospital rules are reasonable. Reason: patients cannot choose whether they are exposed."
+      },
+      {
+       "t": "Look for both parts",
+       "x": "The right answer must keep the opinion and the reason with the same logical link (because = since)."
+      },
+      {
+       "t": "Rule out",
+       "x": "A changes the meaning, B reverses the cause, C misreads \"short\"."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261206-1-k1",
+     "tag": "The numbers",
+     "fact": "By late November the CDC estimated at least 6.4 million flu illnesses, 85,000 hospital stays and 4,800 deaths this season.",
+     "q": "About how many flu illnesses had the CDC estimated by late November?",
+     "opts": [
+      "At least 6.4 million",
+      "About 640,000",
+      "About 64 million"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-1-k2",
+     "tag": "The virus",
+     "fact": "A newer branch of H1N1 called subclade E has changed its surface proteins, so earlier immunity works less well.",
+     "q": "Why can people who had the flu before catch it again this year?",
+     "opts": [
+      "The virus's surface has changed",
+      "The vaccine has stopped working",
+      "The virus is a brand-new type"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-1-k3",
+     "tag": "The measures",
+     "fact": "Some hospitals require masks, a North Carolina system limits visits by children under 12, and a Mississippi district requires masks in schools and on buses.",
+     "q": "Which measure was NOT reported?",
+     "opts": [
+      "Closing schools",
+      "Masks in hospital waiting rooms",
+      "Masks on school buses"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-1-k4",
+     "tag": "Two sides",
+     "fact": "Supporters see masks as a cheap, temporary way to protect the vulnerable; critics worry about learning, mild cases and \"mandate fatigue\".",
+     "q": "What do critics mean by \"mandate fatigue\"?",
+     "opts": [
+      "People tire of strict rules and may follow them less",
+      "Masks make people physically tired",
+      "Doctors are too tired to enforce rules"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-1-k5",
+     "tag": "Best protection",
+     "fact": "Experts agree the flu vaccine is the best protection, and most tested viruses still match this year's vaccine.",
+     "q": "According to experts, what is the best protection against severe flu?",
+     "opts": [
+      "Vaccination",
+      "Wearing masks at home",
+      "Avoiding all schools"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Early flu, masks",
+    "question": "Should masks return when flu arrives early?",
+    "branches": [
+     {
+      "title": "Early surge",
+      "paras": "1–2",
+      "blanks": [
+       "6.4 million illnesses",
+       "subclade E surface changes"
+      ],
+      "kps": [
+       "n20261206-1-k1",
+       "n20261206-1-k2"
+      ]
+     },
+     {
+      "title": "New rules",
+      "paras": "3",
+      "blanks": [
+       "masks in waiting rooms",
+       "masks on school buses"
+      ],
+      "kps": [
+       "n20261206-1-k3"
+      ]
+     },
+     {
+      "title": "Two sides",
+      "paras": "4–5",
+      "blanks": [
+       "protect weak patients",
+       "mandate fatigue"
+      ],
+      "kps": [
+       "n20261206-1-k4"
+      ]
+     },
+     {
+      "title": "Way forward",
+      "paras": "6–7",
+      "blanks": [
+       "vaccine still matches",
+       "targeted rules in hospitals"
+      ],
+      "kps": [
+       "n20261206-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "all schools closed nationwide",
+     "vaccine no longer works"
+    ]
+   },
+   "summary": {
+    "intro": "A changed flu virus has arrived early in the United States, and some hospitals and schools have brought back masks.",
+    "model": "The flu arrived early because a changed H1N1 virus can partly escape earlier immunity, so some hospitals and schools brought back masks. While supporters call masks a cheap way to protect weak patients, critics worry about learning and trust; however, everyone agrees vaccines remain the best protection.",
+    "options": [
+     {
+      "t": "An H1N1 virus whose surface has changed is spreading earlier than usual, partly because earlier immunity recognises it less quickly.",
+      "ok": true,
+      "type": "main",
+      "para": 2,
+      "why": "The cause of the early season is a main idea (paragraphs 1–2).",
+      "evidence": "the immune system may not recognise it as quickly"
+     },
+     {
+      "t": "Supporters see temporary mask rules as protection for vulnerable people, while critics doubt they are needed and fear a loss of trust.",
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "why": "The debate between the two sides is the core of paragraphs 4–5.",
+      "evidence": "Critics, however, question whether mandates are necessary or effective."
+     },
+     {
+      "t": "Experts agree that vaccination, which still matches most circulating viruses, remains the best defence.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "The point of agreement in paragraph 6 is a main idea.",
+      "evidence": "vaccination remains the best protection against severe illness"
+     },
+     {
+      "t": "One hospital system in Detroit allows each patient up to two visitors.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "The passage never mentions a two-visitor limit.",
+      "evidence": ""
+     },
+     {
+      "t": "Brown University Health runs hospitals in Rhode Island and Massachusetts.",
+      "ok": false,
+      "type": "detail",
+      "para": 3,
+      "why": "True, but only a minor detail about one hospital group.",
+      "evidence": "which runs hospitals in Rhode Island and Massachusetts"
+     },
+     {
+      "t": "The CDC has rated this season as one of the most severe since 2010.",
+      "ok": false,
+      "type": "contra",
+      "para": 5,
+      "why": "The CDC classifies the season's severity as low; only the hospital admission rate was the highest since 2010–2011.",
+      "evidence": "the CDC currently classifies the season's severity as low"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think schools should require masks whenever flu cases rise quickly. Others think students and families should decide for themselves. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "Give your view first; use one reason about protecting others (grandparents, weak patients) and one about learning or freedom; end with a one-sentence conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are looking at how societies respond to disease outbreaks. In the United States, the flu has arrived early this winter, and some hospitals and at least one school district now require masks again. Supporters say short mask rules protect people who are most at risk. Critics say the rules harm learning and reduce trust in health officials. Should schools require masks when flu cases rise quickly? Why or why not?\nEmma: \"Yes, at least for a few weeks. Children spread flu very easily and take it home to their grandparents. Wearing a mask is a small price compared with someone in your family ending up in hospital.\"\nDaniel: \"I disagree. The CDC says this season is not severe, and masks make it harder to talk and learn in class. It would be better to tell sick students to stay home and to encourage everyone to get the flu shot.\"",
+    "steps": [
+     "State clearly whether schools should require masks when flu rises quickly.",
+     "Support your view with a fact from the passage, such as the early surge or the CDC's low severity rating.",
+     "Respond to Emma or Daniel by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  },
+  {
+   "id": "n20261206-2",
+   "topic": "Technology",
+   "title": "Why Fears About AI and Quantum Code-Breaking Sent Bitcoin Tumbling",
+   "dek": "A US security warning about AI and encryption sent Bitcoin below $50,000. Was the panic justified, and how much should governments tell the public about digital threats?",
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters), 3 Dec 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+    },
+    {
+     "name": "Al Jazeera, 3 Dec 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+    },
+    {
+     "name": "Yahoo Finance, 4 Dec 2026",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dives-below-50k-first-210621456.html"
+    }
+   ],
+   "paras": [
+    "Every time you send a message, pay online or log in to an app, invisible mathematics protects you. This protection, called encryption, scrambles information so that only the intended person can read it. It works because certain mathematical problems are so difficult that even the fastest ordinary computers would need thousands of years to solve them. This week, however, a warning from the United States government suggested that some of these digital locks may be weaker than people assumed, and one of the first places where the fear showed up was the price of Bitcoin.",
+    "On Wednesday, December 2, the National Security Agency (NSA), which leads the US government's cybersecurity efforts, told operators of government networks to \"immediately\" speed up their move to post-quantum cryptography, a new generation of encryption designed to resist future quantum computers. The agency said that undisclosed discoveries recently reported by leading artificial intelligence companies posed \"a significant threat\" to older encryption standards. In a rare joint statement, eight technology giants, including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, said they \"strongly support\" the guidance. Matthew Prince, the chief executive of the internet company Cloudflare, even suggested that the new standards might be better described as \"post-AI\" rather than \"post-quantum.\"",
+    "To understand why this matters, it helps to know where quantum computers fit in. Ordinary computers process information as bits that are either 0 or 1, but quantum computers use the strange rules of physics at the scale of atoms to work through many possibilities in a fundamentally different way. Scientists have known since the 1990s that a large, reliable quantum computer could break the type of encryption that protects most of the internet today. Such machines do not yet exist, so the danger has always seemed distant. The new worry is that AI may help researchers find shortcuts, either by improving quantum methods or by discovering weaknesses that make the problems easier to solve, which could bring the danger much closer.",
+    "Bitcoin is especially exposed to this worry. Unlike a bank, Bitcoin has no central authority that keeps track of who owns what; instead, ownership is proven by digital signatures, which rely on exactly the kind of mathematics that quantum computers might one day crack. If someone could forge these signatures, they could, in theory, move other people's coins. As a result, investors rushed to sell. On Thursday, the price plunged by almost 14 percent to around $51,500, and on Friday it fell below $50,000 for the first time in two years. The total value of all bitcoins slid below $1 trillion, leaving the currency more than 60 percent below its peak of over $126,000 in October 2025. The bank Standard Chartered cut its year-end forecast from $100,000 to $60,000.",
+    "Not everyone believes the panic is justified. In a separate statement, the NSA and two other agencies said they did not see an \"immediate and widespread threat\" to encryption. Analysts at the exchange Bitfinex pointed out that \"no attack on Bitcoin's signatures has been demonstrated or recorded publicly.\" Some experts also argue that the sell-off had other causes, including fears of higher interest rates and a weak US jobs report, which made investors nervous about risky assets in general. Moreover, defenders of Bitcoin note that its software can be upgraded to post-quantum signatures, just as banks and websites are now upgrading theirs.",
+    "Others, though, take the warning very seriously. Daniele Micciancio, a cryptographer at the University of California, San Diego, said the NSA's \"unusually urgent tone\" could suggest that officials are worried AI may \"shorten the timeline\" before today's encryption becomes vulnerable. Critics also point out that upgrading Bitcoin is far harder than upgrading a bank's computers. Because no single company controls the network, any change requires broad agreement among thousands of developers, miners and users, a process that has taken years in the past. Coins whose owners have lost their passwords, or have died, could never be moved to safer addresses at all.",
+    "This episode raises difficult questions about how much the public should be told. If governments describe a threat in detail, criminals could exploit it; if they say too little, people may panic or make poor decisions based on rumours. In my judgement, the NSA's warning was probably wise, because migrating to stronger encryption takes years and it is better to start early. However, the market's reaction shows that trust in digital money depends not only on mathematics but also on confidence, and confidence can disappear much faster than code can be rewritten."
+   ],
+   "words": [
+    {
+     "w": "encryption",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪnˈkrɪpʃən/",
+     "syl": [
+      "en",
+      "cryp",
+      "tion"
+     ],
+     "def": "the process of changing information into a secret code so that only authorised people can read it",
+     "ex": "Strong encryption keeps your bank details safe when you shop online.",
+     "forms": [
+      {
+       "w": "encrypt",
+       "pos": "verb",
+       "ex": "The app will encrypt your photos before uploading them."
+      },
+      {
+       "w": "encrypted",
+       "pos": "adjective",
+       "ex": "The journalist sent the file through an encrypted messaging service."
+      }
+     ]
+    },
+    {
+     "w": "cryptography",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/krɪpˈtɑːɡrəfi/",
+     "syl": [
+      "cryp",
+      "tog",
+      "ra",
+      "phy"
+     ],
+     "def": "the science of writing and solving secret codes to protect information",
+     "ex": "Modern cryptography is based on very difficult maths problems.",
+     "forms": [
+      {
+       "w": "cryptographer",
+       "pos": "noun",
+       "ex": "A cryptographer helped the museum read the old coded letters."
+      }
+     ]
+    },
+    {
+     "w": "undisclosed",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌʌndɪsˈkloʊzd/",
+     "syl": [
+      "un",
+      "dis",
+      "closed"
+     ],
+     "def": "not made known to the public; kept secret",
+     "ex": "The footballer joined the club for an undisclosed fee.",
+     "forms": [
+      {
+       "w": "disclose",
+       "pos": "verb",
+       "ex": "The company refused to disclose how many users it had lost."
+      },
+      {
+       "w": "disclosure",
+       "pos": "noun",
+       "ex": "The law requires the disclosure of all political donations."
+      }
+     ]
+    },
+    {
+     "w": "forge",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/fɔːrdʒ/",
+     "syl": [
+      "forge"
+     ],
+     "def": "to make an illegal copy of something, such as a signature or document, in order to deceive people",
+     "ex": "The criminal tried to forge his manager's signature on the cheque.",
+     "forms": [
+      {
+       "w": "forgery",
+       "pos": "noun",
+       "ex": "Experts proved that the famous painting was a forgery."
+      }
+     ]
+    },
+    {
+     "w": "plunge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/plʌndʒ/",
+     "syl": [
+      "plunge"
+     ],
+     "def": "(of a price or amount) to fall suddenly and by a large amount",
+     "ex": "Temperatures can plunge below zero in the desert at night.",
+     "forms": []
+    },
+    {
+     "w": "justify",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdʒʌstɪfaɪ/",
+     "syl": [
+      "jus",
+      "ti",
+      "fy"
+     ],
+     "def": "to show or prove that something is right or reasonable",
+     "ex": "How can the council justify spending so much on a new stadium?",
+     "forms": [
+      {
+       "w": "justification",
+       "pos": "noun",
+       "ex": "There is no justification for treating customers rudely."
+      },
+      {
+       "w": "unjustified",
+       "pos": "adjective",
+       "ex": "Many fans felt the referee's decision was unjustified."
+      }
+     ]
+    },
+    {
+     "w": "exploit",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪkˈsplɔɪt/",
+     "syl": [
+      "ex",
+      "ploit"
+     ],
+     "def": "to use a weakness or situation unfairly for your own advantage",
+     "ex": "Hackers exploit old software that people forget to update.",
+     "forms": [
+      {
+       "w": "exploitation",
+       "pos": "noun",
+       "ex": "The report criticised the exploitation of young workers."
+      }
+     ]
+    },
+    {
+     "w": "migrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈmaɪɡreɪt/",
+     "syl": [
+      "mi",
+      "grate"
+     ],
+     "def": "(in computing) to move data or systems from one technology to another",
+     "ex": "Our school will migrate all its files to a new cloud system next year.",
+     "forms": [
+      {
+       "w": "migration",
+       "pos": "noun",
+       "ex": "The migration of the old website took three months."
+      }
+     ]
+    },
+    {
+     "w": "assume",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈsuːm/",
+     "syl": [
+      "as",
+      "sume"
+     ],
+     "def": "to believe something is true without having proof",
+     "ex": "Don't assume that a website is safe just because it looks professional.",
+     "forms": [
+      {
+       "w": "assumption",
+       "pos": "noun",
+       "ex": "The plan was based on the assumption that prices would keep rising."
+      }
+     ]
+    },
+    {
+     "w": "authority",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/əˈθɔːrəti/",
+     "syl": [
+      "au",
+      "thor",
+      "i",
+      "ty"
+     ],
+     "def": "an organisation or person with the official power to make decisions or control something",
+     "ex": "The local authority decided to close the old swimming pool.",
+     "forms": [
+      {
+       "w": "authorise",
+       "pos": "verb",
+       "ex": "Only the head teacher can authorise a school trip abroad."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "It works because certain mathematical problems are so difficult that even the fastest ordinary computers would need thousands of years to solve them.",
+     "kind": "Cause → effect",
+     "note": "\"So difficult that\" explains why encryption is safe today; the rest of the passage asks what happens if this condition changes."
+    },
+    {
+     "para": 2,
+     "text": "The agency said that undisclosed discoveries recently reported by leading artificial intelligence companies posed \"a significant threat\" to older encryption standards.",
+     "kind": "Key details",
+     "note": "This is the trigger for the whole story; notice that the discoveries are \"undisclosed\", which later fuels the debate."
+    },
+    {
+     "para": 3,
+     "text": "The new worry is that AI may help researchers find shortcuts, either by improving quantum methods or by discovering weaknesses that make the problems easier to solve, which could bring the danger much closer.",
+     "kind": "Main idea",
+     "note": "The hedged verbs \"may\" and \"could\" show this is a possibility, not a proven fact: a typical TOEFL hedging pattern."
+    },
+    {
+     "para": 4,
+     "text": "Unlike a bank, Bitcoin has no central authority that keeps track of who owns what; instead, ownership is proven by digital signatures, which rely on exactly the kind of mathematics that quantum computers might one day crack.",
+     "kind": "Cause → effect",
+     "note": "The contrast \"Unlike a bank… instead\" explains why Bitcoin in particular is exposed."
+    },
+    {
+     "para": 5,
+     "text": "Not everyone believes the panic is justified.",
+     "kind": "Topic sentence",
+     "note": "A short topic sentence that turns to the sceptical view; the details below are reasons to doubt the panic."
+    },
+    {
+     "para": 7,
+     "text": "However, the market's reaction shows that trust in digital money depends not only on mathematics but also on confidence, and confidence can disappear much faster than code can be rewritten.",
+     "kind": "Author's view",
+     "note": "\"Not only… but also\" carries the author's final judgement: technical safety is not the same as public confidence."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"plunged\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "dived into water",
+      "rose sharply",
+      "fell suddenly and steeply",
+      "changed direction"
+     ],
+     "a": 2,
+     "why": "The price \"plunged by almost 14 percent\": it fell a lot in a short time. The next clause, \"it fell below $50,000\", confirms the direction.",
+     "evidence": "the price plunged by almost 14 percent",
+     "optWhy": [
+      "Wrong (another meaning of the word). \"Plunge\" can mean to jump into water, but a price cannot dive into water.",
+      "Wrong (opposite meaning). Investors \"rushed to sell\" and the price then \"fell below $50,000\", so it did not rise.",
+      "Correct. \"Plunged by almost 14 percent\" = \"fell suddenly and steeply\"; a 14 percent drop in one day is very large.",
+      "Wrong (too vague). The price kept moving in one direction, down, so \"changed direction\" misses the meaning of a sharp fall."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "On Thursday, the price plunged by almost 14 percent to around $51,500, and on Friday it fell below $50,000 for the first time in two years.",
+       "hl": "plunged by almost 14 percent"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 4: \"the price plunged by almost 14 percent to around $51,500\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "\"Investors rushed to sell\" before it and \"fell below $50,000\" after it both show a big fall."
+      },
+      {
+       "t": "Rule out",
+       "x": "A is the swimming meaning, B is the opposite, D does not show a steep drop."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what did the NSA say about the discoveries reported by AI companies?",
+     "opts": [
+      "They posed a significant threat to older encryption standards.",
+      "They proved that quantum computers can already break Bitcoin.",
+      "They were described in detail so that companies could respond.",
+      "They were made by the NSA together with eight technology firms."
+     ],
+     "a": 0,
+     "why": "The NSA said the undisclosed discoveries \"posed 'a significant threat' to older encryption standards\".",
+     "evidence": "posed \"a significant threat\" to older encryption standards",
+     "optWhy": [
+      "Correct. This repeats the NSA's words almost exactly: \"posed 'a significant threat' to older encryption standards\".",
+      "Wrong (too extreme). The NSA spoke of a threat, not proof; paragraph 3 says large quantum computers \"do not yet exist\" and paragraph 5 says no attack on Bitcoin has been recorded.",
+      "Wrong (contradiction). The discoveries were \"undisclosed\", meaning they were not described publicly.",
+      "Wrong (detail swapped). The discoveries were \"reported by leading artificial intelligence companies\"; the eight firms only supported the NSA's guidance."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The agency said that undisclosed discoveries recently reported by leading artificial intelligence companies posed \"a significant threat\" to older encryption standards.",
+       "hl": "posed \"a significant threat\" to older encryption standards"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the NSA's claim",
+       "x": "Paragraph 2, second sentence: \"The agency said that…\"."
+      },
+      {
+       "t": "Match the wording",
+       "x": "Look for an option that keeps \"significant threat\" and \"older encryption standards\"."
+      },
+      {
+       "t": "Check the traps",
+       "x": "\"Undisclosed\" rules out C; \"reported by AI companies\" rules out D; \"proved\" in B is too strong."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 5,
+     "q": "According to paragraph 5, all of the following are reasons to doubt that the panic is justified EXCEPT",
+     "opts": [
+      "Government agencies saw no immediate and widespread threat.",
+      "No attack on Bitcoin's signatures has been publicly recorded.",
+      "Bitcoin's software could be upgraded to post-quantum signatures.",
+      "Most Bitcoin owners have already moved their coins to safer addresses."
+     ],
+     "a": 3,
+     "why": "Paragraph 5 gives A, B and C as reasons for doubt. D is not mentioned and even conflicts with paragraph 6, which says some coins \"could never be moved to safer addresses at all\".",
+     "evidence": "its software can be upgraded to post-quantum signatures",
+     "optWhy": [
+      "Wrong (stated). The NSA and two other agencies \"did not see an 'immediate and widespread threat'\".",
+      "Wrong (stated). Bitfinex said \"no attack on Bitcoin's signatures has been demonstrated or recorded publicly\".",
+      "Wrong (stated). Defenders \"note that its software can be upgraded to post-quantum signatures\".",
+      "Correct. Paragraph 5 never says this, and paragraph 6 suggests the opposite: lost or inherited coins \"could never be moved to safer addresses at all\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Moreover, defenders of Bitcoin note that its software can be upgraded to post-quantum signatures, just as banks and websites are now upgrading theirs.",
+       "hl": "its software can be upgraded to post-quantum signatures"
+      },
+      {
+       "para": 6,
+       "text": "Coins whose owners have lost their passwords, or have died, could never be moved to safer addresses at all.",
+       "hl": "could never be moved to safer addresses at all"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the reasons",
+       "x": "Paragraph 5 gives: no immediate threat (agencies), no recorded attack (Bitfinex), other causes, upgrades possible."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "A, B and C each match one of these reasons."
+      },
+      {
+       "t": "Find the odd one out",
+       "x": "D is not in paragraph 5 and conflicts with the last sentence of paragraph 6."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about upgrading Bitcoin?",
+     "opts": [
+      "It could be completed quickly if the largest company agreed to it.",
+      "Some coins could remain exposed even after the network is upgraded.",
+      "It is easier than upgrading the computer systems of a bank.",
+      "Developers have already agreed on a new kind of digital signature."
+     ],
+     "a": 1,
+     "why": "Coins whose owners have lost their passwords or died could never be moved to safer addresses, so even an upgraded network would leave those coins protected only by the old signatures.",
+     "evidence": "Coins whose owners have lost their passwords, or have died, could never be moved to safer addresses at all.",
+     "optWhy": [
+      "Wrong (contradiction). \"No single company controls the network\", so no one company could make the change quickly.",
+      "Correct. If some coins \"could never be moved to safer addresses\", they would stay under the old, weaker protection even after an upgrade.",
+      "Wrong (opposite). The paragraph says upgrading Bitcoin \"is far harder than upgrading a bank's computers\".",
+      "Wrong (not mentioned). The paragraph says any change \"requires broad agreement\" and has \"taken years in the past\"; it never says agreement has been reached."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Because no single company controls the network, any change requires broad agreement among thousands of developers, miners and users, a process that has taken years in the past.",
+       "hl": "no single company controls the network"
+      },
+      {
+       "para": 6,
+       "text": "Coins whose owners have lost their passwords, or have died, could never be moved to safer addresses at all.",
+       "hl": "could never be moved to safer addresses at all"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the whole paragraph",
+       "x": "Paragraph 6 lists why upgrading Bitcoin is hard."
+      },
+      {
+       "t": "Combine the facts",
+       "x": "An upgrade helps only coins that move to new addresses; some coins can never move."
+      },
+      {
+       "t": "Rule out",
+       "x": "A and C contradict the paragraph; D adds an agreement that is not mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "q": "Why does the author begin the passage by mentioning sending a message, paying online and logging in to an app?",
+     "opts": [
+      "To warn readers that their personal apps have already been hacked",
+      "To compare the security of messaging apps with the security of Bitcoin",
+      "To show that encryption protects many ordinary daily activities",
+      "To explain how quantum computers handle everyday information"
+     ],
+     "a": 2,
+     "why": "These familiar actions show readers that \"invisible mathematics protects you\" every day, which makes the later warning about encryption feel relevant.",
+     "evidence": "invisible mathematics protects you",
+     "optWhy": [
+      "Wrong (too extreme). The author says these activities are protected; nothing says any app \"has already been hacked\".",
+      "Wrong (not the purpose). Bitcoin appears only at the end of paragraph 1, and no comparison of security levels is made.",
+      "Correct. The examples lead to \"invisible mathematics protects you\": encryption is part of ordinary life.",
+      "Wrong (detail swapped). Quantum computers are explained in paragraph 3, not in these opening examples."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Every time you send a message, pay online or log in to an app, invisible mathematics protects you.",
+       "hl": "invisible mathematics protects you"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the examples",
+       "x": "They are in the first sentence of paragraph 1."
+      },
+      {
+       "t": "Ask what they lead to",
+       "x": "The same sentence ends: \"invisible mathematics protects you\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "A exaggerates, B invents a comparison, D moves paragraph 3's topic to paragraph 1."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 3,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 3? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "The new worry is that AI may help researchers find shortcuts, either by improving quantum methods or by discovering weaknesses that make the problems easier to solve, which could bring the danger much closer.",
+     "opts": [
+      "AI researchers worry that quantum computers will soon replace the maths problems used in encryption.",
+      "People now fear AI could speed up code-breaking, through better quantum methods or newly found weaknesses.",
+      "AI has already found weaknesses in quantum computers, which makes them more dangerous to build.",
+      "Researchers are using shortcuts to build quantum computers because the danger is now much closer."
+     ],
+     "a": 1,
+     "why": "The sentence says the new fear is that AI may help find shortcuts (better quantum methods or new weaknesses) that bring the threat to encryption closer. Option B keeps the worry, the two routes and the result.",
+     "evidence": "AI may help researchers find shortcuts",
+     "optWhy": [
+      "Wrong (meaning changed). Quantum computers would break, not replace, the maths problems, and the worry belongs to the public, not specifically to AI researchers.",
+      "Correct. \"The new worry\" = \"people now fear\"; \"find shortcuts… bring the danger much closer\" = \"speed up code-breaking\"; both routes are kept.",
+      "Wrong (too certain / detail twisted). The sentence says AI \"may\" help; the weaknesses would be in encryption problems, not in quantum computers.",
+      "Wrong (cause and effect reversed). The shortcuts are the cause of the closer danger, not a response to it."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The new worry is that AI may help researchers find shortcuts, either by improving quantum methods or by discovering weaknesses that make the problems easier to solve, which could bring the danger much closer.",
+       "hl": "AI may help researchers find shortcuts"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the core",
+       "x": "Main clause: the worry is that AI may help find shortcuts."
+      },
+      {
+       "t": "Keep the details that matter",
+       "x": "Two routes (quantum methods, weaknesses) and one result (danger comes closer)."
+      },
+      {
+       "t": "Rule out",
+       "x": "A changes the meaning, C is too certain and misplaces the weakness, D reverses cause and effect."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261206-2-k1",
+     "tag": "The warning",
+     "fact": "On 2 December the NSA told government networks to \"immediately\" speed up the move to post-quantum cryptography.",
+     "q": "What did the NSA ask government networks to do?",
+     "opts": [
+      "Speed up the move to post-quantum cryptography",
+      "Stop using the internet",
+      "Buy more Bitcoin"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-2-k2",
+     "tag": "Why AI matters",
+     "fact": "AI might help find shortcuts that make breaking today's encryption possible sooner than expected.",
+     "q": "Why are AI discoveries linked to the encryption warning?",
+     "opts": [
+      "They may bring code-breaking closer",
+      "They have built a large quantum computer",
+      "They have replaced encryption"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-2-k3",
+     "tag": "Why Bitcoin",
+     "fact": "Bitcoin ownership is proven by digital signatures, which depend on the kind of maths quantum computers might crack.",
+     "q": "What proves who owns a bitcoin?",
+     "opts": [
+      "Digital signatures",
+      "A central bank",
+      "A government register"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-2-k4",
+     "tag": "The numbers",
+     "fact": "Bitcoin fell below $50,000 for the first time in two years, more than 60% below its October 2025 peak of over $126,000.",
+     "q": "How far was Bitcoin below its October 2025 peak?",
+     "opts": [
+      "More than 60%",
+      "About 6%",
+      "Exactly 14%"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-2-k5",
+     "tag": "Two sides",
+     "fact": "Sceptics note that no attack has been recorded and the software can be upgraded; others say upgrading Bitcoin is slow and some coins can never be moved.",
+     "q": "Which is a reason some people think the panic is justified?",
+     "opts": [
+      "Upgrading Bitcoin needs broad agreement and takes years",
+      "No attack has been recorded",
+      "Agencies saw no immediate threat"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Encryption scare",
+    "question": "Was the Bitcoin panic justified?",
+    "branches": [
+     {
+      "title": "The warning",
+      "paras": "1–2",
+      "blanks": [
+       "undisclosed AI discoveries",
+       "move to post-quantum cryptography"
+      ],
+      "kps": [
+       "n20261206-2-k1"
+      ]
+     },
+     {
+      "title": "Why it matters",
+      "paras": "3–4",
+      "blanks": [
+       "AI may find shortcuts",
+       "signatures prove ownership"
+      ],
+      "kps": [
+       "n20261206-2-k2",
+       "n20261206-2-k3",
+       "n20261206-2-k4"
+      ]
+     },
+     {
+      "title": "Panic overdone?",
+      "paras": "5",
+      "blanks": [
+       "no recorded attack",
+       "software can be upgraded"
+      ],
+      "kps": [
+       "n20261206-2-k5"
+      ]
+     },
+     {
+      "title": "Real risk",
+      "paras": "6–7",
+      "blanks": [
+       "no single company controls",
+       "confidence disappears fast"
+      ],
+      "kps": [
+       "n20261206-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "quantum computer has hacked Bitcoin",
+     "NSA published full details"
+    ]
+   },
+   "summary": {
+    "intro": "A US government warning about AI and encryption has shaken confidence in Bitcoin.",
+    "model": "A US warning that undisclosed AI discoveries threaten older encryption sent Bitcoin below $50,000, because its ownership depends on signatures that could one day be forged. However, sceptics say no attack has occurred, while others reply that upgrading Bitcoin is slow, so trust may matter as much as maths.",
+    "options": [
+     {
+      "t": "The NSA warned that undisclosed AI discoveries threaten older encryption and urged a fast move to post-quantum standards.",
+      "ok": true,
+      "type": "main",
+      "para": 2,
+      "why": "The warning is the event that starts the story (paragraph 2).",
+      "evidence": "posed \"a significant threat\" to older encryption standards"
+     },
+     {
+      "t": "Because Bitcoin ownership depends on digital signatures that future code-breaking could forge, its price fell sharply.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Why Bitcoin was hit and how far it fell is a main idea (paragraph 4).",
+      "evidence": "ownership is proven by digital signatures"
+     },
+     {
+      "t": "Experts disagree about the danger: some note that no attack has been recorded, while others stress that upgrading Bitcoin is slow.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "The two-sided debate is the core of paragraphs 5–6.",
+      "evidence": "Others, though, take the warning very seriously."
+     },
+     {
+      "t": "Matthew Prince suggested the new standards could be called \"post-AI\" rather than \"post-quantum\".",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True but only a minor detail about one person's comment.",
+      "evidence": "might be better described as \"post-AI\" rather than \"post-quantum.\""
+     },
+     {
+      "t": "Several countries have banned the use of Bitcoin because of the warning.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "No ban is mentioned anywhere in the passage.",
+      "evidence": ""
+     },
+     {
+      "t": "Large quantum computers have already been used to forge Bitcoin signatures.",
+      "ok": false,
+      "type": "contra",
+      "para": 3,
+      "why": "Large, reliable quantum computers \"do not yet exist\", and no attack has been recorded.",
+      "evidence": "Such machines do not yet exist"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think governments should tell the public everything they know about new security threats. Others think some details should be kept secret so that criminals cannot use them. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "State your view; give one reason about preventing panic or rumours and one about stopping criminals; you can mention the Bitcoin sell-off as an example.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are discussing how technology changes the meaning of security. After a US security agency warned that undisclosed AI discoveries could threaten older encryption, the price of Bitcoin fell below $50,000. Some experts say the warning was responsible, because upgrading systems takes years. Others say vague warnings without details create panic. When a government learns about a new digital threat, should it share the details with the public, or keep them secret? Why?\nSofia: \"It should share as much as possible. When people don't know the facts, they believe rumours, and that is exactly why so many investors sold their bitcoins in a panic.\"\nKevin: \"I think some secrecy is necessary. If officials explained exactly how the encryption could be broken, criminals would use that information before companies had time to upgrade.\"",
+    "steps": [
+     "State your position clearly in the first sentence.",
+     "Use a fact from the passage, such as the price fall or the NSA's two statements.",
+     "Respond to Sofia or Kevin by name and add a new point.",
+     "End with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_michael"
+  },
+  {
+   "id": "n20261206-3",
+   "topic": "Geography",
+   "title": "How the Breakup of Ancient Continents Created a Rare-Earth Treasure Chest",
+   "dek": "New dating shows a giant Australian rare earth deposit formed as ancient continents drifted apart. Could smarter science make mining for clean energy less damaging?",
+   "sources": [
+    {
+     "name": "Curtin University (via BrightSurf), 4 Dec 2026",
+     "url": "https://www.brightsurf.com/news/L3R6DX08/australias-largest-rare-earth-deposit-tied-to-ancient-continental-breakup.html"
+    },
+    {
+     "name": "Scientific Frontline, 5 Dec 2026",
+     "url": "https://www.sflorg.com/2026/12/geo12052601.html"
+    },
+    {
+     "name": "Science Advances (PubMed record)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43138295/"
+    }
+   ],
+   "paras": [
+    "Inside every electric car motor and many wind turbines are small but extremely powerful magnets. To make them, manufacturers need rare earth elements, a group of seventeen metals with unusual magnetic and chemical properties. Despite their name, rare earths are not especially scarce in the Earth's crust; the problem is that they are seldom concentrated enough to be mined profitably. That is why geologists are so interested in a new study of Mount Weld, in the Goldfields region of Western Australia, which is one of the largest and richest rare earth deposits in the world.",
+    "Mount Weld formed from an unusual type of volcanic rock called carbonatite. Most volcanic rocks are made mainly of silicate minerals, but carbonatites are rich in carbonate, the same chemical group found in limestone. Because they come from melts that originate deep in the Earth, carbonatites can carry high concentrations of rare elements up towards the surface. For decades, however, scientists disagreed about exactly when and why the Mount Weld carbonatite formed, partly because this kind of rock is exceptionally hard to date. Earlier estimates ranged from about 2,025 to 2,090 million years ago.",
+    "In a paper published on December 4 in the journal Science Advances, a team led by researchers at Curtin University in Perth reported a far more precise answer: the carbonatite formed about 2.075 billion years ago. To reach this figure, the scientists measured the radioactive decay of uranium into lead inside tiny crystals taken from drill cores, a technique that works like a natural clock. They also studied magnetic signals preserved in the rocks. When certain minerals form, they record the direction of Earth's magnetic field, which reveals how far from the poles the rock was at that time. Combining the two methods allowed the team to work out both the age of the deposit and its position on the ancient globe.",
+    "The results challenged a popular explanation. Since 2020, some geologists had linked Mount Weld to a mantle plume, a rising column of hot material from deep inside the Earth, which also produced an enormous volcanic event in southern Africa known as the Bushveld. Yet the new dates show that Mount Weld formed roughly 13 million years before that event began. \"By establishing both the age of the rocks and their position on Earth at the time, we were able to challenge that explanation,\" said the lead author, Arthur Vicentini. Instead, the team proposes that the slow separation of two ancient continental blocks, one now part of Australia and the other part of southern Africa, disturbed the mantle beneath them. This disturbance allowed carbon-rich melts to rise along existing weaknesses in the crust, far from the edge where the land was actually splitting.",
+    "Why does this matter beyond geology? Demand for rare earths is rising quickly because of the shift to clean energy, but supply is highly concentrated. China mines a large share of the world's rare earths and processes most of them, so many governments are eager to find new sources. If continental breakup helps create these deposits, explorers could search along similar ancient structures, even far away from the boundaries of tectonic plates. Dr Rose Turnbull of the Geological Survey of Western Australia said the result could open up new search areas across the state.",
+    "Nevertheless, there are reasons for caution. The researchers themselves acknowledge that part of their reconstruction relies on magnetic data from Africa alone, because no Australian rocks of the right age have yet been measured. Other scientists may also defend the mantle plume idea or propose alternatives. Furthermore, the study was partly funded by Lynas Rare Earths, the company that mines Mount Weld, which some critics might see as a potential conflict of interest, although industry funding of academic research is common and the paper was reviewed by independent scientists before publication.",
+    "There is also a wider debate about whether more mining is the right answer at all. Environmental groups warn that rare earth extraction can produce toxic waste and damage ecosystems, while supporters argue that the climate benefits of electric vehicles and wind power far outweigh these local costs. In my view, studies like this one are valuable precisely because they make exploration smarter: if companies know where to look, they may need to disturb less land. The challenge for the coming decades will be to dig wisely, recycle more, and remember that even \"green\" technology begins with rocks taken from the ground."
+   ],
+   "words": [
+    {
+     "w": "deposit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/dɪˈpɑːzɪt/",
+     "syl": [
+      "de",
+      "pos",
+      "it"
+     ],
+     "def": "a layer or large amount of a mineral, metal or other substance found in rock or soil",
+     "ex": "Engineers discovered a large copper deposit under the desert.",
+     "forms": []
+    },
+    {
+     "w": "concentrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkɑːnsəntreɪt/",
+     "syl": [
+      "con",
+      "cen",
+      "trate"
+     ],
+     "def": "to bring or collect something together in one place in large amounts",
+     "ex": "Most of the country's factories concentrate around the capital.",
+     "forms": [
+      {
+       "w": "concentration",
+       "pos": "noun",
+       "ex": "The water had a high concentration of salt."
+      }
+     ]
+    },
+    {
+     "w": "precise",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prɪˈsaɪs/",
+     "syl": [
+      "pre",
+      "cise"
+     ],
+     "def": "exact and accurate in every detail",
+     "ex": "The pilot needed precise information about the wind speed.",
+     "forms": [
+      {
+       "w": "precision",
+       "pos": "noun",
+       "ex": "The robot cuts metal with great precision."
+      },
+      {
+       "w": "precisely",
+       "pos": "adverb",
+       "ex": "The train left at precisely nine o'clock."
+      }
+     ]
+    },
+    {
+     "w": "originate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈrɪdʒɪneɪt/",
+     "syl": [
+      "o",
+      "rig",
+      "i",
+      "nate"
+     ],
+     "def": "to begin or come from a particular place or source",
+     "ex": "Many popular words in English originate from French.",
+     "forms": [
+      {
+       "w": "origin",
+       "pos": "noun",
+       "ex": "Scientists are still debating the origin of the Moon."
+      },
+      {
+       "w": "original",
+       "pos": "adjective",
+       "ex": "The museum displays the original drawings of the castle."
+      }
+     ]
+    },
+    {
+     "w": "crust",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/krʌst/",
+     "syl": [
+      "crust"
+     ],
+     "def": "the hard outer layer of the Earth",
+     "ex": "Earthquakes happen when parts of the crust move suddenly.",
+     "forms": []
+    },
+    {
+     "w": "mantle",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈmæntəl/",
+     "syl": [
+      "man",
+      "tle"
+     ],
+     "def": "the thick, very hot layer of rock between the Earth's crust and its core",
+     "ex": "Heat from the mantle slowly moves the plates above it.",
+     "forms": []
+    },
+    {
+     "w": "reconstruction",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌriːkənˈstrʌkʃən/",
+     "syl": [
+      "re",
+      "con",
+      "struc",
+      "tion"
+     ],
+     "def": "a picture or model of a past event or situation built from the available evidence",
+     "ex": "The museum's reconstruction shows how the city looked 2,000 years ago.",
+     "forms": [
+      {
+       "w": "reconstruct",
+       "pos": "verb",
+       "ex": "Detectives tried to reconstruct the events of that evening."
+      }
+     ]
+    },
+    {
+     "w": "acknowledge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əkˈnɑːlɪdʒ/",
+     "syl": [
+      "ac",
+      "knowl",
+      "edge"
+     ],
+     "def": "to accept or admit that something is true",
+     "ex": "The coach was quick to acknowledge that the team had played badly.",
+     "forms": [
+      {
+       "w": "acknowledgement",
+       "pos": "noun",
+       "ex": "The new law is an acknowledgement that the old system had failed."
+      }
+     ]
+    },
+    {
+     "w": "extraction",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪkˈstrækʃən/",
+     "syl": [
+      "ex",
+      "trac",
+      "tion"
+     ],
+     "def": "the process of removing minerals, oil or other materials from the ground",
+     "ex": "Oil extraction in the region has polluted several rivers.",
+     "forms": [
+      {
+       "w": "extract",
+       "pos": "verb",
+       "ex": "Miners extract gold from rock using water and chemicals."
+      }
+     ]
+    },
+    {
+     "w": "outweigh",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌaʊtˈweɪ/",
+     "syl": [
+      "out",
+      "weigh"
+     ],
+     "def": "to be greater or more important than something else",
+     "ex": "For most students, the benefits of exercise outweigh the time it takes.",
+     "forms": []
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Despite their name, rare earths are not especially scarce in the Earth's crust; the problem is that they are seldom concentrated enough to be mined profitably.",
+     "kind": "Key details",
+     "note": "\"Despite their name\" corrects a common misunderstanding; NOT/EXCEPT questions often test details like this."
+    },
+    {
+     "para": 3,
+     "text": "Combining the two methods allowed the team to work out both the age of the deposit and its position on the ancient globe.",
+     "kind": "Main idea",
+     "note": "\"Both… and\" summarises what the two methods achieved; this sentence links the method to the findings."
+    },
+    {
+     "para": 4,
+     "text": "Yet the new dates show that Mount Weld formed roughly 13 million years before that event began.",
+     "kind": "Cause → effect",
+     "note": "\"Yet\" introduces the evidence that undermines the old explanation: a cause cannot come after its effect."
+    },
+    {
+     "para": 5,
+     "text": "If continental breakup helps create these deposits, explorers could search along similar ancient structures, even far away from the boundaries of tectonic plates.",
+     "kind": "Interpretation",
+     "note": "A conditional (\"If…, could…\") shows a practical use of the finding without claiming it is certain."
+    },
+    {
+     "para": 6,
+     "text": "Nevertheless, there are reasons for caution.",
+     "kind": "Topic sentence",
+     "note": "\"Nevertheless\" turns from the benefits to the limits of the study; the paragraph lists three cautions."
+    },
+    {
+     "para": 7,
+     "text": "In my view, studies like this one are valuable precisely because they make exploration smarter: if companies know where to look, they may need to disturb less land.",
+     "kind": "Author's view",
+     "note": "The author takes a position in the mining debate, linking better science to less environmental damage."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 2,
+     "q": "The word \"date\" in paragraph 2 is closest in meaning to",
+     "opts": [
+      "go out with romantically",
+      "write the day on",
+      "become old-fashioned",
+      "find the age of"
+     ],
+     "a": 3,
+     "why": "The rock is \"exceptionally hard to date\", which explains why estimates of its age ranged from about 2,025 to 2,090 million years. To date a rock is to find out how old it is.",
+     "evidence": "this kind of rock is exceptionally hard to date",
+     "optWhy": [
+      "Wrong (another meaning of the word). \"Date\" can mean to go out with someone, but this makes no sense for a rock.",
+      "Wrong (another meaning of the word). You \"date\" a letter by writing the day on it, but no one writes on the rock.",
+      "Wrong (another meaning of the word). Things can \"date\" quickly when they become old-fashioned, but here the problem is measuring age.",
+      "Correct. The next sentence gives age estimates (\"2,025 to 2,090 million years ago\"), so \"date\" = \"find the age of\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "For decades, however, scientists disagreed about exactly when and why the Mount Weld carbonatite formed, partly because this kind of rock is exceptionally hard to date.",
+       "hl": "exceptionally hard to date"
+      },
+      {
+       "para": 2,
+       "text": "Earlier estimates ranged from about 2,025 to 2,090 million years ago.",
+       "hl": "Earlier estimates"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 2: \"this kind of rock is exceptionally hard to date\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "Scientists disagreed about \"when\" it formed, and the next sentence lists age estimates."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Romance, writing a date and becoming old-fashioned do not fit a rock's age."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what did the magnetic signals in the rocks allow the scientists to determine?",
+     "opts": [
+      "How much uranium had decayed into lead",
+      "How far from the poles the rock was when it formed",
+      "How strong Earth's magnetic field is today",
+      "How many rare earth elements the deposit contains"
+     ],
+     "a": 1,
+     "why": "Minerals record the direction of Earth's magnetic field as they form, \"which reveals how far from the poles the rock was at that time\".",
+     "evidence": "which reveals how far from the poles the rock was at that time",
+     "optWhy": [
+      "Wrong (detail swapped). Uranium decaying into lead belongs to the other method, the \"natural clock\" used to find the age.",
+      "Correct. \"Reveals how far from the poles the rock was at that time\" = \"how far from the poles the rock was when it formed\".",
+      "Wrong (time changed). The signals record the field when the minerals formed, about 2 billion years ago, not the field today.",
+      "Wrong (not mentioned). The paragraph says nothing about counting the elements in the deposit."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "When certain minerals form, they record the direction of Earth's magnetic field, which reveals how far from the poles the rock was at that time.",
+       "hl": "how far from the poles the rock was at that time"
+      },
+      {
+       "para": 3,
+       "text": "To reach this figure, the scientists measured the radioactive decay of uranium into lead inside tiny crystals taken from drill cores, a technique that works like a natural clock.",
+       "hl": "radioactive decay of uranium into lead"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Separate the two methods",
+       "x": "Paragraph 3 describes uranium-lead dating first, then magnetic signals."
+      },
+      {
+       "t": "Read the magnetic part",
+       "x": "Magnetic signals reveal \"how far from the poles the rock was at that time\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "A belongs to the dating method, C changes the time, D is not mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 1,
+     "q": "According to paragraph 1, all of the following are true of rare earth elements EXCEPT:",
+     "opts": [
+      "They are extremely scarce in the Earth's crust.",
+      "They are needed to make powerful magnets.",
+      "They are seldom concentrated enough to mine profitably.",
+      "There are seventeen of them in the group."
+     ],
+     "a": 0,
+     "why": "Paragraph 1 says rare earths are \"not especially scarce in the Earth's crust\", so A contradicts the passage. B, C and D are all stated.",
+     "evidence": "rare earths are not especially scarce in the Earth's crust",
+     "optWhy": [
+      "Correct. This contradicts the text: \"Despite their name, rare earths are not especially scarce in the Earth's crust.\"",
+      "Wrong (stated). Manufacturers need rare earths \"to make\" the \"extremely powerful magnets\" in motors and turbines.",
+      "Wrong (stated). \"They are seldom concentrated enough to be mined profitably.\"",
+      "Wrong (stated). Rare earth elements are \"a group of seventeen metals\"."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Despite their name, rare earths are not especially scarce in the Earth's crust; the problem is that they are seldom concentrated enough to be mined profitably.",
+       "hl": "not especially scarce in the Earth's crust"
+      },
+      {
+       "para": 1,
+       "text": "To make them, manufacturers need rare earth elements, a group of seventeen metals with unusual magnetic and chemical properties.",
+       "hl": "a group of seventeen metals"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the facts",
+       "x": "Paragraph 1 lists what rare earths are used for and what they are like."
+      },
+      {
+       "t": "Check each option",
+       "x": "Magnets, seventeen metals and low concentration are all stated."
+      },
+      {
+       "t": "Spot the contradiction",
+       "x": "\"Despite their name… not especially scarce\" rules out \"extremely scarce\"."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the mantle plume explanation?",
+     "opts": [
+      "It was first proposed by Arthur Vicentini's research team.",
+      "It correctly predicted the exact age of the Mount Weld deposit.",
+      "It is hard to accept because the deposit seems older than the event linked to it.",
+      "It explains why the land split apart at the edge of the continent."
+     ],
+     "a": 2,
+     "why": "The plume explanation linked Mount Weld to the Bushveld event, but Mount Weld formed about 13 million years before that event began. A cause cannot come after its effect, so the explanation is weakened.",
+     "evidence": "Mount Weld formed roughly 13 million years before that event began",
+     "optWhy": [
+      "Wrong (detail swapped). The explanation came from \"some geologists\" since 2020; Vicentini's team \"challenge[d]\" it.",
+      "Wrong (contradiction). The new dates are what \"challenged\" the explanation, so it did not predict the age correctly.",
+      "Correct. \"Formed roughly 13 million years before that event began\" means the deposit is older than the event supposed to have caused it.",
+      "Wrong (detail swapped). The land splitting belongs to the team's new explanation, not to the mantle plume idea."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Since 2020, some geologists had linked Mount Weld to a mantle plume, a rising column of hot material from deep inside the Earth, which also produced an enormous volcanic event in southern Africa known as the Bushveld.",
+       "hl": "some geologists had linked Mount Weld to a mantle plume"
+      },
+      {
+       "para": 4,
+       "text": "Yet the new dates show that Mount Weld formed roughly 13 million years before that event began.",
+       "hl": "13 million years before that event began"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the old idea",
+       "x": "Paragraph 4: since 2020 some geologists linked Mount Weld to the Bushveld plume."
+      },
+      {
+       "t": "Find the new evidence",
+       "x": "\"Yet\" introduces the dates: Mount Weld is about 13 million years older than the Bushveld event."
+      },
+      {
+       "t": "Infer and rule out",
+       "x": "If the deposit came first, the plume is unlikely to be its cause; A, B and D swap or reverse details."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention that the study was partly funded by Lynas Rare Earths?",
+     "opts": [
+      "To prove that the study's results cannot be trusted",
+      "To explain how the researchers obtained their drill cores",
+      "To show that companies have stopped paying for research",
+      "To give one possible reason for caution about the study"
+     ],
+     "a": 3,
+     "why": "The funding appears in a paragraph that begins \"there are reasons for caution\"; the author notes that some critics might see it as a potential conflict of interest, while adding that peer review provides a check.",
+     "evidence": "which some critics might see as a potential conflict of interest",
+     "optWhy": [
+      "Wrong (too extreme). The author says critics \"might\" see a \"potential\" conflict and adds that the paper \"was reviewed by independent scientists\", so nothing is proved.",
+      "Wrong (not mentioned). The passage never explains where the drill cores came from.",
+      "Wrong (contradiction). The author says \"industry funding of academic research is common\".",
+      "Correct. The funding is listed under \"reasons for caution\" as a \"potential conflict of interest\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Furthermore, the study was partly funded by Lynas Rare Earths, the company that mines Mount Weld, which some critics might see as a potential conflict of interest, although industry funding of academic research is common and the paper was reviewed by independent scientists before publication.",
+       "hl": "which some critics might see as a potential conflict of interest"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Check the paragraph's job",
+       "x": "Paragraph 6 opens with \"there are reasons for caution\"."
+      },
+      {
+       "t": "Place the detail",
+       "x": "\"Furthermore\" adds the funding as another caution: a possible conflict of interest."
+      },
+      {
+       "t": "Rule out",
+       "x": "A is too strong, B is not mentioned, C contradicts \"industry funding… is common\"."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "If continental breakup helps create these deposits, explorers could search along similar ancient structures, even far away from the boundaries of tectonic plates.",
+     "opts": [
+      "If such deposits form when continents break up, explorers may find more along similar old structures, even far from plate edges.",
+      "Explorers should search only near tectonic plate boundaries, where continents are breaking up today.",
+      "Because continents are still breaking up, new rare earth deposits are now forming along ancient structures.",
+      "Explorers have already found similar deposits along ancient structures far away from plate boundaries."
+     ],
+     "a": 0,
+     "why": "The sentence is a condition plus a possibility: if continental breakup helps form the deposits, explorers could look along similar ancient structures, including places far from plate boundaries. Option A keeps both.",
+     "evidence": "explorers could search along similar ancient structures",
+     "optWhy": [
+      "Correct. \"If continental breakup helps create these deposits\" = \"if such deposits form when continents break up\"; \"could search\" = \"may find more\"; \"far away from the boundaries\" = \"far from plate edges\".",
+      "Wrong (opposite meaning). The sentence says explorers could search \"even far away from the boundaries of tectonic plates\", not only near them.",
+      "Wrong (meaning changed). The sentence is about where to search for old deposits, not about deposits forming now.",
+      "Wrong (condition turned into fact). \"Could search\" is a possibility; nothing says new deposits have already been found."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "If continental breakup helps create these deposits, explorers could search along similar ancient structures, even far away from the boundaries of tectonic plates.",
+       "hl": "explorers could search along similar ancient structures"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Condition: if breakup helps create deposits. Result: explorers could search similar old structures, even far from plate edges."
+      },
+      {
+       "t": "Keep the logic",
+       "x": "The answer must keep the \"if\" condition and the possibility (\"could\")."
+      },
+      {
+       "t": "Rule out",
+       "x": "B reverses the location, C changes the time, D turns a possibility into a fact."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261206-3-k1",
+     "tag": "Why it matters",
+     "fact": "Rare earths are needed for powerful magnets in electric car motors and wind turbines; they are not truly scarce but are seldom concentrated.",
+     "q": "What is the real problem with rare earths?",
+     "opts": [
+      "They are seldom concentrated enough to mine profitably",
+      "There are almost none in the crust",
+      "They cannot be used in magnets"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-3-k2",
+     "tag": "The new age",
+     "fact": "Curtin University researchers dated the Mount Weld carbonatite to about 2.075 billion years ago.",
+     "q": "About how old is the Mount Weld carbonatite?",
+     "opts": [
+      "About 2.075 billion years",
+      "About 207.5 million years",
+      "About 20,750 years"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-3-k3",
+     "tag": "Two methods",
+     "fact": "Uranium-lead dating gave the age, and magnetic signals in the rocks showed the deposit's ancient position.",
+     "q": "What did the magnetic signals reveal?",
+     "opts": [
+      "The rock's ancient distance from the poles",
+      "The rock's age",
+      "The amount of rare earths"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-3-k4",
+     "tag": "Old idea challenged",
+     "fact": "Mount Weld formed about 13 million years before the Bushveld event, so the mantle plume explanation is challenged; continental breakup is proposed instead.",
+     "q": "What do the researchers propose caused the deposit?",
+     "opts": [
+      "Ancient continents drifting apart",
+      "A mantle plume under southern Africa",
+      "A meteorite impact"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261206-3-k5",
+     "tag": "Caution",
+     "fact": "Limits include magnetic data from Africa only, rival theories and industry funding from Lynas Rare Earths.",
+     "q": "Which company partly funded the study?",
+     "opts": [
+      "Lynas Rare Earths",
+      "Tesla",
+      "The Geological Survey of Western Australia"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Mount Weld deposit",
+    "question": "What created Australia's rare earth treasure chest?",
+    "branches": [
+     {
+      "title": "Rare earths",
+      "paras": "1–2",
+      "blanks": [
+       "magnets for cars and turbines",
+       "carbonatite from deep melts"
+      ],
+      "kps": [
+       "n20261206-3-k1"
+      ]
+     },
+     {
+      "title": "New dating",
+      "paras": "3",
+      "blanks": [
+       "about 2.075 billion years",
+       "uranium-lead plus magnetism"
+      ],
+      "kps": [
+       "n20261206-3-k2",
+       "n20261206-3-k3"
+      ]
+     },
+     {
+      "title": "New explanation",
+      "paras": "4–5",
+      "blanks": [
+       "older than the Bushveld event",
+       "continents drifting apart"
+      ],
+      "kps": [
+       "n20261206-3-k4"
+      ]
+     },
+     {
+      "title": "Caution and debate",
+      "paras": "6–7",
+      "blanks": [
+       "magnetic data from Africa",
+       "mining harms ecosystems"
+      ],
+      "kps": [
+       "n20261206-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "formed by a meteorite impact",
+     "rare earths are extremely scarce"
+    ]
+   },
+   "summary": {
+    "intro": "A new study explains how one of the world's richest rare earth deposits formed in Western Australia.",
+    "model": "Precise dating shows Mount Weld formed about 2.075 billion years ago, before the volcanic event once blamed for it, so researchers now link it to ancient continents drifting apart. However, the study has limits, while the wider question of how to mine responsibly remains.",
+    "options": [
+     {
+      "t": "By combining uranium-lead dating with magnetic signals, researchers found both the age of Mount Weld and its ancient position.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "The new method and result are the core of paragraph 3.",
+      "evidence": "work out both the age of the deposit and its position on the ancient globe"
+     },
+     {
+      "t": "Because the deposit is older than the Bushveld event, the team links it to continental breakup rather than a mantle plume.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "The challenge to the old explanation is the key finding (paragraph 4).",
+      "evidence": "Mount Weld formed roughly 13 million years before that event began"
+     },
+     {
+      "t": "The finding could guide exploration, but the study has limits and mining itself raises environmental concerns.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "Implications and cautions are covered in paragraphs 5–7.",
+      "evidence": "Nevertheless, there are reasons for caution."
+     },
+     {
+      "t": "Carbonatites contain carbonate, the same chemical group found in limestone.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True, but only a background detail about the rock type.",
+      "evidence": "the same chemical group found in limestone"
+     },
+     {
+      "t": "The Australian government plans to open three new rare earth mines next year.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "No government mining plans are mentioned.",
+      "evidence": ""
+     },
+     {
+      "t": "The study proves that the mantle plume created the Mount Weld deposit.",
+      "ok": false,
+      "type": "contra",
+      "para": 4,
+      "why": "The study challenges the mantle plume idea; it does not prove it.",
+      "evidence": "we were able to challenge that explanation"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think we should mine more minerals such as rare earths to build clean energy technology quickly. Others think we should focus on recycling and using less, even if the switch to clean energy is slower. Which view do you agree with? Explain why, using specific reasons and examples.",
+    "hint": "Choose a side; give one reason about climate change and one about environmental damage or waste; you can mention electric cars or old phones.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are studying where the materials for clean energy come from. A new study has explained how one of the world's richest rare earth deposits, Mount Weld in Australia, formed, which could help companies find new deposits. Rare earths are essential for electric cars and wind turbines, but mining them can damage the environment. Should countries try to open many new rare earth mines, or should they focus mainly on recycling and reducing demand? Why?\nAisha: \"We need new mines. Climate change is the bigger danger, and we cannot build millions of electric cars and turbines with recycled metal alone. Better science, like this study, can help us mine in fewer places.\"\nTom: \"I would focus on recycling. Millions of old phones and motors already contain rare earths. Opening new mines creates toxic waste, and we would just be moving pollution from cities to the countryside.\"",
+    "steps": [
+     "Give your position in the first sentence.",
+     "Support it with a fact from the passage, such as rare earths in magnets or the risk of toxic waste.",
+     "Respond to Aisha or Tom by name and add your own new idea.",
+     "Finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks on today's stories: word families from today's key words, a CAE key word transformation, and TOEFL Complete the Words.",
+  "parts": [
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word given in capitals to form a word that fits in each gap.",
+    "text": "This week's stories reveal how much modern life depends on systems we rarely notice. In the United States, the flu arrived early because the virus had {1}, and some hospitals made masks {2} for visitors in order to protect their most {3} patients. Critics argued that such rules were {4} unless an outbreak was severe. Meanwhile, a government warning about AI raised doubts about the safety of {5} data, and Bitcoin's price fell sharply, partly because officials refused to {6} the details of the discoveries. In Australia, geologists dated a giant rare earth deposit far more {7} than before, offering a new explanation of its {8}. The researchers {9} that their model still has gaps, but they argue that a better understanding of the deposit could make the {10} of critical metals smarter and less damaging.",
+    "items": [
+     {
+      "n": 1,
+      "stem": "MUTATION",
+      "ans": [
+       "mutated"
+      ],
+      "focus": "Noun → verb · CAE & TOEFL",
+      "family": "mutate (v) · mutation (n) · mutant (n, adj)",
+      "why": "Word family: mutate (v) · mutation (n) · mutant (n, adj). After \"had\" we need a past participle: the virus had mutated (changed)."
+     },
+     {
+      "n": 2,
+      "stem": "MANDATE",
+      "ans": [
+       "mandatory"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "mandate (n, v) · mandatory (adj)",
+      "why": "Word family: mandate (n, v) · mandatory (adj). \"Make something + adjective\": the hospitals made masks mandatory (required)."
+     },
+     {
+      "n": 3,
+      "stem": "VULNERABILITY",
+      "ans": [
+       "vulnerable"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "vulnerable (adj) · vulnerability (n) · invulnerable (adj)",
+      "why": "Word family: vulnerable (adj) · vulnerability (n) · invulnerable (adj). An adjective is needed after \"their most\" and before the noun \"patients\"."
+     },
+     {
+      "n": 4,
+      "stem": "JUSTIFY",
+      "ans": [
+       "unjustified",
+       "unjustifiable"
+      ],
+      "focus": "Verb → negative adjective (prefix trap) · CAE & TOEFL",
+      "family": "justify (v) · justification (n) · justified (adj) · unjustified (adj) · justifiable (adj)",
+      "why": "Word family: justify (v) · justification (n) · justified (adj) · unjustified (adj) · justifiable (adj). Critics are against the rules, so a negative adjective with un- is needed: unjustified."
+     },
+     {
+      "n": 5,
+      "stem": "ENCRYPTION",
+      "ans": [
+       "encrypted"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "encrypt (v) · encryption (n) · encrypted (adj) · decrypt (v)",
+      "why": "Word family: encrypt (v) · encryption (n) · encrypted (adj) · decrypt (v). An adjective describes \"data\": encrypted data is data protected by a code."
+     },
+     {
+      "n": 6,
+      "stem": "DISCLOSURE",
+      "ans": [
+       "disclose"
+      ],
+      "focus": "Noun → verb · CAE & TOEFL",
+      "family": "disclose (v) · disclosure (n) · undisclosed (adj)",
+      "why": "Word family: disclose (v) · disclosure (n) · undisclosed (adj). After \"refused to\" we need the base form of a verb: disclose."
+     },
+     {
+      "n": 7,
+      "stem": "PRECISION",
+      "ans": [
+       "precisely"
+      ],
+      "focus": "Noun → adverb · CAE & TOEFL",
+      "family": "precise (adj) · precisely (adv) · precision (n) · imprecise (adj)",
+      "why": "Word family: precise (adj) · precisely (adv) · precision (n) · imprecise (adj). An adverb modifies the verb \"dated\", in the comparison \"more … than before\"."
+     },
+     {
+      "n": 8,
+      "stem": "ORIGINATE",
+      "ans": [
+       "origin",
+       "origins"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "originate (v) · origin (n) · original (adj) · originally (adv)",
+      "why": "Word family: originate (v) · origin (n) · original (adj) · originally (adv). After \"its\" we need a noun: an explanation of its origin(s)."
+     },
+     {
+      "n": 9,
+      "stem": "ACKNOWLEDGEMENT",
+      "ans": [
+       "acknowledged",
+       "acknowledge"
+      ],
+      "focus": "Noun → verb · CAE & TOEFL",
+      "family": "acknowledge (v) · acknowledgement (n) · acknowledged (adj)",
+      "why": "Word family: acknowledge (v) · acknowledgement (n) · acknowledged (adj). The subject \"The researchers\" needs a verb: they acknowledged (admitted) that the model has gaps."
+     },
+     {
+      "n": 10,
+      "stem": "EXTRACT",
+      "ans": [
+       "extraction"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "extract (v, n) · extraction (n)",
+      "why": "Word family: extract (v, n) · extraction (n). After \"the\" and before \"of\" we need a noun: the extraction of critical metals."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Use between two and six words, including the word given.",
+    "items": [
+     {
+      "n": 11,
+      "s1": "Many people skip the flu shot because they think the flu is just like a cold.",
+      "key": "SERIOUS",
+      "pre": "Many people skip the flu shot because they believe the flu is",
+      "post": "a cold.",
+      "ans": [
+       "no more serious than",
+       "not more serious than",
+       "not any more serious than",
+       "no more serious a disease than"
+      ],
+      "focus": "Comparison",
+      "why": "\"Just like a cold\" means the flu is no more serious than a cold: \"no more + adjective + than\"."
+     },
+     {
+      "n": 12,
+      "s1": "The hospital now requires visitors to wear masks.",
+      "key": "MUST",
+      "pre": "Visitors to the hospital",
+      "post": "masks.",
+      "ans": [
+       "must now wear",
+       "now must wear",
+       "must wear",
+       "must now put on"
+      ],
+      "focus": "Modal of obligation",
+      "why": "\"Requires someone to do\" = \"someone must do\"."
+     },
+     {
+      "n": 13,
+      "s1": "Bitcoin's price had not been so low for two years.",
+      "key": "LOWEST",
+      "pre": "Bitcoin's price was",
+      "post": "two years.",
+      "ans": [
+       "at its lowest for",
+       "at its lowest in",
+       "the lowest it had been for",
+       "the lowest it had been in",
+       "at its lowest level for",
+       "at its lowest level in"
+      ],
+      "focus": "Superlative + time expression",
+      "why": "\"Not so low for two years\" = \"at its lowest for/in two years\"."
+     },
+     {
+      "n": 14,
+      "s1": "Officials did not explain what the AI companies had discovered.",
+      "key": "DETAILS",
+      "pre": "Officials gave",
+      "post": "what the AI companies had discovered.",
+      "ans": [
+       "no details about",
+       "no details of",
+       "no details on",
+       "no details concerning",
+       "no details regarding"
+      ],
+      "focus": "Verb → noun phrase",
+      "why": "\"Did not explain\" becomes \"gave no details about/of\"."
+     },
+     {
+      "n": 15,
+      "s1": "It is possible that the reconstruction is wrong, because it relies on African data alone.",
+      "key": "MAY",
+      "pre": "The reconstruction",
+      "post": ", because it relies on African data alone.",
+      "ans": [
+       "may be wrong",
+       "may be incorrect",
+       "may well be wrong",
+       "may turn out to be wrong",
+       "may be mistaken"
+      ],
+      "focus": "Modal of possibility",
+      "why": "\"It is possible that X is…\" = \"X may be…\"."
+     },
+     {
+      "n": 16,
+      "s1": "Scientists did not expect the deposit to be so old.",
+      "key": "OLDER",
+      "pre": "The deposit is",
+      "post": "expected.",
+      "ans": [
+       "older than scientists had",
+       "older than scientists",
+       "older than the scientists had",
+       "older than scientists had previously"
+      ],
+      "focus": "Comparative + than clause",
+      "why": "\"Did not expect it to be so old\" = \"it is older than scientists (had) expected\"."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "TOEFL task: fill in the missing letters to complete the words in the paragraph.",
+    "text": "Three very different stories this week share a lesson about hidden risks. In the United States, the flu arr{17} early because the virus had mut{18}, so some hosp{19} asked visi{20} to wear masks again. A government war{21} that AI could weaken encry{22} made the pr{23} of Bitcoin fall sharply. Meanwhile, geologists showed that a huge rare earth dep{24} in Australia formed when anc{25} continents slowly drifted apart, a finding that could guide future explo{26}.",
+    "items": [
+     {
+      "n": 17,
+      "word": "arrived",
+      "ans": [
+       "ived",
+       "arrived"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Past-tense verb after \"the flu\": the flu arrived early."
+     },
+     {
+      "n": 18,
+      "word": "mutated",
+      "ans": [
+       "ated",
+       "mutated"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Past participle after \"had\": the virus had mutated (changed)."
+     },
+     {
+      "n": 19,
+      "word": "hospitals",
+      "ans": [
+       "itals",
+       "hospitals"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Plural noun: some hospitals asked people to wear masks."
+     },
+     {
+      "n": 20,
+      "word": "visitors",
+      "ans": [
+       "tors",
+       "visitors"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Plural noun, the people who come to see patients: visitors."
+     },
+     {
+      "n": 21,
+      "word": "warning",
+      "ans": [
+       "ning",
+       "warning"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"A government\": a warning about a danger."
+     },
+     {
+      "n": 22,
+      "word": "encryption",
+      "ans": [
+       "ption",
+       "encryption"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"weaken\": encryption protects data with codes."
+     },
+     {
+      "n": 23,
+      "word": "price",
+      "ans": [
+       "ice",
+       "price"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"the … of Bitcoin\": the price of Bitcoin."
+     },
+     {
+      "n": 24,
+      "word": "deposit",
+      "ans": [
+       "osit",
+       "deposit"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"a huge rare earth\": a large amount of a mineral in rock."
+     },
+     {
+      "n": 25,
+      "word": "ancient",
+      "ans": [
+       "ient",
+       "ancient"
+      ],
+      "focus": "Adjective · spelling in context · TOEFL",
+      "why": "Adjective before \"continents\": very old."
+     },
+     {
+      "n": 26,
+      "word": "exploration",
+      "ans": [
+       "ration",
+       "exploration"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"future\": exploration means searching for new deposits."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Every winter, doctors in the United States prepare for a wave of influenza, the contagious respiratory illness most people simply call the flu. This year, however, the wave has arrived ahead of schedule. Infections normally climb between December and February, yet by the end of November the Centers for Disease Control and Prevention (CDC) estimated that the season had already caused at least 6.4 million illnesses, 85,000 hospital stays and 4,800 deaths. Ten children have died. In response, a number of hospitals and at least one school district have done something many Americans had not seen since the COVID-19 pandemic: they have asked people to put masks back on.": "audio/2026-12-06/a1-p1.mp3",
+  "The main reason for the early surge is a familiar virus that has changed its appearance. Almost every flu sample examined by public health laboratories in late November was influenza A(H1N1), the same type that caused the 2009 \"swine flu\" pandemic. Over time, viruses copy themselves with small errors, and some of these mutations alter the proteins on the virus's surface. A newer branch of H1N1, which scientists call subclade E, has collected several such changes. When the surface of a virus shifts, the immune system may not recognise it as quickly, so people who caught the flu in earlier years can become infected again. Hospital data suggest the effect is real: the rate at which flu patients were admitted to hospital by late November was the highest for that point in the season since the winter of 2010 to 2011.": "audio/2026-12-06/a1-p2.mp3",
+  "Several health systems have reacted by tightening their rules. Penn Medicine, in the Philadelphia area, now requires visitors and staff to wear surgical masks in waiting rooms, clinics and treatment centres. Brown University Health, which runs hospitals in Rhode Island and Massachusetts, has introduced similar requirements, citing \"high community transmission rates.\" One hospital system in North Carolina has limited visits from children under 12, while in northwestern Mississippi, students and staff must wear masks inside school buildings and on buses until further notice. In Detroit, an infectious disease specialist reported \"a marked increase in flu positivity in pediatric patients,\" meaning that a growing share of the children being tested were carrying the virus.": "audio/2026-12-06/a1-p3.mp3",
+  "Supporters of these measures argue that they are a sensible, temporary precaution. Hospitals contain many patients whose bodies are already weak, such as older people, newborn babies and people receiving cancer treatment, and a single infected visitor could make them seriously ill. Masks, supporters point out, are cheap and reduce the number of virus particles that travel through the air when someone coughs, talks or sneezes. Schools are a particular concern because children spread flu easily and then carry it home to parents and grandparents. From this perspective, asking people to wear a mask for a few weeks is a small price to pay for protecting the most vulnerable.": "audio/2026-12-06/a1-p4.mp3",
+  "Critics, however, question whether mandates are necessary or effective. Some parents argue that young students find masks uncomfortable and that covering faces can make communication in class harder, especially for children who are learning to read or who rely on lip-reading. Others note that the CDC currently classifies the season's severity as low, suggesting that most cases are mild. In addition, after years of argument during the COVID-19 pandemic, many people feel \"mandate fatigue\"; if they believe the rules are too strict, they may follow them less carefully or lose trust in health officials altogether. These critics prefer voluntary measures, such as staying home when sick and washing hands frequently.": "audio/2026-12-06/a1-p5.mp3",
+  "Nearly all experts agree on one point: vaccination remains the best protection against severe illness. Encouragingly, the CDC reports that most of the viruses it has tested still closely resemble the strains used to design this year's vaccine, which means the shot should still help the body recognise the virus. Yet millions of Americans skip it every year, often because they believe the flu is no more serious than a cold. Dr. William Schaffner of Vanderbilt Health warned that flu cases will likely continue \"probably a bit through March and April, so don't put it off.\"": "audio/2026-12-06/a1-p6.mp3",
+  "Ultimately, the debate over masks reflects a broader question that every society faces during an outbreak: how much should individuals change their behaviour to protect others? In my view, short, targeted rules in hospitals are reasonable, because patients there have no choice about being exposed. Requirements in schools are harder to justify unless an outbreak is severe, since the costs to learning are real. Either way, the early arrival of this year's flu season is a reminder that viruses keep evolving, and that public health decisions must constantly balance safety, freedom and trust.": "audio/2026-12-06/a1-p7.mp3",
+  "surge": "audio/2026-12-06/a1-w-surge.mp3",
+  "The heatwave caused a surge in demand for electricity.": "audio/2026-12-06/a1-ex-surge.mp3",
+  "contagious": "audio/2026-12-06/a1-w-contagious.mp3",
+  "Chickenpox is very contagious, so my brother had to stay home for a week.": "audio/2026-12-06/a1-ex-contagious.mp3",
+  "mutation": "audio/2026-12-06/a1-w-mutation.mp3",
+  "A single mutation can change the shape of a protein.": "audio/2026-12-06/a1-ex-mutation.mp3",
+  "immune system": "audio/2026-12-06/a1-w-immune-system.mp3",
+  "Enough sleep helps your immune system fight off colds.": "audio/2026-12-06/a1-ex-immune-system.mp3",
+  "transmission": "audio/2026-12-06/a1-w-transmission.mp3",
+  "Washing your hands reduces the transmission of germs in the classroom.": "audio/2026-12-06/a1-ex-transmission.mp3",
+  "precaution": "audio/2026-12-06/a1-w-precaution.mp3",
+  "As a precaution, the hikers carried extra water and a map.": "audio/2026-12-06/a1-ex-precaution.mp3",
+  "vulnerable": "audio/2026-12-06/a1-w-vulnerable.mp3",
+  "Very young children are especially vulnerable to extreme heat.": "audio/2026-12-06/a1-ex-vulnerable.mp3",
+  "mandate": "audio/2026-12-06/a1-w-mandate.mp3",
+  "The city introduced a mandate requiring all cyclists to wear helmets.": "audio/2026-12-06/a1-ex-mandate.mp3",
+  "voluntary": "audio/2026-12-06/a1-w-voluntary.mp3",
+  "Joining the school orchestra is completely voluntary.": "audio/2026-12-06/a1-ex-voluntary.mp3",
+  "resemble": "audio/2026-12-06/a1-w-resemble.mp3",
+  "Many new phones resemble each other so closely that it is hard to tell them apart.": "audio/2026-12-06/a1-ex-resemble.mp3",
+  "This year, however, the wave has arrived ahead of schedule.": "audio/2026-12-06/a1-ks1.mp3",
+  "When the surface of a virus shifts, the immune system may not recognise it as quickly, so people who caught the flu in earlier years can become infected again.": "audio/2026-12-06/a1-ks2.mp3",
+  "Supporters of these measures argue that they are a sensible, temporary precaution.": "audio/2026-12-06/a1-ks3.mp3",
+  "Critics, however, question whether mandates are necessary or effective.": "audio/2026-12-06/a1-ks4.mp3",
+  "Encouragingly, the CDC reports that most of the viruses it has tested still closely resemble the strains used to design this year's vaccine, which means the shot should still help the body recognise the virus.": "audio/2026-12-06/a1-ks5.mp3",
+  "In my view, short, targeted rules in hospitals are reasonable, because patients there have no choice about being exposed.": "audio/2026-12-06/a1-ks6.mp3",
+  "Every time you send a message, pay online or log in to an app, invisible mathematics protects you. This protection, called encryption, scrambles information so that only the intended person can read it. It works because certain mathematical problems are so difficult that even the fastest ordinary computers would need thousands of years to solve them. This week, however, a warning from the United States government suggested that some of these digital locks may be weaker than people assumed, and one of the first places where the fear showed up was the price of Bitcoin.": "audio/2026-12-06/a2-p1.mp3",
+  "On Wednesday, December 2, the National Security Agency (NSA), which leads the US government's cybersecurity efforts, told operators of government networks to \"immediately\" speed up their move to post-quantum cryptography, a new generation of encryption designed to resist future quantum computers. The agency said that undisclosed discoveries recently reported by leading artificial intelligence companies posed \"a significant threat\" to older encryption standards. In a rare joint statement, eight technology giants, including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, said they \"strongly support\" the guidance. Matthew Prince, the chief executive of the internet company Cloudflare, even suggested that the new standards might be better described as \"post-AI\" rather than \"post-quantum.\"": "audio/2026-12-06/a2-p2.mp3",
+  "To understand why this matters, it helps to know where quantum computers fit in. Ordinary computers process information as bits that are either 0 or 1, but quantum computers use the strange rules of physics at the scale of atoms to work through many possibilities in a fundamentally different way. Scientists have known since the 1990s that a large, reliable quantum computer could break the type of encryption that protects most of the internet today. Such machines do not yet exist, so the danger has always seemed distant. The new worry is that AI may help researchers find shortcuts, either by improving quantum methods or by discovering weaknesses that make the problems easier to solve, which could bring the danger much closer.": "audio/2026-12-06/a2-p3.mp3",
+  "Bitcoin is especially exposed to this worry. Unlike a bank, Bitcoin has no central authority that keeps track of who owns what; instead, ownership is proven by digital signatures, which rely on exactly the kind of mathematics that quantum computers might one day crack. If someone could forge these signatures, they could, in theory, move other people's coins. As a result, investors rushed to sell. On Thursday, the price plunged by almost 14 percent to around $51,500, and on Friday it fell below $50,000 for the first time in two years. The total value of all bitcoins slid below $1 trillion, leaving the currency more than 60 percent below its peak of over $126,000 in October 2025. The bank Standard Chartered cut its year-end forecast from $100,000 to $60,000.": "audio/2026-12-06/a2-p4.mp3",
+  "Not everyone believes the panic is justified. In a separate statement, the NSA and two other agencies said they did not see an \"immediate and widespread threat\" to encryption. Analysts at the exchange Bitfinex pointed out that \"no attack on Bitcoin's signatures has been demonstrated or recorded publicly.\" Some experts also argue that the sell-off had other causes, including fears of higher interest rates and a weak US jobs report, which made investors nervous about risky assets in general. Moreover, defenders of Bitcoin note that its software can be upgraded to post-quantum signatures, just as banks and websites are now upgrading theirs.": "audio/2026-12-06/a2-p5.mp3",
+  "Others, though, take the warning very seriously. Daniele Micciancio, a cryptographer at the University of California, San Diego, said the NSA's \"unusually urgent tone\" could suggest that officials are worried AI may \"shorten the timeline\" before today's encryption becomes vulnerable. Critics also point out that upgrading Bitcoin is far harder than upgrading a bank's computers. Because no single company controls the network, any change requires broad agreement among thousands of developers, miners and users, a process that has taken years in the past. Coins whose owners have lost their passwords, or have died, could never be moved to safer addresses at all.": "audio/2026-12-06/a2-p6.mp3",
+  "This episode raises difficult questions about how much the public should be told. If governments describe a threat in detail, criminals could exploit it; if they say too little, people may panic or make poor decisions based on rumours. In my judgement, the NSA's warning was probably wise, because migrating to stronger encryption takes years and it is better to start early. However, the market's reaction shows that trust in digital money depends not only on mathematics but also on confidence, and confidence can disappear much faster than code can be rewritten.": "audio/2026-12-06/a2-p7.mp3",
+  "encryption": "audio/2026-12-06/a2-w-encryption.mp3",
+  "Strong encryption keeps your bank details safe when you shop online.": "audio/2026-12-06/a2-ex-encryption.mp3",
+  "cryptography": "audio/2026-12-06/a2-w-cryptography.mp3",
+  "Modern cryptography is based on very difficult maths problems.": "audio/2026-12-06/a2-ex-cryptography.mp3",
+  "undisclosed": "audio/2026-12-06/a2-w-undisclosed.mp3",
+  "The footballer joined the club for an undisclosed fee.": "audio/2026-12-06/a2-ex-undisclosed.mp3",
+  "forge": "audio/2026-12-06/a2-w-forge.mp3",
+  "The criminal tried to forge his manager's signature on the cheque.": "audio/2026-12-06/a2-ex-forge.mp3",
+  "plunge": "audio/2026-12-06/a2-w-plunge.mp3",
+  "Temperatures can plunge below zero in the desert at night.": "audio/2026-12-06/a2-ex-plunge.mp3",
+  "justify": "audio/2026-12-06/a2-w-justify.mp3",
+  "How can the council justify spending so much on a new stadium?": "audio/2026-12-06/a2-ex-justify.mp3",
+  "exploit": "audio/2026-12-06/a2-w-exploit.mp3",
+  "Hackers exploit old software that people forget to update.": "audio/2026-12-06/a2-ex-exploit.mp3",
+  "migrate": "audio/2026-12-06/a2-w-migrate.mp3",
+  "Our school will migrate all its files to a new cloud system next year.": "audio/2026-12-06/a2-ex-migrate.mp3",
+  "assume": "audio/2026-12-06/a2-w-assume.mp3",
+  "Don't assume that a website is safe just because it looks professional.": "audio/2026-12-06/a2-ex-assume.mp3",
+  "authority": "audio/2026-12-06/a2-w-authority.mp3",
+  "The local authority decided to close the old swimming pool.": "audio/2026-12-06/a2-ex-authority.mp3",
+  "It works because certain mathematical problems are so difficult that even the fastest ordinary computers would need thousands of years to solve them.": "audio/2026-12-06/a2-ks1.mp3",
+  "The agency said that undisclosed discoveries recently reported by leading artificial intelligence companies posed \"a significant threat\" to older encryption standards.": "audio/2026-12-06/a2-ks2.mp3",
+  "The new worry is that AI may help researchers find shortcuts, either by improving quantum methods or by discovering weaknesses that make the problems easier to solve, which could bring the danger much closer.": "audio/2026-12-06/a2-ks3.mp3",
+  "Unlike a bank, Bitcoin has no central authority that keeps track of who owns what; instead, ownership is proven by digital signatures, which rely on exactly the kind of mathematics that quantum computers might one day crack.": "audio/2026-12-06/a2-ks4.mp3",
+  "Not everyone believes the panic is justified.": "audio/2026-12-06/a2-ks5.mp3",
+  "However, the market's reaction shows that trust in digital money depends not only on mathematics but also on confidence, and confidence can disappear much faster than code can be rewritten.": "audio/2026-12-06/a2-ks6.mp3",
+  "Inside every electric car motor and many wind turbines are small but extremely powerful magnets. To make them, manufacturers need rare earth elements, a group of seventeen metals with unusual magnetic and chemical properties. Despite their name, rare earths are not especially scarce in the Earth's crust; the problem is that they are seldom concentrated enough to be mined profitably. That is why geologists are so interested in a new study of Mount Weld, in the Goldfields region of Western Australia, which is one of the largest and richest rare earth deposits in the world.": "audio/2026-12-06/a3-p1.mp3",
+  "Mount Weld formed from an unusual type of volcanic rock called carbonatite. Most volcanic rocks are made mainly of silicate minerals, but carbonatites are rich in carbonate, the same chemical group found in limestone. Because they come from melts that originate deep in the Earth, carbonatites can carry high concentrations of rare elements up towards the surface. For decades, however, scientists disagreed about exactly when and why the Mount Weld carbonatite formed, partly because this kind of rock is exceptionally hard to date. Earlier estimates ranged from about 2,025 to 2,090 million years ago.": "audio/2026-12-06/a3-p2.mp3",
+  "In a paper published on December 4 in the journal Science Advances, a team led by researchers at Curtin University in Perth reported a far more precise answer: the carbonatite formed about 2.075 billion years ago. To reach this figure, the scientists measured the radioactive decay of uranium into lead inside tiny crystals taken from drill cores, a technique that works like a natural clock. They also studied magnetic signals preserved in the rocks. When certain minerals form, they record the direction of Earth's magnetic field, which reveals how far from the poles the rock was at that time. Combining the two methods allowed the team to work out both the age of the deposit and its position on the ancient globe.": "audio/2026-12-06/a3-p3.mp3",
+  "The results challenged a popular explanation. Since 2020, some geologists had linked Mount Weld to a mantle plume, a rising column of hot material from deep inside the Earth, which also produced an enormous volcanic event in southern Africa known as the Bushveld. Yet the new dates show that Mount Weld formed roughly 13 million years before that event began. \"By establishing both the age of the rocks and their position on Earth at the time, we were able to challenge that explanation,\" said the lead author, Arthur Vicentini. Instead, the team proposes that the slow separation of two ancient continental blocks, one now part of Australia and the other part of southern Africa, disturbed the mantle beneath them. This disturbance allowed carbon-rich melts to rise along existing weaknesses in the crust, far from the edge where the land was actually splitting.": "audio/2026-12-06/a3-p4.mp3",
+  "Why does this matter beyond geology? Demand for rare earths is rising quickly because of the shift to clean energy, but supply is highly concentrated. China mines a large share of the world's rare earths and processes most of them, so many governments are eager to find new sources. If continental breakup helps create these deposits, explorers could search along similar ancient structures, even far away from the boundaries of tectonic plates. Dr Rose Turnbull of the Geological Survey of Western Australia said the result could open up new search areas across the state.": "audio/2026-12-06/a3-p5.mp3",
+  "Nevertheless, there are reasons for caution. The researchers themselves acknowledge that part of their reconstruction relies on magnetic data from Africa alone, because no Australian rocks of the right age have yet been measured. Other scientists may also defend the mantle plume idea or propose alternatives. Furthermore, the study was partly funded by Lynas Rare Earths, the company that mines Mount Weld, which some critics might see as a potential conflict of interest, although industry funding of academic research is common and the paper was reviewed by independent scientists before publication.": "audio/2026-12-06/a3-p6.mp3",
+  "There is also a wider debate about whether more mining is the right answer at all. Environmental groups warn that rare earth extraction can produce toxic waste and damage ecosystems, while supporters argue that the climate benefits of electric vehicles and wind power far outweigh these local costs. In my view, studies like this one are valuable precisely because they make exploration smarter: if companies know where to look, they may need to disturb less land. The challenge for the coming decades will be to dig wisely, recycle more, and remember that even \"green\" technology begins with rocks taken from the ground.": "audio/2026-12-06/a3-p7.mp3",
+  "deposit": "audio/2026-12-06/a3-w-deposit.mp3",
+  "Engineers discovered a large copper deposit under the desert.": "audio/2026-12-06/a3-ex-deposit.mp3",
+  "concentrate": "audio/2026-12-06/a3-w-concentrate.mp3",
+  "Most of the country's factories concentrate around the capital.": "audio/2026-12-06/a3-ex-concentrate.mp3",
+  "precise": "audio/2026-12-06/a3-w-precise.mp3",
+  "The pilot needed precise information about the wind speed.": "audio/2026-12-06/a3-ex-precise.mp3",
+  "originate": "audio/2026-12-06/a3-w-originate.mp3",
+  "Many popular words in English originate from French.": "audio/2026-12-06/a3-ex-originate.mp3",
+  "crust": "audio/2026-12-06/a3-w-crust.mp3",
+  "Earthquakes happen when parts of the crust move suddenly.": "audio/2026-12-06/a3-ex-crust.mp3",
+  "mantle": "audio/2026-12-06/a3-w-mantle.mp3",
+  "Heat from the mantle slowly moves the plates above it.": "audio/2026-12-06/a3-ex-mantle.mp3",
+  "reconstruction": "audio/2026-12-06/a3-w-reconstruction.mp3",
+  "The museum's reconstruction shows how the city looked 2,000 years ago.": "audio/2026-12-06/a3-ex-reconstruction.mp3",
+  "acknowledge": "audio/2026-12-06/a3-w-acknowledge.mp3",
+  "The coach was quick to acknowledge that the team had played badly.": "audio/2026-12-06/a3-ex-acknowledge.mp3",
+  "extraction": "audio/2026-12-06/a3-w-extraction.mp3",
+  "Oil extraction in the region has polluted several rivers.": "audio/2026-12-06/a3-ex-extraction.mp3",
+  "outweigh": "audio/2026-12-06/a3-w-outweigh.mp3",
+  "For most students, the benefits of exercise outweigh the time it takes.": "audio/2026-12-06/a3-ex-outweigh.mp3",
+  "Despite their name, rare earths are not especially scarce in the Earth's crust; the problem is that they are seldom concentrated enough to be mined profitably.": "audio/2026-12-06/a3-ks1.mp3",
+  "Combining the two methods allowed the team to work out both the age of the deposit and its position on the ancient globe.": "audio/2026-12-06/a3-ks2.mp3",
+  "Yet the new dates show that Mount Weld formed roughly 13 million years before that event began.": "audio/2026-12-06/a3-ks3.mp3",
+  "If continental breakup helps create these deposits, explorers could search along similar ancient structures, even far away from the boundaries of tectonic plates.": "audio/2026-12-06/a3-ks4.mp3",
+  "Nevertheless, there are reasons for caution.": "audio/2026-12-06/a3-ks5.mp3",
+  "In my view, studies like this one are valuable precisely because they make exploration smarter: if companies know where to look, they may need to disturb less land.": "audio/2026-12-06/a3-ks6.mp3"
+ }
+}
