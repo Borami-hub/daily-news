@@ -1,0 +1,2497 @@
+{
+ "date": "2026-12-07",
+ "headline": "Missed Deadlines, Ancient Dust and Thin Ice: When Evidence Is Incomplete",
+ "teaser": "Why did one late report shake the world's top AI-chip maker? How did Sahara dust end up in Greenland? And should we act on Antarctica before we are certain?",
+ "articles": [
+  {
+   "id": "n20261207-1",
+   "topic": "Economy",
+   "title": "Nvidia Misses a Deadline: Why Trust Matters as Much as Profit",
+   "dek": "The world's leading AI-chip maker is still selling everything it can make, so why did one late report shake investors?",
+   "sources": [
+    {
+     "name": "Reuters (via The Standard), 5 Dec 2026",
+     "url": "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices"
+    },
+    {
+     "name": "The Express Gazette, 5 Dec 2026",
+     "url": "https://www.express-gazette.com/business-markets/nvidia-delays-quarterly-filing-amidst-ceo-probe-export-control-review-262098"
+    }
+   ],
+   "paras": [
+    "For most of the past three years, Nvidia has seemed unable to put a foot wrong. Its graphics processors, originally designed to make video games look realistic, turned out to be ideal for training artificial intelligence, and as demand for AI exploded, Nvidia grew into one of the most valuable companies in the world. This week, however, the chipmaker made headlines for a far less glamorous reason: it announced that it would miss the deadline for one of its routine financial reports.",
+    "In the United States, every publicly traded company must regularly tell investors how it is doing. Large firms have to file a quarterly report, known as a Form 10-Q, with the Securities and Exchange Commission (SEC) within 40 days of the end of each quarter. Nvidia's quarter ended on October 25, so its report was due in early December. On December 4, the company said it could not complete the filing without \"unreasonable effort or expense\" because its board of directors is investigating the chief executive, Jensen Huang, as well as possible violations of American export controls. Nvidia said it planned to file within a five-day extension that the rules allow. Only days earlier, its chief financial officer had said the report was nearly complete.",
+    "Export controls are government rules that limit which products may be sold to which countries. Since 2022, Washington has restricted sales of the most advanced AI chips to China, arguing that such chips could strengthen a rival's military and surveillance capabilities. At a recent Senate hearing, Huang faced criticism from members of both major parties over whether restricted chips had reached China through other buyers. He denies that Nvidia knowingly sold restricted chips to customers it believed would divert them to China. Nvidia also said it is re-examining some product shipments in Taiwan to make sure they comply with US rules.",
+    "What alarmed investors most, though, was the company's admission about its own internal controls, the checks and procedures that are supposed to stop mistakes and misconduct before they happen. Nvidia said that senior management had failed to \"set an appropriate tone\" and to disclose personal relationships as its code of conduct requires, and that as a result it had not maintained an effective control environment. Its shares had already fallen about 8% during the day's trading, and they dropped another 2% after the announcement. S&P Global Ratings placed the company's credit rating on watch for a possible downgrade, warning that the board itself might be compromised. The company had created the role of chief compliance officer only last month, its first in 33 years.",
+    "Some analysts urge calm. Gil Luria of the investment firm D.A. Davidson suggested that the delay probably reflects extra disclosures the company must now add and would not be material, meaning that it would not change the overall picture of Nvidia's finances. The real danger, in his view, would be if Nvidia had to restate, or correct, figures it had already reported for earlier periods. Supporters of the company also point out that demand for its chips remains enormous, and US President Donald Trump has said he does not want Nvidia to lose Huang, who co-founded the firm in 1993 and has led it ever since.",
+    "Critics see a deeper lesson. A company's value depends not only on the products it sells but also on whether investors, customers and governments can trust what it says. When a single leader becomes closely identified with a company's success, boards may find it harder to ask difficult questions, and outsiders may assume that problems will be fixed simply because the company is profitable. Strong governance, the system of rules and oversight by which a company is directed, is meant to prevent exactly that kind of complacency.",
+    "The episode also revives a broader debate about export controls themselves. Supporters argue that limiting the spread of cutting-edge chips is a reasonable price to pay for national security. Opponents, including many in the technology industry, reply that the rules cost American companies sales and may simply push China to develop its own chips more quickly. Whatever the outcome of the board's investigation, Nvidia's missed deadline is a reminder that in modern markets, a reputation for honesty can be as valuable as any technological breakthrough."
+   ],
+   "words": [
+    {
+     "w": "violation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌvaɪəˈleɪʃən/",
+     "syl": [
+      "vi",
+      "o",
+      "la",
+      "tion"
+     ],
+     "ex": "Parking in front of the fire station is a violation of city rules.",
+     "forms": [
+      {
+       "w": "violate",
+       "pos": "verb",
+       "ex": "Companies that violate safety laws can be fined heavily."
+      }
+     ],
+     "def": "an action that breaks a law, rule or agreement"
+    },
+    {
+     "w": "disclose",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/dɪsˈkloʊz/",
+     "syl": [
+      "dis",
+      "close"
+     ],
+     "ex": "The school refused to disclose the names of the students involved.",
+     "forms": [
+      {
+       "w": "disclosure",
+       "pos": "noun",
+       "ex": "The new law requires full disclosure of all political donations."
+      }
+     ],
+     "def": "to make information known, especially information that was private or secret"
+    },
+    {
+     "w": "divert",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/daɪˈvɜːrt/",
+     "syl": [
+      "di",
+      "vert"
+     ],
+     "ex": "Engineers plan to divert the river to protect the village from floods.",
+     "forms": [
+      {
+       "w": "diversion",
+       "pos": "noun",
+       "ex": "The diversion of funds from the hospital angered local residents."
+      }
+     ],
+     "def": "to cause something to go to a different place or be used for a different purpose"
+    },
+    {
+     "w": "compliance",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/kəmˈplaɪəns/",
+     "syl": [
+      "com",
+      "pli",
+      "ance"
+     ],
+     "ex": "The factory was inspected to check its compliance with pollution limits.",
+     "forms": [
+      {
+       "w": "comply",
+       "pos": "verb",
+       "ex": "All visitors must comply with the museum's photography rules."
+      },
+      {
+       "w": "compliant",
+       "pos": "adjective",
+       "ex": "The new phones are fully compliant with European safety standards."
+      }
+     ],
+     "def": "the practice of obeying a law, rule or official request"
+    },
+    {
+     "w": "compromise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkɑːmprəmaɪz/",
+     "syl": [
+      "com",
+      "pro",
+      "mise"
+     ],
+     "ex": "Sharing your password can compromise the security of the whole system.",
+     "forms": [
+      {
+       "w": "compromised",
+       "pos": "adjective",
+       "ex": "After the scandal, many voters saw the judge as compromised."
+      }
+     ],
+     "def": "to weaken or damage something such as trust, safety or independence"
+    },
+    {
+     "w": "downgrade",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈdaʊnɡreɪd/",
+     "syl": [
+      "down",
+      "grade"
+     ],
+     "ex": "The airline's downgrade by safety inspectors worried many passengers.",
+     "forms": [],
+     "def": "a reduction to a lower level, rank or rating"
+    },
+    {
+     "w": "restate",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/riːˈsteɪt/",
+     "syl": [
+      "re",
+      "state"
+     ],
+     "ex": "The bank had to restate its profits for the past two years.",
+     "forms": [
+      {
+       "w": "restatement",
+       "pos": "noun",
+       "ex": "A restatement of earnings often causes a company's share price to fall."
+      }
+     ],
+     "def": "to officially correct financial figures that were reported earlier"
+    },
+    {
+     "w": "oversight",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈoʊvərsaɪt/",
+     "syl": [
+      "o",
+      "ver",
+      "sight"
+     ],
+     "ex": "Parliament is responsible for the oversight of the security services.",
+     "forms": [
+      {
+       "w": "oversee",
+       "pos": "verb",
+       "ex": "A new manager will oversee the construction of the bridge."
+      }
+     ],
+     "def": "the job of watching an activity to make sure it is done properly"
+    },
+    {
+     "w": "complacency",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/kəmˈpleɪsənsi/",
+     "syl": [
+      "com",
+      "pla",
+      "cen",
+      "cy"
+     ],
+     "ex": "After winning every match, the team's complacency led to a shocking defeat.",
+     "forms": [
+      {
+       "w": "complacent",
+       "pos": "adjective",
+       "ex": "We cannot afford to be complacent about online safety."
+      }
+     ],
+     "def": "a feeling of being so satisfied with a situation that you stop looking for problems or dangers"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "This week, however, the chipmaker made headlines for a far less glamorous reason: it announced that it would miss the deadline for one of its routine financial reports.",
+     "kind": "Main idea",
+     "note": "\"However\" turns from Nvidia's success to the problem the whole passage discusses."
+    },
+    {
+     "para": 2,
+     "text": "On December 4, the company said it could not complete the filing without \"unreasonable effort or expense\" because its board of directors is investigating the chief executive, Jensen Huang, as well as possible violations of American export controls.",
+     "kind": "Cause → effect",
+     "note": "\"Because\" gives the official reason for the delay, a classic target for factual questions."
+    },
+    {
+     "para": 4,
+     "text": "What alarmed investors most, though, was the company's admission about its own internal controls, the checks and procedures that are supposed to stop mistakes and misconduct before they happen.",
+     "kind": "Topic sentence",
+     "note": "The writer defines \"internal controls\" right after the term; TOEFL often tests such built-in definitions."
+    },
+    {
+     "para": 5,
+     "text": "The real danger, in his view, would be if Nvidia had to restate, or correct, figures it had already reported for earlier periods.",
+     "kind": "Hedging",
+     "note": "\"In his view\" and \"would be\" mark an analyst's opinion about a possible risk, not a fact."
+    },
+    {
+     "para": 6,
+     "text": "A company's value depends not only on the products it sells but also on whether investors, customers and governments can trust what it says.",
+     "kind": "Author's view",
+     "note": "\"Not only … but also\" states the critics' central argument about trust."
+    },
+    {
+     "para": 7,
+     "text": "Opponents, including many in the technology industry, reply that the rules cost American companies sales and may simply push China to develop its own chips more quickly.",
+     "kind": "Critical thinking",
+     "note": "The opposing side of the export-control debate; useful for summary and writing tasks."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The word \"material\" in paragraph 5 is closest in meaning to",
+     "opts": [
+      "a physical substance used to make things",
+      "important enough to make a real difference",
+      "connected with money and possessions",
+      "written information used for study"
+     ],
+     "a": 1,
+     "why": "Here \"material\" is an adjective meaning important enough to matter. The writer explains it at once: the delay \"would not change the overall picture of Nvidia's finances\".",
+     "evidence": "would not be material, meaning that it would not change the overall picture of Nvidia's finances",
+     "optWhy": [
+      "Wrong (another meaning of the word). As a noun, \"material\" means a substance such as wood or cloth, but here it describes the delay, and the text explains it as not changing \"the overall picture\".",
+      "Correct. \"Would not be material\" = \"would not make a real difference\": the analyst means the delay would not change \"the overall picture of Nvidia's finances\".",
+      "Wrong (another meaning of the word). \"Material\" can mean related to money and possessions, as in \"material wealth\", but the sentence is about whether the delay matters.",
+      "Wrong (another meaning of the word). \"Study material\" means written information, which has nothing to do with whether a delay is important."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Davidson suggested that the delay probably reflects extra disclosures the company must now add and would not be material, meaning that it would not change the overall picture of Nvidia's finances.",
+       "hl": "would not be material, meaning that it would not change"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 5, second sentence: \"would not be material\"."
+      },
+      {
+       "t": "Use the explanation",
+       "x": "The writer adds \"meaning that it would not change the overall picture\", which defines the word."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Substance, wealth and study texts are other senses of \"material\" that do not fit a delay."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why did Nvidia say it could not file its quarterly report on time?",
+     "opts": [
+      "Its chief financial officer had not yet finished checking the figures.",
+      "The SEC had recently shortened the deadline for large companies.",
+      "It had decided to stop publishing reports every quarter.",
+      "An investigation by its own board made the filing too difficult to complete."
+     ],
+     "a": 3,
+     "why": "Nvidia said it could not complete the filing without \"unreasonable effort or expense\" because its board is investigating the CEO and possible export-control violations.",
+     "evidence": "because its board of directors is investigating the chief executive, Jensen Huang, as well as possible violations of American export controls",
+     "optWhy": [
+      "Wrong (detail reversed). The text says the opposite: \"its chief financial officer had said the report was nearly complete.\"",
+      "Wrong (not mentioned). The paragraph says firms must file \"within 40 days\", but nothing says the SEC shortened this deadline.",
+      "Wrong (not mentioned / contradicted). Nvidia \"planned to file within a five-day extension\", so it is not stopping its reports.",
+      "Correct. \"Could not complete the filing without unreasonable effort … because its board of directors is investigating\" = \"an investigation by its own board made the filing too difficult to complete\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "On December 4, the company said it could not complete the filing without \"unreasonable effort or expense\" because its board of directors is investigating the chief executive, Jensen Huang, as well as possible violations of American export controls.",
+       "hl": "because its board of directors is investigating the chief executive,"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 2 explains the deadline and Nvidia's statement."
+      },
+      {
+       "t": "Look for the reason",
+       "x": "The word \"because\" introduces the cause: the board's investigation."
+      },
+      {
+       "t": "Check the other options",
+       "x": "The CFO said the report was nearly complete, and the company still plans to file."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following happened EXCEPT",
+     "opts": [
+      "Nvidia's board voted to remove Jensen Huang as chief executive.",
+      "Nvidia's share price fell both during and after the day's trading.",
+      "A ratings agency warned that Nvidia's credit rating might be lowered.",
+      "Nvidia admitted that senior managers had not disclosed personal relationships properly."
+     ],
+     "a": 0,
+     "why": "The paragraph mentions the share fall, the S&P warning and the admission about undisclosed relationships, but never says the board removed Huang.",
+     "evidence": "Its shares had already fallen about 8% during the day's trading, and they dropped another 2% after the announcement.",
+     "optWhy": [
+      "Correct. This is NOT in the paragraph. Nothing says the board removed Huang; paragraph 5 even says he \"has led it ever since\".",
+      "Wrong (this is stated). \"Its shares had already fallen about 8% during the day's trading, and they dropped another 2% after the announcement.\"",
+      "Wrong (this is stated). S&P \"placed the company's credit rating on watch for a possible downgrade\".",
+      "Wrong (this is stated). Senior management failed \"to disclose personal relationships as its code of conduct requires\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Its shares had already fallen about 8% during the day's trading, and they dropped another 2% after the announcement.",
+       "hl": "Its shares had already fallen about 8% during the day's"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Check each option",
+       "x": "For EXCEPT questions, find three options in the paragraph and cross them out."
+      },
+      {
+       "t": "Match the facts",
+       "x": "Shares falling, S&P's watch and the undisclosed relationships are all in paragraph 4."
+      },
+      {
+       "t": "Choose what is missing",
+       "x": "No sentence mentions a vote to remove Huang."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about companies whose success is closely linked to one famous leader?",
+     "opts": [
+      "They usually have stronger internal controls than other companies.",
+      "They should replace their founders once the company becomes large.",
+      "Their problems may be overlooked because the business is making money.",
+      "Their investors care more about products than about honest reporting."
+     ],
+     "a": 2,
+     "why": "If boards find it hard to ask difficult questions and outsiders assume problems will be fixed because the company is profitable, problems may be overlooked.",
+     "evidence": "boards may find it harder to ask difficult questions, and outsiders may assume that problems will be fixed simply because the company is profitable",
+     "optWhy": [
+      "Wrong (contradiction). The paragraph suggests the opposite: boards \"may find it harder to ask difficult questions\", which weakens control.",
+      "Wrong (too extreme). The writer warns about a risk but never says founders should be replaced.",
+      "Correct. Boards find it \"harder to ask difficult questions\" and outsiders assume problems \"will be fixed simply because the company is profitable\", so problems may be overlooked.",
+      "Wrong (contradiction). The first sentence says value depends \"not only on the products it sells but also on whether investors … can trust what it says\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "When a single leader becomes closely identified with a company's success, boards may find it harder to ask difficult questions, and outsiders may assume that problems will be fixed simply because the company is profitable.",
+       "hl": "boards may find it harder to ask difficult questions, and"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key sentence",
+       "x": "Paragraph 6, third sentence: \"When a single leader becomes closely identified…\""
+      },
+      {
+       "t": "Combine the two clauses",
+       "x": "Boards ask fewer hard questions + outsiders trust profits = problems may go unnoticed."
+      },
+      {
+       "t": "Avoid extremes",
+       "x": "The writer never recommends replacing founders or says controls are stronger."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "q": "Why does the author mention that Nvidia's processors were \"originally designed to make video games look realistic\"?",
+     "opts": [
+      "To show how a product made for one purpose became central to a much larger industry",
+      "To suggest that Nvidia should return to its original business",
+      "To criticise video game companies for depending on Nvidia",
+      "To explain why Nvidia's financial report was delayed"
+     ],
+     "a": 0,
+     "why": "The contrast between video games and \"ideal for training artificial intelligence\" shows how Nvidia's product found a much bigger use, explaining its rise.",
+     "evidence": "originally designed to make video games look realistic, turned out to be ideal for training artificial intelligence",
+     "optWhy": [
+      "Correct. Designed for games but \"turned out to be ideal for training artificial intelligence\": the detail shows a product moving from one use into a much larger industry.",
+      "Wrong (not mentioned). The author never suggests going back to video games.",
+      "Wrong (not mentioned). No video game company is criticised in the paragraph.",
+      "Wrong (true elsewhere but not the purpose). The delay is explained in paragraph 2 by the board's investigation, not by video games."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Its graphics processors, originally designed to make video games look realistic, turned out to be ideal for training artificial intelligence, and as demand for AI exploded, Nvidia grew into one of the most valuable companies in the world.",
+       "hl": "originally designed to make video games look realistic, turned out"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "Paragraph 1, second sentence."
+      },
+      {
+       "t": "Look at what follows",
+       "x": "\"turned out to be ideal for training artificial intelligence\" shows a change of purpose."
+      },
+      {
+       "t": "Ask why it is there",
+       "x": "It explains how Nvidia became so valuable, setting up the contrast with the missed deadline."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 3,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 3? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Since 2022, China has refused to buy American AI chips because they could be used for surveillance.",
+      "Washington has allowed advanced chips to be sold to China since 2022, provided they are not used by the military.",
+      "The US began limiting chip sales to China in 2022 after China's military increased its surveillance abilities.",
+      "Since 2022, the US has limited China's access to top AI chips, saying they could make a competitor's military and surveillance stronger."
+     ],
+     "a": 3,
+     "why": "The essential information: since 2022 the US has limited sales of top AI chips to China, because it says they could strengthen a rival's military and surveillance.",
+     "evidence": "Since 2022, Washington has restricted sales of the most advanced AI chips to China",
+     "optWhy": [
+      "Wrong (subject reversed). It is Washington that restricts sales; the sentence says nothing about China refusing to buy.",
+      "Wrong (meaning reversed). The original says sales were \"restricted\", not allowed with conditions.",
+      "Wrong (cause changed). The original gives a possible future effect (\"could strengthen\"), not a past increase that caused the rule.",
+      "Correct. \"Restricted sales … to China\" = \"limited China's access\"; \"arguing that such chips could strengthen a rival's military and surveillance capabilities\" = \"saying they could make a competitor's military and surveillance stronger\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Since 2022, Washington has restricted sales of the most advanced AI chips to China, arguing that such chips could strengthen a rival's military and surveillance capabilities.",
+       "hl": "Since 2022, Washington has restricted sales of the most advanced AI chips to China"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Main action: the US restricted chip sales to China. Reason: they could strengthen a rival."
+      },
+      {
+       "t": "Check who does what",
+       "x": "The US limits; China does not refuse. The rule restricts; it does not allow."
+      },
+      {
+       "t": "Check the logic",
+       "x": "Keep \"could strengthen\" as a possible effect, not a past cause."
+      }
+     ],
+     "highlight": "Since 2022, Washington has restricted sales of the most advanced AI chips to China, arguing that such chips could strengthen a rival's military and surveillance capabilities."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261207-1-k1",
+     "tag": "The delay",
+     "fact": "Nvidia said it would miss the deadline for its quarterly 10-Q report because its board is investigating CEO Jensen Huang and possible export-control violations.",
+     "q": "Why did Nvidia say its quarterly report would be late?",
+     "opts": [
+      "Its board is investigating the CEO and possible export-control violations",
+      "Its chief financial officer had resigned",
+      "The SEC had changed the filing rules"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261207-1-k2",
+     "tag": "Export controls",
+     "fact": "Since 2022, the US has restricted sales of the most advanced AI chips to China for national-security reasons.",
+     "q": "Since when has the US restricted sales of top AI chips to China?",
+     "opts": [
+      "2018",
+      "2022",
+      "2025"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261207-1-k3",
+     "tag": "Weak controls",
+     "fact": "Nvidia admitted senior managers had not disclosed personal relationships as required, so its control environment was not effective.",
+     "q": "What did Nvidia admit about its senior managers?",
+     "opts": [
+      "They had sold shares secretly",
+      "They had not disclosed personal relationships as required",
+      "They had refused to talk to the SEC"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261207-1-k4",
+     "tag": "Market reaction",
+     "fact": "Nvidia's shares fell about 8% during the day and another 2% after the announcement, and S&P put its credit rating on watch.",
+     "q": "About how much did Nvidia's shares fall during the day's trading?",
+     "opts": [
+      "About 2%",
+      "About 8%",
+      "About 33%"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261207-1-k5",
+     "tag": "Two views",
+     "fact": "Some analysts call the delay a technical issue, while critics say trust and governance matter as much as profit.",
+     "q": "What do critics say the episode shows?",
+     "opts": [
+      "Trust and governance matter as much as profit",
+      "Export controls should be removed",
+      "Nvidia's chips are no longer in demand"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Nvidia's missed deadline",
+    "question": "Why can a late report shake a profitable company?",
+    "branches": [
+     {
+      "title": "What happened",
+      "paras": "1–2",
+      "blanks": [
+       "missed quarterly report deadline",
+       "board investigating the CEO"
+      ],
+      "kps": [
+       "n20261207-1-k1"
+      ]
+     },
+     {
+      "title": "Export controls",
+      "paras": "3",
+      "blanks": [
+       "limits on AI chips to China",
+       "re-examining shipments in Taiwan"
+      ],
+      "kps": [
+       "n20261207-1-k2"
+      ]
+     },
+     {
+      "title": "Trust damaged",
+      "paras": "4",
+      "blanks": [
+       "relationships not disclosed",
+       "shares fell about 8%"
+      ],
+      "kps": [
+       "n20261207-1-k3",
+       "n20261207-1-k4"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "5–7",
+      "blanks": [
+       "delay probably not material",
+       "governance prevents complacency"
+      ],
+      "kps": [
+       "n20261207-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "Nvidia stopped selling AI chips",
+     "the CEO was fired by the board"
+    ]
+   },
+   "summary": {
+    "intro": "Nvidia, the world's leading AI-chip maker, missed the deadline for a quarterly financial report.",
+    "model": "Nvidia delayed its report because its board is investigating the CEO and possible export-control violations, and it admitted weak internal controls. While some analysts see a technical delay, critics argue that trust and strong oversight matter as much as profits.",
+    "options": [
+     {
+      "t": "Nvidia delayed its report because its board is investigating the chief executive and possible breaches of export rules.",
+      "ok": true,
+      "type": "main",
+      "para": 2,
+      "why": "The cause of the delay is the starting point of the whole passage.",
+      "evidence": "its board of directors is investigating the chief executive, Jensen Huang"
+     },
+     {
+      "t": "The company admitted that its internal controls were not effective, which worried investors more than the delay itself.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Paragraph 4 explains why the news hit the share price.",
+      "evidence": "What alarmed investors most, though, was the company's admission about its own internal controls"
+     },
+     {
+      "t": "Some see a minor technical delay, but critics argue that trust and governance are as valuable as profits.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "The two views in paragraphs 5–7 are the core debate.",
+      "evidence": "Critics see a deeper lesson."
+     },
+     {
+      "t": "Nvidia created the role of chief compliance officer only last month.",
+      "ok": false,
+      "type": "detail",
+      "para": 4,
+      "why": "True, but only a supporting detail.",
+      "evidence": "The company had created the role of chief compliance officer only last month"
+     },
+     {
+      "t": "Nvidia plans to move its headquarters out of the United States.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "Not mentioned anywhere in the passage.",
+      "evidence": ""
+     },
+     {
+      "t": "Nvidia's board has already concluded that the CEO broke export laws.",
+      "ok": false,
+      "type": "contra",
+      "para": 2,
+      "why": "The investigation is still going on, and Huang denies wrongdoing.",
+      "evidence": "its board of directors is investigating the chief executive"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people believe that a company led by one famous, successful founder should keep that leader even if problems are found. Others think no leader should be protected from investigation. Which view do you agree with? Use specific reasons and examples.",
+    "hint": "Give your view first; one reason about fairness (rules for everyone) and one about long-term risk to the company; end with a one-sentence conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are discussing corporate governance. Nvidia, one of the world's most valuable companies, delayed a financial report because its board is investigating the chief executive and possible export-control violations. Some people say that if a company makes excellent products and large profits, small reporting problems do not matter much. Others say that honesty and strong oversight matter just as much as profits. Which view do you agree with, and why?\nLena: \"I think products and profits matter most. Customers buy Nvidia chips because they are the best, not because of paperwork. A five-day delay does not change what the company actually makes, and analysts say it is probably not material.\"\nMarcus: \"I disagree. Investors can only judge a company through the numbers it reports. If managers do not follow their own rules, people cannot be sure the numbers are true. The share price fell 8% in one day, so trust clearly has real value.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with a specific fact from the passage.",
+     "Respond to Lena or Marcus by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261207-2",
+   "topic": "Geography",
+   "title": "Desert Dust in Greenland's Ice: What Ice Age Winds Reveal",
+   "dek": "Dust from the Gobi and the Sahara reached Greenland for tens of thousands of years, but scientists still disagree about exactly how much came from where.",
+   "sources": [
+    {
+     "name": "Earth.com, 6 Dec 2026",
+     "url": "https://www.earth.com/climate/scientists-found-dust-from-the-sahara-trapped-in-greenlands-ice/"
+    },
+    {
+     "name": "WiseVoter (summary of the PNAS study), 6 Dec 2026",
+     "url": "https://wisevoter.com/world/2026/12/06/saharan-dust-greenland-ice-age-study"
+    },
+    {
+     "name": "PNAS research article",
+     "url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2618898123"
+    }
+   ],
+   "paras": [
+    "Every spring, strong winds lift huge clouds of dust from the Gobi Desert and carry them across northern China, sometimes turning the sky over Beijing yellow. Most of this dust falls back to the ground within a few days, but the finest particles can travel astonishing distances. A new study published in the journal PNAS shows how far: tiny grains from deserts in Asia and Africa have been landing on Greenland, more than 6,000 kilometres away, and the ice there has kept a record of them for tens of thousands of years.",
+    "The evidence comes from an ice core, a long cylinder of ice drilled out of an ice sheet. In Greenland, the snow that falls each year is buried and pressed into ice by the snow that falls on top of it, so the deeper scientists drill, the further back in time they go. Any dust, gas or chemicals trapped in the snow are preserved layer by layer, which is why ice cores are often described as archives of past climate. The research team, led by Seokhyun Ro of the University of St Andrews in Scotland and co-led by Changhee Han of Inha University in South Korea, analysed 95 samples from the NEEM ice core in northwest Greenland. The samples cover the period from roughly 108,000 to 31,000 years ago, during the last ice age. Each sample represents about 14 years of snowfall, and the samples are spaced roughly 800 years apart.",
+    "The last ice age was not uniformly cold. Greenland repeatedly swung between bitterly cold phases and milder ones, sometimes warming by many degrees within just a few decades. The researchers found that the ice from the cold phases contained about 15 times as much dust as the ice from the warm phases. That difference alone tells scientists that the atmosphere was far dustier when the climate was colder, but it does not reveal where the dust came from.",
+    "To trace the dust back to its source, the team treated each sample like a fingerprint. Rocks and soils in different regions contain slightly different amounts of particular forms, or isotopes, of the elements lead and strontium, as well as different mixtures of clay minerals. By comparing the dust in the ice with soil samples from the Gobi, the Taklimakan, northern China, the Sahara and Europe, the scientists could estimate how much each region contributed. East Asia turned out to be the main supplier throughout. In the warm phases, the Gobi provided about 46% of the dust and northern China about 38%, while the Sahara contributed only about 7%. In the cold phases, however, the picture changed: the Gobi's share fell to about 30% and northern China's to about 13%, while the Taklimakan rose to about 25% and the Sahara to about 22%.",
+    "Why would the sources shift? The authors argue that the main cause was a change in atmospheric circulation, the large-scale pattern of winds around the planet. During cold phases, they suggest, the westerly winds and the tropical rain belt moved southward and the trade winds grew stronger, so dust from the Taklimakan and the Sahara could more easily be lifted high and carried towards Greenland. Yet the authors themselves acknowledge important uncertainties. Dust from the Taklimakan and the Sahara has nearly identical lead and strontium isotopes, so the team relied on clay minerals and a chemical weathering index to tell them apart. The weathering index suggests a larger Saharan role than the isotopes do, and the researchers could not fully resolve the disagreement. Their soil samples may also fail to capture all the variety within each huge desert.",
+    "These details matter because dust is not just a passive passenger in the climate system. Dust particles in the air can reflect sunlight and influence how clouds form, and when they land in the ocean they deliver iron and other nutrients that feed tiny marine plants. Knowing which deserts were most active, and when, helps scientists test the computer models that simulate how winds and rainfall respond to climate change. If a model cannot reproduce the dust record of the past, there is less reason to trust its predictions about the future.",
+    "The study also has limits that point to the next step. Because the samples are about 800 years apart, they reveal the general contrast between cold and warm phases but not the exact timing of each switch. The team plans to sample the beginnings of abrupt climate transitions in much finer detail. The results offer a striking reminder that the planet's deserts are connected to its ice sheets by the wind, and that a storm in the Gobi or the Sahara can leave a trace in Greenland's ice for tens of thousands of years."
+   ],
+   "words": [
+    {
+     "w": "preserve",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/prɪˈzɜːrv/",
+     "syl": [
+      "pre",
+      "serve"
+     ],
+     "ex": "Salt was used for centuries to preserve fish and meat.",
+     "forms": [
+      {
+       "w": "preservation",
+       "pos": "noun",
+       "ex": "The preservation of old buildings attracts many tourists to the town."
+      }
+     ],
+     "def": "to keep something in its original state or in good condition"
+    },
+    {
+     "w": "archive",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɑːrkaɪv/",
+     "syl": [
+      "ar",
+      "chive"
+     ],
+     "ex": "The newspaper's archive contains every issue printed since 1890.",
+     "forms": [
+      {
+       "w": "archival",
+       "pos": "adjective",
+       "ex": "The film uses archival footage of the first Moon landing."
+      }
+     ],
+     "def": "a collection of records that shows what happened in the past"
+    },
+    {
+     "w": "uniform",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈjuːnɪfɔːrm/",
+     "syl": [
+      "u",
+      "ni",
+      "form"
+     ],
+     "ex": "The bricks were a uniform size, which made the wall easy to build.",
+     "forms": [
+      {
+       "w": "uniformly",
+       "pos": "adverb",
+       "ex": "The paint should be spread uniformly across the surface."
+      },
+      {
+       "w": "uniformity",
+       "pos": "noun",
+       "ex": "Critics complain about the uniformity of modern shopping streets."
+      }
+     ],
+     "def": "the same in every part or at every time"
+    },
+    {
+     "w": "contribute",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kənˈtrɪbjuːt/",
+     "syl": [
+      "con",
+      "trib",
+      "ute"
+     ],
+     "ex": "Lack of sleep can contribute to poor exam results.",
+     "forms": [
+      {
+       "w": "contribution",
+       "pos": "noun",
+       "ex": "Every student made a contribution to the class project."
+      },
+      {
+       "w": "contributor",
+       "pos": "noun",
+       "ex": "Cars are a major contributor to air pollution in cities."
+      }
+     ],
+     "def": "to give or provide part of something, or to help cause it"
+    },
+    {
+     "w": "isotope",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈaɪsətoʊp/",
+     "syl": [
+      "i",
+      "so",
+      "tope"
+     ],
+     "ex": "Doctors use a radioactive isotope to take pictures of the thyroid.",
+     "forms": [
+      {
+       "w": "isotopic",
+       "pos": "adjective",
+       "ex": "Isotopic analysis showed that the ivory came from Africa."
+      }
+     ],
+     "def": "one of two or more forms of the same chemical element that have different numbers of neutrons"
+    },
+    {
+     "w": "circulation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌsɜːrkjəˈleɪʃən/",
+     "syl": [
+      "cir",
+      "cu",
+      "la",
+      "tion"
+     ],
+     "ex": "Ocean circulation carries warm water from the tropics towards Europe.",
+     "forms": [
+      {
+       "w": "circulate",
+       "pos": "verb",
+       "ex": "Fans help to circulate cool air around the room."
+      }
+     ],
+     "def": "the continuous movement of air or water around a large area, or of blood around the body"
+    },
+    {
+     "w": "acknowledge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əkˈnɑːlɪdʒ/",
+     "syl": [
+      "ac",
+      "knowl",
+      "edge"
+     ],
+     "ex": "The coach was quick to acknowledge that the team had played badly.",
+     "forms": [
+      {
+       "w": "acknowledgement",
+       "pos": "noun",
+       "ex": "The report includes an acknowledgement of its limitations."
+      }
+     ],
+     "def": "to accept or admit that something is true or exists"
+    },
+    {
+     "w": "passive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈpæsɪv/",
+     "syl": [
+      "pas",
+      "sive"
+     ],
+     "ex": "Watching videos is a passive way to learn compared with solving problems.",
+     "forms": [
+      {
+       "w": "passively",
+       "pos": "adverb",
+       "ex": "Too many students sit passively in lectures without asking questions."
+      }
+     ],
+     "def": "allowing things to happen without acting or having an effect yourself"
+    },
+    {
+     "w": "simulate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈsɪmjuleɪt/",
+     "syl": [
+      "sim",
+      "u",
+      "late"
+     ],
+     "ex": "Pilots train in machines that simulate bad weather and engine failure.",
+     "forms": [
+      {
+       "w": "simulation",
+       "pos": "noun",
+       "ex": "The scientists ran a simulation of how the flood would spread."
+      }
+     ],
+     "def": "to create a model of a real situation, often on a computer, in order to study it"
+    },
+    {
+     "w": "abrupt",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/əˈbrʌpt/",
+     "syl": [
+      "a",
+      "brupt"
+     ],
+     "ex": "The meeting came to an abrupt end when the fire alarm rang.",
+     "forms": [
+      {
+       "w": "abruptly",
+       "pos": "adverb",
+       "ex": "The music stopped abruptly when the power went off."
+      }
+     ],
+     "def": "sudden and unexpected, often in an unpleasant way"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Most of this dust falls back to the ground within a few days, but the finest particles can travel astonishing distances.",
+     "kind": "Topic sentence",
+     "note": "\"But\" moves from local dust storms to the long-distance transport that the study is about."
+    },
+    {
+     "para": 2,
+     "text": "Any dust, gas or chemicals trapped in the snow are preserved layer by layer, which is why ice cores are often described as archives of past climate.",
+     "kind": "Cause → effect",
+     "note": "\"Which is why\" links a fact to a description; a model for explaining scientific terms."
+    },
+    {
+     "para": 3,
+     "text": "That difference alone tells scientists that the atmosphere was far dustier when the climate was colder, but it does not reveal where the dust came from.",
+     "kind": "Interpretation",
+     "note": "It shows the limit of one piece of evidence and sets up the next paragraph."
+    },
+    {
+     "para": 4,
+     "text": "East Asia turned out to be the main supplier throughout.",
+     "kind": "Key details",
+     "note": "A short summary sentence before the detailed percentages; good for summary questions."
+    },
+    {
+     "para": 5,
+     "text": "The weathering index suggests a larger Saharan role than the isotopes do, and the researchers could not fully resolve the disagreement.",
+     "kind": "Hedging",
+     "note": "\"Suggests\" and \"could not fully resolve\" show uncertainty; inference questions often test this."
+    },
+    {
+     "para": 6,
+     "text": "If a model cannot reproduce the dust record of the past, there is less reason to trust its predictions about the future.",
+     "kind": "Critical thinking",
+     "note": "A conditional argument explaining why studying ancient dust matters today."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 6,
+     "q": "The word \"reproduce\" in paragraph 6 is closest in meaning to",
+     "opts": [
+      "give birth to young",
+      "print many copies of",
+      "recreate accurately",
+      "repeat out loud"
+     ],
+     "a": 2,
+     "why": "A climate model \"reproduces\" the past when its simulation recreates what really happened, here the dust record.",
+     "evidence": "If a model cannot reproduce the dust record of the past",
+     "optWhy": [
+      "Wrong (another meaning of the word). Animals reproduce by having young, but the subject here is \"a model\", a computer program.",
+      "Wrong (another meaning of the word). \"Reproduce\" can mean to copy a picture or text, but a model does not print the dust record.",
+      "Correct. Models \"simulate how winds and rainfall respond\"; to \"reproduce the dust record\" means to recreate it accurately in the simulation.",
+      "Wrong (wrong sense). Repeating words aloud has nothing to do with computer models."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "If a model cannot reproduce the dust record of the past, there is less reason to trust its predictions about the future.",
+       "hl": "If a model cannot reproduce the dust record of the past"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 6, last sentence."
+      },
+      {
+       "t": "Use the context",
+       "x": "The previous sentence says models \"simulate\" winds and rainfall, so a model must recreate the past record."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Having babies and making printed copies are other senses of \"reproduce\"."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why are ice cores described as \"archives of past climate\"?",
+     "opts": [
+      "Material trapped in the snow is kept layer by layer, so deeper ice holds older evidence.",
+      "They are stored in special libraries where scientists can study them.",
+      "They contain written observations left by early polar explorers.",
+      "Each layer of ice formed during exactly one year of snowfall."
+     ],
+     "a": 0,
+     "why": "Snow builds up year after year, and dust, gas and chemicals trapped in it are preserved layer by layer, so deeper ice keeps older evidence, like an archive.",
+     "evidence": "Any dust, gas or chemicals trapped in the snow are preserved layer by layer",
+     "optWhy": [
+      "Correct. \"The deeper scientists drill, the further back in time\" + \"preserved layer by layer, which is why ice cores are often described as archives\".",
+      "Wrong (literal reading of a metaphor). \"Archives\" is a comparison; the paragraph says nothing about libraries.",
+      "Wrong (not mentioned). No explorers' notes are mentioned; the record is dust, gas and chemicals.",
+      "Wrong (too extreme / detail changed). The text says \"Each sample represents about 14 years of snowfall\", not that each layer is exactly one year."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Any dust, gas or chemicals trapped in the snow are preserved layer by layer, which is why ice cores are often described as archives of past climate.",
+       "hl": "Any dust, gas or chemicals trapped in the snow are preserved layer by layer"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "Paragraph 2, third sentence: \"which is why ice cores are often described as archives\"."
+      },
+      {
+       "t": "Read the cause",
+       "x": "\"Which is why\" points back to \"preserved layer by layer\" and the depth–time link."
+      },
+      {
+       "t": "Check numbers",
+       "x": "The 14-year samples rule out \"exactly one year\"."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, which of the following is NOT true about the sources of the dust?",
+     "opts": [
+      "East Asia supplied most of the dust in both warm and cold phases.",
+      "The Sahara's share was larger in cold phases than in warm phases.",
+      "The Taklimakan provided about a quarter of the dust in cold phases.",
+      "Northern China's share increased during the cold phases."
+     ],
+     "a": 3,
+     "why": "Northern China's share fell from about 38% to about 13% in the cold phases, so saying it increased is not true.",
+     "evidence": "the Gobi's share fell to about 30% and northern China's to about 13%",
+     "optWhy": [
+      "Wrong (this is true). \"East Asia turned out to be the main supplier throughout.\"",
+      "Wrong (this is true). The Sahara rose from \"only about 7%\" to \"about 22%\".",
+      "Wrong (this is true). \"The Taklimakan rose to about 25%\", which is about a quarter.",
+      "Correct. This is NOT true: \"the Gobi's share fell to about 30% and northern China's to about 13%\", down from about 38%."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "In the cold phases, however, the picture changed: the Gobi's share fell to about 30% and northern China's to about 13%, while the Taklimakan rose to about 25% and the Sahara to about 22%.",
+       "hl": "the Gobi's share fell to about 30% and northern China's to about 13%"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the numbers",
+       "x": "Warm: Gobi 46%, northern China 38%, Sahara 7%. Cold: Gobi 30%, northern China 13%, Taklimakan 25%, Sahara 22%."
+      },
+      {
+       "t": "Check each option",
+       "x": "Options A–C match the figures."
+      },
+      {
+       "t": "Find the contradiction",
+       "x": "Northern China fell from 38% to 13%, so D is not true."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about the estimate of the Sahara's contribution?",
+     "opts": [
+      "It is certainly too high and will soon be corrected.",
+      "The true figure may differ depending on which method is trusted.",
+      "It was measured directly by collecting dust in North Africa.",
+      "It was calculated using lead and strontium isotopes alone."
+     ],
+     "a": 1,
+     "why": "Two methods give different Saharan shares and the team \"could not fully resolve the disagreement\", so the real figure depends on which method is more reliable.",
+     "evidence": "The weathering index suggests a larger Saharan role than the isotopes do",
+     "optWhy": [
+      "Wrong (too extreme). The paragraph reports a disagreement, not that the figure is \"certainly too high\".",
+      "Correct. \"The weathering index suggests a larger Saharan role than the isotopes do\" and the disagreement was not resolved, so the true share depends on which method is trusted.",
+      "Wrong (not mentioned / contradicts paragraph 4). The team compared dust in the ice with soil samples; it did not measure dust directly in North Africa.",
+      "Wrong (contradiction). Because Taklimakan and Saharan isotopes are \"nearly identical\", the team also \"relied on clay minerals and a chemical weathering index\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "The weathering index suggests a larger Saharan role than the isotopes do, and the researchers could not fully resolve the disagreement.",
+       "hl": "The weathering index suggests a larger Saharan role than the isotopes do"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the uncertainty",
+       "x": "Paragraph 5, second half: \"the authors themselves acknowledge important uncertainties\"."
+      },
+      {
+       "t": "Compare the methods",
+       "x": "The weathering index gives a bigger Saharan share than the isotopes."
+      },
+      {
+       "t": "Draw a careful conclusion",
+       "x": "The answer depends on which method is right, but nothing proves the figure is wrong."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "q": "Why does the author begin the passage by describing spring dust storms over Beijing?",
+     "opts": [
+      "To argue that dust storms in China are becoming more frequent",
+      "To connect a familiar event to the long-distance dust transport the study investigates",
+      "To show that the dust over Beijing comes mainly from the Sahara",
+      "To explain how scientists drill ice cores in Greenland"
+     ],
+     "a": 1,
+     "why": "The familiar Beijing dust storms lead into the study's main point that \"the finest particles can travel astonishing distances\", all the way to Greenland.",
+     "evidence": "the finest particles can travel astonishing distances",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph says nothing about storms becoming more frequent.",
+      "Correct. The writer moves from a familiar scene to \"the finest particles can travel astonishing distances\" and then to Greenland, the topic of the study.",
+      "Wrong (detail swapped). The text says winds lift dust \"from the Gobi Desert\" over Beijing, not from the Sahara.",
+      "Wrong (true elsewhere but not the purpose). Ice cores are explained in paragraph 2, not by the Beijing example."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Most of this dust falls back to the ground within a few days, but the finest particles can travel astonishing distances.",
+       "hl": "the finest particles can travel astonishing distances"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the opening",
+       "x": "Paragraph 1 starts with a scene many readers know."
+      },
+      {
+       "t": "Follow the link",
+       "x": "\"The finest particles can travel astonishing distances\" connects the scene to Greenland."
+      },
+      {
+       "t": "Choose the function",
+       "x": "The example is a hook that introduces long-distance dust transport."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "The samples show exactly when each switch between cold and warm phases happened, every 800 years.",
+      "Cold and warm phases each lasted about 800 years, according to the samples.",
+      "Since the samples are widely spaced, they show the overall difference between cold and warm phases but not precisely when each change occurred.",
+      "The difference between cold and warm phases was too small to measure with samples taken 800 years apart."
+     ],
+     "a": 2,
+     "why": "Essential information: because the samples are far apart, they show the overall cold–warm difference but cannot pin down exactly when each change happened.",
+     "evidence": "Because the samples are about 800 years apart",
+     "optWhy": [
+      "Wrong (meaning reversed). The original says the samples do NOT reveal \"the exact timing of each switch\".",
+      "Wrong (detail changed). 800 years is the gap between samples, not the length of each phase.",
+      "Correct. \"About 800 years apart\" = \"widely spaced\"; \"general contrast\" = \"overall difference\"; \"not the exact timing of each switch\" = \"not precisely when each change occurred\".",
+      "Wrong (meaning reversed). The samples DO reveal the general contrast; paragraph 3 even gives the 15-times difference."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Because the samples are about 800 years apart, they reveal the general contrast between cold and warm phases but not the exact timing of each switch.",
+       "hl": "Because the samples are about 800 years apart"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Cause: samples 800 years apart. Result: general contrast yes, exact timing no."
+      },
+      {
+       "t": "Keep both halves",
+       "x": "A correct answer must keep the \"but not\" contrast."
+      },
+      {
+       "t": "Check details",
+       "x": "Do not turn the 800-year gap into the length of a phase."
+      }
+     ],
+     "highlight": "Because the samples are about 800 years apart, they reveal the general contrast between cold and warm phases but not the exact timing of each switch."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261207-2-k1",
+     "tag": "The method",
+     "fact": "Ice cores preserve dust layer by layer, so deeper ice holds older evidence of past climate.",
+     "q": "Why are ice cores called archives of past climate?",
+     "opts": [
+      "They preserve material layer by layer",
+      "They are kept in museums",
+      "They contain explorers' diaries"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261207-2-k2",
+     "tag": "Dust amount",
+     "fact": "Ice from cold phases held about 15 times as much dust as ice from warm phases.",
+     "q": "How much more dust did cold-phase ice contain than warm-phase ice?",
+     "opts": [
+      "About 2 times",
+      "About 15 times",
+      "About 100 times"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261207-2-k3",
+     "tag": "Sources",
+     "fact": "East Asia supplied most of the dust, but in cold phases the Sahara rose from about 7% to about 22% and the Taklimakan to about 25%.",
+     "q": "What happened to the Sahara's share of the dust in cold phases?",
+     "opts": [
+      "It fell to almost zero",
+      "It stayed at about 7%",
+      "It rose to about 22%"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261207-2-k4",
+     "tag": "Explanation",
+     "fact": "The authors link the shift mainly to changes in atmospheric circulation: winds and the tropical rain belt moved south.",
+     "q": "What do the authors see as the main cause of the change in dust sources?",
+     "opts": [
+      "A change in atmospheric circulation",
+      "Volcanic eruptions in Europe",
+      "Human farming in the Sahara"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261207-2-k5",
+     "tag": "Uncertainty",
+     "fact": "Two methods disagree about the Sahara's share, and the 800-year gaps hide the exact timing of each change.",
+     "q": "Which limitation do the researchers acknowledge?",
+     "opts": [
+      "The ice was too young to study",
+      "Two methods give different Saharan shares",
+      "No dust came from Asia"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Dust in Greenland ice",
+    "question": "What can ancient dust reveal about past winds?",
+    "branches": [
+     {
+      "title": "Ice core archive",
+      "paras": "1–2",
+      "blanks": [
+       "preserved layer by layer",
+       "95 samples from NEEM"
+      ],
+      "kps": [
+       "n20261207-2-k1"
+      ]
+     },
+     {
+      "title": "Colder, dustier",
+      "paras": "3",
+      "blanks": [
+       "about 15 times more dust",
+       "abrupt warming within decades"
+      ],
+      "kps": [
+       "n20261207-2-k2"
+      ]
+     },
+     {
+      "title": "Changing sources",
+      "paras": "4–5",
+      "blanks": [
+       "Sahara rose to about 22%",
+       "winds shifted southward"
+      ],
+      "kps": [
+       "n20261207-2-k3",
+       "n20261207-2-k4"
+      ]
+     },
+     {
+      "title": "Limits & uses",
+      "paras": "5–7",
+      "blanks": [
+       "methods disagree on Sahara",
+       "testing climate models"
+      ],
+      "kps": [
+       "n20261207-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "dust came mainly from Europe",
+     "samples show the exact timing of each switch"
+    ]
+   },
+   "summary": {
+    "intro": "Scientists traced dust in a Greenland ice core back to deserts in Asia and Africa.",
+    "model": "Greenland's ice shows that cold phases of the last ice age were far dustier, and that the Sahara and Taklimakan supplied more dust then because winds shifted. However, the methods disagree on the Sahara's share, so finer sampling is still needed.",
+    "options": [
+     {
+      "t": "Dust trapped in Greenland's ice records how much dust reached the island during the last ice age, with far more in cold phases.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "The 15-times difference is a central finding.",
+      "evidence": "contained about 15 times as much dust as the ice from the warm phases"
+     },
+     {
+      "t": "Although East Asia supplied most dust, the Sahara and the Taklimakan became more important in cold phases, probably because winds shifted.",
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "why": "The shift in sources and its explanation are the heart of paragraphs 4–5.",
+      "evidence": "the main cause was a change in atmospheric circulation"
+     },
+     {
+      "t": "The researchers admit that their methods disagree and that their samples are too far apart to show the exact timing of changes.",
+      "ok": true,
+      "type": "main",
+      "para": 7,
+      "why": "The limits of the study are a main idea of paragraphs 5 and 7.",
+      "evidence": "but not the exact timing of each switch"
+     },
+     {
+      "t": "Each sample in the study represents about 14 years of snowfall.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True, but a minor detail of method.",
+      "evidence": "Each sample represents about 14 years of snowfall"
+     },
+     {
+      "t": "The researchers found that modern dust storms in Beijing are getting stronger.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "The passage never discusses whether today's storms are getting stronger.",
+      "evidence": ""
+     },
+     {
+      "t": "Northern China supplied a larger share of the dust in cold phases than in warm phases.",
+      "ok": false,
+      "type": "contra",
+      "para": 4,
+      "why": "Its share fell from about 38% to about 13%.",
+      "evidence": "northern China's to about 13%"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some students prefer school subjects that give clear, certain answers, such as mathematics. Others prefer subjects with open questions and uncertainty, such as history or climate science. Which do you prefer, and why? Use specific reasons and examples.",
+    "hint": "State your preference; give one reason with an example from a subject you study; mention one advantage of the other kind of subject; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Our topic this week is how scientists learn about past climates. A new study used dust trapped in Greenland's ice to show how winds changed during the last ice age, but the researchers admit that two methods disagree about how much dust came from the Sahara. Some people say that research with unresolved uncertainties should not be published until scientists are sure. Others say sharing uncertain results is how science makes progress. What do you think, and why?\nAisha: \"I think scientists should wait. If a study is published and later found to be wrong, the public may stop trusting science. It would be better to collect more samples first and only publish clear conclusions.\"\nKevin: \"I disagree. These researchers were honest about the disagreement, and other teams can now test it. If everyone waited for perfect certainty, we would never learn anything about events from 100,000 years ago.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with a specific fact from the passage.",
+     "Respond to Aisha or Kevin by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261207-3",
+   "topic": "Environment",
+   "title": "A Rough Voyage South: Antarctica's Ice and Its Emperor Penguins",
+   "dek": "Scientists are sailing into some of the world's worst seas to answer a hard question: is what they see in Antarctica natural variation or lasting change?",
+   "sources": [
+    {
+     "name": "AFP (via The Star), 5 Dec 2026",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/icebreaker-sails-for-antarctica-where-climate-mysteries-abound"
+    },
+    {
+     "name": "Mongabay, 9 Apr 2026 (IUCN emperor penguin listing)",
+     "url": "https://news.mongabay.com/short-article/2026/04/emperor-penguins-are-now-endangered-amid-climate-change-and-melting-ice/"
+    }
+   ],
+   "paras": [
+    "On December 5, the French icebreaker L'Astrolabe left the port of Hobart, on the Australian island of Tasmania, and turned south. Its destination was Dumont d'Urville, a French research station on the coast of East Antarctica about 2,700 kilometres away. On board were physicists, meteorologists and biologists heading for one of the least-studied regions on Earth. If the weather allows, the ship should arrive around December 12, after a crossing that usually takes about a week.",
+    "That week can be miserable. Sailors have long given the stormy latitudes of the Southern Ocean vivid nicknames, such as the Roaring Forties and the Furious Fifties, because powerful winds circle the continent with almost nothing to slow them down. \"The names don't sound very appealing,\" admitted Chloé Balducchi, a meteorologist who will spend a full year at the station, according to the news agency AFP. \"It's just something you have to get through.\" Closer to Antarctica, the ship must also push through sea ice, frozen ocean water that floats on the surface. The ship's pilot compared the challenge to a fight: \"We'll be like boxers,\" he said. During the southern summer, from November to February, L'Astrolabe makes four or five such trips, carrying people, fuel and supplies to the station.",
+    "The scientists are making this journey because Antarctica matters far beyond its own shores. The continent holds about 90% of the world's land ice. The East Antarctic Ice Sheet alone contains enough ice to raise global sea levels by tens of metres if it melted completely. No one expects that to happen soon, but the figure is a reminder of what is at stake. Even small changes at the edges of the ice could, over centuries, affect coastlines from Shanghai to New York.",
+    "Yet East Antarctica has proved surprisingly hard to read. In West Antarctica, warming has been rapid and well documented. In the east, by contrast, long-term temperature trends have been less pronounced, and in some areas temperatures may even have fallen. At the same time, the region has experienced extreme heatwaves and unusually heavy snowfall. \"The past few years have seen extremely heavy precipitation, but is that climate variability or climate change?\" asked Vincent Xavier, a physicist from the University of Grenoble who will spend two months at the station. Climate variability refers to the natural ups and downs that occur from year to year, whereas climate change means a lasting shift caused largely by human activity. Telling the two apart requires long, reliable records, and in a place where instruments must survive temperatures below minus 30 degrees Celsius, such records are hard to collect.",
+    "The sea around the continent is sending clearer signals. This year, Antarctic sea ice reached its third-lowest winter maximum since satellite records began. For one animal in particular, that is alarming news. Emperor penguins, the largest of all penguins, breed on stable sea ice attached to the coast. Their chicks must stay on that ice until they grow waterproof feathers, usually leaving the colony in December or January. If the ice breaks up too early, the chicks can drown or freeze. In 2022, researchers found that four of five colonies they studied in West Antarctica's Bellingshausen Sea had lost their chicks for this reason. In April this year, the International Union for Conservation of Nature (IUCN) moved emperor penguins from \"Near Threatened\" to \"Endangered\" on its Red List, projecting that their numbers could halve within the next 50 years.",
+    "Not everyone draws the same conclusions from these trends. Some scientists stress that sea ice naturally varies a great deal from year to year, and that East Antarctica's mixed record shows how risky it is to generalise from a single season. Others argue that the recent run of record lows, together with the penguins' breeding failures, is exactly the kind of pattern climate models predicted, and that waiting for perfect certainty would mean acting too late. There is also a practical debate about cost: remote research stations and icebreakers are expensive, and critics sometimes ask whether the money could be better spent closer to home. Supporters reply that without direct measurements, forecasts of sea-level rise, which will affect hundreds of millions of people, would rest largely on guesswork.",
+    "For the biologists heading south, the questions are immediate. Ornithologists at the station will monitor sea ice conditions while emperor penguin chicks approach the moment they must survive on their own. For the physicists and meteorologists, the work is slower and less dramatic: collecting data, season after season, so that future researchers can finally answer the question Xavier asked. Either way, the voyage shows that understanding a changing planet still depends on people who are willing to sail through the Furious Fifties to take its measurements."
+   ],
+   "words": [
+    {
+     "w": "vivid",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvɪvɪd/",
+     "syl": [
+      "viv",
+      "id"
+     ],
+     "ex": "She gave a vivid description of the storm that hit her village.",
+     "forms": [
+      {
+       "w": "vividly",
+       "pos": "adverb",
+       "ex": "I still vividly remember my first day at secondary school."
+      }
+     ],
+     "def": "producing very clear, strong images in the mind"
+    },
+    {
+     "w": "appealing",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/əˈpiːlɪŋ/",
+     "syl": [
+      "ap",
+      "peal",
+      "ing"
+     ],
+     "ex": "A four-day school week sounds appealing to most students.",
+     "forms": [
+      {
+       "w": "appeal",
+       "pos": "noun",
+       "ex": "The appeal of online shopping is that it saves time."
+      },
+      {
+       "w": "unappealing",
+       "pos": "adjective",
+       "ex": "Cold, grey weather makes the beach unappealing in winter."
+      }
+     ],
+     "def": "attractive or interesting"
+    },
+    {
+     "w": "document",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdɑːkjumənt/",
+     "syl": [
+      "doc",
+      "u",
+      "ment"
+     ],
+     "ex": "Volunteers document every bird they see during the winter count.",
+     "forms": [
+      {
+       "w": "documentation",
+       "pos": "noun",
+       "ex": "You need proper documentation to open a bank account."
+      },
+      {
+       "w": "documentary",
+       "pos": "noun",
+       "ex": "We watched a documentary about life on a research ship."
+      }
+     ],
+     "def": "to record the details of something carefully, often as evidence"
+    },
+    {
+     "w": "pronounced",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prəˈnaʊnst/",
+     "syl": [
+      "pro",
+      "nounced"
+     ],
+     "ex": "There has been a pronounced rise in the number of electric cars on our roads.",
+     "forms": [],
+     "def": "very noticeable or definite"
+    },
+    {
+     "w": "precipitation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/prɪˌsɪpɪˈteɪʃən/",
+     "syl": [
+      "pre",
+      "cip",
+      "i",
+      "ta",
+      "tion"
+     ],
+     "ex": "The forecast shows heavy precipitation over the mountains tomorrow.",
+     "forms": [],
+     "def": "rain, snow or hail that falls to the ground"
+    },
+    {
+     "w": "variability",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌveriəˈbɪləti/",
+     "syl": [
+      "var",
+      "i",
+      "a",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "ex": "The variability of wind makes it hard to predict how much power a turbine will produce.",
+     "forms": [
+      {
+       "w": "variable",
+       "pos": "adjective",
+       "ex": "Spring weather in this region is highly variable."
+      },
+      {
+       "w": "vary",
+       "pos": "verb",
+       "ex": "Prices vary from shop to shop."
+      }
+     ],
+     "def": "the fact of changing often or by large amounts, especially naturally"
+    },
+    {
+     "w": "generalise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdʒenrəlaɪz/",
+     "syl": [
+      "gen",
+      "er",
+      "al",
+      "ise"
+     ],
+     "ex": "It is unfair to generalise about a whole country after one short visit.",
+     "forms": [
+      {
+       "w": "generalisation",
+       "pos": "noun",
+       "ex": "The claim that all teenagers are lazy is a generalisation."
+      }
+     ],
+     "def": "to make a general statement based on only a few examples or facts"
+    },
+    {
+     "w": "monitor",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈmɑːnɪtər/",
+     "syl": [
+      "mon",
+      "i",
+      "tor"
+     ],
+     "ex": "Nurses monitor the patient's heart rate throughout the night.",
+     "forms": [
+      {
+       "w": "monitoring",
+       "pos": "noun",
+       "ex": "Satellite monitoring shows how fast the glacier is shrinking."
+      }
+     ],
+     "def": "to watch and check something carefully over a period of time"
+    },
+    {
+     "w": "halve",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/hæv/",
+     "syl": [
+      "halve"
+     ],
+     "ex": "The new train line will halve the journey time between the two cities.",
+     "forms": [
+      {
+       "w": "half",
+       "pos": "noun",
+       "ex": "Only half of the class finished the test on time."
+      }
+     ],
+     "def": "to reduce something to half its size or amount"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "On board were physicists, meteorologists and biologists heading for one of the least-studied regions on Earth.",
+     "kind": "Main idea",
+     "note": "Introduces who is travelling and why the region matters: it is little studied."
+    },
+    {
+     "para": 3,
+     "text": "The scientists are making this journey because Antarctica matters far beyond its own shores.",
+     "kind": "Topic sentence",
+     "note": "The topic sentence of paragraph 3; the rest of the paragraph supports it with figures."
+    },
+    {
+     "para": 4,
+     "text": "Telling the two apart requires long, reliable records, and in a place where instruments must survive temperatures below minus 30 degrees Celsius, such records are hard to collect.",
+     "kind": "Cause → effect",
+     "note": "Explains why Xavier's question is difficult to answer, a common inference target."
+    },
+    {
+     "para": 5,
+     "text": "If the ice breaks up too early, the chicks can drown or freeze.",
+     "kind": "Cause → effect",
+     "note": "A simple condition and result that explains why sea ice matters for penguins."
+    },
+    {
+     "para": 6,
+     "text": "Some scientists stress that sea ice naturally varies a great deal from year to year, and that East Antarctica's mixed record shows how risky it is to generalise from a single season.",
+     "kind": "Critical thinking",
+     "note": "The cautious view in the debate; pair it with the \"Others argue\" sentence that follows."
+    },
+    {
+     "para": 7,
+     "text": "Either way, the voyage shows that understanding a changing planet still depends on people who are willing to sail through the Furious Fifties to take its measurements.",
+     "kind": "Author's view",
+     "note": "The writer's concluding judgment about the value of field research."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"pronounced\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "spoken in a particular way",
+      "officially announced",
+      "correctly predicted",
+      "clearly noticeable"
+     ],
+     "a": 3,
+     "why": "\"Less pronounced\" contrasts with warming that is \"rapid and well documented\" in the west, so it means less clearly noticeable.",
+     "evidence": "long-term temperature trends have been less pronounced",
+     "optWhy": [
+      "Wrong (another meaning of the word). We pronounce words, but here \"pronounced\" describes temperature trends.",
+      "Wrong (another meaning of the word). \"Pronounce\" can mean to announce officially, but trends are not announced.",
+      "Wrong (not a meaning of the word). Nothing in the sentence is about predictions.",
+      "Correct. The contrast with warming that is \"rapid and well documented\" shows that \"less pronounced\" = \"less clearly noticeable\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "In the east, by contrast, long-term temperature trends have been less pronounced, and in some areas temperatures may even have fallen.",
+       "hl": "long-term temperature trends have been less pronounced"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 4, third sentence: \"less pronounced\"."
+      },
+      {
+       "t": "Use the contrast",
+       "x": "\"By contrast\" links it to warming that is \"rapid and well documented\" in the west."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Speaking and announcing are other senses of \"pronounce\"."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 5,
+     "q": "According to paragraph 5, why are emperor penguin chicks in danger when sea ice breaks up early?",
+     "opts": [
+      "Adult penguins can no longer find enough fish to feed them.",
+      "They must stay on the ice until they have grown waterproof feathers.",
+      "Their colonies are forced to move to the open ocean during winter.",
+      "Scientists can no longer use satellites to count them."
+     ],
+     "a": 1,
+     "why": "Chicks must stay on the ice until they grow waterproof feathers; if it breaks up earlier, they can drown or freeze.",
+     "evidence": "Their chicks must stay on that ice until they grow waterproof feathers",
+     "optWhy": [
+      "Wrong (not mentioned). Food is not discussed in the paragraph.",
+      "Correct. \"Their chicks must stay on that ice until they grow waterproof feathers\"; if it \"breaks up too early, the chicks can drown or freeze\".",
+      "Wrong (not mentioned). The paragraph does not say colonies move to the open ocean.",
+      "Wrong (detail swapped). Satellites are mentioned only for sea-ice records, not for counting chicks."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Their chicks must stay on that ice until they grow waterproof feathers, usually leaving the colony in December or January.",
+       "hl": "Their chicks must stay on that ice until they grow waterproof feathers"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 5 describes emperor penguins."
+      },
+      {
+       "t": "Find the condition",
+       "x": "\"Must stay on that ice until…\" and \"If the ice breaks up too early…\""
+      },
+      {
+       "t": "Rule out",
+       "x": "Fish, migration and satellites are not given as reasons."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 2,
+     "q": "According to paragraph 2, all of the following are true of L'Astrolabe's voyages EXCEPT",
+     "opts": [
+      "The ship crosses stormy latitudes with very strong winds.",
+      "The ship has to push through sea ice near Antarctica.",
+      "The ship makes only one trip to the station each summer.",
+      "The ship carries fuel and supplies as well as people."
+     ],
+     "a": 2,
+     "why": "The ship makes four or five trips each summer, not just one.",
+     "evidence": "L'Astrolabe makes four or five such trips",
+     "optWhy": [
+      "Wrong (this is true). The paragraph mentions \"the stormy latitudes\" where \"powerful winds circle the continent\".",
+      "Wrong (this is true). \"Closer to Antarctica, the ship must also push through sea ice.\"",
+      "Correct. This is NOT true: \"L'Astrolabe makes four or five such trips\" each summer.",
+      "Wrong (this is true). It sails \"carrying people, fuel and supplies to the station\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "During the southern summer, from November to February, L'Astrolabe makes four or five such trips, carrying people, fuel and supplies to the station.",
+       "hl": "L'Astrolabe makes four or five such trips"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Check each option",
+       "x": "Look for each option's key words in paragraph 2."
+      },
+      {
+       "t": "Find the numbers",
+       "x": "\"Four or five such trips\" from November to February."
+      },
+      {
+       "t": "Choose the false one",
+       "x": "\"Only one trip\" contradicts the text."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the question Vincent Xavier asked?",
+     "opts": [
+      "It cannot be answered without many more years of reliable measurements.",
+      "He believes the heavy snowfall proves that humans are changing the climate.",
+      "He thinks temperatures are falling everywhere in East Antarctica.",
+      "It has already been answered by satellite records of sea ice."
+     ],
+     "a": 0,
+     "why": "Telling variability from change \"requires long, reliable records\", which are hard to collect, and paragraph 7 says future researchers may \"finally answer\" it, so it cannot be answered yet.",
+     "evidence": "Telling the two apart requires long, reliable records",
+     "optWhy": [
+      "Correct. \"Telling the two apart requires long, reliable records\", which are \"hard to collect\"; paragraph 7 adds that data must be collected \"season after season\" before the question can be answered.",
+      "Wrong (opinion distorted). Xavier asks a question; he does not claim the snowfall proves anything.",
+      "Wrong (too extreme). The text says only that \"in some areas temperatures may even have fallen\".",
+      "Wrong (detail swapped). Satellite records in paragraph 5 concern sea ice, and paragraph 7 says the question is still to be answered."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Telling the two apart requires long, reliable records, and in a place where instruments must survive temperatures below minus 30 degrees Celsius, such records are hard to collect.",
+       "hl": "Telling the two apart requires long, reliable records"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the quote",
+       "x": "Paragraph 4: \"is that climate variability or climate change?\""
+      },
+      {
+       "t": "Read what follows",
+       "x": "The writer says telling the two apart \"requires long, reliable records\" that are hard to collect."
+      },
+      {
+       "t": "Connect to paragraph 7",
+       "x": "Future researchers may \"finally answer\" it, so it is still open."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "q": "Why does the author mention \"coastlines from Shanghai to New York\"?",
+     "opts": [
+      "To list the cities where the expedition's scientists were trained",
+      "To suggest that sea-level rise will affect China more than the United States",
+      "To argue that coastal cities should build sea walls immediately",
+      "To show that changes in Antarctica could affect people living far away"
+     ],
+     "a": 3,
+     "why": "The paragraph opens with \"Antarctica matters far beyond its own shores\"; naming two distant cities shows how widely its ice could affect people.",
+     "evidence": "Even small changes at the edges of the ice could, over centuries, affect coastlines from Shanghai to New York.",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph says nothing about where scientists trained.",
+      "Wrong (misreading). \"From Shanghai to New York\" shows a wide range, not that one country will suffer more.",
+      "Wrong (not mentioned / too extreme). The author does not recommend sea walls.",
+      "Correct. The paragraph begins \"Antarctica matters far beyond its own shores\", and the two distant cities illustrate that point."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Even small changes at the edges of the ice could, over centuries, affect coastlines from Shanghai to New York.",
+       "hl": "Even small changes at the edges of the ice could,"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "Last sentence of paragraph 3."
+      },
+      {
+       "t": "Link to the topic sentence",
+       "x": "\"Antarctica matters far beyond its own shores\"."
+      },
+      {
+       "t": "Choose the function",
+       "x": "The cities are examples showing distant effects."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Other scientists say the recent record lows and failed breeding match what models forecast, so delaying action until everything is certain would be a mistake.",
+      "Others say climate models failed to predict the record lows, so it is better to wait until scientists are certain.",
+      "Others argue that the penguins' breeding failures caused the record-low sea ice that models predicted.",
+      "Others believe that acting now is already too late because the models were certain about the record lows."
+     ],
+     "a": 0,
+     "why": "Essential information: these scientists see the record lows and breeding failures as what models predicted, and say waiting for certainty would mean acting too late.",
+     "evidence": "is exactly the kind of pattern climate models predicted",
+     "optWhy": [
+      "Correct. \"Exactly the kind of pattern climate models predicted\" = \"match what models forecast\"; \"waiting for perfect certainty would mean acting too late\" = \"delaying action until everything is certain would be a mistake\".",
+      "Wrong (meaning reversed). The models DID predict the pattern, and these scientists argue against waiting.",
+      "Wrong (cause reversed). Breeding failures follow from the loss of sea ice; they do not cause it.",
+      "Wrong (meaning changed). It is waiting for certainty that would make action too late, not acting now."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Others argue that the recent run of record lows, together with the penguins' breeding failures, is exactly the kind of pattern climate models predicted, and that waiting for perfect certainty would mean acting too late.",
+       "hl": "is exactly the kind of pattern climate models predicted"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Claim 1: lows + breeding failures = predicted pattern. Claim 2: waiting for certainty = acting too late."
+      },
+      {
+       "t": "Keep both claims",
+       "x": "The right answer must include both parts."
+      },
+      {
+       "t": "Check cause and effect",
+       "x": "Do not reverse which event causes which, or what is \"too late\"."
+      }
+     ],
+     "highlight": "Others argue that the recent run of record lows, together with the penguins' breeding failures, is exactly the kind of pattern climate models predicted, and that waiting for perfect certainty would mean acting too late."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261207-3-k1",
+     "tag": "The voyage",
+     "fact": "The French icebreaker L'Astrolabe left Hobart on December 5 for Dumont d'Urville station, about 2,700 km away.",
+     "q": "Where did L'Astrolabe leave from?",
+     "opts": [
+      "Hobart, Tasmania",
+      "Cape Town, South Africa",
+      "Marseille, France"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261207-3-k2",
+     "tag": "Why it matters",
+     "fact": "Antarctica holds about 90% of the world's land ice, so its changes can affect coastlines worldwide.",
+     "q": "About how much of the world's land ice does Antarctica hold?",
+     "opts": [
+      "About 50%",
+      "About 70%",
+      "About 90%"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261207-3-k3",
+     "tag": "Hard to read",
+     "fact": "East Antarctica's warming is less pronounced than the west's, so scientists ask whether recent heavy snowfall is variability or climate change.",
+     "q": "How do temperature trends in East Antarctica compare with those in the west?",
+     "opts": [
+      "They are less pronounced",
+      "They are much faster",
+      "They are exactly the same"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261207-3-k4",
+     "tag": "Emperor penguins",
+     "fact": "Emperor penguin chicks need stable sea ice until they grow waterproof feathers; the species was listed as Endangered in April.",
+     "q": "Why do emperor penguin chicks need stable sea ice?",
+     "opts": [
+      "To hide from killer whales",
+      "To stay on it until they grow waterproof feathers",
+      "To find fish under the ice"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261207-3-k5",
+     "tag": "The debate",
+     "fact": "Some scientists warn against generalising from one season, while others say waiting for certainty would mean acting too late.",
+     "q": "What do the second group of scientists argue?",
+     "opts": [
+      "Sea ice never changes",
+      "Waiting for certainty would mean acting too late",
+      "Research stations should be closed"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Voyage to Antarctica",
+    "question": "Natural variation or lasting change in Antarctica?",
+    "branches": [
+     {
+      "title": "The voyage",
+      "paras": "1–2",
+      "blanks": [
+       "2,700 km from Hobart",
+       "four or five trips a summer"
+      ],
+      "kps": [
+       "n20261207-3-k1"
+      ]
+     },
+     {
+      "title": "Why Antarctica matters",
+      "paras": "3",
+      "blanks": [
+       "90% of world's land ice",
+       "coastlines far away"
+      ],
+      "kps": [
+       "n20261207-3-k2"
+      ]
+     },
+     {
+      "title": "Mixed signals",
+      "paras": "4–5",
+      "blanks": [
+       "less pronounced warming in east",
+       "third-lowest sea ice maximum"
+      ],
+      "kps": [
+       "n20261207-3-k3",
+       "n20261207-3-k4"
+      ]
+     },
+     {
+      "title": "The debate",
+      "paras": "6–7",
+      "blanks": [
+       "don't generalise from one season",
+       "waiting may be too late"
+      ],
+      "kps": [
+       "n20261207-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "the ship makes one trip a year",
+     "East Antarctica is warming fastest"
+    ]
+   },
+   "summary": {
+    "intro": "A French icebreaker is carrying scientists to a research station in East Antarctica.",
+    "model": "Scientists are sailing to East Antarctica because its ice matters worldwide, yet its climate trends are hard to read. While some warn against generalising from one season, others say record-low sea ice and penguin losses mean we should not wait for certainty.",
+    "options": [
+     {
+      "t": "Scientists are travelling to East Antarctica, a little-studied region whose huge ice sheet could affect sea levels worldwide.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "Why the journey matters is a main idea.",
+      "evidence": "Antarctica matters far beyond its own shores"
+     },
+     {
+      "t": "East Antarctica's mixed temperature and snowfall record makes it hard to separate natural variability from climate change.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Xavier's question is central to the passage.",
+      "evidence": "Telling the two apart requires long, reliable records"
+     },
+     {
+      "t": "Low sea ice threatens emperor penguins, and scientists disagree about how quickly to draw conclusions from these trends.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "The penguin evidence and the debate form paragraphs 5–6.",
+      "evidence": "Not everyone draws the same conclusions from these trends."
+     },
+     {
+      "t": "The ship's pilot compared sailing through the ice to a boxing match.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "A colourful but minor detail.",
+      "evidence": "We'll be like boxers"
+     },
+     {
+      "t": "China is building a new research station next to Dumont d'Urville.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "Not mentioned in the passage.",
+      "evidence": ""
+     },
+     {
+      "t": "Temperatures have risen quickly and steadily across all of East Antarctica.",
+      "ok": false,
+      "type": "contra",
+      "para": 4,
+      "why": "Trends in the east are less pronounced and some areas may have cooled.",
+      "evidence": "in some areas temperatures may even have fallen"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Would you like to spend a year working at a research station in Antarctica? Explain why or why not, using specific reasons and examples.",
+    "hint": "Say yes or no clearly; give two specific reasons (for example, the research or the penguins versus cold, isolation and the rough voyage); end with a one-sentence conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are discussing polar research. Every summer, ships carry scientists through dangerous seas to stations in Antarctica, where they measure ice, weather and wildlife. These expeditions are expensive. Some people argue that governments should spend this money on problems at home, such as schools and hospitals. Others argue that research in Antarctica protects everyone, because it helps predict sea-level rise. Which view do you support, and why?\nSofia: \"I support the research. Antarctica holds about 90% of the world's land ice, and rising seas could affect cities like Shanghai. Without measurements, governments would be planning their coastlines based on guesswork.\"\nDaniel: \"I see the point, but I think some of this work could be done with satellites and robots, which are cheaper and safer. Money saved could go to hospitals, which help people right now.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with a specific fact from the passage.",
+     "Respond to Sofia or Daniel by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks on today's stories: a CAE multiple-choice cloze, word families from today's key words, and TOEFL vocabulary in context.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "All three stories",
+    "task": "Choose the word or phrase (A, B, C or D) that best fits each gap.",
+    "text": "When Nvidia announced that it would miss a reporting deadline, the news {1} a wave of selling. Investors were less worried about the delay itself than about what it {2} about the company's internal controls. Trust, after all, is hard to win and easy to lose. Meanwhile, scientists studying an ice core from Greenland have come up {3} new evidence about how winds behaved during the last ice age. Their results suggest that dust from the Sahara accounted {4} a much larger share of Greenland's dust in cold phases, although the team admits that two of its methods are not fully {5} with each other. Far to the south, a French icebreaker is {6} its way through stormy seas towards Antarctica. On board are researchers who hope to tell natural variability {7} lasting climate change. Their work may also help to explain why emperor penguins are now {8} risk of losing the sea ice they depend on.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "put off",
+       "set off",
+       "took off",
+       "gave off"
+      ],
+      "a": 1,
+      "focus": "Phrasal verb",
+      "why": "\"Set off\" means to cause something to start suddenly: the news set off a wave of selling. \"Put off\" means delay, \"took off\" means rose quickly, and \"gave off\" is used for smells or heat."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "revealed",
+       "hinted",
+       "told",
+       "informed"
+      ],
+      "a": 0,
+      "focus": "Verb pattern",
+      "why": "\"What it revealed about\" is correct. \"Hint\" needs \"at\" (hinted at), and \"tell\" and \"inform\" need a person as object (told us, informed investors)."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "to",
+       "against",
+       "with",
+       "for"
+      ],
+      "a": 2,
+      "focus": "Phrasal verb",
+      "why": "\"Come up with\" means to produce or find an idea or evidence. The other prepositions do not form this phrasal verb."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "to",
+       "of",
+       "by",
+       "for"
+      ],
+      "a": 3,
+      "focus": "Dependent preposition",
+      "why": "\"Account for\" a share means to make up that part of a total. \"Account to\" means to explain yourself to someone, which does not fit."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "consistent",
+       "constant",
+       "persistent",
+       "insistent"
+      ],
+      "a": 0,
+      "focus": "Confusable adjectives",
+      "why": "\"Consistent with each other\" means agreeing. \"Constant\" means unchanging, \"persistent\" means continuing, and \"insistent\" means demanding firmly; none takes \"with each other\" in this sense."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "taking",
+       "getting",
+       "making",
+       "having"
+      ],
+      "a": 2,
+      "focus": "Fixed expression",
+      "why": "\"Make your way\" means to move forward, often with difficulty. \"Get your way\" means to get what you want, and \"take/have its way\" do not mean travel."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "between",
+       "against",
+       "off",
+       "from"
+      ],
+      "a": 3,
+      "focus": "Dependent preposition",
+      "why": "The pattern is \"tell A from B\" (or \"tell A and B apart\"). \"Tell between\" and \"tell against\" are not used this way."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "in",
+       "at",
+       "on",
+       "under"
+      ],
+      "a": 1,
+      "focus": "Fixed expression",
+      "why": "The fixed phrase is \"at risk of\" + -ing. \"In risk\", \"on risk\" and \"under risk\" are not correct English."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word given in capitals to form a word that fits in each gap.",
+    "text": "This week's stories are all about evidence. Nvidia admitted that senior managers had failed to make a full {9} of personal relationships, and it is now checking whether some shipments were {10} with US export rules. Critics warn that even very successful companies can become {11} when no one asks hard questions. In Greenland, dust from distant deserts has been {12} in the ice layer by layer. The record shows that the last ice age was not {13} cold, and that the Sahara's {14} to Greenland's dust grew in the cold phases, when the climate sometimes changed {15}. In Antarctica, scientists are trying to separate natural {16} from lasting change. Warming in the west is well {17}, but the east is harder to read. The stormy crossing may seem {18} to most people, yet it is the only way to collect the measurements.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "DISCLOSE",
+      "ans": [
+       "disclosure"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "disclose (v) · disclosure (n) · undisclosed (adj)",
+      "why": "Word family: disclose (v) · disclosure (n) · undisclosed (adj). After \"make a full\" we need a noun: a full disclosure."
+     },
+     {
+      "n": 10,
+      "stem": "COMPLY",
+      "ans": [
+       "compliant"
+      ],
+      "focus": "Verb → adjective · CAE & TOEFL",
+      "family": "comply (v) · compliance (n) · compliant (adj) · non-compliant (adj)",
+      "why": "Word family: comply (v) · compliance (n) · compliant (adj) · non-compliant (adj). After \"were\" and before \"with\" we need an adjective: shipments were compliant with the rules."
+     },
+     {
+      "n": 11,
+      "stem": "COMPLACENCY",
+      "ans": [
+       "complacent"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "complacency (n) · complacent (adj) · complacently (adv)",
+      "why": "Word family: complacency (n) · complacent (adj) · complacently (adv). \"Become\" is followed by an adjective: companies can become complacent."
+     },
+     {
+      "n": 12,
+      "stem": "PRESERVATION",
+      "ans": [
+       "preserved"
+      ],
+      "focus": "Noun → verb (past participle) · CAE & TOEFL",
+      "family": "preserve (v) · preservation (n) · preservative (n)",
+      "why": "Word family: preserve (v) · preservation (n) · preservative (n). \"Has been\" + past participle forms the passive: dust has been preserved in the ice."
+     },
+     {
+      "n": 13,
+      "stem": "UNIFORMITY",
+      "ans": [
+       "uniformly"
+      ],
+      "focus": "Noun → adverb · CAE & TOEFL",
+      "family": "uniform (adj) · uniformly (adv) · uniformity (n)",
+      "why": "Word family: uniform (adj) · uniformly (adv) · uniformity (n). An adverb is needed before the adjective \"cold\": not uniformly cold."
+     },
+     {
+      "n": 14,
+      "stem": "CONTRIBUTE",
+      "ans": [
+       "contribution"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "contribute (v) · contribution (n) · contributor (n)",
+      "why": "Word family: contribute (v) · contribution (n) · contributor (n). After the possessive \"the Sahara's\" we need a noun: the Sahara's contribution."
+     },
+     {
+      "n": 15,
+      "stem": "ABRUPT",
+      "ans": [
+       "abruptly"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "abrupt (adj) · abruptly (adv) · abruptness (n)",
+      "why": "Word family: abrupt (adj) · abruptly (adv) · abruptness (n). An adverb describes how the climate \"changed\": it changed abruptly."
+     },
+     {
+      "n": 16,
+      "stem": "VARY",
+      "ans": [
+       "variability",
+       "variation"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "vary (v) · variable (adj) · variability (n) · variation (n) · invariably (adv)",
+      "why": "Word family: vary (v) · variable (adj) · variability (n) · variation (n) · invariably (adv). After the adjective \"natural\" we need a noun: natural variability (or variation)."
+     },
+     {
+      "n": 17,
+      "stem": "DOCUMENTATION",
+      "ans": [
+       "documented"
+      ],
+      "focus": "Noun → past participle adjective · CAE & TOEFL",
+      "family": "document (v, n) · documented (adj) · documentation (n) · undocumented (adj)",
+      "why": "Word family: document (v, n) · documented (adj) · documentation (n) · undocumented (adj). \"Well\" + past participle: warming in the west is well documented."
+     },
+     {
+      "n": 18,
+      "stem": "APPEAL",
+      "ans": [
+       "unappealing"
+      ],
+      "focus": "Noun → negative adjective (prefix trap) · CAE & TOEFL",
+      "family": "appeal (n, v) · appealing (adj) · unappealing (adj)",
+      "why": "Word family: appeal (n, v) · appealing (adj) · unappealing (adj). The contrast with \"yet it is the only way\" shows a negative meaning is needed: the crossing seems unappealing."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "An analyst argued that Nvidia's late report would not be MATERIAL {19}, but a ratings agency warned that the company's board might be COMPROMISED {20}. In Greenland, dust is far from a PASSIVE {21} passenger in the climate system, and good climate models must be able to REPRODUCE {22} the dust record of the past. In East Antarctica, warming has been less PRONOUNCED {23} than in the west. Emperor penguins need STABLE {24} sea ice, so biologists at the station will MONITOR {25} it closely this summer.",
+    "items": [
+     {
+      "n": 19,
+      "opts": [
+       "made of a physical substance",
+       "important enough to matter",
+       "connected with wealth",
+       "used for teaching"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A delay that is not \"material\" would not change the overall picture, so it is not important enough to matter."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "weakened in its independence",
+       "settled by both sides giving something up",
+       "kept completely secret",
+       "made more powerful"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A \"compromised\" board may not be able to act independently. \"Reach a compromise\" (an agreement) is a different meaning of the word."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "written in the passive voice",
+       "calm and gentle in character",
+       "having no active effect",
+       "unwilling to do any work"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Dust is \"far from passive\" because it reflects sunlight and feeds ocean plants: it has real effects. The grammar sense does not fit."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "give birth to",
+       "recreate accurately",
+       "print copies of",
+       "remember clearly"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A model must recreate the past dust record in its simulation. Having young and printing copies are other meanings of \"reproduce\"."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "spoken aloud",
+       "officially declared",
+       "clearly noticeable",
+       "carefully planned"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "\"Less pronounced\" warming is less clearly noticeable. \"Pronounce\" also means to say a word or to declare officially, which do not fit."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "a building where horses are kept",
+       "emotionally calm",
+       "financially secure",
+       "firmly fixed and unlikely to break up"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Penguins need sea ice that stays firmly attached and does not break up. A stable (noun) for horses is a different meaning."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "watch and check over a period of time",
+       "show on a computer screen",
+       "act as a class helper",
+       "control completely"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Biologists will watch and check the sea ice throughout the summer. A computer monitor and a class monitor are noun meanings."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "For most of the past three years, Nvidia has seemed unable to put a foot wrong. Its graphics processors, originally designed to make video games look realistic, turned out to be ideal for training artificial intelligence, and as demand for AI exploded, Nvidia grew into one of the most valuable companies in the world. This week, however, the chipmaker made headlines for a far less glamorous reason: it announced that it would miss the deadline for one of its routine financial reports.": "audio/2026-12-07/a1-p1.mp3",
+  "In the United States, every publicly traded company must regularly tell investors how it is doing. Large firms have to file a quarterly report, known as a Form 10-Q, with the Securities and Exchange Commission (SEC) within 40 days of the end of each quarter. Nvidia's quarter ended on October 25, so its report was due in early December. On December 4, the company said it could not complete the filing without \"unreasonable effort or expense\" because its board of directors is investigating the chief executive, Jensen Huang, as well as possible violations of American export controls. Nvidia said it planned to file within a five-day extension that the rules allow. Only days earlier, its chief financial officer had said the report was nearly complete.": "audio/2026-12-07/a1-p2.mp3",
+  "Export controls are government rules that limit which products may be sold to which countries. Since 2022, Washington has restricted sales of the most advanced AI chips to China, arguing that such chips could strengthen a rival's military and surveillance capabilities. At a recent Senate hearing, Huang faced criticism from members of both major parties over whether restricted chips had reached China through other buyers. He denies that Nvidia knowingly sold restricted chips to customers it believed would divert them to China. Nvidia also said it is re-examining some product shipments in Taiwan to make sure they comply with US rules.": "audio/2026-12-07/a1-p3.mp3",
+  "What alarmed investors most, though, was the company's admission about its own internal controls, the checks and procedures that are supposed to stop mistakes and misconduct before they happen. Nvidia said that senior management had failed to \"set an appropriate tone\" and to disclose personal relationships as its code of conduct requires, and that as a result it had not maintained an effective control environment. Its shares had already fallen about 8% during the day's trading, and they dropped another 2% after the announcement. S&P Global Ratings placed the company's credit rating on watch for a possible downgrade, warning that the board itself might be compromised. The company had created the role of chief compliance officer only last month, its first in 33 years.": "audio/2026-12-07/a1-p4.mp3",
+  "Some analysts urge calm. Gil Luria of the investment firm D.A. Davidson suggested that the delay probably reflects extra disclosures the company must now add and would not be material, meaning that it would not change the overall picture of Nvidia's finances. The real danger, in his view, would be if Nvidia had to restate, or correct, figures it had already reported for earlier periods. Supporters of the company also point out that demand for its chips remains enormous, and US President Donald Trump has said he does not want Nvidia to lose Huang, who co-founded the firm in 1993 and has led it ever since.": "audio/2026-12-07/a1-p5.mp3",
+  "Critics see a deeper lesson. A company's value depends not only on the products it sells but also on whether investors, customers and governments can trust what it says. When a single leader becomes closely identified with a company's success, boards may find it harder to ask difficult questions, and outsiders may assume that problems will be fixed simply because the company is profitable. Strong governance, the system of rules and oversight by which a company is directed, is meant to prevent exactly that kind of complacency.": "audio/2026-12-07/a1-p6.mp3",
+  "The episode also revives a broader debate about export controls themselves. Supporters argue that limiting the spread of cutting-edge chips is a reasonable price to pay for national security. Opponents, including many in the technology industry, reply that the rules cost American companies sales and may simply push China to develop its own chips more quickly. Whatever the outcome of the board's investigation, Nvidia's missed deadline is a reminder that in modern markets, a reputation for honesty can be as valuable as any technological breakthrough.": "audio/2026-12-07/a1-p7.mp3",
+  "violation": "audio/2026-12-07/a1-w-violation.mp3",
+  "Parking in front of the fire station is a violation of city rules.": "audio/2026-12-07/a1-ex-violation.mp3",
+  "disclose": "audio/2026-12-07/a1-w-disclose.mp3",
+  "The school refused to disclose the names of the students involved.": "audio/2026-12-07/a1-ex-disclose.mp3",
+  "divert": "audio/2026-12-07/a1-w-divert.mp3",
+  "Engineers plan to divert the river to protect the village from floods.": "audio/2026-12-07/a1-ex-divert.mp3",
+  "compliance": "audio/2026-12-07/a1-w-compliance.mp3",
+  "The factory was inspected to check its compliance with pollution limits.": "audio/2026-12-07/a1-ex-compliance.mp3",
+  "compromise": "audio/2026-12-07/a1-w-compromise.mp3",
+  "Sharing your password can compromise the security of the whole system.": "audio/2026-12-07/a1-ex-compromise.mp3",
+  "downgrade": "audio/2026-12-07/a1-w-downgrade.mp3",
+  "The airline's downgrade by safety inspectors worried many passengers.": "audio/2026-12-07/a1-ex-downgrade.mp3",
+  "restate": "audio/2026-12-07/a1-w-restate.mp3",
+  "The bank had to restate its profits for the past two years.": "audio/2026-12-07/a1-ex-restate.mp3",
+  "oversight": "audio/2026-12-07/a1-w-oversight.mp3",
+  "Parliament is responsible for the oversight of the security services.": "audio/2026-12-07/a1-ex-oversight.mp3",
+  "complacency": "audio/2026-12-07/a1-w-complacency.mp3",
+  "After winning every match, the team's complacency led to a shocking defeat.": "audio/2026-12-07/a1-ex-complacency.mp3",
+  "This week, however, the chipmaker made headlines for a far less glamorous reason: it announced that it would miss the deadline for one of its routine financial reports.": "audio/2026-12-07/a1-ks1.mp3",
+  "On December 4, the company said it could not complete the filing without \"unreasonable effort or expense\" because its board of directors is investigating the chief executive, Jensen Huang, as well as possible violations of American export controls.": "audio/2026-12-07/a1-ks2.mp3",
+  "What alarmed investors most, though, was the company's admission about its own internal controls, the checks and procedures that are supposed to stop mistakes and misconduct before they happen.": "audio/2026-12-07/a1-ks3.mp3",
+  "The real danger, in his view, would be if Nvidia had to restate, or correct, figures it had already reported for earlier periods.": "audio/2026-12-07/a1-ks4.mp3",
+  "A company's value depends not only on the products it sells but also on whether investors, customers and governments can trust what it says.": "audio/2026-12-07/a1-ks5.mp3",
+  "Opponents, including many in the technology industry, reply that the rules cost American companies sales and may simply push China to develop its own chips more quickly.": "audio/2026-12-07/a1-ks6.mp3",
+  "Every spring, strong winds lift huge clouds of dust from the Gobi Desert and carry them across northern China, sometimes turning the sky over Beijing yellow. Most of this dust falls back to the ground within a few days, but the finest particles can travel astonishing distances. A new study published in the journal PNAS shows how far: tiny grains from deserts in Asia and Africa have been landing on Greenland, more than 6,000 kilometres away, and the ice there has kept a record of them for tens of thousands of years.": "audio/2026-12-07/a2-p1.mp3",
+  "The evidence comes from an ice core, a long cylinder of ice drilled out of an ice sheet. In Greenland, the snow that falls each year is buried and pressed into ice by the snow that falls on top of it, so the deeper scientists drill, the further back in time they go. Any dust, gas or chemicals trapped in the snow are preserved layer by layer, which is why ice cores are often described as archives of past climate. The research team, led by Seokhyun Ro of the University of St Andrews in Scotland and co-led by Changhee Han of Inha University in South Korea, analysed 95 samples from the NEEM ice core in northwest Greenland. The samples cover the period from roughly 108,000 to 31,000 years ago, during the last ice age. Each sample represents about 14 years of snowfall, and the samples are spaced roughly 800 years apart.": "audio/2026-12-07/a2-p2.mp3",
+  "The last ice age was not uniformly cold. Greenland repeatedly swung between bitterly cold phases and milder ones, sometimes warming by many degrees within just a few decades. The researchers found that the ice from the cold phases contained about 15 times as much dust as the ice from the warm phases. That difference alone tells scientists that the atmosphere was far dustier when the climate was colder, but it does not reveal where the dust came from.": "audio/2026-12-07/a2-p3.mp3",
+  "To trace the dust back to its source, the team treated each sample like a fingerprint. Rocks and soils in different regions contain slightly different amounts of particular forms, or isotopes, of the elements lead and strontium, as well as different mixtures of clay minerals. By comparing the dust in the ice with soil samples from the Gobi, the Taklimakan, northern China, the Sahara and Europe, the scientists could estimate how much each region contributed. East Asia turned out to be the main supplier throughout. In the warm phases, the Gobi provided about 46% of the dust and northern China about 38%, while the Sahara contributed only about 7%. In the cold phases, however, the picture changed: the Gobi's share fell to about 30% and northern China's to about 13%, while the Taklimakan rose to about 25% and the Sahara to about 22%.": "audio/2026-12-07/a2-p4.mp3",
+  "Why would the sources shift? The authors argue that the main cause was a change in atmospheric circulation, the large-scale pattern of winds around the planet. During cold phases, they suggest, the westerly winds and the tropical rain belt moved southward and the trade winds grew stronger, so dust from the Taklimakan and the Sahara could more easily be lifted high and carried towards Greenland. Yet the authors themselves acknowledge important uncertainties. Dust from the Taklimakan and the Sahara has nearly identical lead and strontium isotopes, so the team relied on clay minerals and a chemical weathering index to tell them apart. The weathering index suggests a larger Saharan role than the isotopes do, and the researchers could not fully resolve the disagreement. Their soil samples may also fail to capture all the variety within each huge desert.": "audio/2026-12-07/a2-p5.mp3",
+  "These details matter because dust is not just a passive passenger in the climate system. Dust particles in the air can reflect sunlight and influence how clouds form, and when they land in the ocean they deliver iron and other nutrients that feed tiny marine plants. Knowing which deserts were most active, and when, helps scientists test the computer models that simulate how winds and rainfall respond to climate change. If a model cannot reproduce the dust record of the past, there is less reason to trust its predictions about the future.": "audio/2026-12-07/a2-p6.mp3",
+  "The study also has limits that point to the next step. Because the samples are about 800 years apart, they reveal the general contrast between cold and warm phases but not the exact timing of each switch. The team plans to sample the beginnings of abrupt climate transitions in much finer detail. The results offer a striking reminder that the planet's deserts are connected to its ice sheets by the wind, and that a storm in the Gobi or the Sahara can leave a trace in Greenland's ice for tens of thousands of years.": "audio/2026-12-07/a2-p7.mp3",
+  "preserve": "audio/2026-12-07/a2-w-preserve.mp3",
+  "Salt was used for centuries to preserve fish and meat.": "audio/2026-12-07/a2-ex-preserve.mp3",
+  "archive": "audio/2026-12-07/a2-w-archive.mp3",
+  "The newspaper's archive contains every issue printed since 1890.": "audio/2026-12-07/a2-ex-archive.mp3",
+  "uniform": "audio/2026-12-07/a2-w-uniform.mp3",
+  "The bricks were a uniform size, which made the wall easy to build.": "audio/2026-12-07/a2-ex-uniform.mp3",
+  "contribute": "audio/2026-12-07/a2-w-contribute.mp3",
+  "Lack of sleep can contribute to poor exam results.": "audio/2026-12-07/a2-ex-contribute.mp3",
+  "isotope": "audio/2026-12-07/a2-w-isotope.mp3",
+  "Doctors use a radioactive isotope to take pictures of the thyroid.": "audio/2026-12-07/a2-ex-isotope.mp3",
+  "circulation": "audio/2026-12-07/a2-w-circulation.mp3",
+  "Ocean circulation carries warm water from the tropics towards Europe.": "audio/2026-12-07/a2-ex-circulation.mp3",
+  "acknowledge": "audio/2026-12-07/a2-w-acknowledge.mp3",
+  "The coach was quick to acknowledge that the team had played badly.": "audio/2026-12-07/a2-ex-acknowledge.mp3",
+  "passive": "audio/2026-12-07/a2-w-passive.mp3",
+  "Watching videos is a passive way to learn compared with solving problems.": "audio/2026-12-07/a2-ex-passive.mp3",
+  "simulate": "audio/2026-12-07/a2-w-simulate.mp3",
+  "Pilots train in machines that simulate bad weather and engine failure.": "audio/2026-12-07/a2-ex-simulate.mp3",
+  "abrupt": "audio/2026-12-07/a2-w-abrupt.mp3",
+  "The meeting came to an abrupt end when the fire alarm rang.": "audio/2026-12-07/a2-ex-abrupt.mp3",
+  "Most of this dust falls back to the ground within a few days, but the finest particles can travel astonishing distances.": "audio/2026-12-07/a2-ks1.mp3",
+  "Any dust, gas or chemicals trapped in the snow are preserved layer by layer, which is why ice cores are often described as archives of past climate.": "audio/2026-12-07/a2-ks2.mp3",
+  "That difference alone tells scientists that the atmosphere was far dustier when the climate was colder, but it does not reveal where the dust came from.": "audio/2026-12-07/a2-ks3.mp3",
+  "East Asia turned out to be the main supplier throughout.": "audio/2026-12-07/a2-ks4.mp3",
+  "The weathering index suggests a larger Saharan role than the isotopes do, and the researchers could not fully resolve the disagreement.": "audio/2026-12-07/a2-ks5.mp3",
+  "If a model cannot reproduce the dust record of the past, there is less reason to trust its predictions about the future.": "audio/2026-12-07/a2-ks6.mp3",
+  "On December 5, the French icebreaker L'Astrolabe left the port of Hobart, on the Australian island of Tasmania, and turned south. Its destination was Dumont d'Urville, a French research station on the coast of East Antarctica about 2,700 kilometres away. On board were physicists, meteorologists and biologists heading for one of the least-studied regions on Earth. If the weather allows, the ship should arrive around December 12, after a crossing that usually takes about a week.": "audio/2026-12-07/a3-p1.mp3",
+  "That week can be miserable. Sailors have long given the stormy latitudes of the Southern Ocean vivid nicknames, such as the Roaring Forties and the Furious Fifties, because powerful winds circle the continent with almost nothing to slow them down. \"The names don't sound very appealing,\" admitted Chloé Balducchi, a meteorologist who will spend a full year at the station, according to the news agency AFP. \"It's just something you have to get through.\" Closer to Antarctica, the ship must also push through sea ice, frozen ocean water that floats on the surface. The ship's pilot compared the challenge to a fight: \"We'll be like boxers,\" he said. During the southern summer, from November to February, L'Astrolabe makes four or five such trips, carrying people, fuel and supplies to the station.": "audio/2026-12-07/a3-p2.mp3",
+  "The scientists are making this journey because Antarctica matters far beyond its own shores. The continent holds about 90% of the world's land ice. The East Antarctic Ice Sheet alone contains enough ice to raise global sea levels by tens of metres if it melted completely. No one expects that to happen soon, but the figure is a reminder of what is at stake. Even small changes at the edges of the ice could, over centuries, affect coastlines from Shanghai to New York.": "audio/2026-12-07/a3-p3.mp3",
+  "Yet East Antarctica has proved surprisingly hard to read. In West Antarctica, warming has been rapid and well documented. In the east, by contrast, long-term temperature trends have been less pronounced, and in some areas temperatures may even have fallen. At the same time, the region has experienced extreme heatwaves and unusually heavy snowfall. \"The past few years have seen extremely heavy precipitation, but is that climate variability or climate change?\" asked Vincent Xavier, a physicist from the University of Grenoble who will spend two months at the station. Climate variability refers to the natural ups and downs that occur from year to year, whereas climate change means a lasting shift caused largely by human activity. Telling the two apart requires long, reliable records, and in a place where instruments must survive temperatures below minus 30 degrees Celsius, such records are hard to collect.": "audio/2026-12-07/a3-p4.mp3",
+  "The sea around the continent is sending clearer signals. This year, Antarctic sea ice reached its third-lowest winter maximum since satellite records began. For one animal in particular, that is alarming news. Emperor penguins, the largest of all penguins, breed on stable sea ice attached to the coast. Their chicks must stay on that ice until they grow waterproof feathers, usually leaving the colony in December or January. If the ice breaks up too early, the chicks can drown or freeze. In 2022, researchers found that four of five colonies they studied in West Antarctica's Bellingshausen Sea had lost their chicks for this reason. In April this year, the International Union for Conservation of Nature (IUCN) moved emperor penguins from \"Near Threatened\" to \"Endangered\" on its Red List, projecting that their numbers could halve within the next 50 years.": "audio/2026-12-07/a3-p5.mp3",
+  "Not everyone draws the same conclusions from these trends. Some scientists stress that sea ice naturally varies a great deal from year to year, and that East Antarctica's mixed record shows how risky it is to generalise from a single season. Others argue that the recent run of record lows, together with the penguins' breeding failures, is exactly the kind of pattern climate models predicted, and that waiting for perfect certainty would mean acting too late. There is also a practical debate about cost: remote research stations and icebreakers are expensive, and critics sometimes ask whether the money could be better spent closer to home. Supporters reply that without direct measurements, forecasts of sea-level rise, which will affect hundreds of millions of people, would rest largely on guesswork.": "audio/2026-12-07/a3-p6.mp3",
+  "For the biologists heading south, the questions are immediate. Ornithologists at the station will monitor sea ice conditions while emperor penguin chicks approach the moment they must survive on their own. For the physicists and meteorologists, the work is slower and less dramatic: collecting data, season after season, so that future researchers can finally answer the question Xavier asked. Either way, the voyage shows that understanding a changing planet still depends on people who are willing to sail through the Furious Fifties to take its measurements.": "audio/2026-12-07/a3-p7.mp3",
+  "vivid": "audio/2026-12-07/a3-w-vivid.mp3",
+  "She gave a vivid description of the storm that hit her village.": "audio/2026-12-07/a3-ex-vivid.mp3",
+  "appealing": "audio/2026-12-07/a3-w-appealing.mp3",
+  "A four-day school week sounds appealing to most students.": "audio/2026-12-07/a3-ex-appealing.mp3",
+  "document": "audio/2026-12-07/a3-w-document.mp3",
+  "Volunteers document every bird they see during the winter count.": "audio/2026-12-07/a3-ex-document.mp3",
+  "pronounced": "audio/2026-12-07/a3-w-pronounced.mp3",
+  "There has been a pronounced rise in the number of electric cars on our roads.": "audio/2026-12-07/a3-ex-pronounced.mp3",
+  "precipitation": "audio/2026-12-07/a3-w-precipitation.mp3",
+  "The forecast shows heavy precipitation over the mountains tomorrow.": "audio/2026-12-07/a3-ex-precipitation.mp3",
+  "variability": "audio/2026-12-07/a3-w-variability.mp3",
+  "The variability of wind makes it hard to predict how much power a turbine will produce.": "audio/2026-12-07/a3-ex-variability.mp3",
+  "generalise": "audio/2026-12-07/a3-w-generalise.mp3",
+  "It is unfair to generalise about a whole country after one short visit.": "audio/2026-12-07/a3-ex-generalise.mp3",
+  "monitor": "audio/2026-12-07/a3-w-monitor.mp3",
+  "Nurses monitor the patient's heart rate throughout the night.": "audio/2026-12-07/a3-ex-monitor.mp3",
+  "halve": "audio/2026-12-07/a3-w-halve.mp3",
+  "The new train line will halve the journey time between the two cities.": "audio/2026-12-07/a3-ex-halve.mp3",
+  "On board were physicists, meteorologists and biologists heading for one of the least-studied regions on Earth.": "audio/2026-12-07/a3-ks1.mp3",
+  "The scientists are making this journey because Antarctica matters far beyond its own shores.": "audio/2026-12-07/a3-ks2.mp3",
+  "Telling the two apart requires long, reliable records, and in a place where instruments must survive temperatures below minus 30 degrees Celsius, such records are hard to collect.": "audio/2026-12-07/a3-ks3.mp3",
+  "If the ice breaks up too early, the chicks can drown or freeze.": "audio/2026-12-07/a3-ks4.mp3",
+  "Some scientists stress that sea ice naturally varies a great deal from year to year, and that East Antarctica's mixed record shows how risky it is to generalise from a single season.": "audio/2026-12-07/a3-ks5.mp3",
+  "Either way, the voyage shows that understanding a changing planet still depends on people who are willing to sail through the Furious Fifties to take its measurements.": "audio/2026-12-07/a3-ks6.mp3"
+ }
+}
