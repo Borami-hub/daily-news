@@ -1,0 +1,2581 @@
+{
+ "date": "2026-12-08",
+ "headline": "A Lost Plane, Space Computers and Four Raptors: Testing the Evidence",
+ "teaser": "Is it worth searching again for a plane lost twelve years ago? Why can't AI's computers simply move into space? And how can bones alone reveal four kinds of Velociraptor?",
+ "articles": [
+  {
+   "id": "n20261208-1",
+   "topic": "Society",
+   "title": "The Hunt for MH370 Resumes: Is the Search Still Worth It?",
+   "dek": "Twelve years after a passenger jet vanished, a robot-led search has restarted under a \"no find, no fee\" deal. How long should we keep looking for answers?",
+   "sources": [
+    {
+     "name": "Al Jazeera, 7 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    },
+    {
+     "name": "The Vibes (AFP), 7 Dec 2026",
+     "url": "https://www.thevibes.com/index.php/articles/news/130430/mh370-search-resumes-after-12-years-as-families-renew-hope-of-finding-wreckage"
+    },
+    {
+     "name": "Aviation A2Z, 7 Dec 2026",
+     "url": "https://aviationa2z.com/index.php/2026/12/07/malaysia-airlines-mh370-search-resumes-in-indian-ocean/"
+    }
+   ],
+   "paras": [
+    "On the night of 8 March 2014, a Malaysia Airlines Boeing 777 took off from Kuala Lumpur bound for Beijing with 239 people on board: 227 passengers and 12 crew. About two-thirds of the passengers were from China. Less than an hour into the flight, the aircraft lost contact with air traffic control, and radar later showed that it had turned away from its planned route. Flight MH370 was never seen again. More than twelve years later, it remains one of the greatest mysteries in the history of aviation, and this week the search for it began once more.",
+    "On 6 December, the marine robotics company Ocean Infinity restarted its hunt in the southern Indian Ocean, according to Malaysia's Transport Ministry. Its vessel, Armada 86-05, will work intermittently over a total of 60 days, scanning an area of roughly 7,500 square kilometres that experts consider the most likely resting place of the wreckage. The government has extended the company's contract until 30 June 2027 under an unusual arrangement known as \"no find, no fee\": Ocean Infinity will receive US$70 million only if it actually locates the aircraft. If it finds nothing, taxpayers pay nothing.",
+    "The new effort follows years of disappointment. Because the plane's satellite signals gave only a rough idea of where it ended its journey, early searchers had to cover vast stretches of one of the deepest and stormiest oceans on Earth. A multinational operation involving 26 countries, about 60 ships and 50 aircraft ended in 2017 without success. Ocean Infinity tried in 2018 and gave up after three months, and a further attempt that began in 2025 also came back empty-handed. The only physical evidence so far consists of debris washed up on distant shores, including a section of wing discovered on Réunion Island in 2015.",
+    "Why try again? The company says the answer lies in technology. Its chief executive, Oliver Plunkett, has said that advances in robotics, automation and operational experience have significantly improved its capabilities since 2018. Today's autonomous underwater vehicles can travel for long periods close to the seabed, mapping it with sonar and sending back images without being steered by a human pilot. Several of these robots can work simultaneously, which allows a single ship to survey far more ground than older methods could.",
+    "For the families of those on board, the motivation is deeply personal. Without the wreckage, they have no clear explanation of what happened and no sense of an ending. \"We remain hopeful that this renewed search effort will bring us closer to the answers we have all been waiting for,\" relatives wrote in a message shared online. Their hope is mixed with frustration, however. In an open letter earlier this year, families of Chinese passengers criticised the lack of information about the previous search, arguing that they deserve to know how decisions are made.",
+    "Supporters of the search also point to wider benefits. Investigators have said that the true cause of the disappearance will become clear only when the wreckage is found. Knowing whether the cause was mechanical failure, human action or something else could help prevent future disasters and improve the way aircraft are tracked across remote oceans.",
+    "Sceptics, on the other hand, question whether the effort is realistic. The southern Indian Ocean is enormous, its seabed is full of underwater mountains and deep valleys, and the search area is based on calculations that have already proved wrong more than once. Some argue that public attention and resources would be better spent on improving aviation safety directly rather than on a search that may never succeed. The \"no find, no fee\" deal, however, weakens the financial objection, since the risk falls mainly on the company rather than on the public. It could also be argued that money is not the only cost: every failed search raises the families' hopes, only to disappoint them again.",
+    "Whatever happens over the coming weeks, the story of MH370 raises a difficult question: how long should a society keep looking for answers when the chance of success is uncertain but the human need for them is not? For the families still waiting, the answer is simple. For governments balancing costs, risks and public expectations, it is far more complicated."
+   ],
+   "words": [
+    {
+     "w": "wreckage",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈrɛkɪdʒ/",
+     "syl": [
+      "wreck",
+      "age"
+     ],
+     "ex": "Rescue teams searched through the wreckage of the train for hours.",
+     "forms": [
+      {
+       "w": "wreck",
+       "pos": "verb",
+       "ex": "A single storm can wreck dozens of fishing boats."
+      }
+     ],
+     "def": "the broken parts that remain after a vehicle, plane or building has been badly damaged"
+    },
+    {
+     "w": "locate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈloʊkeɪt/",
+     "syl": [
+      "lo",
+      "cate"
+     ],
+     "ex": "The app can locate your phone even when it is switched to silent.",
+     "forms": [
+      {
+       "w": "location",
+       "pos": "noun",
+       "ex": "The exact location of the treasure was never revealed."
+      }
+     ],
+     "def": "to find the exact position of someone or something"
+    },
+    {
+     "w": "intermittent",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌɪntərˈmɪtənt/",
+     "syl": [
+      "in",
+      "ter",
+      "mit",
+      "tent"
+     ],
+     "ex": "Intermittent rain made the football match difficult to play.",
+     "forms": [
+      {
+       "w": "intermittently",
+       "pos": "adverb",
+       "ex": "The old printer works only intermittently, so we bought a new one."
+      }
+     ],
+     "def": "stopping and starting again repeatedly over a period of time"
+    },
+    {
+     "w": "vessel",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈvɛsəl/",
+     "syl": [
+      "ves",
+      "sel"
+     ],
+     "ex": "The research vessel spent three months collecting samples near Antarctica.",
+     "forms": [],
+     "def": "a large boat or ship"
+    },
+    {
+     "w": "debris",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/dəˈbriː/",
+     "syl": [
+      "de",
+      "bris"
+     ],
+     "ex": "After the hurricane, debris from damaged houses covered the beach.",
+     "forms": [],
+     "def": "pieces of something that has been broken or destroyed"
+    },
+    {
+     "w": "autonomous",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɔːˈtɑːnəməs/",
+     "syl": [
+      "au",
+      "ton",
+      "o",
+      "mous"
+     ],
+     "ex": "Autonomous delivery robots now carry parcels across some university campuses.",
+     "forms": [
+      {
+       "w": "autonomy",
+       "pos": "noun",
+       "ex": "Teenagers often want more autonomy over how they spend their free time."
+      }
+     ],
+     "def": "able to work or make decisions on its own, without being controlled by a person"
+    },
+    {
+     "w": "simultaneous",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌsaɪməlˈteɪniəs/",
+     "syl": [
+      "si",
+      "mul",
+      "ta",
+      "ne",
+      "ous"
+     ],
+     "ex": "The two simultaneous explosions of applause made the singer smile.",
+     "forms": [
+      {
+       "w": "simultaneously",
+       "pos": "adverb",
+       "ex": "It is hard to listen and write notes simultaneously."
+      }
+     ],
+     "def": "happening or done at exactly the same time"
+    },
+    {
+     "w": "motivation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌmoʊtɪˈveɪʃən/",
+     "syl": [
+      "mo",
+      "ti",
+      "va",
+      "tion"
+     ],
+     "ex": "Her main motivation for learning English was to study abroad.",
+     "forms": [
+      {
+       "w": "motivate",
+       "pos": "verb",
+       "ex": "Good teachers know how to motivate students who are bored."
+      },
+      {
+       "w": "motivated",
+       "pos": "adjective",
+       "ex": "The most motivated players stayed after training to practise."
+      }
+     ],
+     "def": "the reason or reasons why someone does something"
+    },
+    {
+     "w": "sceptic",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈskɛptɪk/",
+     "syl": [
+      "scep",
+      "tic"
+     ],
+     "ex": "Even the biggest sceptic in the class was impressed by the experiment.",
+     "forms": [
+      {
+       "w": "sceptical",
+       "pos": "adjective",
+       "ex": "Many scientists remain sceptical about the new diet."
+      },
+      {
+       "w": "scepticism",
+       "pos": "noun",
+       "ex": "The announcement was met with scepticism by experts."
+      }
+     ],
+     "def": "a person who doubts that something is true, useful or likely to succeed"
+    },
+    {
+     "w": "objection",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/əbˈdʒɛkʃən/",
+     "syl": [
+      "ob",
+      "jec",
+      "tion"
+     ],
+     "ex": "Parents raised an objection to the new school uniform rules.",
+     "forms": [
+      {
+       "w": "object",
+       "pos": "verb",
+       "ex": "Local residents object to the noise from the new airport."
+      }
+     ],
+     "def": "a reason for disagreeing with or opposing a plan or idea"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "More than twelve years later, it remains one of the greatest mysteries in the history of aviation, and this week the search for it began once more.",
+     "kind": "Main idea",
+     "note": "This sentence links the 2014 disappearance to this week's news and introduces the topic of the whole passage."
+    },
+    {
+     "para": 2,
+     "text": "Ocean Infinity will receive US$70 million only if it actually locates the aircraft.",
+     "kind": "Key details",
+     "note": "\"Only if\" sets a condition; TOEFL fact questions often test exactly this kind of condition."
+    },
+    {
+     "para": 3,
+     "text": "Because the plane's satellite signals gave only a rough idea of where it ended its journey, early searchers had to cover vast stretches of one of the deepest and stormiest oceans on Earth.",
+     "kind": "Cause → effect",
+     "note": "\"Because\" explains why the search area was so huge, a classic target for factual questions."
+    },
+    {
+     "para": 4,
+     "text": "Why try again? The company says the answer lies in technology.",
+     "kind": "Topic sentence",
+     "note": "A question followed by a short answer: the rest of the paragraph supports the idea that technology has improved."
+    },
+    {
+     "para": 7,
+     "text": "The \"no find, no fee\" deal, however, weakens the financial objection, since the risk falls mainly on the company rather than on the public.",
+     "kind": "Critical thinking",
+     "note": "\"However\" introduces a counter-argument to the sceptics' view; useful for summary and inference questions."
+    },
+    {
+     "para": 8,
+     "text": "For governments balancing costs, risks and public expectations, it is far more complicated.",
+     "kind": "Author's view",
+     "note": "The author ends by contrasting the families' simple answer with the government's complex one."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 2,
+     "q": "The word \"locates\" in paragraph 2 is closest in meaning to",
+     "opts": [
+      "moves to a new place",
+      "finds the exact position of",
+      "pays the full cost of",
+      "reports to the public"
+     ],
+     "a": 1,
+     "why": "Here \"locates\" means finds where something is: the company is paid only if it finds the aircraft. The next sentence, \"If it finds nothing\", confirms this meaning.",
+     "evidence": "Ocean Infinity will receive US$70 million only if it actually locates the aircraft",
+     "optWhy": [
+      "Wrong (another meaning of the word). \"Locate\" can mean to put a business in a place (\"the firm located its office in Beijing\"), but the company cannot move a lost plane; the next sentence says \"If it finds nothing\".",
+      "Correct. \"Locates the aircraft\" = \"finds the exact position of\" the aircraft, as the contrast with \"If it finds nothing\" shows.",
+      "Wrong (detail swapped). Payment is mentioned in the sentence, but it is the government that pays US$70 million, not the company that \"locates\".",
+      "Wrong (not mentioned). Nothing in the sentence is about telling the public; the Transport Ministry's announcement is a different detail."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Ocean Infinity will receive US$70 million only if it actually locates the aircraft.",
+       "hl": "only if it actually locates the aircraft"
+      },
+      {
+       "para": 2,
+       "text": "If it finds nothing, taxpayers pay nothing.",
+       "hl": "If it finds nothing"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 2: \"only if it actually locates the aircraft\"."
+      },
+      {
+       "t": "Read the next sentence",
+       "x": "\"If it finds nothing\" is the opposite case, so \"locates\" must mean \"finds\"."
+      },
+      {
+       "t": "Rule out other senses",
+       "x": "Moving a business, paying and announcing do not fit a lost plane on the seabed."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, why did early searchers have to cover huge areas of ocean?",
+     "opts": [
+      "The wreckage had broken into many small pieces that drifted apart.",
+      "The ships from 26 countries could not agree on a shared search plan.",
+      "Debris found on Réunion Island pointed to several possible crash sites.",
+      "The plane's satellite signals showed only approximately where its flight ended."
+     ],
+     "a": 3,
+     "why": "The paragraph says the satellite signals \"gave only a rough idea of where it ended its journey\", so searchers had to cover vast areas.",
+     "evidence": "the plane's satellite signals gave only a rough idea of where it ended its journey",
+     "optWhy": [
+      "Wrong (not mentioned). The text never says the wreckage broke into drifting pieces; it only mentions debris that \"washed up on distant shores\".",
+      "Wrong (detail swapped). The number 26 is about how many countries took part, not about disagreement; no argument between countries is mentioned.",
+      "Wrong (cause invented). The Réunion wing section is given as the only physical evidence, not as the reason for the huge search area.",
+      "Correct. \"Gave only a rough idea of where it ended its journey\" = showed \"only approximately where its flight ended\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Because the plane's satellite signals gave only a rough idea of where it ended its journey, early searchers had to cover vast stretches of one of the deepest and stormiest oceans on Earth.",
+       "hl": "gave only a rough idea of where it ended its journey"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 3 explains the history of the search."
+      },
+      {
+       "t": "Look for the cause",
+       "x": "The word \"Because\" introduces the reason: the satellite signals were only rough."
+      },
+      {
+       "t": "Check the other options",
+       "x": "Country numbers and the Réunion wing are real details, but they do not answer \"why\"."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following are true of today's autonomous underwater vehicles EXCEPT:",
+     "opts": [
+      "They are steered from the ship by a human pilot.",
+      "They map the seabed using sonar.",
+      "Several of them can operate at the same time.",
+      "They can travel for long periods close to the seabed."
+     ],
+     "a": 0,
+     "why": "The paragraph says the vehicles send back images \"without being steered by a human pilot\", so option A is the one that is NOT true.",
+     "evidence": "without being steered by a human pilot",
+     "optWhy": [
+      "Correct (this is the false statement). The text says the robots work \"without being steered by a human pilot\", which contradicts this option.",
+      "Wrong (this is true). The text says they are \"mapping it with sonar\".",
+      "Wrong (this is true). \"Several of these robots can work simultaneously\" = several operate at the same time.",
+      "Wrong (this is true). The text says they \"can travel for long periods close to the seabed\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Today's autonomous underwater vehicles can travel for long periods close to the seabed, mapping it with sonar and sending back images without being steered by a human pilot.",
+       "hl": "without being steered by a human pilot"
+      },
+      {
+       "para": 4,
+       "text": "Several of these robots can work simultaneously, which allows a single ship to survey far more ground than older methods could.",
+       "hl": "Several of these robots can work simultaneously"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Notice EXCEPT",
+       "x": "Three options are true; you are looking for the one that is false or not stated."
+      },
+      {
+       "t": "Check each option",
+       "x": "Find sonar, \"simultaneously\" and \"long periods close to the seabed\" in the paragraph."
+      },
+      {
+       "t": "Spot the contradiction",
+       "x": "\"Without being steered by a human pilot\" rules out a human pilot."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 7,
+     "q": "What can be inferred from paragraph 7 about the \"no find, no fee\" deal?",
+     "opts": [
+      "It guarantees that the plane will be found before June 2027.",
+      "It makes this search cheaper for the company than its earlier ones.",
+      "It makes the argument that the search wastes public money less convincing.",
+      "It was first proposed by sceptics who doubted the search."
+     ],
+     "a": 2,
+     "why": "The deal \"weakens the financial objection\" because the company, not the public, carries the risk, so the argument about wasting public money becomes weaker.",
+     "evidence": "weakens the financial objection, since the risk falls mainly on the company rather than on the public",
+     "optWhy": [
+      "Wrong (too extreme). Nothing guarantees success; the passage even says the search \"may never succeed\".",
+      "Wrong (not supported). The text says the risk falls on the company, which suggests the deal could be costly for it, not cheaper.",
+      "Correct. \"Weakens the financial objection\" = makes the money-based argument \"less convincing\", because \"the risk falls mainly on the company rather than on the public\".",
+      "Wrong (not mentioned). The sceptics question the search; the passage does not say who proposed the deal."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "The \"no find, no fee\" deal, however, weakens the financial objection, since the risk falls mainly on the company rather than on the public.",
+       "hl": "weakens the financial objection"
+      },
+      {
+       "para": 7,
+       "text": "Some argue that public attention and resources would be better spent on improving aviation safety directly rather than on a search that may never succeed.",
+       "hl": "may never succeed"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the deal",
+       "x": "Paragraph 7: the sentence that contains \"weakens the financial objection\"."
+      },
+      {
+       "t": "Think about the effect",
+       "x": "If the public pays nothing for failure, the argument about wasting public money is weaker."
+      },
+      {
+       "t": "Rule out extremes",
+       "x": "\"Guarantees\" and \"cheaper\" go beyond what the text says."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "q": "Why does the author mention \"a section of wing discovered on Réunion Island in 2015\"?",
+     "opts": [
+      "To illustrate that the only physical evidence so far has washed up far away",
+      "To argue that the next search should take place near Réunion Island",
+      "To explain why Ocean Infinity gave up its 2018 search after three months",
+      "To show that the plane's satellite signals were completely wrong"
+     ],
+     "a": 0,
+     "why": "The wing section is an example (\"including\") of the debris \"washed up on distant shores\", which is the only physical evidence found.",
+     "evidence": "The only physical evidence so far consists of debris washed up on distant shores, including a section of wing discovered on Réunion Island in 2015",
+     "optWhy": [
+      "Correct. The word \"including\" shows the wing is an example of \"debris washed up on distant shores\", the \"only physical evidence so far\".",
+      "Wrong (not mentioned). The author never suggests searching near Réunion; the new search is in the southern Indian Ocean.",
+      "Wrong (false link). The 2018 search is mentioned in the same paragraph, but no reason is given for ending it.",
+      "Wrong (too extreme). The signals gave \"a rough idea\", not a completely wrong one, and the wing is not used to prove this."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The only physical evidence so far consists of debris washed up on distant shores, including a section of wing discovered on Réunion Island in 2015.",
+       "hl": "including a section of wing"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "Last sentence of paragraph 3."
+      },
+      {
+       "t": "Notice \"including\"",
+       "x": "It signals an example of the general idea just before it."
+      },
+      {
+       "t": "Name the general idea",
+       "x": "The example supports \"the only physical evidence so far\" being far-away debris."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Mechanical failure and human action are the two most common causes of disasters over remote oceans.",
+      "Discovering what caused the disappearance could make flying safer and improve how planes are followed over distant seas.",
+      "Aircraft tracking must be improved before investigators can know what caused the disappearance.",
+      "Preventing future disasters matters less than finding out whether a person caused this one."
+     ],
+     "a": 1,
+     "why": "The sentence says that knowing the cause could help prevent disasters and improve tracking. Option B keeps both results and the condition (knowing the cause).",
+     "evidence": "Knowing whether the cause was mechanical failure, human action or something else could help prevent future disasters and improve the way aircraft are tracked across remote oceans.",
+     "highlight": "Knowing whether the cause was mechanical failure, human action or something else could help prevent future disasters and improve the way aircraft are tracked across remote oceans.",
+     "optWhy": [
+      "Wrong (new claim). The sentence lists possible causes of this disappearance; it never says they are the \"most common\" causes of disasters.",
+      "Correct. \"Knowing whether the cause was…\" = \"Discovering what caused the disappearance\"; \"help prevent future disasters\" = \"make flying safer\"; \"improve the way aircraft are tracked\" = \"improve how planes are followed\".",
+      "Wrong (cause reversed). In the text, knowing the cause leads to better tracking, not the other way round.",
+      "Wrong (meaning changed). The sentence does not compare importance, and it gives three possible causes, not only human action."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Knowing whether the cause was mechanical failure, human action or something else could help prevent future disasters and improve the way aircraft are tracked across remote oceans.",
+       "hl": "could help prevent future disasters and improve the way aircraft are tracked"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Condition: knowing the cause. Results: prevent disasters + improve tracking."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Look for the option that keeps the condition and both results."
+      },
+      {
+       "t": "Check the direction",
+       "x": "Reject options that reverse the cause and effect or add a comparison."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261208-1-k1",
+     "tag": "The flight",
+     "fact": "MH370, a Boeing 777 with 239 people on board, disappeared on 8 March 2014 while flying from Kuala Lumpur to Beijing.",
+     "q": "Where was MH370 flying to?",
+     "opts": [
+      "Kuala Lumpur",
+      "Beijing",
+      "Perth"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261208-1-k2",
+     "tag": "The deal",
+     "fact": "Under a \"no find, no fee\" contract, Ocean Infinity is paid US$70 million only if it finds the wreckage.",
+     "q": "When will Ocean Infinity be paid US$70 million?",
+     "opts": [
+      "Only if it finds the wreckage",
+      "At the start of the search",
+      "After 60 days of searching"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261208-1-k3",
+     "tag": "Past searches",
+     "fact": "A 26-country search ended in 2017, and Ocean Infinity's searches in 2018 and 2025 also failed.",
+     "q": "How many countries took part in the search that ended in 2017?",
+     "opts": [
+      "6",
+      "26",
+      "60"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261208-1-k4",
+     "tag": "New technology",
+     "fact": "Autonomous underwater vehicles map the seabed with sonar, and several can work at the same time.",
+     "q": "How do the underwater robots map the seabed?",
+     "opts": [
+      "With sonar",
+      "With satellites",
+      "With divers"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261208-1-k5",
+     "tag": "Two views",
+     "fact": "Supporters say finding the wreckage could improve aviation safety, while sceptics doubt the search is realistic.",
+     "q": "What do sceptics question?",
+     "opts": [
+      "Whether aviation safety matters",
+      "Whether the search is realistic",
+      "Whether the families want answers"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Search for MH370",
+    "question": "Is it worth searching again for a plane lost twelve years ago?",
+    "branches": [
+     {
+      "title": "The mystery",
+      "paras": "1",
+      "blanks": [
+       "239 people on board",
+       "turned away from its route"
+      ],
+      "kps": [
+       "n20261208-1-k1"
+      ]
+     },
+     {
+      "title": "The new search",
+      "paras": "2, 4",
+      "blanks": [
+       "no find, no fee",
+       "robots working simultaneously"
+      ],
+      "kps": [
+       "n20261208-1-k2",
+       "n20261208-1-k4"
+      ]
+     },
+     {
+      "title": "Past failures",
+      "paras": "3",
+      "blanks": [
+       "26-country search ended 2017",
+       "wing found on Réunion"
+      ],
+      "kps": [
+       "n20261208-1-k3"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "5–7",
+      "blanks": [
+       "answers for families",
+       "search may never succeed"
+      ],
+      "kps": [
+       "n20261208-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "the black boxes were recovered",
+     "Malaysia pays whether or not it finds the plane"
+    ]
+   },
+   "summary": {
+    "intro": "The search for Malaysia Airlines flight MH370, which vanished in 2014, has restarted in the southern Indian Ocean.",
+    "model": "Ocean Infinity has resumed the search under a deal that pays only if the plane is found, using improved underwater robots. While families and investigators want answers, sceptics doubt that the search is realistic.",
+    "options": [
+     {
+      "t": "Ocean Infinity has restarted the search under a contract that pays only if the aircraft is found.",
+      "ok": true,
+      "type": "main",
+      "para": 2,
+      "why": "The new search and its unusual deal are the news at the centre of the passage.",
+      "evidence": "no find, no fee"
+     },
+     {
+      "t": "The company believes improved underwater robots give it a better chance than in earlier searches.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Paragraph 4 explains why the company is trying again.",
+      "evidence": "advances in robotics, automation and operational experience have significantly improved its capabilities since 2018"
+     },
+     {
+      "t": "Families and investigators want answers, but sceptics doubt the search is realistic.",
+      "ok": true,
+      "type": "main",
+      "para": 7,
+      "why": "The two sides of the debate in paragraphs 5–7 are the core of the passage.",
+      "evidence": "Sceptics, on the other hand, question whether the effort is realistic."
+     },
+     {
+      "t": "A section of wing was found on Réunion Island in 2015.",
+      "ok": false,
+      "type": "detail",
+      "para": 3,
+      "why": "True, but only a supporting detail about past evidence.",
+      "evidence": "a section of wing discovered on Réunion Island in 2015"
+     },
+     {
+      "t": "Airlines have agreed to share the cost of the new search.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "Airlines sharing the cost is not mentioned anywhere.",
+      "evidence": ""
+     },
+     {
+      "t": "The government will pay Ocean Infinity even if nothing is found.",
+      "ok": false,
+      "type": "contra",
+      "para": 2,
+      "why": "This contradicts the text: if nothing is found, taxpayers pay nothing.",
+      "evidence": "If it finds nothing, taxpayers pay nothing."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think governments should keep searching for answers to old mysteries, such as a lost plane, even if success is unlikely. Others think the money and effort should go to solving present-day problems. Which view do you agree with? Use specific reasons and examples.",
+    "hint": "State your view first; give one reason about people (families, closure) and one about practical benefits or costs; finish with a one-sentence conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are looking at how societies decide which problems deserve time and money. The search for Malaysia Airlines flight MH370, which disappeared in 2014, has just restarted under a \"no find, no fee\" contract, so the company is paid only if it finds the wreckage. Some people say the search is still worthwhile. Others think it is time to stop. What is your view, and why?\nAmira: \"I think the search should continue. The families have waited more than twelve years, and investigators say we will only understand the cause when the wreckage is found. That knowledge could make flying safer for everyone.\"\nDaniel: \"I see it differently. The ocean is huge and the calculations have been wrong before. Even if taxpayers don't pay, every failed search raises families' hopes and then disappoints them. Maybe it is kinder to accept that some questions have no answer.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with a specific fact from the passage, such as the contract or the new robots.",
+     "Respond to Amira or Daniel by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "n20261208-2",
+   "topic": "Technology",
+   "title": "Can AI's Giant Computers Move into Space? Engineers Say No",
+   "dek": "Tech giants dream of solar-powered data centres in orbit. A new study says physics stands in the way, but is it too early to give up on the idea?",
+   "sources": [
+    {
+     "name": "University of Michigan Engineering (via Brightsurf), 7 Dec 2026",
+     "url": "https://www.brightsurf.com/news/12DQO5O1/why-space-data-centers-cant-fuel-the-ai-boom.html"
+    },
+    {
+     "name": "TechXplore, 7 Dec 2026",
+     "url": "https://techxplore.com/news/2026-12-space-centers-fuel-ai-boom.html"
+    },
+    {
+     "name": "Engadget, 7 Dec 2026",
+     "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/"
+    }
+   ],
+   "paras": [
+    "Artificial intelligence runs on electricity. Every time someone asks a chatbot a question or a company trains a new model, thousands of specialised processors in vast buildings called data centres work at full speed, consuming enormous amounts of power and producing heat that must be removed with fans and water. As demand for AI has soared, finding enough electricity, land and cooling for these facilities has become one of the technology industry's biggest headaches. Some of the world's most ambitious companies think they have found an answer above our heads.",
+    "The idea is to put data centres into orbit. In space, solar panels can collect sunlight almost constantly, without clouds or night, and the computers would not compete with homes and farms for land or water. Google and SpaceX are both investing in the concept. Starcloud, a start-up backed by the chipmaker NVIDIA, has already launched a prototype and may eventually build a constellation of 88,000 satellites, while the US Federal Communications Commission recently approved a SpaceX application to launch as many as a million data satellites.",
+    "A new study from the University of Michigan, however, argues that the plan cannot deliver what its supporters promise. The paper, titled \"Orbital AI Datacenters: An Architectural Analysis\", has been accepted at the IEEE/ACM International Symposium on Microarchitecture, a leading computer engineering conference. Its central conclusion is blunt: even under generous assumptions about how many rockets can be launched and how much hardware can be reused, Earth's orbits could sustain only about 30 gigawatts of electrical power for computing. That falls far short of the expected growth in demand for data centres.",
+    "The biggest obstacle, according to the researchers, is communication. Training an advanced AI model can require hundreds of thousands of processors working in parallel, constantly exchanging data with one another. On the ground, they are linked by fibre-optic cables and dedicated switches that move information almost instantly. Satellites, by contrast, must rely on laser beams, and because the satellites keep moving relative to one another, those lasers have to be re-aimed again and again. The study's corresponding author, Nate Bleier, estimates that this kind of switching is \"millions of times slower\" than the equipment in a conventional data centre.",
+    "Weight creates a second problem. A satellite packed with processors, solar panels and radiators is heavy, and heavier satellites need more fuel and energy to move out of the way of other spacecraft and pieces of space junk. As a result, each kilowatt of computing power would cost far more in orbit than on Earth. Adding thousands of large satellites would also make the space around our planet even more crowded, increasing the risk of collisions.",
+    "Supporters of orbital data centres are not persuaded by such warnings. They argue that launch costs have fallen sharply over the past decade and could fall further as reusable rockets improve, and that engineering problems which seem impossible today are often solved faster than expected. Some also point out that power shortages on the ground are real and growing, so it makes sense to explore every option, even an expensive one.",
+    "Interestingly, the Michigan team does not dismiss computing in space altogether. Instead, it argues that limited orbital computing power should be reserved for tasks that require little communication between satellites. One example is NASA's planned Habitable Worlds Observatory, a telescope expected around 2040 that will search for Earth-like planets. Advanced processors on board could help it achieve 10 to 100 times higher contrast, making it easier to see faint planets next to bright stars. Another example is analysing images directly on satellites: a satellite watching for wildfires could send down only the pictures that actually show fires, saving time and bandwidth.",
+    "The debate reflects a wider pattern in technology. Bold visions attract investment and attention, but physics and economics eventually decide which of them succeed. For now, the study suggests that AI's huge appetite for energy will have to be met mainly here on Earth, whether through more efficient chips, cleaner power stations or smarter use of the data centres that already exist."
+   ],
+   "words": [
+    {
+     "w": "consume",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kənˈsuːm/",
+     "syl": [
+      "con",
+      "sume"
+     ],
+     "ex": "Old refrigerators consume much more electricity than new ones.",
+     "forms": [
+      {
+       "w": "consumption",
+       "pos": "noun",
+       "ex": "The city wants to cut its water consumption by ten per cent."
+      }
+     ],
+     "def": "to use energy, time, fuel or another resource"
+    },
+    {
+     "w": "soar",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/sɔːr/",
+     "syl": [
+      "soar"
+     ],
+     "ex": "Ticket prices soar whenever a famous band announces a final tour.",
+     "forms": [],
+     "def": "to rise very quickly to a high level"
+    },
+    {
+     "w": "constellation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌkɑːnstəˈleɪʃən/",
+     "syl": [
+      "con",
+      "stel",
+      "la",
+      "tion"
+     ],
+     "ex": "The company plans a constellation of small satellites to bring internet to remote villages.",
+     "forms": [],
+     "def": "a group of satellites that work together; also, a group of stars that forms a pattern"
+    },
+    {
+     "w": "sustain",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/səˈsteɪn/",
+     "syl": [
+      "sus",
+      "tain"
+     ],
+     "ex": "The small lake cannot sustain such a large population of fish.",
+     "forms": [
+      {
+       "w": "sustainable",
+       "pos": "adjective",
+       "ex": "Bamboo is a sustainable material because it grows back quickly."
+      },
+      {
+       "w": "sustainability",
+       "pos": "noun",
+       "ex": "The school is teaching students about sustainability."
+      }
+     ],
+     "def": "to keep something going or supply it over a long period"
+    },
+    {
+     "w": "parallel",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈpærəlɛl/",
+     "syl": [
+      "par",
+      "al",
+      "lel"
+     ],
+     "ex": "The two teams worked in parallel to finish the project before the deadline.",
+     "forms": [],
+     "def": "in parallel: happening or working at the same time as something else"
+    },
+    {
+     "w": "conventional",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kənˈvɛnʃənəl/",
+     "syl": [
+      "con",
+      "ven",
+      "tion",
+      "al"
+     ],
+     "ex": "Electric buses are quieter than conventional diesel buses.",
+     "forms": [
+      {
+       "w": "convention",
+       "pos": "noun",
+       "ex": "By convention, the guest of honour sits at the head of the table."
+      },
+      {
+       "w": "unconventional",
+       "pos": "adjective",
+       "ex": "Her unconventional teaching methods made the lessons memorable."
+      }
+     ],
+     "def": "of the usual or traditional type"
+    },
+    {
+     "w": "orbit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɔːrbɪt/",
+     "syl": [
+      "or",
+      "bit"
+     ],
+     "ex": "The space station completes one orbit of Earth every 90 minutes.",
+     "forms": [
+      {
+       "w": "orbital",
+       "pos": "adjective",
+       "ex": "Engineers are worried about orbital debris hitting new satellites."
+      }
+     ],
+     "def": "the curved path of an object, such as a satellite, around a planet or star"
+    },
+    {
+     "w": "bandwidth",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈbændwɪdθ/",
+     "syl": [
+      "band",
+      "width"
+     ],
+     "ex": "Streaming videos in high definition needs a lot of bandwidth.",
+     "forms": [],
+     "def": "the amount of data that can be sent through a connection in a given time"
+    },
+    {
+     "w": "dismiss",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/dɪsˈmɪs/",
+     "syl": [
+      "dis",
+      "miss"
+     ],
+     "ex": "Scientists should not dismiss a strange result without checking it.",
+     "forms": [
+      {
+       "w": "dismissive",
+       "pos": "adjective",
+       "ex": "He was dismissive of his sister's plan until it worked."
+      }
+     ],
+     "def": "to decide that an idea or opinion is not important or not worth considering"
+    },
+    {
+     "w": "contrast",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈkɑːntræst/",
+     "syl": [
+      "con",
+      "trast"
+     ],
+     "ex": "Turning up the contrast made the stars in the photo easier to see.",
+     "forms": [
+      {
+       "w": "contrasting",
+       "pos": "adjective",
+       "ex": "The two writers have contrasting views on social media."
+      }
+     ],
+     "def": "the difference between light and dark parts of an image; also, a clear difference between things"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "As demand for AI has soared, finding enough electricity, land and cooling for these facilities has become one of the technology industry's biggest headaches.",
+     "kind": "Cause → effect",
+     "note": "Rising AI demand causes a shortage of power, land and cooling; this problem sets up the whole debate."
+    },
+    {
+     "para": 2,
+     "text": "In space, solar panels can collect sunlight almost constantly, without clouds or night, and the computers would not compete with homes and farms for land or water.",
+     "kind": "Key details",
+     "note": "The supporters' main reasons for space data centres; fact questions often ask about advantages like these."
+    },
+    {
+     "para": 3,
+     "text": "A new study from the University of Michigan, however, argues that the plan cannot deliver what its supporters promise.",
+     "kind": "Topic sentence",
+     "note": "\"However\" marks the turn from the idea to the criticism, the main argument of the passage."
+    },
+    {
+     "para": 4,
+     "text": "The biggest obstacle, according to the researchers, is communication.",
+     "kind": "Main idea",
+     "note": "A short topic sentence; \"according to the researchers\" shows this is the study's view."
+    },
+    {
+     "para": 6,
+     "text": "Supporters of orbital data centres are not persuaded by such warnings.",
+     "kind": "Critical thinking",
+     "note": "This introduces the opposing view, which TOEFL summary questions often test."
+    },
+    {
+     "para": 7,
+     "text": "Instead, it argues that limited orbital computing power should be reserved for tasks that require little communication between satellites.",
+     "kind": "Author's view",
+     "note": "The study's balanced conclusion: space computing is useful, but only for certain tasks."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word \"sustain\" in paragraph 3 is closest in meaning to",
+     "opts": [
+      "suffer, as in an injury or loss",
+      "prove to be true",
+      "keep supplying over a long period",
+      "strongly encourage"
+     ],
+     "a": 2,
+     "why": "Orbits \"could sustain only about 30 gigawatts\" of power: they could keep providing that amount over time.",
+     "evidence": "Earth's orbits could sustain only about 30 gigawatts of electrical power for computing",
+     "optWhy": [
+      "Wrong (another meaning of the word). \"Sustain\" can mean to suffer, as in \"sustain an injury\", but orbits cannot suffer 30 gigawatts; the sentence is about how much power can be supplied.",
+      "Wrong (another meaning of the word). A judge can \"sustain\" an objection, meaning accept it as valid, but that sense does not fit an amount of power.",
+      "Correct. \"Could sustain only about 30 gigawatts\" = could \"keep supplying\" that much power; the next sentence compares it with \"demand for data centres\".",
+      "Wrong (not supported). Nothing in the sentence is about encouraging anyone; it is about an upper limit of power."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Its central conclusion is blunt: even under generous assumptions about how many rockets can be launched and how much hardware can be reused, Earth's orbits could sustain only about 30 gigawatts of electrical power for computing.",
+       "hl": "could sustain only about 30 gigawatts"
+      },
+      {
+       "para": 3,
+       "text": "That falls far short of the expected growth in demand for data centres.",
+       "hl": "falls far short"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 3: \"could sustain only about 30 gigawatts\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "The next sentence says this amount \"falls far short\" of demand, so it is about supply over time."
+      },
+      {
+       "t": "Rule out other senses",
+       "x": "Suffering an injury and accepting an objection are other meanings that do not fit power."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what is one advantage of placing data centres in space?",
+     "opts": [
+      "Solar panels there can collect sunlight almost all the time.",
+      "Satellites are cheaper to build than buildings on Earth.",
+      "Processors run faster because space is extremely cold.",
+      "Regulators approve them more quickly than ground facilities."
+     ],
+     "a": 0,
+     "why": "The paragraph says that in space \"solar panels can collect sunlight almost constantly, without clouds or night\".",
+     "evidence": "solar panels can collect sunlight almost constantly, without clouds or night",
+     "optWhy": [
+      "Correct. \"Collect sunlight almost constantly\" = \"almost all the time\".",
+      "Wrong (contradicted elsewhere). Paragraph 5 says computing \"would cost far more in orbit than on Earth\".",
+      "Wrong (not mentioned). The passage never says space makes processors faster; it mentions heat and radiators as a problem, not a benefit.",
+      "Wrong (detail twisted). The FCC approved a SpaceX application, but the paragraph does not compare approval speed with ground facilities."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "In space, solar panels can collect sunlight almost constantly, without clouds or night, and the computers would not compete with homes and farms for land or water.",
+       "hl": "collect sunlight almost constantly"
+      },
+      {
+       "para": 5,
+       "text": "As a result, each kilowatt of computing power would cost far more in orbit than on Earth.",
+       "hl": "would cost far more in orbit"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the advantages",
+       "x": "Paragraph 2, second sentence, lists what space offers."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "\"Almost constantly\" = \"almost all the time\"."
+      },
+      {
+       "t": "Check against other paragraphs",
+       "x": "Paragraph 5 rules out \"cheaper\"; speed and approval times are not stated."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 5,
+     "q": "According to paragraph 5, all of the following are problems linked to heavy satellites EXCEPT:",
+     "opts": [
+      "They need more fuel and energy to avoid space junk.",
+      "Their computing power costs more per kilowatt than on Earth.",
+      "Large numbers of them could raise the risk of collisions.",
+      "They block sunlight from reaching other satellites' solar panels."
+     ],
+     "a": 3,
+     "why": "Fuel for avoiding debris, higher cost per kilowatt and collision risk are all in paragraph 5. Blocking sunlight is never mentioned.",
+     "evidence": "heavier satellites need more fuel and energy to move out of the way of other spacecraft and pieces of space junk",
+     "optWhy": [
+      "Wrong (this is stated). \"Need more fuel and energy to move out of the way of… space junk\".",
+      "Wrong (this is stated). \"Each kilowatt of computing power would cost far more in orbit than on Earth\".",
+      "Wrong (this is stated). Thousands of satellites would make space \"more crowded, increasing the risk of collisions\".",
+      "Correct (not mentioned). The paragraph never says satellites block sunlight from one another."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "A satellite packed with processors, solar panels and radiators is heavy, and heavier satellites need more fuel and energy to move out of the way of other spacecraft and pieces of space junk.",
+       "hl": "need more fuel and energy"
+      },
+      {
+       "para": 5,
+       "text": "Adding thousands of large satellites would also make the space around our planet even more crowded, increasing the risk of collisions.",
+       "hl": "increasing the risk of collisions"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Notice EXCEPT",
+       "x": "Find the one option that paragraph 5 does not support."
+      },
+      {
+       "t": "Tick off each problem",
+       "x": "Fuel for avoiding junk, cost per kilowatt and collisions all appear in the paragraph."
+      },
+      {
+       "t": "Pick the leftover",
+       "x": "Blocking sunlight is not mentioned, so it is the answer."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about training an advanced AI model?",
+     "opts": [
+      "It can be done by one very powerful processor working alone.",
+      "Its speed depends heavily on how quickly processors can share data.",
+      "It no longer needs fibre-optic cables when done on the ground.",
+      "It is faster in space because laser beams travel at the speed of light."
+     ],
+     "a": 1,
+     "why": "Because training needs processors \"constantly exchanging data\", slow links between satellites become \"the biggest obstacle\". So the speed of sharing data must matter greatly.",
+     "evidence": "constantly exchanging data with one another",
+     "optWhy": [
+      "Wrong (contradicts the text). Training \"can require hundreds of thousands of processors working in parallel\", not one processor.",
+      "Correct. Processors are \"constantly exchanging data\", and slow switching is \"the biggest obstacle\", so training depends on fast data sharing.",
+      "Wrong (contradicts the text). On the ground, processors \"are linked by fibre-optic cables\".",
+      "Wrong (opposite conclusion). The paragraph says space switching is \"millions of times slower\", not faster."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Training an advanced AI model can require hundreds of thousands of processors working in parallel, constantly exchanging data with one another.",
+       "hl": "constantly exchanging data with one another"
+      },
+      {
+       "para": 4,
+       "text": "The biggest obstacle, according to the researchers, is communication.",
+       "hl": "The biggest obstacle"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key facts",
+       "x": "Paragraph 4: processors work in parallel and constantly exchange data."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "If communication is the biggest obstacle, fast data sharing must be essential."
+      },
+      {
+       "t": "Rule out contradictions",
+       "x": "One processor, no cables and \"faster in space\" all go against the text."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 7,
+     "q": "Why does the author mention \"a satellite watching for wildfires\" in paragraph 7?",
+     "opts": [
+      "To show that wildfires are increasing because of data centres",
+      "To argue that all AI training should eventually move into orbit",
+      "To give an example of a space computing task that needs little communication between satellites",
+      "To criticise NASA for spending money on telescopes instead of fire prevention"
+     ],
+     "a": 2,
+     "why": "The wildfire satellite is the second \"example\" of tasks that \"require little communication between satellites\", where space computing makes sense.",
+     "evidence": "a satellite watching for wildfires could send down only the pictures that actually show fires",
+     "optWhy": [
+      "Wrong (not mentioned). The passage does not link wildfires to data centres.",
+      "Wrong (opposite of the text). The study says orbital computing should be \"reserved for tasks that require little communication\", not AI training.",
+      "Correct. \"Another example\" refers back to \"tasks that require little communication between satellites\"; the wildfire satellite works on its own images.",
+      "Wrong (not mentioned). NASA's telescope is another positive example, not something the author criticises."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Instead, it argues that limited orbital computing power should be reserved for tasks that require little communication between satellites.",
+       "hl": "tasks that require little communication between satellites"
+      },
+      {
+       "para": 7,
+       "text": "Another example is analysing images directly on satellites: a satellite watching for wildfires could send down only the pictures that actually show fires, saving time and bandwidth.",
+       "hl": "Another example"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "Last sentence of paragraph 7."
+      },
+      {
+       "t": "Notice \"Another example\"",
+       "x": "It points back to the general idea: tasks needing little communication."
+      },
+      {
+       "t": "Choose the purpose",
+       "x": "The wildfire satellite illustrates that idea; it is not a criticism or a warning."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Reusable rockets have already solved the engineering problems of space data centres.",
+      "Launch costs fell over the past decade because engineers solved problems faster than expected.",
+      "Supporters admit that cheaper launches will not be enough to make space data centres possible.",
+      "Supporters say launches are getting cheaper and that hard technical problems are often overcome sooner than people expect."
+     ],
+     "a": 3,
+     "why": "The sentence gives two arguments: launch costs are falling, and difficult engineering problems are often solved faster than expected. Option D keeps both.",
+     "evidence": "They argue that launch costs have fallen sharply over the past decade and could fall further as reusable rockets improve, and that engineering problems which seem impossible today are often solved faster than expected.",
+     "highlight": "They argue that launch costs have fallen sharply over the past decade and could fall further as reusable rockets improve, and that engineering problems which seem impossible today are often solved faster than expected.",
+     "optWhy": [
+      "Wrong (too extreme). The sentence says problems \"are often solved\", not that rockets \"have already solved\" them.",
+      "Wrong (false cause). The sentence lists two separate arguments; it does not say one caused the other.",
+      "Wrong (opposite meaning). Supporters are \"not persuaded by such warnings\"; they do not admit failure.",
+      "Correct. \"Launch costs have fallen… and could fall further\" = \"launches are getting cheaper\"; \"solved faster than expected\" = \"overcome sooner than people expect\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "They argue that launch costs have fallen sharply over the past decade and could fall further as reusable rockets improve, and that engineering problems which seem impossible today are often solved faster than expected.",
+       "hl": "are often solved faster than expected"
+      },
+      {
+       "para": 6,
+       "text": "Supporters of orbital data centres are not persuaded by such warnings.",
+       "hl": "not persuaded"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Argument 1: launch costs are falling. Argument 2: hard problems are often solved quickly."
+      },
+      {
+       "t": "Find both ideas",
+       "x": "The correct option must keep both arguments and who makes them (supporters)."
+      },
+      {
+       "t": "Reject distortions",
+       "x": "Watch for \"already\", invented causes and reversed attitudes."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261208-2-k1",
+     "tag": "The problem",
+     "fact": "AI data centres consume huge amounts of electricity, and finding power, land and cooling for them is getting harder.",
+     "q": "Why are companies looking for new places for data centres?",
+     "opts": [
+      "They need more power, land and cooling",
+      "Cities have banned computers",
+      "Chips no longer produce heat"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261208-2-k2",
+     "tag": "The space idea",
+     "fact": "In orbit, solar panels get sunlight almost constantly; SpaceX has approval to launch up to a million data satellites.",
+     "q": "What is one advantage of data centres in orbit?",
+     "opts": [
+      "Almost constant sunlight",
+      "Cheaper processors",
+      "No need for satellites"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261208-2-k3",
+     "tag": "Power limit",
+     "fact": "The Michigan study estimates that Earth's orbits could sustain only about 30 gigawatts of power for computing.",
+     "q": "About how much computing power could Earth's orbits sustain, according to the study?",
+     "opts": [
+      "3 gigawatts",
+      "30 gigawatts",
+      "300 gigawatts"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261208-2-k4",
+     "tag": "Communication",
+     "fact": "Re-aiming laser links between moving satellites is \"millions of times slower\" than switches in ordinary data centres.",
+     "q": "What does the study call the biggest obstacle?",
+     "opts": [
+      "Communication between satellites",
+      "The cost of solar panels",
+      "Cold temperatures"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261208-2-k5",
+     "tag": "Useful in space",
+     "fact": "Space computing suits tasks with little communication, such as NASA's Habitable Worlds Observatory or wildfire-watching satellites.",
+     "q": "Which task suits computing in space?",
+     "opts": [
+      "Training giant AI models",
+      "Spotting wildfires in satellite images",
+      "Running social media apps"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Data centres in space",
+    "question": "Can orbit solve AI's energy problem?",
+    "branches": [
+     {
+      "title": "Why space?",
+      "paras": "1–2",
+      "blanks": [
+       "sunlight almost constantly",
+       "a million data satellites"
+      ],
+      "kps": [
+       "n20261208-2-k1",
+       "n20261208-2-k2"
+      ]
+     },
+     {
+      "title": "Power limit",
+      "paras": "3",
+      "blanks": [
+       "only about 30 gigawatts"
+      ],
+      "kps": [
+       "n20261208-2-k3"
+      ]
+     },
+     {
+      "title": "Main obstacles",
+      "paras": "4–5",
+      "blanks": [
+       "lasers re-aimed again and again",
+       "heavier satellites cost more"
+      ],
+      "kps": [
+       "n20261208-2-k4"
+      ]
+     },
+     {
+      "title": "Better uses",
+      "paras": "7",
+      "blanks": [
+       "Habitable Worlds Observatory",
+       "send only fire pictures"
+      ],
+      "kps": [
+       "n20261208-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "space makes processors run faster",
+     "Google has cancelled its space plans"
+    ]
+   },
+   "summary": {
+    "intro": "Some technology companies want to move AI data centres into orbit, where sunlight is almost constant.",
+    "model": "A University of Michigan study argues that orbital data centres cannot meet AI's demand because power is limited and communication between satellites is too slow. However, it says space computing still suits tasks that need little communication.",
+    "options": [
+     {
+      "t": "Companies such as Google and SpaceX hope solar-powered satellites can meet AI's growing need for power.",
+      "ok": true,
+      "type": "main",
+      "para": 2,
+      "why": "The idea being tested is the starting point of the passage.",
+      "evidence": "Google and SpaceX are both investing in the concept."
+     },
+     {
+      "t": "A new study argues that limited power and slow communication between satellites make the plan unworkable for AI.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "This is the study's central argument, developed in paragraphs 3–5.",
+      "evidence": "argues that the plan cannot deliver what its supporters promise"
+     },
+     {
+      "t": "The researchers say space computing should be kept for tasks that need little communication, such as space telescopes.",
+      "ok": true,
+      "type": "main",
+      "para": 7,
+      "why": "The study's balanced conclusion is a key idea.",
+      "evidence": "should be reserved for tasks that require little communication between satellites"
+     },
+     {
+      "t": "Starcloud may eventually build a constellation of 88,000 satellites.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True, but only a supporting detail.",
+      "evidence": "may eventually build a constellation of 88,000 satellites"
+     },
+     {
+      "t": "Several countries have agreed to ban data centres on the ground.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "No ban is mentioned anywhere in the passage.",
+      "evidence": ""
+     },
+     {
+      "t": "The study finds that computing in space would be cheaper per kilowatt than on Earth.",
+      "ok": false,
+      "type": "contra",
+      "para": 5,
+      "why": "This contradicts paragraph 5: it would cost far more in orbit.",
+      "evidence": "each kilowatt of computing power would cost far more in orbit than on Earth"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people believe that technology companies should be free to try bold, expensive ideas, such as data centres in space, even if experts say they will probably fail. Others think companies should focus on practical solutions that already work. Which view do you agree with? Use specific reasons and examples.",
+    "hint": "Give your view; use one reason about innovation (surprising successes) and one about costs or risks (space junk, wasted money); end with a clear conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: AI needs more and more electricity, and some companies want to solve this by putting data centres into orbit, powered by almost constant sunlight. A new University of Michigan study says this cannot meet AI's needs, mainly because satellites communicate too slowly and orbits can support only limited power. Should governments and investors support space data centres, or focus on solutions on Earth? Why?\nSofia: \"I think we should keep investing. Many technologies looked impossible at first, and launch costs keep falling. Power shortages on Earth are real, so we should try every option.\"\nKevin: \"I disagree. The study shows the physics doesn't work for training AI, and thousands of heavy satellites would make space junk worse. It would be smarter to build more efficient chips and cleaner power stations here.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with a specific fact from the passage, such as the 30-gigawatt limit or the laser links.",
+     "Respond to Sofia or Kevin by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_sarah"
+  },
+  {
+   "id": "n20261208-3",
+   "topic": "Animals",
+   "title": "The Famous Velociraptor Was Actually Four Different Dinosaurs",
+   "dek": "A new statistical method suggests one of the world's best-known dinosaurs is really four species. Should scientists trust it yet?",
+   "sources": [
+    {
+     "name": "National Geographic, 7 Dec 2026",
+     "url": "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
+    },
+    {
+     "name": "American Museum of Natural History (via Brightsurf), 7 Dec 2026",
+     "url": "https://www.brightsurf.com/news/1474RPG1/new-study-finds-that-there-were-multiple-species-of-velociraptor.html"
+    }
+   ],
+   "paras": [
+    "Thanks to films and video games, Velociraptor is one of the most famous dinosaurs in the world. The real animal was rather different from its movie image: it was roughly the size of a turkey, probably covered in feathers, and lived about 75 million years ago in what is now the Gobi Desert. Now a new study suggests that scientists have misunderstood it in another important way. The fossils long grouped under the name Velociraptor mongoliensis, it argues, actually belong to four different species.",
+    "The research, published in the journal Proceedings of the National Academy of Sciences (PNAS), was led by scientists at the American Museum of Natural History (AMNH) in New York and Stony Brook University. The first known Velociraptor skull was found by museum scientists in the Gobi in 1923, and most of the fossils in the new study were collected during joint expeditions by the AMNH and the Mongolian Academy of Sciences in the 1990s. According to the team, only some of these specimens, including the famous \"Fighting Dinosaurs\" fossil, which preserves a Velociraptor locked in combat with a plant-eating Protoceratops, should keep the original name. The rest belong to two newly named Velociraptor species, V. galtuul and V. djadokhtari, and to an entirely new genus and species, Pterolestes fenex, whose name means \"wing thief\".",
+    "Deciding whether two fossils represent one species or two is surprisingly difficult. Living animals of the same species can look quite different from one another: young animals differ from adults, males may differ from females, and every individual varies slightly. Palaeontologists therefore face a constant dilemma. If they treat every small difference as a sign of a new species, they risk \"splitting\" one species into many. If they explain away real differences as normal variation, they risk \"lumping\" several species together. For decades, many experts have preferred to lump, fearing that the fossil record would fill up with imaginary species.",
+    "The lead author, James Napoli of Stony Brook University, believes this caution has gone too far. \"We've overcorrected and have been mistakenly interpreting species-defining differences as within-species variation,\" he said. To test the question more objectively, he developed a statistical algorithm that focuses on features that form early in an animal's development and stay the same as it grows, such as the positions of the openings for nerves and blood vessels in the skull and the way skull bones connect to one another. Because these traits do not change with age, differences in them are more likely to indicate separate species than simply older or younger individuals.",
+    "To set the rules for his method, Napoli used data from two living relatives of dinosaurs whose species boundaries are already well known: the American alligator and the Chinese alligator. He then applied the method to the Velociraptor material. The result, he admitted, felt \"almost like a jump scare.\" Other experts were impressed. Michael Pittman of the Chinese University of Hong Kong called the work \"innovative\", and Christopher Brochu of the University of Iowa said he found the evidence \"convincing\".",
+    "Not everyone is ready to accept the conclusions, however. Thomas Holtz of the University of Maryland pointed out that the method rests on data from only one group of living animals. Before it can be fully trusted, he argued, it must be tested on many other modern species to show that it does not produce false positives, in other words, that it does not wrongly divide a single species into several. Napoli agrees that more testing is needed and says that whether this is \"the ultimate possible solution\" remains to be seen.",
+    "If the method holds up, its impact could reach far beyond Velociraptor. The researchers say it could become a standard test that palaeontologists use alongside traditional descriptions of anatomy, helping to reveal \"cryptic species\", groups that look almost identical but are actually distinct, across the dinosaur family tree. Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution. If several similar predators lived in the same region, perhaps at different times or in different habitats, the picture of that ancient world becomes richer than anyone had assumed.",
+    "The study is also a reminder that science is never finished. A name given about a century ago, and repeated in countless books and films, can still be challenged when new methods appear. It also offers a useful lesson about how knowledge grows: careful scepticism, like Holtz's, is not the enemy of discovery but part of the process that turns an exciting claim into reliable knowledge."
+   ],
+   "words": [
+    {
+     "w": "specimen",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈspɛsɪmən/",
+     "syl": [
+      "spec",
+      "i",
+      "men"
+     ],
+     "ex": "The museum keeps every specimen in a drawer with a label showing where it was found.",
+     "forms": [],
+     "def": "a single example of an animal, plant or fossil, kept and studied by scientists"
+    },
+    {
+     "w": "preserve",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/prɪˈzɜːrv/",
+     "syl": [
+      "pre",
+      "serve"
+     ],
+     "ex": "Cold, dry caves can preserve ancient bones for thousands of years.",
+     "forms": [
+      {
+       "w": "preservation",
+       "pos": "noun",
+       "ex": "The preservation of old buildings is important for the town's history."
+      }
+     ],
+     "def": "to keep something in its original state so that it is not damaged or lost"
+    },
+    {
+     "w": "dilemma",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/dɪˈlɛmə/",
+     "syl": [
+      "di",
+      "lem",
+      "ma"
+     ],
+     "ex": "She faced a dilemma: study for the exam or go to her best friend's party.",
+     "forms": [],
+     "def": "a situation in which you have to make a difficult choice between two options"
+    },
+    {
+     "w": "variation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌvɛriˈeɪʃən/",
+     "syl": [
+      "var",
+      "i",
+      "a",
+      "tion"
+     ],
+     "ex": "There is a lot of variation in how quickly children learn to read.",
+     "forms": [
+      {
+       "w": "vary",
+       "pos": "verb",
+       "ex": "Prices vary from shop to shop."
+      },
+      {
+       "w": "variable",
+       "pos": "adjective",
+       "ex": "The weather in spring is highly variable."
+      }
+     ],
+     "def": "a difference in amount, size or form between things of the same kind"
+    },
+    {
+     "w": "algorithm",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈælɡərɪðəm/",
+     "syl": [
+      "al",
+      "go",
+      "rithm"
+     ],
+     "ex": "The app uses an algorithm to suggest songs you might like.",
+     "forms": [
+      {
+       "w": "algorithmic",
+       "pos": "adjective",
+       "ex": "Some newspapers now use algorithmic tools to choose headlines."
+      }
+     ],
+     "def": "a set of rules or steps that a computer or person follows to solve a problem"
+    },
+    {
+     "w": "indicate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈɪndɪkeɪt/",
+     "syl": [
+      "in",
+      "di",
+      "cate"
+     ],
+     "ex": "Dark clouds usually indicate that rain is coming.",
+     "forms": [
+      {
+       "w": "indication",
+       "pos": "noun",
+       "ex": "There is no indication that the fire was started on purpose."
+      },
+      {
+       "w": "indicator",
+       "pos": "noun",
+       "ex": "Unemployment is an important indicator of economic health."
+      }
+     ],
+     "def": "to show that something is true or likely"
+    },
+    {
+     "w": "palaeontologist",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌpeɪliɑːnˈtɑːlədʒɪst/",
+     "syl": [
+      "pa",
+      "lae",
+      "on",
+      "tol",
+      "o",
+      "gist"
+     ],
+     "ex": "The palaeontologist spent ten summers digging in the desert.",
+     "forms": [
+      {
+       "w": "palaeontology",
+       "pos": "noun",
+       "ex": "She became interested in palaeontology after visiting a dinosaur museum."
+      }
+     ],
+     "def": "a scientist who studies fossils to learn about life in the distant past"
+    },
+    {
+     "w": "cryptic",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˈkrɪptɪk/",
+     "syl": [
+      "cryp",
+      "tic"
+     ],
+     "ex": "Genetic tests revealed two cryptic species of frog living in the same forest.",
+     "forms": [],
+     "def": "hidden or difficult to recognise; in biology, cryptic species look alike but are separate species"
+    },
+    {
+     "w": "reconstruct",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌriːkənˈstrʌkt/",
+     "syl": [
+      "re",
+      "con",
+      "struct"
+     ],
+     "ex": "Police tried to reconstruct the events of the night from the camera footage.",
+     "forms": [
+      {
+       "w": "reconstruction",
+       "pos": "noun",
+       "ex": "The museum displays a life-size reconstruction of a mammoth."
+      }
+     ],
+     "def": "to build a picture or model of something from the past using the evidence available"
+    },
+    {
+     "w": "distinct",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/dɪˈstɪŋkt/",
+     "syl": [
+      "dis",
+      "tinct"
+     ],
+     "ex": "The twins have distinct personalities even though they look the same.",
+     "forms": [
+      {
+       "w": "distinction",
+       "pos": "noun",
+       "ex": "It is important to make a distinction between facts and opinions."
+      },
+      {
+       "w": "distinctive",
+       "pos": "adjective",
+       "ex": "The bird has a distinctive red patch on its head."
+      }
+     ],
+     "def": "clearly different or separate from something else"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "The fossils long grouped under the name Velociraptor mongoliensis, it argues, actually belong to four different species.",
+     "kind": "Main idea",
+     "note": "The central claim of the passage; every later paragraph explains, supports or questions it."
+    },
+    {
+     "para": 3,
+     "text": "Deciding whether two fossils represent one species or two is surprisingly difficult.",
+     "kind": "Topic sentence",
+     "note": "This sentence introduces the background problem: splitting versus lumping."
+    },
+    {
+     "para": 4,
+     "text": "Because these traits do not change with age, differences in them are more likely to indicate separate species than simply older or younger individuals.",
+     "kind": "Cause → effect",
+     "note": "\"Because\" explains why the method focuses on early-forming traits, a typical fact-question target."
+    },
+    {
+     "para": 6,
+     "text": "Not everyone is ready to accept the conclusions, however.",
+     "kind": "Critical thinking",
+     "note": "\"However\" signals the opposing view; summary questions often need both sides."
+    },
+    {
+     "para": 7,
+     "text": "Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution.",
+     "kind": "Interpretation",
+     "note": "This explains why the finding matters beyond one dinosaur."
+    },
+    {
+     "para": 8,
+     "text": "It also offers a useful lesson about how knowledge grows: careful scepticism, like Holtz's, is not the enemy of discovery but part of the process that turns an exciting claim into reliable knowledge.",
+     "kind": "Author's view",
+     "note": "\"Not … but\" states the author's own conclusion about scepticism in science."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The word \"material\" in paragraph 5 is closest in meaning to",
+     "opts": [
+      "fossil specimens being studied",
+      "information written for students",
+      "cloth used to make clothes",
+      "important or relevant"
+     ],
+     "a": 0,
+     "why": "Napoli \"applied the method to the Velociraptor material\", that is, to the Velociraptor fossils described in paragraph 2.",
+     "evidence": "He then applied the method to the Velociraptor material.",
+     "optWhy": [
+      "Correct. In science, \"material\" means the specimens being studied; here it refers to the Velociraptor fossils collected in the Gobi.",
+      "Wrong (another meaning of the word). \"Study material\" means texts for learning, but a statistical method is applied to fossils, not to textbooks.",
+      "Wrong (another meaning of the word). \"Material\" can mean fabric, but dinosaurs are studied through bones, not cloth.",
+      "Wrong (another meaning of the word). As an adjective, \"material\" can mean important, but here it is a noun after \"the Velociraptor\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "He then applied the method to the Velociraptor material.",
+       "hl": "the Velociraptor material"
+      },
+      {
+       "para": 2,
+       "text": "The first known Velociraptor skull was found by museum scientists in the Gobi in 1923, and most of the fossils in the new study were collected during joint expeditions by the AMNH and the Mongolian Academy of Sciences in the 1990s.",
+       "hl": "most of the fossils in the new study"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 5, second sentence: \"the Velociraptor material\"."
+      },
+      {
+       "t": "Ask what the method was used on",
+       "x": "Paragraph 2 says the study examined fossils collected in the Gobi."
+      },
+      {
+       "t": "Rule out other senses",
+       "x": "Textbooks, cloth and \"important\" are other meanings of \"material\" that do not fit."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 4,
+     "q": "According to paragraph 4, why does Napoli's method focus on traits that form early and stay the same as an animal grows?",
+     "opts": [
+      "They are the easiest features to see in damaged fossils.",
+      "They show whether a dinosaur was male or female.",
+      "Differences in them are unlikely to be caused simply by age.",
+      "They are the only parts of the skull that become fossils."
+     ],
+     "a": 2,
+     "why": "The paragraph says that \"because these traits do not change with age\", differences in them are more likely to show separate species.",
+     "evidence": "Because these traits do not change with age, differences in them are more likely to indicate separate species than simply older or younger individuals.",
+     "optWhy": [
+      "Wrong (not mentioned). The passage says nothing about how easy the features are to see in damaged fossils.",
+      "Wrong (detail borrowed from another paragraph). Male–female differences are mentioned in paragraph 3 as a source of confusion, not as what these traits reveal.",
+      "Correct. \"Do not change with age\" means differences in them are not just because of \"older or younger individuals\".",
+      "Wrong (too extreme / not mentioned). The text never claims these are the only parts that fossilise."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Because these traits do not change with age, differences in them are more likely to indicate separate species than simply older or younger individuals.",
+       "hl": "do not change with age"
+      },
+      {
+       "para": 3,
+       "text": "Living animals of the same species can look quite different from one another: young animals differ from adults, males may differ from females, and every individual varies slightly.",
+       "hl": "males may differ from females"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 4 describes Napoli's algorithm."
+      },
+      {
+       "t": "Look for \"because\"",
+       "x": "The last sentence gives the reason: these traits do not change with age."
+      },
+      {
+       "t": "Watch for borrowed details",
+       "x": "Male–female differences come from paragraph 3 and do not answer this question."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 2,
+     "q": "According to paragraph 2, all of the following are true EXCEPT:",
+     "opts": [
+      "The first known Velociraptor skull was found in 1923.",
+      "All of the specimens studied should keep the name Velociraptor mongoliensis.",
+      "Most of the fossils in the study were collected in the 1990s.",
+      "One of the newly identified animals belongs to a completely new genus."
+     ],
+     "a": 1,
+     "why": "The team says \"only some of these specimens\" should keep the original name, so option B is false.",
+     "evidence": "only some of these specimens, including the famous \"Fighting Dinosaurs\" fossil",
+     "optWhy": [
+      "Wrong (this is true). \"The first known Velociraptor skull was found… in 1923\".",
+      "Correct (this is false). The text says \"only some of these specimens\" should keep the name; \"the rest\" belong to other species.",
+      "Wrong (this is true). \"Most of the fossils in the new study were collected… in the 1990s\".",
+      "Wrong (this is true). Pterolestes fenex is \"an entirely new genus and species\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "According to the team, only some of these specimens, including the famous \"Fighting Dinosaurs\" fossil, which preserves a Velociraptor locked in combat with a plant-eating Protoceratops, should keep the original name.",
+       "hl": "only some of these specimens"
+      },
+      {
+       "para": 2,
+       "text": "The rest belong to two newly named Velociraptor species, V. galtuul and V. djadokhtari, and to an entirely new genus and species, Pterolestes fenex, whose name means \"wing thief\".",
+       "hl": "The rest belong to"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Notice EXCEPT",
+       "x": "Three options appear in paragraph 2; one does not match."
+      },
+      {
+       "t": "Check dates and names",
+       "x": "1923, the 1990s and the new genus are all stated."
+      },
+      {
+       "t": "Spot the extreme word",
+       "x": "\"All\" contradicts \"only some of these specimens\"."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from paragraph 3 about the \"lumping\" approach?",
+     "opts": [
+      "It has rarely been used by experts.",
+      "It always produces more species names than splitting.",
+      "It was first developed by Napoli's team.",
+      "It may have hidden real species among fossils grouped under one name."
+     ],
+     "a": 3,
+     "why": "Lumping means treating real differences as normal variation, which risks putting several species together. So some real species may have been hidden under one name.",
+     "evidence": "they risk \"lumping\" several species together",
+     "optWhy": [
+      "Wrong (contradicts the text). \"For decades, many experts have preferred to lump\", so it has been common, not rare.",
+      "Wrong (reversed). Lumping combines species, so it produces fewer names, not more; splitting produces more.",
+      "Wrong (not mentioned). Napoli criticises lumping; the passage does not say he invented it.",
+      "Correct. If experts \"explain away real differences\" and \"lump\" several species together, real species can be hidden under one name, as the Velociraptor case shows."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "If they explain away real differences as normal variation, they risk \"lumping\" several species together.",
+       "hl": "lumping\" several species together"
+      },
+      {
+       "para": 3,
+       "text": "For decades, many experts have preferred to lump, fearing that the fossil record would fill up with imaginary species.",
+       "hl": "many experts have preferred to lump"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Define the term",
+       "x": "Paragraph 3: lumping = explaining away real differences, so species are put together."
+      },
+      {
+       "t": "Think about the result",
+       "x": "If several species are lumped, some real species are hidden under one name."
+      },
+      {
+       "t": "Check the details",
+       "x": "\"Many experts have preferred to lump\" rules out \"rarely used\"."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention Thomas Holtz's comments in paragraph 6?",
+     "opts": [
+      "To present a reasonable doubt about whether the new method is reliable yet",
+      "To show that most palaeontologists reject the study's conclusions",
+      "To explain how the data on alligators were originally collected",
+      "To suggest that Napoli refuses to accept criticism of his work"
+     ],
+     "a": 0,
+     "why": "Holtz points out that the method rests on one group of animals and needs more testing; this is a reasonable doubt, which Napoli himself accepts.",
+     "evidence": "the method rests on data from only one group of living animals",
+     "optWhy": [
+      "Correct. \"Not everyone is ready to accept the conclusions\" introduces Holtz's point that the method \"must be tested on many other modern species\": a fair doubt about reliability.",
+      "Wrong (too extreme). One expert raises a concern, and paragraph 5 shows other experts were \"impressed\"; most do not reject it.",
+      "Wrong (not the purpose). Holtz says the data come from only one group of animals, but he does not explain how they were collected.",
+      "Wrong (contradicts the text). \"Napoli agrees that more testing is needed\", so he accepts the criticism."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Thomas Holtz of the University of Maryland pointed out that the method rests on data from only one group of living animals.",
+       "hl": "only one group of living animals"
+      },
+      {
+       "para": 6,
+       "text": "Napoli agrees that more testing is needed and says that whether this is \"the ultimate possible solution\" remains to be seen.",
+       "hl": "Napoli agrees that more testing is needed"
+      },
+      {
+       "para": 5,
+       "text": "Other experts were impressed.",
+       "hl": "Other experts were impressed"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the signal",
+       "x": "\"Not everyone is ready to accept the conclusions, however\" opens paragraph 6."
+      },
+      {
+       "t": "Identify Holtz's role",
+       "x": "He gives a specific, reasonable concern: more testing on other species."
+      },
+      {
+       "t": "Avoid extremes",
+       "x": "Others were impressed and Napoli agrees, so \"most reject\" and \"refuses\" are wrong."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Scientists reconstruct ancient food webs mainly in order to count the number of species.",
+      "Ancient migration and evolution produced many cryptic species in dinosaur ecosystems.",
+      "Identifying hidden species is important because species numbers shape how scientists picture ancient ecosystems.",
+      "The number of species matters less than food webs when scientists study evolution."
+     ],
+     "a": 2,
+     "why": "The sentence says recognising cryptic species matters because species numbers affect how scientists rebuild ancient food webs, migration and evolution. Option C keeps the reason and the result.",
+     "evidence": "Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution.",
+     "highlight": "Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution.",
+     "optWhy": [
+      "Wrong (cause reversed). In the text, species numbers affect food-web reconstruction, not the other way round.",
+      "Wrong (new claim). The sentence does not say migration and evolution created cryptic species.",
+      "Correct. \"Recognising them matters\" = \"Identifying hidden species is important\"; \"affects how scientists reconstruct ancient food webs…\" = \"shape how scientists picture ancient ecosystems\".",
+      "Wrong (meaning changed). The sentence makes no comparison of importance between species numbers and food webs."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution.",
+       "hl": "affects how scientists reconstruct ancient food webs"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Claim: recognising cryptic species matters. Reason: species numbers affect reconstructions."
+      },
+      {
+       "t": "Find the paraphrase",
+       "x": "Look for an option with both the claim and the reason, in the same direction."
+      },
+      {
+       "t": "Reject distortions",
+       "x": "Reversed causes, new claims and invented comparisons are wrong."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261208-3-k1",
+     "tag": "The claim",
+     "fact": "A PNAS study says fossils called Velociraptor mongoliensis actually belong to four species.",
+     "q": "Into how many species does the study divide the fossils?",
+     "opts": [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261208-3-k2",
+     "tag": "New names",
+     "fact": "The new animals are V. galtuul, V. djadokhtari and a new genus, Pterolestes fenex (\"wing thief\").",
+     "q": "What does the name Pterolestes mean?",
+     "opts": [
+      "Swift thief",
+      "Wing thief",
+      "Desert hunter"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261208-3-k3",
+     "tag": "Lump or split",
+     "fact": "For decades many experts preferred to \"lump\" fossils together rather than risk naming imaginary species.",
+     "q": "What did many experts prefer to do for decades?",
+     "opts": [
+      "Lump fossils together",
+      "Split every fossil into a new species",
+      "Ignore small differences in DNA"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261208-3-k4",
+     "tag": "The method",
+     "fact": "Napoli's algorithm uses traits that form early and do not change with age, set up with data from American and Chinese alligators.",
+     "q": "Which living animals were used to set up the method?",
+     "opts": [
+      "Birds",
+      "Lizards",
+      "Alligators"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261208-3-k5",
+     "tag": "The doubt",
+     "fact": "Thomas Holtz says the method must be tested on more living species to make sure it gives no false positives.",
+     "q": "What does Holtz want before trusting the method?",
+     "opts": [
+      "More testing on other living species",
+      "More fossils from the Gobi",
+      "A new name for Velociraptor"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Four Velociraptor species",
+    "question": "How can scientists tell dinosaur species apart from bones alone?",
+    "branches": [
+     {
+      "title": "The finding",
+      "paras": "1–2",
+      "blanks": [
+       "four different species",
+       "Pterolestes means wing thief"
+      ],
+      "kps": [
+       "n20261208-3-k1",
+       "n20261208-3-k2"
+      ]
+     },
+     {
+      "title": "Old problem",
+      "paras": "3",
+      "blanks": [
+       "splitting versus lumping"
+      ],
+      "kps": [
+       "n20261208-3-k3"
+      ]
+     },
+     {
+      "title": "New method",
+      "paras": "4–5",
+      "blanks": [
+       "traits that do not change with age",
+       "based on two alligator species"
+      ],
+      "kps": [
+       "n20261208-3-k4"
+      ]
+     },
+     {
+      "title": "Doubts and impact",
+      "paras": "6–7",
+      "blanks": [
+       "test for false positives",
+       "reveal cryptic species"
+      ],
+      "kps": [
+       "n20261208-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "DNA taken from Velociraptor bones",
+     "Velociraptor was larger than a horse"
+    ]
+   },
+   "summary": {
+    "intro": "A new study argues that the dinosaur known as Velociraptor mongoliensis is really four different species.",
+    "model": "Using a statistical method based on traits that do not change with age, researchers split Velociraptor into four species. However, some experts say the method needs more testing, while others believe it could reveal hidden species across the dinosaur family tree.",
+    "options": [
+     {
+      "t": "Researchers argue that fossils long called one species of Velociraptor actually represent four species.",
+      "ok": true,
+      "type": "main",
+      "para": 1,
+      "why": "This is the central claim of the passage.",
+      "evidence": "actually belong to four different species"
+     },
+     {
+      "t": "The conclusion comes from a statistical method that compares skull traits which stay the same as animals grow.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "The method explains how the claim was reached.",
+      "evidence": "features that form early in an animal's development and stay the same as it grows"
+     },
+     {
+      "t": "Some experts want the method tested further, but if it works it could reveal hidden species in many dinosaur groups.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "The debate and the wider impact form the second half of the passage.",
+      "evidence": "it must be tested on many other modern species"
+     },
+     {
+      "t": "The \"Fighting Dinosaurs\" fossil shows a Velociraptor fighting a Protoceratops.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True, but only a minor detail.",
+      "evidence": "locked in combat with a plant-eating Protoceratops"
+     },
+     {
+      "t": "DNA from the fossils confirmed that the four species were genetically different.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "DNA is not mentioned; the method uses skull anatomy.",
+      "evidence": ""
+     },
+     {
+      "t": "All experts agree that the method is already fully reliable.",
+      "ok": false,
+      "type": "contra",
+      "para": 6,
+      "why": "This contradicts paragraph 6: not everyone accepts the conclusions.",
+      "evidence": "Not everyone is ready to accept the conclusions, however."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think it is exciting when scientists change long-accepted facts, such as the number of Velociraptor species. Others think frequent changes make people trust science less. Which view do you agree with? Use specific reasons and examples.",
+    "hint": "Give your view; one reason about how science improves through new evidence and one about public trust or confusion; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Scientists have long treated Velociraptor as a single species, but a new study uses a statistical method to argue that the fossils belong to four species. Some experts call the work convincing; others say the method needs much more testing before it is accepted. When a new method challenges an old idea, should scientists accept the new result quickly, or wait for more evidence? Explain your view.\nLucas: \"I think scientists should accept new results when the method is clear and other experts find it convincing. Waiting too long means books and museums keep teaching something that is probably wrong.\"\nHana: \"I'd rather wait. The method was built on data from only two alligator species. If it gives false positives, we could end up with lots of imaginary species, which is exactly what experts have been trying to avoid.\"",
+    "steps": [
+     "State your position clearly in your first sentence.",
+     "Support it with a specific fact from the passage, such as the alligator data or the experts' comments.",
+     "Respond to Lucas or Hana by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks on today's stories: a CAE open cloze, word families from today's key words, and TOEFL Complete the Words.",
+  "parts": [
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "Searching, testing and doubting",
+    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+    "text": "Twelve years after flight MH370 disappeared, the search for {1} wreckage has started again. This time, the company will be paid only {2} it finds the plane, so taxpayers have little to lose. Even {3}, some experts doubt whether the effort is realistic. Meanwhile, engineers at the University of Michigan have poured cold water {4} the idea of building AI data centres in space. In their view, satellites simply cannot communicate fast enough, no matter {5} many of them are launched. Back on Earth, palaeontologists are arguing about Velociraptor. A new study claims that the fossils known by that name belong to four species {6} than one. Not everyone is convinced: one expert warns that the method has been tested on {7} one group of living animals. {8} way the debate ends, it shows how science moves forward through careful argument.",
+    "items": [
+     {
+      "n": 1,
+      "ans": [
+       "its",
+       "the"
+      ],
+      "focus": "Possessive determiner",
+      "why": "A determiner is needed before \"wreckage\"; \"its\" refers back to flight MH370 (\"the\" is also possible)."
+     },
+     {
+      "n": 2,
+      "ans": [
+       "if"
+      ],
+      "focus": "Conditional linker",
+      "why": "\"Only if\" sets a condition: the company is paid only on the condition that it finds the plane."
+     },
+     {
+      "n": 3,
+      "ans": [
+       "so",
+       "then",
+       "now"
+      ],
+      "focus": "Fixed linking phrase",
+      "why": "\"Even so\" means \"despite what has just been said\": taxpayers lose little, but experts still have doubts."
+     },
+     {
+      "n": 4,
+      "ans": [
+       "on"
+      ],
+      "focus": "Idiom",
+      "why": "\"Pour cold water on an idea\" is a fixed idiom meaning to criticise it and make it seem less likely to work."
+     },
+     {
+      "n": 5,
+      "ans": [
+       "how"
+      ],
+      "focus": "No matter + question word",
+      "why": "\"No matter how many\" means \"however many\": the number of satellites makes no difference."
+     },
+     {
+      "n": 6,
+      "ans": [
+       "rather"
+      ],
+      "focus": "Comparison",
+      "why": "\"Rather than\" means \"instead of\": four species instead of one."
+     },
+     {
+      "n": 7,
+      "ans": [
+       "only",
+       "just"
+      ],
+      "focus": "Focusing adverb",
+      "why": "\"Only one group\" stresses that the amount of testing is small, which is the expert's worry."
+     },
+     {
+      "n": 8,
+      "ans": [
+       "whichever",
+       "whatever"
+      ],
+      "focus": "Concessive determiner",
+      "why": "\"Whichever way\" (or \"whatever way\") means \"no matter in which way\": the point is true however the debate ends."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "For the families of MH370's passengers, the {9} behind the new search is simple: they want answers. Ocean Infinity's robots will scan the most likely {10} of the wreckage, although some experts remain {11} about the chances of success. Unlike older equipment, these {12} vehicles need no human pilot. In the world of technology, the huge power {13} of artificial intelligence has led companies to look to space, but a new study argues that relying on orbital data centres would be {14} in the long run, because laser links between satellites are far slower than the cables in {15} data centres. Finally, palaeontologists must decide whether differences between fossils are normal {16} within one species or signs of separate species. A new method that makes a clearer {17} between the two has led to a fresh {18} of Velociraptor's family tree.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "MOTIVATE",
+      "ans": [
+       "motivation"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "motivate (v) · motivation (n) · motivated (adj) · motivational (adj)",
+      "why": "Word family: motivate (v) · motivation (n) · motivated (adj) · motivational (adj). After \"the\" and before \"behind\" we need a noun: the motivation behind the search."
+     },
+     {
+      "n": 10,
+      "stem": "LOCATE",
+      "ans": [
+       "location"
+      ],
+      "focus": "Verb → noun -tion · CAE & TOEFL",
+      "family": "locate (v) · location (n) · located (adj)",
+      "why": "Word family: locate (v) · location (n) · located (adj). After \"the most likely\" we need a noun: the most likely location of the wreckage."
+     },
+     {
+      "n": 11,
+      "stem": "SCEPTIC",
+      "ans": [
+       "sceptical",
+       "skeptical"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "sceptic (n) · sceptical (adj) · scepticism (n) · sceptically (adv)",
+      "why": "Word family: sceptic (n) · sceptical (adj) · scepticism (n) · sceptically (adv). After \"remain\" we need an adjective describing the experts: sceptical about the chances."
+     },
+     {
+      "n": 12,
+      "stem": "AUTONOMY",
+      "ans": [
+       "autonomous"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "autonomy (n) · autonomous (adj) · autonomously (adv)",
+      "why": "Word family: autonomy (n) · autonomous (adj) · autonomously (adv). An adjective is needed before \"vehicles\": autonomous vehicles work without a human pilot."
+     },
+     {
+      "n": 13,
+      "stem": "CONSUME",
+      "ans": [
+       "consumption"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "consume (v) · consumption (n) · consumer (n)",
+      "why": "Word family: consume (v) · consumption (n) · consumer (n). \"Power ___ of AI\" needs a noun meaning the amount used: power consumption."
+     },
+     {
+      "n": 14,
+      "stem": "SUSTAIN",
+      "ans": [
+       "unsustainable"
+      ],
+      "focus": "Verb → negative adjective (prefix trap) · CAE & TOEFL",
+      "family": "sustain (v) · sustainable (adj) · unsustainable (adj) · sustainability (n)",
+      "why": "Word family: sustain (v) · sustainable (adj) · unsustainable (adj) · sustainability (n). The study is critical (\"but a new study argues\"), so we need the negative adjective with un-: unsustainable."
+     },
+     {
+      "n": 15,
+      "stem": "CONVENTION",
+      "ans": [
+       "conventional"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "convention (n) · conventional (adj) · unconventional (adj) · conventionally (adv)",
+      "why": "Word family: convention (n) · conventional (adj) · unconventional (adj) · conventionally (adv). An adjective is needed before \"data centres\": conventional means ordinary, on the ground."
+     },
+     {
+      "n": 16,
+      "stem": "VARY",
+      "ans": [
+       "variation",
+       "variations"
+      ],
+      "focus": "Verb → noun -ation · CAE & TOEFL",
+      "family": "vary (v) · variation (n) · variable (adj) · various (adj)",
+      "why": "Word family: vary (v) · variation (n) · variable (adj) · various (adj). After the adjective \"normal\" we need a noun: normal variation within one species."
+     },
+     {
+      "n": 17,
+      "stem": "DISTINCT",
+      "ans": [
+       "distinction"
+      ],
+      "focus": "Adjective → noun · CAE & TOEFL",
+      "family": "distinct (adj) · distinction (n) · distinctive (adj) · indistinct (adj)",
+      "why": "Word family: distinct (adj) · distinction (n) · distinctive (adj) · indistinct (adj). After \"a clearer\" we need a noun; \"make a distinction between\" is a fixed collocation."
+     },
+     {
+      "n": 18,
+      "stem": "RECONSTRUCT",
+      "ans": [
+       "reconstruction"
+      ],
+      "focus": "Verb → noun -ion · CAE & TOEFL",
+      "family": "reconstruct (v) · reconstruction (n) · construct (v)",
+      "why": "Word family: reconstruct (v) · reconstruction (n) · construct (v). After \"a fresh\" we need a noun: a new reconstruction of the family tree."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "TOEFL task: fill in the missing letters to complete the words in the paragraph.",
+    "text": "This week's stories show how people deal with incomplete evidence. A company has rest{19} its sea{20} for the wrec{21} of a missing plane, using robots that map the sea{22} with sonar. Engineers argue that satellites can't rep{23} data centres on Earth, because their laser links are too sl{24}. Meanwhile, scientists using a new algo{25} claim that Velociraptor fossils belong to four spe{26}. Critics say the method needs more tes{27} before it can be tru{28}.",
+    "items": [
+     {
+      "n": 19,
+      "word": "restarted",
+      "ans": [
+       "arted",
+       "restarted"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Past participle after \"has\": the company has restarted (started again) its search."
+     },
+     {
+      "n": 20,
+      "word": "search",
+      "ans": [
+       "rch",
+       "search"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"its\": the search for the plane."
+     },
+     {
+      "n": 21,
+      "word": "wreckage",
+      "ans": [
+       "kage",
+       "wreckage"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"the\": the wreckage, the broken remains of the plane."
+     },
+     {
+      "n": 22,
+      "word": "seabed",
+      "ans": [
+       "bed",
+       "seabed"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Compound noun: the robots map the seabed, the floor of the ocean."
+     },
+     {
+      "n": 23,
+      "word": "replace",
+      "ans": [
+       "lace",
+       "replace"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Base verb after \"can't\": satellites cannot replace (take the place of) data centres."
+     },
+     {
+      "n": 24,
+      "word": "slow",
+      "ans": [
+       "ow",
+       "slow"
+      ],
+      "focus": "Adjective · spelling in context · TOEFL",
+      "why": "Adjective after \"too\": the laser links are too slow."
+     },
+     {
+      "n": 25,
+      "word": "algorithm",
+      "ans": [
+       "rithm",
+       "algorithm"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Noun after \"a new\": an algorithm is a set of steps for solving a problem."
+     },
+     {
+      "n": 26,
+      "word": "species",
+      "ans": [
+       "cies",
+       "species"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "Plural noun after \"four\": species has the same form in the singular and plural."
+     },
+     {
+      "n": 27,
+      "word": "testing",
+      "ans": [
+       "ting",
+       "testing"
+      ],
+      "focus": "Noun (-ing) · spelling in context · TOEFL",
+      "why": "Noun after \"more\": the method needs more testing."
+     },
+     {
+      "n": 28,
+      "word": "trusted",
+      "ans": [
+       "sted",
+       "trusted"
+      ],
+      "focus": "Verb · spelling in context · TOEFL",
+      "why": "Past participle in a passive after \"be\": before it can be trusted."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "On the night of 8 March 2014, a Malaysia Airlines Boeing 777 took off from Kuala Lumpur bound for Beijing with 239 people on board: 227 passengers and 12 crew. About two-thirds of the passengers were from China. Less than an hour into the flight, the aircraft lost contact with air traffic control, and radar later showed that it had turned away from its planned route. Flight MH370 was never seen again. More than twelve years later, it remains one of the greatest mysteries in the history of aviation, and this week the search for it began once more.": "audio/2026-12-08/a1-p1.mp3",
+  "On 6 December, the marine robotics company Ocean Infinity restarted its hunt in the southern Indian Ocean, according to Malaysia's Transport Ministry. Its vessel, Armada 86-05, will work intermittently over a total of 60 days, scanning an area of roughly 7,500 square kilometres that experts consider the most likely resting place of the wreckage. The government has extended the company's contract until 30 June 2027 under an unusual arrangement known as \"no find, no fee\": Ocean Infinity will receive US$70 million only if it actually locates the aircraft. If it finds nothing, taxpayers pay nothing.": "audio/2026-12-08/a1-p2.mp3",
+  "The new effort follows years of disappointment. Because the plane's satellite signals gave only a rough idea of where it ended its journey, early searchers had to cover vast stretches of one of the deepest and stormiest oceans on Earth. A multinational operation involving 26 countries, about 60 ships and 50 aircraft ended in 2017 without success. Ocean Infinity tried in 2018 and gave up after three months, and a further attempt that began in 2025 also came back empty-handed. The only physical evidence so far consists of debris washed up on distant shores, including a section of wing discovered on Réunion Island in 2015.": "audio/2026-12-08/a1-p3.mp3",
+  "Why try again? The company says the answer lies in technology. Its chief executive, Oliver Plunkett, has said that advances in robotics, automation and operational experience have significantly improved its capabilities since 2018. Today's autonomous underwater vehicles can travel for long periods close to the seabed, mapping it with sonar and sending back images without being steered by a human pilot. Several of these robots can work simultaneously, which allows a single ship to survey far more ground than older methods could.": "audio/2026-12-08/a1-p4.mp3",
+  "For the families of those on board, the motivation is deeply personal. Without the wreckage, they have no clear explanation of what happened and no sense of an ending. \"We remain hopeful that this renewed search effort will bring us closer to the answers we have all been waiting for,\" relatives wrote in a message shared online. Their hope is mixed with frustration, however. In an open letter earlier this year, families of Chinese passengers criticised the lack of information about the previous search, arguing that they deserve to know how decisions are made.": "audio/2026-12-08/a1-p5.mp3",
+  "Supporters of the search also point to wider benefits. Investigators have said that the true cause of the disappearance will become clear only when the wreckage is found. Knowing whether the cause was mechanical failure, human action or something else could help prevent future disasters and improve the way aircraft are tracked across remote oceans.": "audio/2026-12-08/a1-p6.mp3",
+  "Sceptics, on the other hand, question whether the effort is realistic. The southern Indian Ocean is enormous, its seabed is full of underwater mountains and deep valleys, and the search area is based on calculations that have already proved wrong more than once. Some argue that public attention and resources would be better spent on improving aviation safety directly rather than on a search that may never succeed. The \"no find, no fee\" deal, however, weakens the financial objection, since the risk falls mainly on the company rather than on the public. It could also be argued that money is not the only cost: every failed search raises the families' hopes, only to disappoint them again.": "audio/2026-12-08/a1-p7.mp3",
+  "Whatever happens over the coming weeks, the story of MH370 raises a difficult question: how long should a society keep looking for answers when the chance of success is uncertain but the human need for them is not? For the families still waiting, the answer is simple. For governments balancing costs, risks and public expectations, it is far more complicated.": "audio/2026-12-08/a1-p8.mp3",
+  "wreckage": "audio/2026-12-08/a1-w-wreckage.mp3",
+  "Rescue teams searched through the wreckage of the train for hours.": "audio/2026-12-08/a1-ex-wreckage.mp3",
+  "locate": "audio/2026-12-08/a1-w-locate.mp3",
+  "The app can locate your phone even when it is switched to silent.": "audio/2026-12-08/a1-ex-locate.mp3",
+  "intermittent": "audio/2026-12-08/a1-w-intermittent.mp3",
+  "Intermittent rain made the football match difficult to play.": "audio/2026-12-08/a1-ex-intermittent.mp3",
+  "vessel": "audio/2026-12-08/a1-w-vessel.mp3",
+  "The research vessel spent three months collecting samples near Antarctica.": "audio/2026-12-08/a1-ex-vessel.mp3",
+  "debris": "audio/2026-12-08/a1-w-debris.mp3",
+  "After the hurricane, debris from damaged houses covered the beach.": "audio/2026-12-08/a1-ex-debris.mp3",
+  "autonomous": "audio/2026-12-08/a1-w-autonomous.mp3",
+  "Autonomous delivery robots now carry parcels across some university campuses.": "audio/2026-12-08/a1-ex-autonomous.mp3",
+  "simultaneous": "audio/2026-12-08/a1-w-simultaneous.mp3",
+  "The two simultaneous explosions of applause made the singer smile.": "audio/2026-12-08/a1-ex-simultaneous.mp3",
+  "motivation": "audio/2026-12-08/a1-w-motivation.mp3",
+  "Her main motivation for learning English was to study abroad.": "audio/2026-12-08/a1-ex-motivation.mp3",
+  "sceptic": "audio/2026-12-08/a1-w-sceptic.mp3",
+  "Even the biggest sceptic in the class was impressed by the experiment.": "audio/2026-12-08/a1-ex-sceptic.mp3",
+  "objection": "audio/2026-12-08/a1-w-objection.mp3",
+  "Parents raised an objection to the new school uniform rules.": "audio/2026-12-08/a1-ex-objection.mp3",
+  "More than twelve years later, it remains one of the greatest mysteries in the history of aviation, and this week the search for it began once more.": "audio/2026-12-08/a1-ks1.mp3",
+  "Ocean Infinity will receive US$70 million only if it actually locates the aircraft.": "audio/2026-12-08/a1-ks2.mp3",
+  "Because the plane's satellite signals gave only a rough idea of where it ended its journey, early searchers had to cover vast stretches of one of the deepest and stormiest oceans on Earth.": "audio/2026-12-08/a1-ks3.mp3",
+  "Why try again? The company says the answer lies in technology.": "audio/2026-12-08/a1-ks4.mp3",
+  "The \"no find, no fee\" deal, however, weakens the financial objection, since the risk falls mainly on the company rather than on the public.": "audio/2026-12-08/a1-ks5.mp3",
+  "For governments balancing costs, risks and public expectations, it is far more complicated.": "audio/2026-12-08/a1-ks6.mp3",
+  "Artificial intelligence runs on electricity. Every time someone asks a chatbot a question or a company trains a new model, thousands of specialised processors in vast buildings called data centres work at full speed, consuming enormous amounts of power and producing heat that must be removed with fans and water. As demand for AI has soared, finding enough electricity, land and cooling for these facilities has become one of the technology industry's biggest headaches. Some of the world's most ambitious companies think they have found an answer above our heads.": "audio/2026-12-08/a2-p1.mp3",
+  "The idea is to put data centres into orbit. In space, solar panels can collect sunlight almost constantly, without clouds or night, and the computers would not compete with homes and farms for land or water. Google and SpaceX are both investing in the concept. Starcloud, a start-up backed by the chipmaker NVIDIA, has already launched a prototype and may eventually build a constellation of 88,000 satellites, while the US Federal Communications Commission recently approved a SpaceX application to launch as many as a million data satellites.": "audio/2026-12-08/a2-p2.mp3",
+  "A new study from the University of Michigan, however, argues that the plan cannot deliver what its supporters promise. The paper, titled \"Orbital AI Datacenters: An Architectural Analysis\", has been accepted at the IEEE/ACM International Symposium on Microarchitecture, a leading computer engineering conference. Its central conclusion is blunt: even under generous assumptions about how many rockets can be launched and how much hardware can be reused, Earth's orbits could sustain only about 30 gigawatts of electrical power for computing. That falls far short of the expected growth in demand for data centres.": "audio/2026-12-08/a2-p3.mp3",
+  "The biggest obstacle, according to the researchers, is communication. Training an advanced AI model can require hundreds of thousands of processors working in parallel, constantly exchanging data with one another. On the ground, they are linked by fibre-optic cables and dedicated switches that move information almost instantly. Satellites, by contrast, must rely on laser beams, and because the satellites keep moving relative to one another, those lasers have to be re-aimed again and again. The study's corresponding author, Nate Bleier, estimates that this kind of switching is \"millions of times slower\" than the equipment in a conventional data centre.": "audio/2026-12-08/a2-p4.mp3",
+  "Weight creates a second problem. A satellite packed with processors, solar panels and radiators is heavy, and heavier satellites need more fuel and energy to move out of the way of other spacecraft and pieces of space junk. As a result, each kilowatt of computing power would cost far more in orbit than on Earth. Adding thousands of large satellites would also make the space around our planet even more crowded, increasing the risk of collisions.": "audio/2026-12-08/a2-p5.mp3",
+  "Supporters of orbital data centres are not persuaded by such warnings. They argue that launch costs have fallen sharply over the past decade and could fall further as reusable rockets improve, and that engineering problems which seem impossible today are often solved faster than expected. Some also point out that power shortages on the ground are real and growing, so it makes sense to explore every option, even an expensive one.": "audio/2026-12-08/a2-p6.mp3",
+  "Interestingly, the Michigan team does not dismiss computing in space altogether. Instead, it argues that limited orbital computing power should be reserved for tasks that require little communication between satellites. One example is NASA's planned Habitable Worlds Observatory, a telescope expected around 2040 that will search for Earth-like planets. Advanced processors on board could help it achieve 10 to 100 times higher contrast, making it easier to see faint planets next to bright stars. Another example is analysing images directly on satellites: a satellite watching for wildfires could send down only the pictures that actually show fires, saving time and bandwidth.": "audio/2026-12-08/a2-p7.mp3",
+  "The debate reflects a wider pattern in technology. Bold visions attract investment and attention, but physics and economics eventually decide which of them succeed. For now, the study suggests that AI's huge appetite for energy will have to be met mainly here on Earth, whether through more efficient chips, cleaner power stations or smarter use of the data centres that already exist.": "audio/2026-12-08/a2-p8.mp3",
+  "consume": "audio/2026-12-08/a2-w-consume.mp3",
+  "Old refrigerators consume much more electricity than new ones.": "audio/2026-12-08/a2-ex-consume.mp3",
+  "soar": "audio/2026-12-08/a2-w-soar.mp3",
+  "Ticket prices soar whenever a famous band announces a final tour.": "audio/2026-12-08/a2-ex-soar.mp3",
+  "constellation": "audio/2026-12-08/a2-w-constellation.mp3",
+  "The company plans a constellation of small satellites to bring internet to remote villages.": "audio/2026-12-08/a2-ex-constellation.mp3",
+  "sustain": "audio/2026-12-08/a2-w-sustain.mp3",
+  "The small lake cannot sustain such a large population of fish.": "audio/2026-12-08/a2-ex-sustain.mp3",
+  "parallel": "audio/2026-12-08/a2-w-parallel.mp3",
+  "The two teams worked in parallel to finish the project before the deadline.": "audio/2026-12-08/a2-ex-parallel.mp3",
+  "conventional": "audio/2026-12-08/a2-w-conventional.mp3",
+  "Electric buses are quieter than conventional diesel buses.": "audio/2026-12-08/a2-ex-conventional.mp3",
+  "orbit": "audio/2026-12-08/a2-w-orbit.mp3",
+  "The space station completes one orbit of Earth every 90 minutes.": "audio/2026-12-08/a2-ex-orbit.mp3",
+  "bandwidth": "audio/2026-12-08/a2-w-bandwidth.mp3",
+  "Streaming videos in high definition needs a lot of bandwidth.": "audio/2026-12-08/a2-ex-bandwidth.mp3",
+  "dismiss": "audio/2026-12-08/a2-w-dismiss.mp3",
+  "Scientists should not dismiss a strange result without checking it.": "audio/2026-12-08/a2-ex-dismiss.mp3",
+  "contrast": "audio/2026-12-08/a2-w-contrast.mp3",
+  "Turning up the contrast made the stars in the photo easier to see.": "audio/2026-12-08/a2-ex-contrast.mp3",
+  "As demand for AI has soared, finding enough electricity, land and cooling for these facilities has become one of the technology industry's biggest headaches.": "audio/2026-12-08/a2-ks1.mp3",
+  "In space, solar panels can collect sunlight almost constantly, without clouds or night, and the computers would not compete with homes and farms for land or water.": "audio/2026-12-08/a2-ks2.mp3",
+  "A new study from the University of Michigan, however, argues that the plan cannot deliver what its supporters promise.": "audio/2026-12-08/a2-ks3.mp3",
+  "The biggest obstacle, according to the researchers, is communication.": "audio/2026-12-08/a2-ks4.mp3",
+  "Supporters of orbital data centres are not persuaded by such warnings.": "audio/2026-12-08/a2-ks5.mp3",
+  "Instead, it argues that limited orbital computing power should be reserved for tasks that require little communication between satellites.": "audio/2026-12-08/a2-ks6.mp3",
+  "Thanks to films and video games, Velociraptor is one of the most famous dinosaurs in the world. The real animal was rather different from its movie image: it was roughly the size of a turkey, probably covered in feathers, and lived about 75 million years ago in what is now the Gobi Desert. Now a new study suggests that scientists have misunderstood it in another important way. The fossils long grouped under the name Velociraptor mongoliensis, it argues, actually belong to four different species.": "audio/2026-12-08/a3-p1.mp3",
+  "The research, published in the journal Proceedings of the National Academy of Sciences (PNAS), was led by scientists at the American Museum of Natural History (AMNH) in New York and Stony Brook University. The first known Velociraptor skull was found by museum scientists in the Gobi in 1923, and most of the fossils in the new study were collected during joint expeditions by the AMNH and the Mongolian Academy of Sciences in the 1990s. According to the team, only some of these specimens, including the famous \"Fighting Dinosaurs\" fossil, which preserves a Velociraptor locked in combat with a plant-eating Protoceratops, should keep the original name. The rest belong to two newly named Velociraptor species, V. galtuul and V. djadokhtari, and to an entirely new genus and species, Pterolestes fenex, whose name means \"wing thief\".": "audio/2026-12-08/a3-p2.mp3",
+  "Deciding whether two fossils represent one species or two is surprisingly difficult. Living animals of the same species can look quite different from one another: young animals differ from adults, males may differ from females, and every individual varies slightly. Palaeontologists therefore face a constant dilemma. If they treat every small difference as a sign of a new species, they risk \"splitting\" one species into many. If they explain away real differences as normal variation, they risk \"lumping\" several species together. For decades, many experts have preferred to lump, fearing that the fossil record would fill up with imaginary species.": "audio/2026-12-08/a3-p3.mp3",
+  "The lead author, James Napoli of Stony Brook University, believes this caution has gone too far. \"We've overcorrected and have been mistakenly interpreting species-defining differences as within-species variation,\" he said. To test the question more objectively, he developed a statistical algorithm that focuses on features that form early in an animal's development and stay the same as it grows, such as the positions of the openings for nerves and blood vessels in the skull and the way skull bones connect to one another. Because these traits do not change with age, differences in them are more likely to indicate separate species than simply older or younger individuals.": "audio/2026-12-08/a3-p4.mp3",
+  "To set the rules for his method, Napoli used data from two living relatives of dinosaurs whose species boundaries are already well known: the American alligator and the Chinese alligator. He then applied the method to the Velociraptor material. The result, he admitted, felt \"almost like a jump scare.\" Other experts were impressed. Michael Pittman of the Chinese University of Hong Kong called the work \"innovative\", and Christopher Brochu of the University of Iowa said he found the evidence \"convincing\".": "audio/2026-12-08/a3-p5.mp3",
+  "Not everyone is ready to accept the conclusions, however. Thomas Holtz of the University of Maryland pointed out that the method rests on data from only one group of living animals. Before it can be fully trusted, he argued, it must be tested on many other modern species to show that it does not produce false positives, in other words, that it does not wrongly divide a single species into several. Napoli agrees that more testing is needed and says that whether this is \"the ultimate possible solution\" remains to be seen.": "audio/2026-12-08/a3-p6.mp3",
+  "If the method holds up, its impact could reach far beyond Velociraptor. The researchers say it could become a standard test that palaeontologists use alongside traditional descriptions of anatomy, helping to reveal \"cryptic species\", groups that look almost identical but are actually distinct, across the dinosaur family tree. Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution. If several similar predators lived in the same region, perhaps at different times or in different habitats, the picture of that ancient world becomes richer than anyone had assumed.": "audio/2026-12-08/a3-p7.mp3",
+  "The study is also a reminder that science is never finished. A name given about a century ago, and repeated in countless books and films, can still be challenged when new methods appear. It also offers a useful lesson about how knowledge grows: careful scepticism, like Holtz's, is not the enemy of discovery but part of the process that turns an exciting claim into reliable knowledge.": "audio/2026-12-08/a3-p8.mp3",
+  "specimen": "audio/2026-12-08/a3-w-specimen.mp3",
+  "The museum keeps every specimen in a drawer with a label showing where it was found.": "audio/2026-12-08/a3-ex-specimen.mp3",
+  "preserve": "audio/2026-12-08/a3-w-preserve.mp3",
+  "Cold, dry caves can preserve ancient bones for thousands of years.": "audio/2026-12-08/a3-ex-preserve.mp3",
+  "dilemma": "audio/2026-12-08/a3-w-dilemma.mp3",
+  "She faced a dilemma: study for the exam or go to her best friend's party.": "audio/2026-12-08/a3-ex-dilemma.mp3",
+  "variation": "audio/2026-12-08/a3-w-variation.mp3",
+  "There is a lot of variation in how quickly children learn to read.": "audio/2026-12-08/a3-ex-variation.mp3",
+  "algorithm": "audio/2026-12-08/a3-w-algorithm.mp3",
+  "The app uses an algorithm to suggest songs you might like.": "audio/2026-12-08/a3-ex-algorithm.mp3",
+  "indicate": "audio/2026-12-08/a3-w-indicate.mp3",
+  "Dark clouds usually indicate that rain is coming.": "audio/2026-12-08/a3-ex-indicate.mp3",
+  "palaeontologist": "audio/2026-12-08/a3-w-palaeontologist.mp3",
+  "The palaeontologist spent ten summers digging in the desert.": "audio/2026-12-08/a3-ex-palaeontologist.mp3",
+  "cryptic": "audio/2026-12-08/a3-w-cryptic.mp3",
+  "Genetic tests revealed two cryptic species of frog living in the same forest.": "audio/2026-12-08/a3-ex-cryptic.mp3",
+  "reconstruct": "audio/2026-12-08/a3-w-reconstruct.mp3",
+  "Police tried to reconstruct the events of the night from the camera footage.": "audio/2026-12-08/a3-ex-reconstruct.mp3",
+  "distinct": "audio/2026-12-08/a3-w-distinct.mp3",
+  "The twins have distinct personalities even though they look the same.": "audio/2026-12-08/a3-ex-distinct.mp3",
+  "The fossils long grouped under the name Velociraptor mongoliensis, it argues, actually belong to four different species.": "audio/2026-12-08/a3-ks1.mp3",
+  "Deciding whether two fossils represent one species or two is surprisingly difficult.": "audio/2026-12-08/a3-ks2.mp3",
+  "Because these traits do not change with age, differences in them are more likely to indicate separate species than simply older or younger individuals.": "audio/2026-12-08/a3-ks3.mp3",
+  "Not everyone is ready to accept the conclusions, however.": "audio/2026-12-08/a3-ks4.mp3",
+  "Recognising them matters because the number of species in an ecosystem affects how scientists reconstruct ancient food webs, migration and evolution.": "audio/2026-12-08/a3-ks5.mp3",
+  "It also offers a useful lesson about how knowledge grows: careful scepticism, like Holtz's, is not the enemy of discovery but part of the process that turns an exciting claim into reliable knowledge.": "audio/2026-12-08/a3-ks6.mp3"
+ }
+}
