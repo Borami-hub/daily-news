@@ -1,0 +1,2635 @@
+{
+ "date": "2026-12-12",
+ "headline": "Hackers, Brain Scans and a Space Rock: How Far Should We Trust?",
+ "teaser": "Should we regulate AI or simply defend against it? Can a machine that is never unsure be trusted? Do life's ingredients bring us closer to life itself?",
+ "articles": [
+  {
+   "id": "n20261212-1",
+   "topic": "Society",
+   "title": "Hackers Hit Government Websites in 17 States — Maryland Declares an Emergency",
+   "dek": "A wave of attacks on unemployment websites, possibly helped by AI, raises a hard question: should governments regulate the technology or simply build better defences?",
+   "sources": [
+    {
+     "name": "PBS NewsHour / Associated Press, 11 December 2026",
+     "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+    },
+    {
+     "name": "KSAT / Associated Press, 11 December 2026",
+     "url": "https://www.ksat.com/business/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+    },
+    {
+     "name": "U.S. News & World Report, 11 December 2026",
+     "url": "https://www.usnews.com/news/best-states/maryland/articles/2026-12-11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+    }
+   ],
+   "paras": [
+    "On Friday, 11 December, Maryland Governor Wes Moore did something no American governor had done before: he declared a state of emergency because of cyberattacks. For a week, hackers had been targeting the websites that people use to apply for unemployment insurance, the money that governments pay to workers who lose their jobs. According to an official who spoke to the Associated Press, the US Department of Labor had been told that at least 17 states were affected. The declaration allows Maryland to adopt new rules immediately, and Moore is sending members of the Maryland National Guard who specialise in cybersecurity to help defend the state's systems.",
+    "The trouble began on 4 December, and it did not look the same everywhere. Some states noticed a sudden rise in claims filed under the names of people who had died. Others saw an unusual number of changes to the email addresses and bank details attached to existing claims, a sign that criminals may have been trying to redirect payments into their own accounts. By Thursday, unemployment websites in Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin were either down or restricted, and many people were told to apply by telephone instead. In Kansas, new claims could not be processed at all until the technical problems were fixed.",
+    "Some of the damage is already clear. In South Carolina, an intruder reached a tax system used by employers and viewed the full names, partial Social Security numbers and wage records of about 2,400 people; the company that runs the system has since repaired a previously unknown weakness in its software. New Jersey, which handles roughly 500,000 claims a year, said the personal information of 112 people had been exposed, although no bank account details were taken. At the same time, CGI, a Canadian technology company that processes payments for several state governments, reported a cybersecurity incident and shut down systems in Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming. Arizona had to rerun its payroll from two weeks earlier, so some state workers may receive the wrong amount.",
+    "What worries officials most is how the attacks were carried out. Investigators believe that artificial intelligence tools helped the attackers in at least some of the breaches. Cybersecurity experts have called the incidents a wake-up call, because AI can help criminals write convincing fake applications, search for weak points in software and repeat an attack across many targets far faster than a human team could. Nobody yet knows who is responsible, where the attacks came from or whether they are connected. The Labor Department is leading a federal criminal investigation, and Labor Secretary Keith Sonderling has urged states to use the department's cybersecurity resources.",
+    "Governor Moore has argued that the problem is too big for individual states to handle alone. He wants the federal government to regulate artificial intelligence, to give states more resources, and to make private companies work more closely with public agencies. Supporters of this view point out that unemployment systems are not optional: federal law requires every state to run one, yet each state must largely protect its own computers. Without national rules and shared funding, they say, poorer states will always be easier targets.",
+    "Others doubt that new AI laws would make much difference. Criminal groups often operate from abroad, beyond the reach of American regulators, and the AI tools they use are widely available. In their view, the real lesson lies in defence. They point to Michigan and Wyoming, which detected attacks, dealt with them and kept their websites running. If some states can protect ageing systems with good monitoring, critics argue, the priority should be modernising software and training staff rather than passing laws aimed at the technology itself. There is also a debate about outsourcing: hiring a large company such as CGI gives states expertise they could not afford alone, but it also means that a single weakness can spread to many states at once.",
+    "For the people involved, these arguments are not abstract. Unemployment insurance exists for moments when someone has suddenly lost their income, and a closed website can mean a missed rent payment. The attacks show that, in a digital society, protecting a government's computers is also a way of protecting its most vulnerable citizens. As AI makes attacks cheaper and faster, the question is no longer whether governments will be targeted, but whether they can respond as quickly as their attackers."
+   ],
+   "words": [
+    {
+     "w": "breach",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/briːtʃ/",
+     "syl": [
+      "breach"
+     ],
+     "def": "an incident in which someone breaks through security and gets into a system or place without permission",
+     "ex": "The company only discovered the breach after customers reported strange payments.",
+     "forms": []
+    },
+    {
+     "w": "vulnerable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvʌlnərəbl/",
+     "syl": [
+      "vul",
+      "ner",
+      "a",
+      "ble"
+     ],
+     "def": "easily hurt, harmed or attacked",
+     "ex": "Old computer systems are often more vulnerable to attack than new ones.",
+     "forms": [
+      {
+       "w": "vulnerability",
+       "pos": "noun",
+       "ex": "The update fixed a serious vulnerability in the app."
+      },
+      {
+       "w": "invulnerable",
+       "pos": "adjective",
+       "ex": "No website is completely invulnerable to hackers."
+      }
+     ]
+    },
+    {
+     "w": "redirect",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌriːdəˈrekt/",
+     "syl": [
+      "re",
+      "di",
+      "rect"
+     ],
+     "def": "to send something to a different place or use it for a different purpose",
+     "ex": "The council decided to redirect money from road building to schools.",
+     "forms": [
+      {
+       "w": "redirection",
+       "pos": "noun",
+       "ex": "The redirection of the river changed the whole valley."
+      }
+     ]
+    },
+    {
+     "w": "intruder",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪnˈtruːdə(r)/",
+     "syl": [
+      "in",
+      "tru",
+      "der"
+     ],
+     "def": "a person who enters a place or system without permission",
+     "ex": "The alarm went off as soon as the intruder opened the window.",
+     "forms": [
+      {
+       "w": "intrude",
+       "pos": "verb",
+       "ex": "I am sorry to intrude on your meeting."
+      },
+      {
+       "w": "intrusion",
+       "pos": "noun",
+       "ex": "The software reports any intrusion into the network."
+      }
+     ]
+    },
+    {
+     "w": "declaration",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌdekləˈreɪʃn/",
+     "syl": [
+      "dec",
+      "la",
+      "ra",
+      "tion"
+     ],
+     "def": "an official statement that announces something",
+     "ex": "The president's declaration was broadcast on every channel.",
+     "forms": [
+      {
+       "w": "declare",
+       "pos": "verb",
+       "ex": "The referee will declare the winner after checking the video."
+      }
+     ]
+    },
+    {
+     "w": "outsource",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈaʊtsɔːs/",
+     "syl": [
+      "out",
+      "source"
+     ],
+     "def": "to pay an outside company to do work instead of doing it yourself",
+     "ex": "Many small firms outsource their accounting to specialists.",
+     "forms": [
+      {
+       "w": "outsourcing",
+       "pos": "noun",
+       "ex": "Many councils see outsourcing as a cheap way to provide services."
+      }
+     ]
+    },
+    {
+     "w": "modernise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈmɒdənaɪz/",
+     "syl": [
+      "mod",
+      "ern",
+      "ise"
+     ],
+     "def": "to make something more up to date by using new methods or equipment",
+     "ex": "The city plans to modernise its bus network next year.",
+     "forms": [
+      {
+       "w": "modernisation",
+       "pos": "noun",
+       "ex": "The modernisation of the railway took ten years."
+      },
+      {
+       "w": "modern",
+       "pos": "adjective",
+       "ex": "The hospital has very modern equipment."
+      }
+     ]
+    },
+    {
+     "w": "priority",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/praɪˈɒrəti/",
+     "syl": [
+      "pri",
+      "or",
+      "i",
+      "ty"
+     ],
+     "def": "something that is more important than other things and must be dealt with first",
+     "ex": "Safety must be the top priority on any building site.",
+     "forms": [
+      {
+       "w": "prioritise",
+       "pos": "verb",
+       "ex": "Students need to prioritise their tasks before exams."
+      }
+     ]
+    },
+    {
+     "w": "abstract",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈæbstrækt/",
+     "syl": [
+      "ab",
+      "stract"
+     ],
+     "def": "based on general ideas rather than real, specific situations",
+     "ex": "The idea of fairness can seem abstract until you face an unfair decision.",
+     "forms": [
+      {
+       "w": "abstraction",
+       "pos": "noun",
+       "ex": "Mathematics often deals with abstraction rather than physical objects."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "On Friday, 11 December, Maryland Governor Wes Moore did something no American governor had done before: he declared a state of emergency because of cyberattacks.",
+     "kind": "Main idea",
+     "note": "The opening sentence gives the news event and why it is unusual; TOEFL questions often test what makes an event “the first”."
+    },
+    {
+     "para": 2,
+     "text": "Others saw an unusual number of changes to the email addresses and bank details attached to existing claims, a sign that criminals may have been trying to redirect payments into their own accounts.",
+     "kind": "Hedging",
+     "note": "“May have been trying” shows the writer is not certain; do not choose answers that turn a possibility into a fact."
+    },
+    {
+     "para": 4,
+     "text": "Investigators believe that artificial intelligence tools helped the attackers in at least some of the breaches.",
+     "kind": "Key details",
+     "note": "“Believe” and “at least some” limit the claim; TOEFL inference questions often reward this kind of careful reading."
+    },
+    {
+     "para": 5,
+     "text": "Governor Moore has argued that the problem is too big for individual states to handle alone.",
+     "kind": "Topic sentence",
+     "note": "This topic sentence introduces the first viewpoint; the next paragraph begins “Others doubt”, signalling the opposing view."
+    },
+    {
+     "para": 6,
+     "text": "In their view, the real lesson lies in defence.",
+     "kind": "Author's view",
+     "note": "This short sentence summarises the critics' position; questions about paragraph purpose often depend on sentences like this."
+    },
+    {
+     "para": 7,
+     "text": "As AI makes attacks cheaper and faster, the question is no longer whether governments will be targeted, but whether they can respond as quickly as their attackers.",
+     "kind": "Critical thinking",
+     "note": "The “no longer … but …” structure shifts the question from whether attacks happen to how fast governments respond."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 7,
+     "q": "The word “abstract” in paragraph 7 is closest in meaning to",
+     "opts": [
+      "distant from real, everyday life",
+      "summarised in a short form",
+      "hidden from public view",
+      "designed in an artistic style"
+     ],
+     "a": 0,
+     "why": "The paragraph says the arguments are “not abstract” because a closed website can mean a missed rent payment, so “abstract” means theoretical and far from real life.",
+     "evidence": "these arguments are not abstract",
+     "optWhy": [
+      "Correct. “Not abstract” is explained by the next sentence: a closed website “can mean a missed rent payment”. So the arguments are real and practical, not distant from everyday life.",
+      "Wrong (another meaning of the word). As a noun, an abstract is a short summary of a paper, but here it is an adjective describing arguments, and the paragraph is about real effects, not length.",
+      "Wrong (not supported). Nothing in paragraph 7 is about secrecy; the arguments are discussed openly in paragraphs 5 and 6.",
+      "Wrong (another meaning of the word). Abstract art uses shapes instead of realistic images, but the sentence is about arguments and their effect on people, not about art."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "For the people involved, these arguments are not abstract.",
+       "hl": "not abstract"
+      },
+      {
+       "para": 7,
+       "text": "Unemployment insurance exists for moments when someone has suddenly lost their income, and a closed website can mean a missed rent payment.",
+       "hl": "a closed website can mean a missed rent payment"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 7 says the arguments are “not abstract” for the people involved."
+      },
+      {
+       "t": "Use the next sentence",
+       "x": "The example of a missed rent payment shows that the arguments have real, everyday effects."
+      },
+      {
+       "t": "Reject other meanings",
+       "x": "“Summary” and “artistic” are other meanings of abstract that do not fit arguments here."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, which of the following suggested that criminals might be trying to steal benefit payments?",
+     "opts": [
+      "Websites in six states were either shut down or restricted",
+      "Many people were told to apply for benefits by telephone",
+      "Contact and bank details on existing claims changed unusually often",
+      "Many new claims came from people who had recently lost jobs"
+     ],
+     "a": 2,
+     "why": "The paragraph says changes to email addresses and bank details were “a sign that criminals may have been trying to redirect payments into their own accounts”.",
+     "evidence": "Others saw an unusual number of changes to the email addresses and bank details attached to existing claims, a sign that criminals may have been trying to redirect payments into their own accounts",
+     "optWhy": [
+      "Wrong (true but not the question). Six websites were “down or restricted”, but that was a result of the attacks, not the sign of stealing that the question asks about.",
+      "Wrong (true but not the question). Applying “by telephone instead” was the states' response, not a sign that payments were being stolen.",
+      "Correct. “an unusual number of changes to the email addresses and bank details” = “contact and bank details … changed unusually often”, and the text calls this “a sign that criminals may have been trying to redirect payments”.",
+      "Wrong (detail swapped). The claims were filed “under the names of people who had died”, not by people who had recently lost jobs."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Others saw an unusual number of changes to the email addresses and bank details attached to existing claims, a sign that criminals may have been trying to redirect payments into their own accounts.",
+       "hl": "a sign that criminals may have been trying to redirect payments"
+      },
+      {
+       "para": 2,
+       "text": "Some states noticed a sudden rise in claims filed under the names of people who had died.",
+       "hl": "people who had died"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Scan for the key idea",
+       "x": "Look for words linked to stealing payments, such as “criminals” and “redirect payments”."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "“Changes to the email addresses and bank details” matches “contact and bank details changed”."
+      },
+      {
+       "t": "Rule out the rest",
+       "x": "Closures and telephone applications were consequences, and the false claims used names of the dead."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, all of the following are true EXCEPT:",
+     "opts": [
+      "An intruder viewed personal records of about 2,400 people in South Carolina.",
+      "Bank account details of 112 New Jersey residents were taken by attackers.",
+      "Arizona had to process an earlier payroll again after the CGI shutdown.",
+      "A software weakness linked to the South Carolina breach has been repaired."
+     ],
+     "a": 1,
+     "why": "New Jersey said the personal information of 112 people was exposed, but “no bank account details were taken”.",
+     "evidence": "said the personal information of 112 people had been exposed, although no bank account details were taken",
+     "optWhy": [
+      "Wrong (this is true). The text says the intruder “viewed the full names, partial Social Security numbers and wage records of about 2,400 people”.",
+      "Correct. This is the false statement: the personal information of 112 people was exposed, “although no bank account details were taken”.",
+      "Wrong (this is true). “Arizona had to rerun its payroll from two weeks earlier” = processed an earlier payroll again.",
+      "Wrong (this is true). The company “has since repaired a previously unknown weakness in its software”."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "New Jersey, which handles roughly 500,000 claims a year, said the personal information of 112 people had been exposed, although no bank account details were taken.",
+       "hl": "no bank account details were taken"
+      },
+      {
+       "para": 3,
+       "text": "In South Carolina, an intruder reached a tax system used by employers and viewed the full names, partial Social Security numbers and wage records of about 2,400 people; the company that runs the system has since repaired a previously unknown weakness in its software.",
+       "hl": "repaired a previously unknown weakness"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Check each option",
+       "x": "Find each number or place from the options in paragraph 3: 2,400, 112, Arizona, South Carolina."
+      },
+      {
+       "t": "Read the full sentence",
+       "x": "The New Jersey sentence ends with “although no bank account details were taken”."
+      },
+      {
+       "t": "Choose the false one",
+       "x": "Three options match the text; the one about stolen bank details contradicts it."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about Michigan and Wyoming?",
+     "opts": [
+      "They were not targeted by the attackers at any point.",
+      "They had recently replaced all of their older computer systems.",
+      "They did not use any payment systems run by CGI.",
+      "Their experience suggests strong defences can limit an attack's damage."
+     ],
+     "a": 3,
+     "why": "Critics use Michigan and Wyoming as an example: they “detected attacks, dealt with them and kept their websites running”, which suggests that good defence works.",
+     "evidence": "They point to Michigan and Wyoming, which detected attacks, dealt with them and kept their websites running",
+     "optWhy": [
+      "Wrong (contradicts the text). The two states “detected attacks”, so they were targeted.",
+      "Wrong (not supported). The next sentence speaks of protecting “ageing systems” with good monitoring, which suggests their systems were not all new.",
+      "Wrong (contradicts another paragraph). Paragraph 3 lists Michigan and Wyoming among the states where CGI “shut down systems”.",
+      "Correct. Critics “point to” these states, which “detected attacks, dealt with them and kept their websites running”, as evidence that “the real lesson lies in defence”."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "They point to Michigan and Wyoming, which detected attacks, dealt with them and kept their websites running.",
+       "hl": "detected attacks, dealt with them and kept their websites running"
+      },
+      {
+       "para": 6,
+       "text": "If some states can protect ageing systems with good monitoring, critics argue, the priority should be modernising software and training staff rather than passing laws aimed at the technology itself.",
+       "hl": "protect ageing systems with good monitoring"
+      },
+      {
+       "para": 3,
+       "text": "At the same time, CGI, a Canadian technology company that processes payments for several state governments, reported a cybersecurity incident and shut down systems in Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming.",
+       "hl": "Michigan and Wyoming"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the example",
+       "x": "Paragraph 6 mentions Michigan and Wyoming right after “the real lesson lies in defence”."
+      },
+      {
+       "t": "Ask why they are mentioned",
+       "x": "They are evidence for the critics: they were attacked but kept their websites running."
+      },
+      {
+       "t": "Check other paragraphs",
+       "x": "Paragraph 3 shows they did use CGI, and “ageing systems” rules out brand-new computers."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention that “federal law requires every state to run one” in paragraph 5?",
+     "opts": [
+      "To explain why several states decided to close their unemployment websites",
+      "To support the view that states deserve national help with systems they must operate",
+      "To show that the federal government caused the weaknesses that attackers used",
+      "To criticise states that failed to obey federal rules about protecting computers"
+     ],
+     "a": 1,
+     "why": "Supporters of Moore's view use this fact to argue that, because states are required to run these systems but must protect them alone, national rules and funding are fair.",
+     "evidence": "federal law requires every state to run one, yet each state must largely protect its own computers",
+     "optWhy": [
+      "Wrong (true but not the purpose). Websites were closed in paragraph 2, but the legal requirement is used in an argument for national help, not to explain closures.",
+      "Correct. The fact supports Moore's supporters: states must run the systems (“are not optional”), “yet each state must largely protect its own computers”, so national rules and shared funding seem fair.",
+      "Wrong (too extreme). The text never blames the federal government for the weaknesses; nobody yet knows who is responsible.",
+      "Wrong (not mentioned). No federal cybersecurity rules are mentioned, and states are not criticised in this paragraph."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Supporters of this view point out that unemployment systems are not optional: federal law requires every state to run one, yet each state must largely protect its own computers.",
+       "hl": "federal law requires every state to run one"
+      },
+      {
+       "para": 5,
+       "text": "Without national rules and shared funding, they say, poorer states will always be easier targets.",
+       "hl": "national rules and shared funding"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify whose argument it is",
+       "x": "The phrase comes after “Supporters of this view”, so it supports Moore's call for national help."
+      },
+      {
+       "t": "Follow the logic",
+       "x": "States must run the systems but protect them alone, so they need shared rules and money."
+      },
+      {
+       "t": "Reject extreme choices",
+       "x": "The paragraph neither blames Washington for the attacks nor criticises states."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Outsourcing is debated because a big firm offers affordable expertise but lets one flaw affect many states.",
+      "Because CGI is such a large company, it cannot afford to hire enough experts to protect every state.",
+      "States that hire outside companies avoid the weaknesses that would otherwise spread between them.",
+      "Most states now agree that outsourcing costs too much and should be replaced by their own experts."
+     ],
+     "a": 0,
+     "why": "The sentence gives both sides of the outsourcing debate: a benefit (expertise states could not afford alone) and a risk (one weakness can spread to many states).",
+     "evidence": "hiring a large company such as CGI gives states expertise they could not afford alone, but it also means that a single weakness can spread to many states at once",
+     "optWhy": [
+      "Correct. It keeps the debate, the benefit (“expertise they could not afford alone”) and the risk (“a single weakness can spread to many states at once”).",
+      "Wrong (detail swapped). In the text it is the states, not CGI, that could not afford expertise alone.",
+      "Wrong (opposite). The sentence says outsourcing means a weakness “can spread to many states”, not that it prevents this.",
+      "Wrong (not mentioned). The text describes a debate; it does not say most states have reached an agreement."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "There is also a debate about outsourcing: hiring a large company such as CGI gives states expertise they could not afford alone, but it also means that a single weakness can spread to many states at once.",
+       "hl": "a single weakness can spread to many states at once"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Topic: a debate about outsourcing; benefit: expertise; risk: one weakness spreads."
+      },
+      {
+       "t": "Check both halves",
+       "x": "The right answer must keep both the benefit and the risk linked by “but”."
+      },
+      {
+       "t": "Watch for swaps",
+       "x": "Reject options that change who cannot afford experts or reverse the risk."
+      }
+     ],
+     "highlight": "There is also a debate about outsourcing: hiring a large company such as CGI gives states expertise they could not afford alone, but it also means that a single weakness can spread to many states at once."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261212-1-k1",
+     "tag": "First emergency",
+     "fact": "Maryland became the first US state to declare an emergency over cyberattacks.",
+     "q": "What made Maryland's decision unusual?",
+     "opts": [
+      "It was the first state to declare a cyber emergency",
+      "It closed all of its government websites",
+      "It arrested the hackers"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261212-1-k2",
+     "tag": "Scale",
+     "fact": "At least 17 states were affected by attacks on unemployment websites that began on 4 December.",
+     "q": "How many states were affected, according to an official?",
+     "opts": [
+      "At least 7",
+      "At least 17",
+      "All 50"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261212-1-k3",
+     "tag": "Warning signs",
+     "fact": "Signs of attack included claims in the names of dead people and unusual changes to bank details.",
+     "q": "Which was a warning sign of the attacks?",
+     "opts": [
+      "Changes to bank details on claims",
+      "A fall in the number of claims",
+      "Websites becoming faster"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261212-1-k4",
+     "tag": "AI's role",
+     "fact": "Investigators believe AI tools helped in at least some of the breaches.",
+     "q": "What do investigators believe about AI?",
+     "opts": [
+      "It caused every breach",
+      "It played no part",
+      "It helped in some breaches"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261212-1-k5",
+     "tag": "Two views",
+     "fact": "Moore wants national AI rules, while critics say the real lesson lies in better defence.",
+     "q": "What do the critics think matters most?",
+     "opts": [
+      "Better defence",
+      "Banning AI tools",
+      "Closing websites"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Cyberattacks on states",
+    "question": "Regulate AI or build better defences?",
+    "branches": [
+     {
+      "title": "What happened",
+      "paras": "1–2",
+      "blanks": [
+       "at least 17 states affected",
+       "claims under names of the dead"
+      ],
+      "kps": [
+       "n20261212-1-k1",
+       "n20261212-1-k2",
+       "n20261212-1-k3"
+      ]
+     },
+     {
+      "title": "The damage",
+      "paras": "3",
+      "blanks": [
+       "about 2,400 people in South Carolina",
+       "Arizona reran an old payroll"
+      ],
+      "kps": []
+     },
+     {
+      "title": "AI and investigation",
+      "paras": "4",
+      "blanks": [
+       "AI helped some breaches",
+       "federal criminal investigation"
+      ],
+      "kps": [
+       "n20261212-1-k4"
+      ]
+     },
+     {
+      "title": "The debate",
+      "paras": "5–7",
+      "blanks": [
+       "national rules and shared funding",
+       "the real lesson lies in defence"
+      ],
+      "kps": [
+       "n20261212-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "hackers arrested in Canada",
+     "no state kept its website running"
+    ]
+   },
+   "summary": {
+    "intro": "Maryland has declared an emergency after attacks on unemployment websites in at least 17 states.",
+    "model": "Attacks on unemployment websites, possibly helped by AI, have disrupted services and exposed personal data in several states. However, while Maryland's governor wants national AI rules and funding, critics argue that better defences matter more, because foreign criminals ignore such laws.",
+    "options": [
+     {
+      "t": "Attacks on unemployment systems disrupted services in many states and exposed some people's personal data.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "Paragraphs 1–3 describe the scale and the damage of the attacks.",
+      "evidence": "Some of the damage is already clear."
+     },
+     {
+      "t": "Officials suspect AI helped the attackers, but the people responsible have not been identified.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Paragraph 4 explains AI's suspected role and the unanswered questions.",
+      "evidence": "Nobody yet knows who is responsible"
+     },
+     {
+      "t": "People disagree about whether national AI rules or stronger defences offer the better protection.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "Paragraphs 5–6 present the two sides of the debate.",
+      "evidence": "Others doubt that new AI laws would make much difference."
+     },
+     {
+      "t": "New Jersey handles roughly half a million claims every year.",
+      "ok": false,
+      "type": "detail",
+      "para": 3,
+      "why": "True, but it is a minor detail, not a main idea.",
+      "evidence": "New Jersey, which handles roughly 500,000 claims a year"
+     },
+     {
+      "t": "Police in Canada have arrested a group of hackers linked to the attacks.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "No arrests are mentioned; the article says nobody knows who is responsible.",
+      "evidence": ""
+     },
+     {
+      "t": "Every state managed to keep its unemployment website running during the attacks.",
+      "ok": false,
+      "type": "contra",
+      "para": 2,
+      "why": "This contradicts the text: websites in several states were down or restricted.",
+      "evidence": "were either down or restricted"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think governments should keep important services, such as benefit payments, on paper or by telephone as a backup, even though online systems are cheaper. Others think everything should move online. Which view do you agree with, and why?",
+    "hint": "State your view; give one reason (for example, people who lose income cannot wait for a website to be fixed); use a detail from the passage such as Kansas being unable to process new claims; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we are discussing the cyberattacks on US unemployment websites. Officials believe AI tools helped the attackers. Maryland's governor wants the federal government to regulate AI, but critics argue that criminals abroad will ignore such laws and that governments should focus on improving their own defences. Which approach do you think is more important, and why?\nMia: “I support national AI rules. If AI companies had to build stronger safety checks into their tools, it would be much harder for criminals to automate attacks. Leaving each state to defend itself is unfair to poorer states.”\nDaniel: “I disagree. Hackers can download AI tools from anywhere, so laws in one country will not stop them. Michigan and Wyoming show that good monitoring works, so money should go into modern systems and trained staff.”",
+    "steps": [
+     "State your opinion clearly in the first sentence.",
+     "Support it with one specific fact from the passage.",
+     "Respond to Mia or Daniel by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  },
+  {
+   "id": "n20261212-2",
+   "topic": "Health",
+   "title": "Doctors and AI Read Brain Scans Better Together",
+   "dek": "A London study found that radiologists and AI each improved when they checked the other's work, which challenges the idea that the future is a choice between people and machines.",
+   "sources": [
+    {
+     "name": "Medical Xpress, 10 December 2026",
+     "url": "https://medicalxpress.com/news/2026-12-ai-radiologists.html"
+    },
+    {
+     "name": "Ruffle, Nachev et al., preprint (arXiv 2512.19707)",
+     "url": "https://arxiv.org/abs/2512.19707v1"
+    },
+    {
+     "name": "News Minimalist summary, 10 December 2026",
+     "url": "https://www.newsminimalist.com/articles/ai-and-radiologists-improve-brain-tumor-diagnosis-when-working-together-01c14c1e"
+    }
+   ],
+   "paras": [
+    "When doctors suspect that a patient has a brain tumour, one of the most important tests is a magnetic resonance imaging (MRI) scan. Often, the patient also receives an injection of a contrast agent, usually a substance based on the metal gadolinium, which makes parts of a tumour “light up” on the images. Whether a tumour lights up, or “enhances”, tells doctors a great deal: enhancement often means that the tumour has damaged the barrier that normally protects the brain, which can be a sign of a more aggressive disease. However, injections take extra time and are not suitable for every patient. A team led by researchers at University College London (UCL) therefore asked a practical question: could doctors and AI predict enhancement from an ordinary scan, and would they do it better together?",
+    "The study, published in the journal Nature Communications, involved 11 consultant radiologists, senior doctors who specialise in reading medical images, from six London hospitals. They examined 564 brain tumour scans drawn from ten collections of data in the United Kingdom, the United States, the Netherlands and Nigeria. For each case, a radiologist looked only at the standard images taken before any contrast agent was given, decided whether the tumour would enhance, and rated how confident they felt. The images showing the real result were hidden, so every answer could later be checked.",
+    "The researchers compared four arrangements: radiologists working alone, radiologists shown the AI's prediction as an overlay on the scan, the AI working alone, and the AI given the radiologist's judgement as an extra input. Most studies of medical AI test only one direction of help, in which a machine advises a human. The UCL team, led by Dr James Ruffle and Professor Parashkev Nachev, wanted to know whether help could also flow the other way.",
+    "It could, in both directions. With AI support, eight of the 11 radiologists became more accurate, and the group's balanced accuracy, a measure that gives equal weight to both kinds of mistake, rose from about 70 percent to about 74 percent. The doctors also worked faster: the average time per case fell from 45.6 to 30.6 seconds, a reduction of roughly one third. Meanwhile, the AI, which was already more accurate than the doctors on its own at about 82 percent, improved to about 84 percent when it received the radiologists' input. In fact, the best overall result came from the AI supported by a human.",
+    "Perhaps the most striking finding concerned confidence rather than accuracy. On its own, the AI was completely sure of itself even when it was wrong: it gave its highest confidence rating to every incorrect prediction. When it received human input, it became more cautious in the cases where caution was justified. The doctors changed too. Working alone, only two of the 11 radiologists were well calibrated, meaning that their confidence matched how often they were actually right; with AI support, eight were. In medicine, knowing when you might be wrong matters almost as much as being right, because an uncertain doctor can order another test or ask a colleague.",
+    "Supporters of AI in hospitals see the study as strong evidence for partnership rather than replacement. Health systems in many countries face long waiting lists and a shortage of radiologists, so a tool that cuts reading time by a third without reducing quality could help many patients. The results also suggest a reassuring role for human experts: instead of being pushed aside, they make the machine safer. The researchers stress that final clinical decisions will remain with accountable human doctors.",
+    "Yet the findings also raise difficult questions. Since the AI on its own was more accurate than the doctors, with or without its help, some may ask whether doctors need to be involved at all; others reply that an overconfident machine is dangerous precisely because it cannot recognise its own mistakes. There are practical concerns as well. The study took place under controlled conditions, with each radiologist reporting 100 cases, and real hospitals are busier and messier. Doctors who rely on AI every day could also slowly lose skills, a risk often called “deskilling”. Finally, a system that learns from human input could absorb human errors as easily as human wisdom. For now, the study offers an encouraging message: the best results came not from choosing between people and machines, but from making each one check the other."
+   ],
+   "words": [
+    {
+     "w": "contrast agent",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈkɒntrɑːst ˌeɪdʒənt/",
+     "syl": [
+      "con",
+      "trast",
+      "a",
+      "gent"
+     ],
+     "def": "a substance given to a patient so that parts of the body show up more clearly in a scan",
+     "ex": "The nurse injected a contrast agent before the second scan.",
+     "forms": []
+    },
+    {
+     "w": "aggressive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/əˈɡresɪv/",
+     "syl": [
+      "ag",
+      "gres",
+      "sive"
+     ],
+     "def": "(of a disease) growing or spreading quickly",
+     "ex": "The doctors chose a strong treatment because the cancer was aggressive.",
+     "forms": [
+      {
+       "w": "aggression",
+       "pos": "noun",
+       "ex": "The dog showed no aggression towards the children."
+      },
+      {
+       "w": "aggressively",
+       "pos": "adverb",
+       "ex": "The company aggressively cut its prices."
+      }
+     ]
+    },
+    {
+     "w": "specialise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈspeʃəlaɪz/",
+     "syl": [
+      "spe",
+      "cial",
+      "ise"
+     ],
+     "def": "to concentrate on one particular area of work or study",
+     "ex": "She hopes to specialise in children's medicine.",
+     "forms": [
+      {
+       "w": "specialist",
+       "pos": "noun",
+       "ex": "Your doctor may send you to a specialist."
+      },
+      {
+       "w": "specialisation",
+       "pos": "noun",
+       "ex": "Early specialisation can limit a student's choices."
+      }
+     ]
+    },
+    {
+     "w": "overlay",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈəʊvəleɪ/",
+     "syl": [
+      "o",
+      "ver",
+      "lay"
+     ],
+     "def": "an image or layer of information placed on top of another image",
+     "ex": "The map app shows traffic as a coloured overlay on the streets.",
+     "forms": []
+    },
+    {
+     "w": "striking",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈstraɪkɪŋ/",
+     "syl": [
+      "strik",
+      "ing"
+     ],
+     "def": "very noticeable or unusual, so that people pay attention",
+     "ex": "There is a striking difference between the two sets of results.",
+     "forms": [
+      {
+       "w": "strikingly",
+       "pos": "adverb",
+       "ex": "The twins look strikingly similar."
+      }
+     ]
+    },
+    {
+     "w": "justify",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdʒʌstɪfaɪ/",
+     "syl": [
+      "jus",
+      "ti",
+      "fy"
+     ],
+     "def": "to show that a decision or action is right or reasonable",
+     "ex": "Can you justify spending so much money on a new phone?",
+     "forms": [
+      {
+       "w": "justification",
+       "pos": "noun",
+       "ex": "There is no justification for cheating in an exam."
+      },
+      {
+       "w": "unjustified",
+       "pos": "adjective",
+       "ex": "The criticism of the referee was completely unjustified."
+      }
+     ]
+    },
+    {
+     "w": "calibrate",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈkælɪbreɪt/",
+     "syl": [
+      "cal",
+      "i",
+      "brate"
+     ],
+     "def": "to adjust something so that it measures accurately; to match your confidence to how reliable you really are",
+     "ex": "Scientists calibrate their instruments before every experiment.",
+     "forms": [
+      {
+       "w": "calibration",
+       "pos": "noun",
+       "ex": "Poor calibration can make a thermometer give the wrong reading."
+      }
+     ]
+    },
+    {
+     "w": "reassuring",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌriːəˈʃʊərɪŋ/",
+     "syl": [
+      "re",
+      "as",
+      "sur",
+      "ing"
+     ],
+     "def": "making you feel less worried",
+     "ex": "The pilot's calm voice was reassuring during the storm.",
+     "forms": [
+      {
+       "w": "reassure",
+       "pos": "verb",
+       "ex": "The teacher tried to reassure the nervous students."
+      },
+      {
+       "w": "reassurance",
+       "pos": "noun",
+       "ex": "Patients often need reassurance before an operation."
+      }
+     ]
+    },
+    {
+     "w": "accountable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/əˈkaʊntəbl/",
+     "syl": [
+      "ac",
+      "count",
+      "a",
+      "ble"
+     ],
+     "def": "responsible for your decisions and expected to explain them",
+     "ex": "Leaders must be accountable to the people who elected them.",
+     "forms": [
+      {
+       "w": "accountability",
+       "pos": "noun",
+       "ex": "The new rules increase accountability in schools."
+      }
+     ]
+    },
+    {
+     "w": "absorb",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əbˈzɔːb/",
+     "syl": [
+      "ab",
+      "sorb"
+     ],
+     "def": "to take in and keep information, ideas or substances",
+     "ex": "Young children absorb new languages remarkably quickly.",
+     "forms": [
+      {
+       "w": "absorption",
+       "pos": "noun",
+       "ex": "Vitamin D helps the absorption of calcium."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "A team led by researchers at University College London (UCL) therefore asked a practical question: could doctors and AI predict enhancement from an ordinary scan, and would they do it better together?",
+     "kind": "Main idea",
+     "note": "The research question at the end of paragraph 1 tells you what the rest of the passage will answer."
+    },
+    {
+     "para": 3,
+     "text": "Most studies of medical AI test only one direction of help, in which a machine advises a human.",
+     "kind": "Key details",
+     "note": "This background sentence explains what is new about the study: help flowing in both directions."
+    },
+    {
+     "para": 4,
+     "text": "It could, in both directions.",
+     "kind": "Topic sentence",
+     "note": "A short topic sentence answers the question from paragraph 3; the numbers that follow are supporting details."
+    },
+    {
+     "para": 5,
+     "text": "Perhaps the most striking finding concerned confidence rather than accuracy.",
+     "kind": "Topic sentence",
+     "note": "“Rather than” shifts the focus from accuracy to confidence; TOEFL often asks about such contrasts."
+    },
+    {
+     "para": 6,
+     "text": "Supporters of AI in hospitals see the study as strong evidence for partnership rather than replacement.",
+     "kind": "Author's view",
+     "note": "This introduces the supporters' viewpoint; paragraph 7 begins with “Yet”, signalling the opposing concerns."
+    },
+    {
+     "para": 7,
+     "text": "Doctors who rely on AI every day could also slowly lose skills, a risk often called “deskilling”.",
+     "kind": "Critical thinking",
+     "note": "A possible long-term cost of AI; questions about limitations often point to sentences with “could”."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The word “striking” in paragraph 5 is closest in meaning to",
+     "opts": [
+      "hitting with force",
+      "refusing to work",
+      "attractive in appearance",
+      "surprising and noticeable"
+     ],
+     "a": 3,
+     "why": "The finding about confidence is described as the “most striking” because it is unusual and draws attention: the AI was fully confident even when wrong.",
+     "evidence": "Perhaps the most striking finding concerned confidence rather than accuracy",
+     "optWhy": [
+      "Wrong (another meaning of the word). To strike can mean to hit, but a finding cannot hit anything.",
+      "Wrong (another meaning of the word). Workers who are striking refuse to work; that meaning does not fit a research finding.",
+      "Wrong (another meaning of the word). A striking person can be good-looking, but the paragraph is about how surprising the result is, not about appearance.",
+      "Correct. “The most striking finding” = the most surprising and noticeable one; the paragraph then describes the unexpected result that the AI was sure of itself “even when it was wrong”."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Perhaps the most striking finding concerned confidence rather than accuracy.",
+       "hl": "most striking finding"
+      },
+      {
+       "para": 5,
+       "text": "On its own, the AI was completely sure of itself even when it was wrong: it gave its highest confidence rating to every incorrect prediction.",
+       "hl": "even when it was wrong"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“Striking” describes a research finding at the start of paragraph 5."
+      },
+      {
+       "t": "Read what follows",
+       "x": "The next sentence gives an unexpected result, so the finding stands out."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Hitting, refusing to work and good-looking are real meanings of “striking”, but none fits a finding."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, how were the radiologists' predictions checked?",
+     "opts": [
+      "The images showing whether each tumour enhanced were kept from them until later.",
+      "Each prediction was compared with the opinion of a second radiologist.",
+      "Every patient received a contrast injection right after each prediction.",
+      "The AI reviewed each answer and corrected the doctors' mistakes."
+     ],
+     "a": 0,
+     "why": "The radiologists saw only the images taken before contrast; the images showing the real result were hidden, so each answer could be checked later.",
+     "evidence": "The images showing the real result were hidden, so every answer could later be checked",
+     "optWhy": [
+      "Correct. “The images showing the real result were hidden, so every answer could later be checked” = images showing whether each tumour enhanced were kept from them until later.",
+      "Wrong (not mentioned). The text says nothing about a second radiologist checking each prediction.",
+      "Wrong (not mentioned). The scans came from existing collections of data; no new injections are described.",
+      "Wrong (detail swapped). Paragraph 3 describes AI help as an overlay in one arrangement, not as a way of checking answers."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The images showing the real result were hidden, so every answer could later be checked.",
+       "hl": "The images showing the real result were hidden"
+      },
+      {
+       "para": 2,
+       "text": "For each case, a radiologist looked only at the standard images taken before any contrast agent was given, decided whether the tumour would enhance, and rated how confident they felt.",
+       "hl": "only at the standard images taken before any contrast agent was given"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the method",
+       "x": "Paragraph 2 describes what the radiologists saw and did for each case."
+      },
+      {
+       "t": "Find the checking step",
+       "x": "The last sentence explains how answers were checked: the real result was hidden."
+      },
+      {
+       "t": "Eliminate inventions",
+       "x": "There is no second radiologist and no new injection, and AI did not mark the answers."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, which of the following is NOT true?",
+     "opts": [
+      "Most of the radiologists became more accurate when they had AI support.",
+      "Radiologists spent roughly one third less time on each case with AI help.",
+      "Radiologists supported by AI were more accurate than the AI on its own.",
+      "The AI became more accurate when doctors' judgements were added to it."
+     ],
+     "a": 2,
+     "why": "The AI alone scored about 82 percent, while radiologists with AI support reached only about 74 percent, so the AI alone was more accurate.",
+     "evidence": "the AI, which was already more accurate than the doctors on its own at about 82 percent",
+     "optWhy": [
+      "Wrong (this is true). “Eight of the 11 radiologists became more accurate” with AI support, which is most of them.",
+      "Wrong (this is true). Time per case fell “from 45.6 to 30.6 seconds, a reduction of roughly one third”.",
+      "Correct. This is false: AI-supported radiologists reached “about 74 percent”, but the AI on its own was already “at about 82 percent”.",
+      "Wrong (this is true). The AI “improved to about 84 percent when it received the radiologists' input”."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Meanwhile, the AI, which was already more accurate than the doctors on its own at about 82 percent, improved to about 84 percent when it received the radiologists' input.",
+       "hl": "about 82 percent"
+      },
+      {
+       "para": 4,
+       "text": "With AI support, eight of the 11 radiologists became more accurate, and the group's balanced accuracy, a measure that gives equal weight to both kinds of mistake, rose from about 70 percent to about 74 percent.",
+       "hl": "about 74 percent"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the numbers",
+       "x": "Doctors alone about 70%, doctors with AI about 74%, AI alone about 82%, AI with doctors about 84%."
+      },
+      {
+       "t": "Compare carefully",
+       "x": "74% (doctors with AI) is lower than 82% (AI alone)."
+      },
+      {
+       "t": "Pick the false one",
+       "x": "The other three options match the numbers and facts in paragraph 4."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about the AI when it worked alone?",
+     "opts": [
+      "It made more mistakes than the radiologists who worked alone.",
+      "Its confidence ratings gave no warning about which answers were wrong.",
+      "It refused to give any prediction for the most difficult cases.",
+      "It was well calibrated in most of the cases that it examined."
+     ],
+     "a": 1,
+     "why": "Because the AI gave its highest confidence to every wrong prediction, its confidence could not tell doctors which answers to doubt.",
+     "evidence": "it gave its highest confidence rating to every incorrect prediction",
+     "optWhy": [
+      "Wrong (contradicts another paragraph). Paragraph 4 says the AI alone (about 82 percent) was more accurate than the doctors (about 70 percent).",
+      "Correct. If “every incorrect prediction” received the “highest confidence rating”, a high rating could not signal an error, so it gave no warning.",
+      "Wrong (not mentioned). The text never says the AI refused to answer; it says the AI was “completely sure of itself”.",
+      "Wrong (opposite). Being fully confident when wrong is the opposite of being well calibrated."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "On its own, the AI was completely sure of itself even when it was wrong: it gave its highest confidence rating to every incorrect prediction.",
+       "hl": "highest confidence rating to every incorrect prediction"
+      },
+      {
+       "para": 4,
+       "text": "Meanwhile, the AI, which was already more accurate than the doctors on its own at about 82 percent, improved to about 84 percent when it received the radiologists' input.",
+       "hl": "already more accurate than the doctors"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key fact",
+       "x": "Paragraph 5: the AI gave its highest confidence to every incorrect prediction."
+      },
+      {
+       "t": "Draw the logical conclusion",
+       "x": "If wrong answers look just as certain as right ones, confidence cannot warn you."
+      },
+      {
+       "t": "Check against paragraph 4",
+       "x": "The AI was more accurate than doctors, so it did not make more mistakes."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention that “an uncertain doctor can order another test or ask a colleague” in paragraph 5?",
+     "opts": [
+      "To criticise doctors who lack confidence in their own decisions",
+      "To show that the London radiologists often disagreed with each other",
+      "To suggest that hospitals should order extra tests for every patient",
+      "To explain why being aware of possible errors is valuable in medicine"
+     ],
+     "a": 3,
+     "why": "The example explains why knowing when you might be wrong matters: a doctor who recognises uncertainty can take extra steps to avoid a mistake.",
+     "evidence": "knowing when you might be wrong matters almost as much as being right, because an uncertain doctor can order another test or ask a colleague",
+     "optWhy": [
+      "Wrong (opposite). The author presents uncertainty as useful, not as a weakness to criticise.",
+      "Wrong (not mentioned). The paragraph does not discuss disagreements among the radiologists.",
+      "Wrong (too extreme). Extra tests are useful when a doctor is uncertain, not for “every patient”.",
+      "Correct. The clause after “because” explains why “knowing when you might be wrong matters”: awareness of possible error lets a doctor check further."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "In medicine, knowing when you might be wrong matters almost as much as being right, because an uncertain doctor can order another test or ask a colleague.",
+       "hl": "knowing when you might be wrong matters almost as much as being right"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the claim",
+       "x": "The sentence first claims that knowing you might be wrong matters."
+      },
+      {
+       "t": "See the role of “because”",
+       "x": "The mentioned phrase is the reason that supports this claim."
+      },
+      {
+       "t": "Reject distortions",
+       "x": "It does not criticise doctors or call for tests for everyone."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Since radiologists now read scans a third faster, waiting lists in many countries have already become shorter.",
+      "Many countries could cut waiting lists by training a third more radiologists instead of buying new tools.",
+      "With too few radiologists and long waits, a tool that speeds up reading without lowering quality could help patients.",
+      "A tool that lowers the quality of scans by a third could still help hospitals that have long waiting lists."
+     ],
+     "a": 2,
+     "why": "The sentence links a problem (long waits, too few radiologists) to a possible benefit (a faster tool that keeps quality could help patients).",
+     "evidence": "a tool that cuts reading time by a third without reducing quality could help many patients",
+     "optWhy": [
+      "Wrong (changes certainty). The sentence says the tool “could help”; it does not claim waiting lists have already become shorter.",
+      "Wrong (not mentioned). Training more radiologists is not proposed in the sentence.",
+      "Correct. It keeps the cause (“long waiting lists and a shortage of radiologists”) and the result (a faster tool “without reducing quality could help many patients”).",
+      "Wrong (detail swapped). The tool cuts reading time by a third; it does not lower quality, since the text says “without reducing quality”."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Health systems in many countries face long waiting lists and a shortage of radiologists, so a tool that cuts reading time by a third without reducing quality could help many patients.",
+       "hl": "without reducing quality could help many patients"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Problem: long waits and too few radiologists; result after “so”: a faster tool could help."
+      },
+      {
+       "t": "Keep the modal",
+       "x": "“Could help” is a possibility, so reject answers that say it has already happened."
+      },
+      {
+       "t": "Check the numbers",
+       "x": "“A third” refers to reading time, not to quality or to the number of doctors."
+      }
+     ],
+     "highlight": "Health systems in many countries face long waiting lists and a shortage of radiologists, so a tool that cuts reading time by a third without reducing quality could help many patients."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261212-2-k1",
+     "tag": "The task",
+     "fact": "Doctors and AI predicted from ordinary MRI images whether a tumour would light up after a contrast injection.",
+     "q": "What did the doctors and AI have to predict?",
+     "opts": [
+      "Whether a tumour would enhance after contrast",
+      "How old the patient was",
+      "Which hospital the scan came from"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261212-2-k2",
+     "tag": "Study size",
+     "fact": "11 consultant radiologists examined 564 brain tumour scans from four countries.",
+     "q": "How many radiologists took part?",
+     "opts": [
+      "6",
+      "11",
+      "564"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261212-2-k3",
+     "tag": "Two directions",
+     "fact": "Help flowed both ways: AI advised doctors and doctors' judgements were given to the AI.",
+     "q": "What was new about the study?",
+     "opts": [
+      "It used no AI",
+      "It tested help in both directions",
+      "It tested only nurses"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261212-2-k4",
+     "tag": "Faster reading",
+     "fact": "With AI support, time per case fell from 45.6 to 30.6 seconds, about one third less.",
+     "q": "How much faster were doctors with AI?",
+     "opts": [
+      "About one third",
+      "About twice as fast",
+      "No faster"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261212-2-k5",
+     "tag": "Overconfidence",
+     "fact": "Working alone, the AI gave its highest confidence to every wrong prediction.",
+     "q": "What was the AI's weakness when working alone?",
+     "opts": [
+      "It was too slow",
+      "It was too cautious",
+      "It was overconfident when wrong"
+     ],
+     "a": 2
+    }
+   ],
+   "mindmap": {
+    "center": "Doctors plus AI",
+    "question": "Partnership or replacement?",
+    "branches": [
+     {
+      "title": "The question",
+      "paras": "1–2",
+      "blanks": [
+       "predict enhancement from an ordinary scan",
+       "564 brain tumour scans"
+      ],
+      "kps": [
+       "n20261212-2-k1",
+       "n20261212-2-k2"
+      ]
+     },
+     {
+      "title": "Help both ways",
+      "paras": "3–4",
+      "blanks": [
+       "AI given the radiologist's judgement",
+       "about 70 to 74 percent"
+      ],
+      "kps": [
+       "n20261212-2-k3",
+       "n20261212-2-k4"
+      ]
+     },
+     {
+      "title": "Confidence",
+      "paras": "5",
+      "blanks": [
+       "sure of itself when wrong",
+       "eight radiologists well calibrated"
+      ],
+      "kps": [
+       "n20261212-2-k5"
+      ]
+     },
+     {
+      "title": "The debate",
+      "paras": "6–7",
+      "blanks": [
+       "partnership rather than replacement",
+       "risk of deskilling"
+      ],
+      "kps": []
+     }
+    ],
+    "distractors": [
+     "AI replaced the radiologists",
+     "doctors became slower with AI"
+    ]
+   },
+   "summary": {
+    "intro": "A UCL study tested whether radiologists and AI could predict brain tumour enhancement better together.",
+    "model": "Radiologists and AI both became more accurate when each helped the other, and the AI learned to be more cautious. However, while supporters see partnership as the future, critics worry about deskilling and controlled test conditions.",
+    "options": [
+     {
+      "t": "Both the radiologists and the AI performed better when each received the other's help.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Paragraph 4 gives the central result of the study.",
+      "evidence": "It could, in both directions."
+     },
+     {
+      "t": "Working together also made confidence match reality better, for both the AI and the doctors.",
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "why": "Paragraph 5 explains the key finding about confidence and calibration.",
+      "evidence": "Perhaps the most striking finding concerned confidence rather than accuracy."
+     },
+     {
+      "t": "Supporters see the results as a case for partnership, though concerns such as deskilling remain.",
+      "ok": true,
+      "type": "main",
+      "para": 7,
+      "why": "Paragraphs 6–7 present both views of what the study means.",
+      "evidence": "Yet the findings also raise difficult questions."
+     },
+     {
+      "t": "The scans came from data collections in the UK, the US, the Netherlands and Nigeria.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True, but it is a minor detail about the data.",
+      "evidence": "the United Kingdom, the United States, the Netherlands and Nigeria"
+     },
+     {
+      "t": "The hospitals plan to stop using contrast injections for all patients next year.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "No such plan is mentioned in the passage.",
+      "evidence": ""
+     },
+     {
+      "t": "The radiologists became slower when they used the AI's predictions.",
+      "ok": false,
+      "type": "contra",
+      "para": 4,
+      "why": "This contradicts the text: time per case fell by about a third.",
+      "evidence": "a reduction of roughly one third"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some students use AI tools to check their homework before handing it in. Others think students should check their own work first and use AI only afterwards. Which approach do you prefer, and why?",
+    "hint": "State your preference; give one reason (for example, checking your own work first keeps your skills strong); use a detail from the passage such as the doctors becoming better calibrated with AI or the risk of deskilling; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: A new study from University College London found that radiologists and AI were both more accurate when they checked each other's work. Interestingly, the AI on its own was more accurate than the doctors, but it was fully confident even when it was wrong. Should hospitals let AI make some diagnoses on its own, or should a human doctor always make the final decision? Why?\nSophie: “A human should always decide. The AI in the study gave its highest confidence to every wrong answer, which is dangerous. Patients also need someone who can be held responsible if something goes wrong.”\nKevin: “I think AI could decide simple cases alone. It was more accurate than the doctors, and hospitals have long waiting lists. Making doctors check every case wastes time that could be spent on difficult patients.”",
+    "steps": [
+     "State your opinion clearly in the first sentence.",
+     "Support it with one specific fact from the passage.",
+     "Respond to Sophie or Kevin by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_michael"
+  },
+  {
+   "id": "n20261212-3",
+   "topic": "Space",
+   "title": "Building Blocks of Life's Energy Found in Asteroid Bennu Samples",
+   "dek": "Phosphorus molecules that life depends on have been found in rock from an asteroid, but does having the ingredients bring us any closer to explaining how life began?",
+   "sources": [
+    {
+     "name": "University of Arizona News, 11 December 2026",
+     "url": "https://news.arizona.edu/news/bennu-sample-reveals-lifes-phosphorus-chemistry-answering-question-u-scientists-have-pursued"
+    },
+    {
+     "name": "Nature Asia press release, 3 December 2026",
+     "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+    },
+    {
+     "name": "Nature Astronomy, DOI 10.1038/s41550-026-03037-8",
+     "url": "https://doi.org/10.1038/s41550-026-03037-8"
+    }
+   ],
+   "paras": [
+    "Every cell in your body runs on a small molecule called ATP, short for adenosine triphosphate. Its “triphosphate” tail, a chain of three phosphate groups linked together, works like a rechargeable battery: when one phosphate is broken off, energy is released to power everything from muscle movement to thinking. Phosphorus also holds together the backbones of DNA and RNA, the molecules that store genetic information. So when scientists ask how life began, one of the hardest puzzles is where the right kinds of phosphorus chemistry came from. Two new studies of samples from the asteroid Bennu suggest that part of the answer may lie in space.",
+    "The samples were collected by NASA's OSIRIS-REx spacecraft, a mission led by the University of Arizona, which brought 121.6 grams of rock and dust back to Earth in 2023. Earlier analyses had already found a remarkable collection of ingredients in this material: 14 of the 20 amino acids that living things use to build proteins, all five of the bases used in DNA and RNA, and sugars including ribose and glucose. What had been missing was phosphorus in the forms that biology actually uses.",
+    "The new papers fill that gap. In the journal Nature Astronomy, a team led by Hiroshi Naraoka of the Japan Aerospace Exploration Agency (JAXA) reports the detection of triphosphate, the same three-phosphate chain found in ATP, as well as longer chains of up to seven phosphates. In a second paper, published in Nature, a team led by Yuta Hirakawa, now at the Japan Agency for Marine-Earth Science and Technology (JAMSTEC), describes small organic molecules called phosphoesters, in which carbon is linked to phosphorus through an oxygen atom. On Earth, this carbon–oxygen–phosphorus bond forms the backbone of DNA and RNA and helps build cell membranes. Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth. ATP itself, however, was not detected.",
+    "How could such molecules form on a lifeless rock? Bennu is thought to be a fragment of a larger “parent body” that was broken apart long ago. Salt minerals in the samples, including phosphates containing sodium and magnesium, suggest that this parent body once held salty water, or brine. Both teams propose that as phosphate-rich fluids evaporated, the concentrated chemicals reacted to produce the chains and phosphoesters. In laboratory tests, Hirakawa's team showed that heating solutions of phosphate and methanol could produce one of the molecules they found, supporting the idea that no living things were needed.",
+    "For Dante Lauretta, the planetary scientist who led the sample analysis, the result is personal. As a graduate student in the 1990s, he heated slices of meteorite and noticed phosphorus gathering at the edges of the metal. He later encouraged his own student, Matthew Pasek, to test what happens when a phosphorus-rich meteorite mineral called schreibersite corrodes in water; it released reactive phosphorus compounds, including triphosphate. Lauretta calls the new finding “the biggest discovery of the mission”, arguing that Bennu now provides the complete set of ingredients needed to make RNA, which many scientists think was the first molecule of life.",
+    "Not everyone draws such a hopeful conclusion. Daniel Glavin of NASA's Goddard Space Flight Center, a co-author, has suggested that liquid brine may have existed in Bennu's parent body for only about three million years, perhaps too short a time for chemistry to move further towards life, and a collision may have ended the process early. Other scientists emphasise the difference between ingredients and a living thing: a kitchen full of flour, eggs and sugar is not a cake. The proposed way the compounds formed has not yet been proven, either. In addition, the two routes studied over the years, evaporation on Bennu and the corrosion of meteorites in water, are competing explanations rather than one settled story.",
+    "Even so, the discovery changes the debate. If asteroids could make the phosphorus compounds that life depends on, then the early Earth, which was bombarded by such objects, may have received a steady delivery of useful chemistry from space. Naraoka thinks that such phosphate chains were probably common wherever there was water before life existed, including on early Earth and Mars, so similar brines elsewhere in the solar system could be promising places to search. Bennu does not tell us how life started, but it suggests that nature makes the raw materials of life more easily than scientists once believed."
+   ],
+   "words": [
+    {
+     "w": "phosphate",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈfɒsfeɪt/",
+     "syl": [
+      "phos",
+      "phate"
+     ],
+     "def": "a chemical compound containing phosphorus and oxygen, important to all living things",
+     "ex": "Farmers add phosphate to the soil to help crops grow.",
+     "forms": [
+      {
+       "w": "phosphorus",
+       "pos": "noun",
+       "ex": "Bones, teeth and DNA all contain phosphorus."
+      }
+     ]
+    },
+    {
+     "w": "remarkable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/rɪˈmɑːkəbl/",
+     "syl": [
+      "re",
+      "mark",
+      "a",
+      "ble"
+     ],
+     "def": "unusual or surprising in a way that makes people notice",
+     "ex": "The young pianist gave a remarkable performance.",
+     "forms": [
+      {
+       "w": "remarkably",
+       "pos": "adverb",
+       "ex": "She stayed remarkably calm during the interview."
+      }
+     ]
+    },
+    {
+     "w": "detection",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/dɪˈtekʃn/",
+     "syl": [
+      "de",
+      "tec",
+      "tion"
+     ],
+     "def": "the act of noticing or discovering something that is hard to see",
+     "ex": "Early detection of the disease can save lives.",
+     "forms": [
+      {
+       "w": "detect",
+       "pos": "verb",
+       "ex": "Smoke alarms detect fire very quickly."
+      },
+      {
+       "w": "detectable",
+       "pos": "adjective",
+       "ex": "The chemical was barely detectable in the water."
+      }
+     ]
+    },
+    {
+     "w": "fragment",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈfræɡmənt/",
+     "syl": [
+      "frag",
+      "ment"
+     ],
+     "def": "a small piece that has broken off something larger",
+     "ex": "Archaeologists found a fragment of an ancient clay pot.",
+     "forms": [
+      {
+       "w": "fragmented",
+       "pos": "adjective",
+       "ex": "The forest has become fragmented by new roads."
+      }
+     ]
+    },
+    {
+     "w": "propose",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/prəˈpəʊz/",
+     "syl": [
+      "pro",
+      "pose"
+     ],
+     "def": "to suggest an idea or explanation for others to consider",
+     "ex": "The scientists propose a new explanation for the bright spots.",
+     "forms": [
+      {
+       "w": "proposal",
+       "pos": "noun",
+       "ex": "The council rejected the proposal for a new car park."
+      }
+     ]
+    },
+    {
+     "w": "evaporate",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ɪˈvæpəreɪt/",
+     "syl": [
+      "e",
+      "vap",
+      "o",
+      "rate"
+     ],
+     "def": "(of a liquid) to change into gas and disappear",
+     "ex": "Puddles evaporate quickly in the summer sun.",
+     "forms": [
+      {
+       "w": "evaporation",
+       "pos": "noun",
+       "ex": "The evaporation of seawater leaves salt behind."
+      }
+     ]
+    },
+    {
+     "w": "concentrated",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈkɒnsntreɪtɪd/",
+     "syl": [
+      "con",
+      "cen",
+      "trat",
+      "ed"
+     ],
+     "def": "(of a liquid or substance) made stronger because water has been removed",
+     "ex": "Add water to the concentrated juice before you drink it.",
+     "forms": [
+      {
+       "w": "concentration",
+       "pos": "noun",
+       "ex": "The concentration of salt in the Dead Sea is very high."
+      }
+     ]
+    },
+    {
+     "w": "corrode",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/kəˈrəʊd/",
+     "syl": [
+      "cor",
+      "rode"
+     ],
+     "def": "to slowly damage metal or rock by chemical action, for example by water",
+     "ex": "Salt water can corrode the metal body of a car.",
+     "forms": [
+      {
+       "w": "corrosion",
+       "pos": "noun",
+       "ex": "Engineers checked the bridge for signs of corrosion."
+      },
+      {
+       "w": "corrosive",
+       "pos": "adjective",
+       "ex": "Some cleaning products are highly corrosive."
+      }
+     ]
+    },
+    {
+     "w": "emphasise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈemfəsaɪz/",
+     "syl": [
+      "em",
+      "pha",
+      "sise"
+     ],
+     "def": "to give special importance to something",
+     "ex": "The coach likes to emphasise teamwork over individual talent.",
+     "forms": [
+      {
+       "w": "emphasis",
+       "pos": "noun",
+       "ex": "Our school puts great emphasis on reading."
+      }
+     ]
+    },
+    {
+     "w": "bombard",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/bɒmˈbɑːd/",
+     "syl": [
+      "bom",
+      "bard"
+     ],
+     "def": "to hit something many times with objects; to direct a large number of things at someone",
+     "ex": "Reporters bombard the coach with questions after every defeat.",
+     "forms": [
+      {
+       "w": "bombardment",
+       "pos": "noun",
+       "ex": "The heavy bombardment left craters across the Moon's surface."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "So when scientists ask how life began, one of the hardest puzzles is where the right kinds of phosphorus chemistry came from.",
+     "kind": "Main idea",
+     "note": "This sentence states the scientific problem the passage is about; “So” links it to the background on ATP and DNA."
+    },
+    {
+     "para": 2,
+     "text": "What had been missing was phosphorus in the forms that biology actually uses.",
+     "kind": "Topic sentence",
+     "note": "It sets up the gap that the new studies fill; TOEFL often asks why a paragraph ends with a sentence like this."
+    },
+    {
+     "para": 3,
+     "text": "Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth.",
+     "kind": "Key details",
+     "note": "“Neither … nor … ever” marks a first; factual questions frequently test what is new."
+    },
+    {
+     "para": 4,
+     "text": "Both teams propose that as phosphate-rich fluids evaporated, the concentrated chemicals reacted to produce the chains and phosphoesters.",
+     "kind": "Cause → effect",
+     "note": "Evaporation → concentrated chemicals → new molecules: a chain of cause and effect, presented as a proposal, not a proven fact."
+    },
+    {
+     "para": 6,
+     "text": "Not everyone draws such a hopeful conclusion.",
+     "kind": "Topic sentence",
+     "note": "This signals the opposing view; questions about the author's organisation often focus on such turning points."
+    },
+    {
+     "para": 7,
+     "text": "Bennu does not tell us how life started, but it suggests that nature makes the raw materials of life more easily than scientists once believed.",
+     "kind": "Author's view",
+     "note": "The final sentence balances the limits and the importance of the finding, which is the author's overall position."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word “concentrated” in paragraph 4 is closest in meaning to",
+     "opts": [
+      "carefully focused",
+      "made stronger by losing water",
+      "spread across a wide area",
+      "cooled to a low temperature"
+     ],
+     "a": 1,
+     "why": "As the fluids evaporated, the water left and the chemicals became stronger, which is what “concentrated” means here.",
+     "evidence": "as phosphate-rich fluids evaporated, the concentrated chemicals reacted",
+     "optWhy": [
+      "Wrong (another meaning of the word). People concentrate their attention, but chemicals cannot focus; the context is about evaporating fluids.",
+      "Correct. The fluids “evaporated”, so the water disappeared and the chemicals became “concentrated” = made stronger by losing water.",
+      "Wrong (opposite). Concentrated means gathered and strengthened, not spread out.",
+      "Wrong (not supported). Evaporation removes water; nothing in the paragraph is about cooling. In fact, the laboratory test used heating."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Both teams propose that as phosphate-rich fluids evaporated, the concentrated chemicals reacted to produce the chains and phosphoesters.",
+       "hl": "evaporated, the concentrated chemicals reacted"
+      },
+      {
+       "para": 4,
+       "text": "In laboratory tests, Hirakawa's team showed that heating solutions of phosphate and methanol could produce one of the molecules they found, supporting the idea that no living things were needed.",
+       "hl": "heating solutions"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“Concentrated” describes chemicals in fluids that were evaporating."
+      },
+      {
+       "t": "Use the context clue",
+       "x": "When water evaporates, what is left becomes stronger."
+      },
+      {
+       "t": "Reject the other meaning",
+       "x": "“Focused” is the meaning for people's attention, not for chemicals."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what had never been found before in a sample from beyond Earth?",
+     "opts": [
+      "ATP, the molecule that cells use to store energy",
+      "Amino acids that living things use to make proteins",
+      "Sugars such as the ribose and glucose used by cells",
+      "Triphosphate and a carbon–oxygen–phosphorus bond"
+     ],
+     "a": 3,
+     "why": "Paragraph 3 says that neither triphosphate nor the carbon–oxygen–phosphorus bond had ever been found in a sample from beyond Earth.",
+     "evidence": "Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth",
+     "optWhy": [
+      "Wrong (contradicts the text). The last sentence says “ATP itself, however, was not detected”.",
+      "Wrong (detail from another paragraph). Amino acids were found in “earlier analyses” (paragraph 2); the text does not call them a first.",
+      "Wrong (detail from another paragraph). Ribose and glucose were also earlier findings mentioned in paragraph 2.",
+      "Correct. “Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth”, and “this type of bond” is the “carbon–oxygen–phosphorus bond”."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth.",
+       "hl": "had ever been found in a sample from beyond Earth"
+      },
+      {
+       "para": 3,
+       "text": "ATP itself, however, was not detected.",
+       "hl": "ATP itself, however, was not detected"
+      },
+      {
+       "para": 2,
+       "text": "Earlier analyses had already found a remarkable collection of ingredients in this material: 14 of the 20 amino acids that living things use to build proteins, all five of the bases used in DNA and RNA, and sugars including ribose and glucose.",
+       "hl": "Earlier analyses had already found"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the “first ever” sentence",
+       "x": "Look for “never” or “ever” in paragraph 3."
+      },
+      {
+       "t": "Link the reference",
+       "x": "“This type of bond” refers back to the carbon–oxygen–phosphorus bond."
+      },
+      {
+       "t": "Rule out earlier finds",
+       "x": "Amino acids and sugars come from earlier analyses, and ATP was not detected."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 6,
+     "q": "According to paragraph 6, all of the following are reasons to be cautious about the discovery EXCEPT:",
+     "opts": [
+      "The samples might have been polluted after they reached Earth.",
+      "Liquid brine may not have lasted long enough on the parent body.",
+      "Possessing the ingredients of life is not the same as having life.",
+      "The way the compounds formed has not yet been firmly proven."
+     ],
+     "a": 0,
+     "why": "Paragraph 6 mentions the short brine period, the difference between ingredients and life, and the unproven formation route, but not contamination on Earth.",
+     "evidence": "Not everyone draws such a hopeful conclusion",
+     "optWhy": [
+      "Correct. Contamination after the samples reached Earth is never mentioned in paragraph 6.",
+      "Wrong (this is mentioned). Glavin suggests brine existed “for only about three million years, perhaps too short a time”.",
+      "Wrong (this is mentioned). “A kitchen full of flour, eggs and sugar is not a cake” makes exactly this point.",
+      "Wrong (this is mentioned). “The proposed way the compounds formed has not yet been proven, either.”"
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Daniel Glavin of NASA's Goddard Space Flight Center, a co-author, has suggested that liquid brine may have existed in Bennu's parent body for only about three million years, perhaps too short a time for chemistry to move further towards life, and a collision may have ended the process early.",
+       "hl": "only about three million years"
+      },
+      {
+       "para": 6,
+       "text": "Other scientists emphasise the difference between ingredients and a living thing: a kitchen full of flour, eggs and sugar is not a cake.",
+       "hl": "the difference between ingredients and a living thing"
+      },
+      {
+       "para": 6,
+       "text": "The proposed way the compounds formed has not yet been proven, either.",
+       "hl": "has not yet been proven"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the cautions",
+       "x": "Paragraph 6 gives: a short brine period, ingredients are not life, and an unproven formation route."
+      },
+      {
+       "t": "Match each option",
+       "x": "Three options paraphrase these points."
+      },
+      {
+       "t": "Find the missing one",
+       "x": "Contamination on Earth is not mentioned anywhere, so it is the answer."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about Dante Lauretta?",
+     "opts": [
+      "He was the first scientist to discover the mineral schreibersite.",
+      "He believes that the Bennu samples prove life began on an asteroid.",
+      "His interest in phosphorus from meteorites began long before Bennu.",
+      "He disagrees with Matthew Pasek about how phosphorus compounds form."
+     ],
+     "a": 2,
+     "why": "Lauretta studied phosphorus in meteorites as a graduate student in the 1990s, decades before the Bennu results, which is why the result is called “personal”.",
+     "evidence": "As a graduate student in the 1990s, he heated slices of meteorite and noticed phosphorus gathering at the edges of the metal",
+     "optWhy": [
+      "Wrong (not supported). Lauretta encouraged Pasek to test schreibersite; the text never says who discovered the mineral.",
+      "Wrong (too extreme). He says Bennu provides “the complete set of ingredients” for RNA, not proof of where life began.",
+      "Correct. He noticed phosphorus in meteorites “as a graduate student in the 1990s”, long before the new findings, so his interest goes back decades.",
+      "Wrong (not mentioned). Lauretta “encouraged” Pasek; no disagreement is described."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "As a graduate student in the 1990s, he heated slices of meteorite and noticed phosphorus gathering at the edges of the metal.",
+       "hl": "As a graduate student in the 1990s"
+      },
+      {
+       "para": 5,
+       "text": "For Dante Lauretta, the planetary scientist who led the sample analysis, the result is personal.",
+       "hl": "the result is personal"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the opening",
+       "x": "The result is “personal” for Lauretta, so look for the reason."
+      },
+      {
+       "t": "Use the time clue",
+       "x": "“In the 1990s” shows his interest started decades before the Bennu results."
+      },
+      {
+       "t": "Avoid overstatement",
+       "x": "“Ingredients needed to make RNA” is not proof that life began on an asteroid."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention “a kitchen full of flour, eggs and sugar” in paragraph 6?",
+     "opts": [
+      "To show that having the ingredients for something does not mean it exists",
+      "To suggest that the chemistry on Bennu was similar to the process of baking",
+      "To point out that the Bennu samples contained substances also found in food",
+      "To argue that scientists should study simple mixtures before complex ones"
+     ],
+     "a": 0,
+     "why": "The kitchen image illustrates the point that ingredients are not the same as a living thing, just as ingredients are not a cake.",
+     "evidence": "Other scientists emphasise the difference between ingredients and a living thing: a kitchen full of flour, eggs and sugar is not a cake",
+     "optWhy": [
+      "Correct. The comparison follows “the difference between ingredients and a living thing”: ingredients (flour, eggs, sugar) are not the finished product (a cake), just as life's molecules are not life.",
+      "Wrong (too literal). The kitchen is an analogy; the author does not claim that the chemistry resembled baking.",
+      "Wrong (too literal). Sugars were found (paragraph 2), but the kitchen example is about ingredients versus a finished product, not about food.",
+      "Wrong (not mentioned). The paragraph does not recommend any order of research."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Other scientists emphasise the difference between ingredients and a living thing: a kitchen full of flour, eggs and sugar is not a cake.",
+       "hl": "a kitchen full of flour, eggs and sugar is not a cake"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the sentence start",
+       "x": "The kitchen example follows a colon after “the difference between ingredients and a living thing”."
+      },
+      {
+       "t": "Identify the analogy",
+       "x": "Flour, eggs and sugar stand for life's molecules; the cake stands for life."
+      },
+      {
+       "t": "Reject literal readings",
+       "x": "The author is not talking about real food or baking."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Because asteroids often hit the early Earth, they destroyed most of its phosphorus compounds.",
+      "Asteroids produced all of the phosphorus compounds that life on Earth depends on today.",
+      "The early Earth produced useful chemicals, which asteroids then carried away with them into space.",
+      "If asteroids made life's phosphorus compounds, impacts may have kept bringing them to early Earth."
+     ],
+     "a": 3,
+     "why": "The sentence is a condition (if asteroids could make these compounds) and a possible result (the frequently hit early Earth may have kept receiving them).",
+     "evidence": "may have received a steady delivery of useful chemistry from space",
+     "optWhy": [
+      "Wrong (opposite). The sentence says impacts may have delivered useful chemistry, not destroyed it.",
+      "Wrong (too extreme). The original is conditional (“If … could”, “may have”) and does not say “all” compounds came from asteroids.",
+      "Wrong (direction reversed). Chemistry came “from space” to Earth, not from Earth to space.",
+      "Correct. It keeps the condition (“If asteroids could make the phosphorus compounds”) and the hedged result (“may have received a steady delivery”)."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "If asteroids could make the phosphorus compounds that life depends on, then the early Earth, which was bombarded by such objects, may have received a steady delivery of useful chemistry from space.",
+       "hl": "may have received a steady delivery of useful chemistry from space"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the structure",
+       "x": "If … then …: a condition and a possible result."
+      },
+      {
+       "t": "Keep the hedging",
+       "x": "“May have” means possibility, so reject answers with “all” or certainty."
+      },
+      {
+       "t": "Check the direction",
+       "x": "The chemistry travels from space to Earth, not the other way."
+      }
+     ],
+     "highlight": "If asteroids could make the phosphorus compounds that life depends on, then the early Earth, which was bombarded by such objects, may have received a steady delivery of useful chemistry from space."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261212-3-k1",
+     "tag": "ATP",
+     "fact": "ATP's triphosphate tail stores energy that cells release by breaking off a phosphate.",
+     "q": "What does ATP's triphosphate tail do?",
+     "opts": [
+      "Stores genetic information",
+      "Stores and releases energy",
+      "Builds proteins"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261212-3-k2",
+     "tag": "The sample",
+     "fact": "OSIRIS-REx brought 121.6 grams of Bennu rock and dust to Earth in 2023.",
+     "q": "How much material did OSIRIS-REx return?",
+     "opts": [
+      "121.6 grams",
+      "12.16 kilograms",
+      "1.2 grams"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261212-3-k3",
+     "tag": "A first",
+     "fact": "Triphosphate and the carbon–oxygen–phosphorus bond were found beyond Earth for the first time.",
+     "q": "What was found for the first time?",
+     "opts": [
+      "Amino acids",
+      "ATP",
+      "Triphosphate"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261212-3-k4",
+     "tag": "How they formed",
+     "fact": "The molecules probably formed as phosphate-rich brine evaporated on Bennu's parent body.",
+     "q": "How do scientists think the molecules formed?",
+     "opts": [
+      "From living microbes",
+      "As salty water evaporated",
+      "During the trip to Earth"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261212-3-k5",
+     "tag": "Caution",
+     "fact": "Brine may have lasted only about three million years, perhaps too short for chemistry to move towards life.",
+     "q": "Why might Bennu's chemistry have stopped early?",
+     "opts": [
+      "The brine may not have lasted long",
+      "The asteroid was too cold",
+      "ATP destroyed the chains"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Bennu's phosphorus",
+    "question": "Do ingredients explain life's origin?",
+    "branches": [
+     {
+      "title": "Why phosphorus",
+      "paras": "1–2",
+      "blanks": [
+       "works like a rechargeable battery",
+       "121.6 grams of rock and dust"
+      ],
+      "kps": [
+       "n20261212-3-k1",
+       "n20261212-3-k2"
+      ]
+     },
+     {
+      "title": "The findings",
+      "paras": "3",
+      "blanks": [
+       "chains of up to seven phosphates",
+       "ATP itself was not detected"
+      ],
+      "kps": [
+       "n20261212-3-k3"
+      ]
+     },
+     {
+      "title": "How they formed",
+      "paras": "4–5",
+      "blanks": [
+       "phosphate-rich fluids evaporated",
+       "schreibersite corrodes in water"
+      ],
+      "kps": [
+       "n20261212-3-k4"
+      ]
+     },
+     {
+      "title": "Hopes and doubts",
+      "paras": "6–7",
+      "blanks": [
+       "only about three million years",
+       "a steady delivery of useful chemistry"
+      ],
+      "kps": [
+       "n20261212-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "living microbes found on Bennu",
+     "ATP detected in the sample"
+    ]
+   },
+   "summary": {
+    "intro": "Two new studies report phosphorus compounds important to life in samples from the asteroid Bennu.",
+    "model": "Bennu samples contain triphosphate and phosphoesters, which probably formed as salty water evaporated. However, while some scientists see a major step towards explaining life's origins, others stress that ingredients are not life, so the debate continues.",
+    "options": [
+     {
+      "t": "For the first time, life-related phosphorus compounds were found in material from beyond Earth.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "Paragraph 3 presents the central discovery.",
+      "evidence": "The new papers fill that gap."
+     },
+     {
+      "t": "The compounds probably formed without life as salty water evaporated on Bennu's parent body.",
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "why": "Paragraph 4 explains the proposed formation process.",
+      "evidence": "How could such molecules form on a lifeless rock?"
+     },
+     {
+      "t": "Scientists disagree about how much the finding reveals about the origin of life.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "Paragraphs 5–7 present hopeful and cautious views.",
+      "evidence": "Not everyone draws such a hopeful conclusion."
+     },
+     {
+      "t": "Lauretta heated slices of meteorite as a graduate student in the 1990s.",
+      "ok": false,
+      "type": "detail",
+      "para": 5,
+      "why": "True, but it is a minor biographical detail.",
+      "evidence": "As a graduate student in the 1990s, he heated slices of meteorite"
+     },
+     {
+      "t": "NASA plans a second mission to bring back more material from Bennu.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "No future Bennu mission is mentioned.",
+      "evidence": ""
+     },
+     {
+      "t": "The researchers detected ATP itself in the asteroid samples.",
+      "ok": false,
+      "type": "contra",
+      "para": 3,
+      "why": "This contradicts the text, which says ATP was not detected.",
+      "evidence": "ATP itself, however, was not detected."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think scientific research should focus on solving practical problems, such as curing diseases. Others believe research that answers big questions, such as how life began, is equally important. Which view do you agree with, and why?",
+    "hint": "State your view; give one reason (for example, curiosity-driven research often leads to unexpected practical uses); use a detail from the passage such as Lauretta's decades-long work on phosphorus; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Scientists have found phosphorus compounds that life depends on in samples from the asteroid Bennu. Some researchers say this is a major step towards explaining how life began; others point out that ingredients are not life and that the process on Bennu may have stopped early. In your opinion, should space agencies spend more money on missions that search for the origins of life? Why or why not?\nGrace: “Yes. The Bennu mission brought back only 121.6 grams, yet it has changed how we think about life's beginnings. Questions like this inspire young people to study science, and that benefit is hard to measure.”\nLeo: “I'm not convinced. These missions are very expensive, and even the scientists admit the results do not tell us how life started. The money could solve problems on Earth, like disease or climate change, right now.”",
+    "steps": [
+     "State your opinion clearly in the first sentence.",
+     "Support it with one specific fact from the passage.",
+     "Respond to Grace or Leo by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks built on today's stories: word families, key word transformations and a TOEFL Complete the Words paragraph.",
+  "parts": [
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "Maryland's emergency {1} came after hackers attacked unemployment websites in at least 17 states. Older computer systems proved especially {2}, although Michigan and Wyoming spotted the {3} early and kept their websites running. Critics argue that the {4} of software should be a higher priority than new laws. In London, a study of brain scans produced a {5} different result: the AI working alone was more accurate than the doctors, but its total confidence in its wrong answers was completely {6}. When doctors and AI checked each other, the {7} of both improved, while final {8} stayed with human doctors. Finally, the first {9} of triphosphate in an asteroid sample is a {10} step for science, even if ingredients are not the same as life.",
+    "items": [
+     {
+      "n": 1,
+      "stem": "DECLARE",
+      "ans": [
+       "declaration"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "declare (v) · declaration (n) · declared (adj) · undeclared (adj)",
+      "why": "Word family: declare (v) · declaration (n) · declared (adj) · undeclared (adj). After the possessive “Maryland's emergency” we need a noun: declaration."
+     },
+     {
+      "n": 2,
+      "stem": "VULNERABILITY",
+      "ans": [
+       "vulnerable"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "vulnerable (adj) · vulnerability (n) · invulnerable (adj)",
+      "why": "Word family: vulnerable (adj) · vulnerability (n) · invulnerable (adj). After “proved especially” we need an adjective describing the systems: vulnerable."
+     },
+     {
+      "n": 3,
+      "stem": "INTRUDE",
+      "ans": [
+       "intrusion",
+       "intrusions",
+       "intruders",
+       "intruder"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "intrude (v) · intruder (n) · intrusion (n) · intrusive (adj)",
+      "why": "Word family: intrude (v) · intruder (n) · intrusion (n) · intrusive (adj). After “spotted the” we need a noun: the intrusion (the attack) or the intruders (the attackers)."
+     },
+     {
+      "n": 4,
+      "stem": "MODERN",
+      "ans": [
+       "modernisation",
+       "modernization"
+      ],
+      "focus": "Adjective → noun (-isation) · CAE & TOEFL",
+      "family": "modern (adj) · modernise (v) · modernisation (n) · modernity (n)",
+      "why": "Word family: modern (adj) · modernise (v) · modernisation (n) · modernity (n). After “the” and before “of software” we need a noun of process: modernisation."
+     },
+     {
+      "n": 5,
+      "stem": "STRIKING",
+      "ans": [
+       "strikingly"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "strike (v, n) · striking (adj) · strikingly (adv)",
+      "why": "Word family: strike (v, n) · striking (adj) · strikingly (adv). An adverb is needed to modify the adjective “different”: strikingly different."
+     },
+     {
+      "n": 6,
+      "stem": "JUSTIFY",
+      "ans": [
+       "unjustified",
+       "unjustifiable"
+      ],
+      "focus": "Verb → negative adjective (prefix un-) · CAE & TOEFL",
+      "family": "justify (v) · justification (n) · justified (adj) · unjustified (adj) · justifiable (adj)",
+      "why": "Word family: justify (v) · justification (n) · justified (adj) · unjustified (adj) · justifiable (adj). Confidence in wrong answers had no good reason, so we need a negative adjective; the prefix is un-, not in- or dis-."
+     },
+     {
+      "n": 7,
+      "stem": "CALIBRATE",
+      "ans": [
+       "calibration"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "calibrate (v) · calibration (n) · calibrated (adj) · miscalibrated (adj)",
+      "why": "Word family: calibrate (v) · calibration (n) · calibrated (adj) · miscalibrated (adj). After “the” and before “of both” we need a noun: the calibration of both improved."
+     },
+     {
+      "n": 8,
+      "stem": "ACCOUNTABLE",
+      "ans": [
+       "accountability"
+      ],
+      "focus": "Adjective → noun (-ity) · CAE & TOEFL",
+      "family": "accountable (adj) · accountability (n) · unaccountable (adj)",
+      "why": "Word family: accountable (adj) · accountability (n) · unaccountable (adj). After the adjective “final” we need a noun as the subject of “stayed”: accountability."
+     },
+     {
+      "n": 9,
+      "stem": "DETECT",
+      "ans": [
+       "detection"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "detect (v) · detection (n) · detectable (adj) · undetectable (adj) · detector (n)",
+      "why": "Word family: detect (v) · detection (n) · detectable (adj) · undetectable (adj) · detector (n). After “the first” and before “of triphosphate” we need a noun of action: detection, not detector (a device)."
+     },
+     {
+      "n": 10,
+      "stem": "REMARK",
+      "ans": [
+       "remarkable"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "remark (n, v) · remarkable (adj) · remarkably (adv) · unremarkable (adj)",
+      "why": "Word family: remark (n, v) · remarkable (adj) · remarkably (adv) · unremarkable (adj). Between “a” and “step” we need an adjective: a remarkable step."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. Use between two and six words, including the word given.",
+    "items": [
+     {
+      "n": 11,
+      "s1": "No American governor had declared a cyber emergency before Wes Moore did.",
+      "key": "FIRST",
+      "pre": "Wes Moore was",
+      "post": "a cyber emergency.",
+      "ans": [
+       "the first governor to declare",
+       "the first American governor to declare",
+       "the first US governor to declare",
+       "the first governor ever to declare"
+      ],
+      "focus": "“First” + to-infinitive",
+      "why": "“No one had done X before him” = “he was the first (person) to do X”."
+     },
+     {
+      "n": 12,
+      "s1": "Nobody knows yet who is responsible for the attacks.",
+      "key": "KNOWN",
+      "pre": "It",
+      "post": "who is responsible for the attacks.",
+      "ans": [
+       "is not yet known",
+       "isn't yet known",
+       "is still not known",
+       "is not known yet",
+       "isn't known yet"
+      ],
+      "focus": "Impersonal passive",
+      "why": "“Nobody knows” becomes the impersonal passive “It is not (yet) known who …”."
+     },
+     {
+      "n": 13,
+      "s1": "The AI was more accurate than the radiologists.",
+      "key": "AS",
+      "pre": "The radiologists were",
+      "post": "the AI.",
+      "ans": [
+       "not as accurate as",
+       "not so accurate as",
+       "not quite as accurate as",
+       "nowhere near as accurate as"
+      ],
+      "focus": "Comparison: not as … as",
+      "why": "“A is more accurate than B” = “B is not as accurate as A”."
+     },
+     {
+      "n": 14,
+      "s1": "The doctors worked faster when they had support from the AI.",
+      "key": "HELP",
+      "pre": "With the",
+      "post": "worked faster.",
+      "ans": [
+       "help of the AI, the doctors",
+       "help of AI, the doctors",
+       "help of the AI the doctors",
+       "AI's help, the doctors"
+      ],
+      "focus": "Fixed phrase: with the help of",
+      "why": "“When they had support from” can be rephrased as the prepositional phrase “With the help of …”, followed by the subject."
+     },
+     {
+      "n": 15,
+      "s1": "Scientists had never found triphosphate in a sample from space before.",
+      "key": "TIME",
+      "pre": "This is the first",
+      "post": "triphosphate in a sample from space.",
+      "ans": [
+       "time scientists have found",
+       "time that scientists have found",
+       "time scientists have ever found",
+       "time that scientists have ever found"
+      ],
+      "focus": "“The first time” + present perfect",
+      "why": "“Never … before” = “This is the first time (that) … have found”, with the present perfect after “the first time”."
+     },
+     {
+      "n": 16,
+      "s1": "It is possible that a collision ended the chemistry early.",
+      "key": "MAY",
+      "pre": "A collision",
+      "post": "the chemistry early.",
+      "ans": [
+       "may have ended",
+       "may well have ended",
+       "may have stopped",
+       "may have halted"
+      ],
+      "focus": "Modal of past possibility",
+      "why": "Possibility about the past is expressed with “may have” + past participle: may have ended."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "Fill in the missing letters to complete the words in the paragraph.",
+    "text": "This week's stories show why careful checking matters. Hackers atta{17} unemployment websites in many states, and investigators bel{18} that AI helped them. In London, doctors and AI predicted whether tumours would enh{19}; each side became more accu{20} when it checked the other. Meanwhile, samples from the asteroid Bennu contained triphosphate, a chem{21} that cells use to st{22} ene{23}. Scientists think it formed as salty wa{24} evaporated, but they warn that ingre{25} are not the same as li{26}.",
+    "items": [
+     {
+      "n": 17,
+      "word": "attacked",
+      "ans": [
+       "cked",
+       "attacked"
+      ],
+      "focus": "Verb · past tense · TOEFL",
+      "why": "Past-tense verb after the subject “Hackers”: attacked."
+     },
+     {
+      "n": 18,
+      "word": "believe",
+      "ans": [
+       "ieve",
+       "believe"
+      ],
+      "focus": "Verb · present tense · TOEFL",
+      "why": "Present-tense verb after “investigators”, introducing a that-clause: believe."
+     },
+     {
+      "n": 19,
+      "word": "enhance",
+      "ans": [
+       "ance",
+       "enhance"
+      ],
+      "focus": "Verb · base form after would · TOEFL",
+      "why": "After “would” we need a base verb: enhance (light up in the scan)."
+     },
+     {
+      "n": 20,
+      "word": "accurate",
+      "ans": [
+       "rate",
+       "accurate"
+      ],
+      "focus": "Adjective · after more · TOEFL",
+      "why": "“More … when it checked the other” needs an adjective: more accurate."
+     },
+     {
+      "n": 21,
+      "word": "chemical",
+      "ans": [
+       "ical",
+       "chemical"
+      ],
+      "focus": "Noun · after a · TOEFL",
+      "why": "After “a” we need a singular noun for a substance: a chemical."
+     },
+     {
+      "n": 22,
+      "word": "store",
+      "ans": [
+       "ore",
+       "store"
+      ],
+      "focus": "Verb · infinitive · TOEFL",
+      "why": "After “use to” we need a base verb: store energy."
+     },
+     {
+      "n": 23,
+      "word": "energy",
+      "ans": [
+       "rgy",
+       "energy"
+      ],
+      "focus": "Noun · object · TOEFL",
+      "why": "What cells store: energy."
+     },
+     {
+      "n": 24,
+      "word": "water",
+      "ans": [
+       "ter",
+       "water"
+      ],
+      "focus": "Noun · uncountable · TOEFL",
+      "why": "Salty water (brine) evaporated."
+     },
+     {
+      "n": 25,
+      "word": "ingredients",
+      "ans": [
+       "dients",
+       "ingredients"
+      ],
+      "focus": "Noun · plural · TOEFL",
+      "why": "“Are” needs a plural subject: ingredients."
+     },
+     {
+      "n": 26,
+      "word": "life",
+      "ans": [
+       "fe",
+       "life"
+      ],
+      "focus": "Noun · uncountable · TOEFL",
+      "why": "Ingredients are not the same as life itself."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "On Friday, 11 December, Maryland Governor Wes Moore did something no American governor had done before: he declared a state of emergency because of cyberattacks. For a week, hackers had been targeting the websites that people use to apply for unemployment insurance, the money that governments pay to workers who lose their jobs. According to an official who spoke to the Associated Press, the US Department of Labor had been told that at least 17 states were affected. The declaration allows Maryland to adopt new rules immediately, and Moore is sending members of the Maryland National Guard who specialise in cybersecurity to help defend the state's systems.": "audio/2026-12-12/a1-p1.mp3",
+  "The trouble began on 4 December, and it did not look the same everywhere. Some states noticed a sudden rise in claims filed under the names of people who had died. Others saw an unusual number of changes to the email addresses and bank details attached to existing claims, a sign that criminals may have been trying to redirect payments into their own accounts. By Thursday, unemployment websites in Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin were either down or restricted, and many people were told to apply by telephone instead. In Kansas, new claims could not be processed at all until the technical problems were fixed.": "audio/2026-12-12/a1-p2.mp3",
+  "Some of the damage is already clear. In South Carolina, an intruder reached a tax system used by employers and viewed the full names, partial Social Security numbers and wage records of about 2,400 people; the company that runs the system has since repaired a previously unknown weakness in its software. New Jersey, which handles roughly 500,000 claims a year, said the personal information of 112 people had been exposed, although no bank account details were taken. At the same time, CGI, a Canadian technology company that processes payments for several state governments, reported a cybersecurity incident and shut down systems in Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming. Arizona had to rerun its payroll from two weeks earlier, so some state workers may receive the wrong amount.": "audio/2026-12-12/a1-p3.mp3",
+  "What worries officials most is how the attacks were carried out. Investigators believe that artificial intelligence tools helped the attackers in at least some of the breaches. Cybersecurity experts have called the incidents a wake-up call, because AI can help criminals write convincing fake applications, search for weak points in software and repeat an attack across many targets far faster than a human team could. Nobody yet knows who is responsible, where the attacks came from or whether they are connected. The Labor Department is leading a federal criminal investigation, and Labor Secretary Keith Sonderling has urged states to use the department's cybersecurity resources.": "audio/2026-12-12/a1-p4.mp3",
+  "Governor Moore has argued that the problem is too big for individual states to handle alone. He wants the federal government to regulate artificial intelligence, to give states more resources, and to make private companies work more closely with public agencies. Supporters of this view point out that unemployment systems are not optional: federal law requires every state to run one, yet each state must largely protect its own computers. Without national rules and shared funding, they say, poorer states will always be easier targets.": "audio/2026-12-12/a1-p5.mp3",
+  "Others doubt that new AI laws would make much difference. Criminal groups often operate from abroad, beyond the reach of American regulators, and the AI tools they use are widely available. In their view, the real lesson lies in defence. They point to Michigan and Wyoming, which detected attacks, dealt with them and kept their websites running. If some states can protect ageing systems with good monitoring, critics argue, the priority should be modernising software and training staff rather than passing laws aimed at the technology itself. There is also a debate about outsourcing: hiring a large company such as CGI gives states expertise they could not afford alone, but it also means that a single weakness can spread to many states at once.": "audio/2026-12-12/a1-p6.mp3",
+  "For the people involved, these arguments are not abstract. Unemployment insurance exists for moments when someone has suddenly lost their income, and a closed website can mean a missed rent payment. The attacks show that, in a digital society, protecting a government's computers is also a way of protecting its most vulnerable citizens. As AI makes attacks cheaper and faster, the question is no longer whether governments will be targeted, but whether they can respond as quickly as their attackers.": "audio/2026-12-12/a1-p7.mp3",
+  "breach": "audio/2026-12-12/a1-w-breach.mp3",
+  "The company only discovered the breach after customers reported strange payments.": "audio/2026-12-12/a1-ex-breach.mp3",
+  "vulnerable": "audio/2026-12-12/a1-w-vulnerable.mp3",
+  "Old computer systems are often more vulnerable to attack than new ones.": "audio/2026-12-12/a1-ex-vulnerable.mp3",
+  "redirect": "audio/2026-12-12/a1-w-redirect.mp3",
+  "The council decided to redirect money from road building to schools.": "audio/2026-12-12/a1-ex-redirect.mp3",
+  "intruder": "audio/2026-12-12/a1-w-intruder.mp3",
+  "The alarm went off as soon as the intruder opened the window.": "audio/2026-12-12/a1-ex-intruder.mp3",
+  "declaration": "audio/2026-12-12/a1-w-declaration.mp3",
+  "The president's declaration was broadcast on every channel.": "audio/2026-12-12/a1-ex-declaration.mp3",
+  "outsource": "audio/2026-12-12/a1-w-outsource.mp3",
+  "Many small firms outsource their accounting to specialists.": "audio/2026-12-12/a1-ex-outsource.mp3",
+  "modernise": "audio/2026-12-12/a1-w-modernise.mp3",
+  "The city plans to modernise its bus network next year.": "audio/2026-12-12/a1-ex-modernise.mp3",
+  "priority": "audio/2026-12-12/a1-w-priority.mp3",
+  "Safety must be the top priority on any building site.": "audio/2026-12-12/a1-ex-priority.mp3",
+  "abstract": "audio/2026-12-12/a1-w-abstract.mp3",
+  "The idea of fairness can seem abstract until you face an unfair decision.": "audio/2026-12-12/a1-ex-abstract.mp3",
+  "On Friday, 11 December, Maryland Governor Wes Moore did something no American governor had done before: he declared a state of emergency because of cyberattacks.": "audio/2026-12-12/a1-ks1.mp3",
+  "Others saw an unusual number of changes to the email addresses and bank details attached to existing claims, a sign that criminals may have been trying to redirect payments into their own accounts.": "audio/2026-12-12/a1-ks2.mp3",
+  "Investigators believe that artificial intelligence tools helped the attackers in at least some of the breaches.": "audio/2026-12-12/a1-ks3.mp3",
+  "Governor Moore has argued that the problem is too big for individual states to handle alone.": "audio/2026-12-12/a1-ks4.mp3",
+  "In their view, the real lesson lies in defence.": "audio/2026-12-12/a1-ks5.mp3",
+  "As AI makes attacks cheaper and faster, the question is no longer whether governments will be targeted, but whether they can respond as quickly as their attackers.": "audio/2026-12-12/a1-ks6.mp3",
+  "When doctors suspect that a patient has a brain tumour, one of the most important tests is a magnetic resonance imaging (MRI) scan. Often, the patient also receives an injection of a contrast agent, usually a substance based on the metal gadolinium, which makes parts of a tumour “light up” on the images. Whether a tumour lights up, or “enhances”, tells doctors a great deal: enhancement often means that the tumour has damaged the barrier that normally protects the brain, which can be a sign of a more aggressive disease. However, injections take extra time and are not suitable for every patient. A team led by researchers at University College London (UCL) therefore asked a practical question: could doctors and AI predict enhancement from an ordinary scan, and would they do it better together?": "audio/2026-12-12/a2-p1.mp3",
+  "The study, published in the journal Nature Communications, involved 11 consultant radiologists, senior doctors who specialise in reading medical images, from six London hospitals. They examined 564 brain tumour scans drawn from ten collections of data in the United Kingdom, the United States, the Netherlands and Nigeria. For each case, a radiologist looked only at the standard images taken before any contrast agent was given, decided whether the tumour would enhance, and rated how confident they felt. The images showing the real result were hidden, so every answer could later be checked.": "audio/2026-12-12/a2-p2.mp3",
+  "The researchers compared four arrangements: radiologists working alone, radiologists shown the AI's prediction as an overlay on the scan, the AI working alone, and the AI given the radiologist's judgement as an extra input. Most studies of medical AI test only one direction of help, in which a machine advises a human. The UCL team, led by Dr James Ruffle and Professor Parashkev Nachev, wanted to know whether help could also flow the other way.": "audio/2026-12-12/a2-p3.mp3",
+  "It could, in both directions. With AI support, eight of the 11 radiologists became more accurate, and the group's balanced accuracy, a measure that gives equal weight to both kinds of mistake, rose from about 70 percent to about 74 percent. The doctors also worked faster: the average time per case fell from 45.6 to 30.6 seconds, a reduction of roughly one third. Meanwhile, the AI, which was already more accurate than the doctors on its own at about 82 percent, improved to about 84 percent when it received the radiologists' input. In fact, the best overall result came from the AI supported by a human.": "audio/2026-12-12/a2-p4.mp3",
+  "Perhaps the most striking finding concerned confidence rather than accuracy. On its own, the AI was completely sure of itself even when it was wrong: it gave its highest confidence rating to every incorrect prediction. When it received human input, it became more cautious in the cases where caution was justified. The doctors changed too. Working alone, only two of the 11 radiologists were well calibrated, meaning that their confidence matched how often they were actually right; with AI support, eight were. In medicine, knowing when you might be wrong matters almost as much as being right, because an uncertain doctor can order another test or ask a colleague.": "audio/2026-12-12/a2-p5.mp3",
+  "Supporters of AI in hospitals see the study as strong evidence for partnership rather than replacement. Health systems in many countries face long waiting lists and a shortage of radiologists, so a tool that cuts reading time by a third without reducing quality could help many patients. The results also suggest a reassuring role for human experts: instead of being pushed aside, they make the machine safer. The researchers stress that final clinical decisions will remain with accountable human doctors.": "audio/2026-12-12/a2-p6.mp3",
+  "Yet the findings also raise difficult questions. Since the AI on its own was more accurate than the doctors, with or without its help, some may ask whether doctors need to be involved at all; others reply that an overconfident machine is dangerous precisely because it cannot recognise its own mistakes. There are practical concerns as well. The study took place under controlled conditions, with each radiologist reporting 100 cases, and real hospitals are busier and messier. Doctors who rely on AI every day could also slowly lose skills, a risk often called “deskilling”. Finally, a system that learns from human input could absorb human errors as easily as human wisdom. For now, the study offers an encouraging message: the best results came not from choosing between people and machines, but from making each one check the other.": "audio/2026-12-12/a2-p7.mp3",
+  "contrast agent": "audio/2026-12-12/a2-w-contrast-agent.mp3",
+  "The nurse injected a contrast agent before the second scan.": "audio/2026-12-12/a2-ex-contrast-agent.mp3",
+  "aggressive": "audio/2026-12-12/a2-w-aggressive.mp3",
+  "The doctors chose a strong treatment because the cancer was aggressive.": "audio/2026-12-12/a2-ex-aggressive.mp3",
+  "specialise": "audio/2026-12-12/a2-w-specialise.mp3",
+  "She hopes to specialise in children's medicine.": "audio/2026-12-12/a2-ex-specialise.mp3",
+  "overlay": "audio/2026-12-12/a2-w-overlay.mp3",
+  "The map app shows traffic as a coloured overlay on the streets.": "audio/2026-12-12/a2-ex-overlay.mp3",
+  "striking": "audio/2026-12-12/a2-w-striking.mp3",
+  "There is a striking difference between the two sets of results.": "audio/2026-12-12/a2-ex-striking.mp3",
+  "justify": "audio/2026-12-12/a2-w-justify.mp3",
+  "Can you justify spending so much money on a new phone?": "audio/2026-12-12/a2-ex-justify.mp3",
+  "calibrate": "audio/2026-12-12/a2-w-calibrate.mp3",
+  "Scientists calibrate their instruments before every experiment.": "audio/2026-12-12/a2-ex-calibrate.mp3",
+  "reassuring": "audio/2026-12-12/a2-w-reassuring.mp3",
+  "The pilot's calm voice was reassuring during the storm.": "audio/2026-12-12/a2-ex-reassuring.mp3",
+  "accountable": "audio/2026-12-12/a2-w-accountable.mp3",
+  "Leaders must be accountable to the people who elected them.": "audio/2026-12-12/a2-ex-accountable.mp3",
+  "absorb": "audio/2026-12-12/a2-w-absorb.mp3",
+  "Young children absorb new languages remarkably quickly.": "audio/2026-12-12/a2-ex-absorb.mp3",
+  "A team led by researchers at University College London (UCL) therefore asked a practical question: could doctors and AI predict enhancement from an ordinary scan, and would they do it better together?": "audio/2026-12-12/a2-ks1.mp3",
+  "Most studies of medical AI test only one direction of help, in which a machine advises a human.": "audio/2026-12-12/a2-ks2.mp3",
+  "It could, in both directions.": "audio/2026-12-12/a2-ks3.mp3",
+  "Perhaps the most striking finding concerned confidence rather than accuracy.": "audio/2026-12-12/a2-ks4.mp3",
+  "Supporters of AI in hospitals see the study as strong evidence for partnership rather than replacement.": "audio/2026-12-12/a2-ks5.mp3",
+  "Doctors who rely on AI every day could also slowly lose skills, a risk often called “deskilling”.": "audio/2026-12-12/a2-ks6.mp3",
+  "Every cell in your body runs on a small molecule called ATP, short for adenosine triphosphate. Its “triphosphate” tail, a chain of three phosphate groups linked together, works like a rechargeable battery: when one phosphate is broken off, energy is released to power everything from muscle movement to thinking. Phosphorus also holds together the backbones of DNA and RNA, the molecules that store genetic information. So when scientists ask how life began, one of the hardest puzzles is where the right kinds of phosphorus chemistry came from. Two new studies of samples from the asteroid Bennu suggest that part of the answer may lie in space.": "audio/2026-12-12/a3-p1.mp3",
+  "The samples were collected by NASA's OSIRIS-REx spacecraft, a mission led by the University of Arizona, which brought 121.6 grams of rock and dust back to Earth in 2023. Earlier analyses had already found a remarkable collection of ingredients in this material: 14 of the 20 amino acids that living things use to build proteins, all five of the bases used in DNA and RNA, and sugars including ribose and glucose. What had been missing was phosphorus in the forms that biology actually uses.": "audio/2026-12-12/a3-p2.mp3",
+  "The new papers fill that gap. In the journal Nature Astronomy, a team led by Hiroshi Naraoka of the Japan Aerospace Exploration Agency (JAXA) reports the detection of triphosphate, the same three-phosphate chain found in ATP, as well as longer chains of up to seven phosphates. In a second paper, published in Nature, a team led by Yuta Hirakawa, now at the Japan Agency for Marine-Earth Science and Technology (JAMSTEC), describes small organic molecules called phosphoesters, in which carbon is linked to phosphorus through an oxygen atom. On Earth, this carbon–oxygen–phosphorus bond forms the backbone of DNA and RNA and helps build cell membranes. Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth. ATP itself, however, was not detected.": "audio/2026-12-12/a3-p3.mp3",
+  "How could such molecules form on a lifeless rock? Bennu is thought to be a fragment of a larger “parent body” that was broken apart long ago. Salt minerals in the samples, including phosphates containing sodium and magnesium, suggest that this parent body once held salty water, or brine. Both teams propose that as phosphate-rich fluids evaporated, the concentrated chemicals reacted to produce the chains and phosphoesters. In laboratory tests, Hirakawa's team showed that heating solutions of phosphate and methanol could produce one of the molecules they found, supporting the idea that no living things were needed.": "audio/2026-12-12/a3-p4.mp3",
+  "For Dante Lauretta, the planetary scientist who led the sample analysis, the result is personal. As a graduate student in the 1990s, he heated slices of meteorite and noticed phosphorus gathering at the edges of the metal. He later encouraged his own student, Matthew Pasek, to test what happens when a phosphorus-rich meteorite mineral called schreibersite corrodes in water; it released reactive phosphorus compounds, including triphosphate. Lauretta calls the new finding “the biggest discovery of the mission”, arguing that Bennu now provides the complete set of ingredients needed to make RNA, which many scientists think was the first molecule of life.": "audio/2026-12-12/a3-p5.mp3",
+  "Not everyone draws such a hopeful conclusion. Daniel Glavin of NASA's Goddard Space Flight Center, a co-author, has suggested that liquid brine may have existed in Bennu's parent body for only about three million years, perhaps too short a time for chemistry to move further towards life, and a collision may have ended the process early. Other scientists emphasise the difference between ingredients and a living thing: a kitchen full of flour, eggs and sugar is not a cake. The proposed way the compounds formed has not yet been proven, either. In addition, the two routes studied over the years, evaporation on Bennu and the corrosion of meteorites in water, are competing explanations rather than one settled story.": "audio/2026-12-12/a3-p6.mp3",
+  "Even so, the discovery changes the debate. If asteroids could make the phosphorus compounds that life depends on, then the early Earth, which was bombarded by such objects, may have received a steady delivery of useful chemistry from space. Naraoka thinks that such phosphate chains were probably common wherever there was water before life existed, including on early Earth and Mars, so similar brines elsewhere in the solar system could be promising places to search. Bennu does not tell us how life started, but it suggests that nature makes the raw materials of life more easily than scientists once believed.": "audio/2026-12-12/a3-p7.mp3",
+  "phosphate": "audio/2026-12-12/a3-w-phosphate.mp3",
+  "Farmers add phosphate to the soil to help crops grow.": "audio/2026-12-12/a3-ex-phosphate.mp3",
+  "remarkable": "audio/2026-12-12/a3-w-remarkable.mp3",
+  "The young pianist gave a remarkable performance.": "audio/2026-12-12/a3-ex-remarkable.mp3",
+  "detection": "audio/2026-12-12/a3-w-detection.mp3",
+  "Early detection of the disease can save lives.": "audio/2026-12-12/a3-ex-detection.mp3",
+  "fragment": "audio/2026-12-12/a3-w-fragment.mp3",
+  "Archaeologists found a fragment of an ancient clay pot.": "audio/2026-12-12/a3-ex-fragment.mp3",
+  "propose": "audio/2026-12-12/a3-w-propose.mp3",
+  "The scientists propose a new explanation for the bright spots.": "audio/2026-12-12/a3-ex-propose.mp3",
+  "evaporate": "audio/2026-12-12/a3-w-evaporate.mp3",
+  "Puddles evaporate quickly in the summer sun.": "audio/2026-12-12/a3-ex-evaporate.mp3",
+  "concentrated": "audio/2026-12-12/a3-w-concentrated.mp3",
+  "Add water to the concentrated juice before you drink it.": "audio/2026-12-12/a3-ex-concentrated.mp3",
+  "corrode": "audio/2026-12-12/a3-w-corrode.mp3",
+  "Salt water can corrode the metal body of a car.": "audio/2026-12-12/a3-ex-corrode.mp3",
+  "emphasise": "audio/2026-12-12/a3-w-emphasise.mp3",
+  "The coach likes to emphasise teamwork over individual talent.": "audio/2026-12-12/a3-ex-emphasise.mp3",
+  "bombard": "audio/2026-12-12/a3-w-bombard.mp3",
+  "Reporters bombard the coach with questions after every defeat.": "audio/2026-12-12/a3-ex-bombard.mp3",
+  "So when scientists ask how life began, one of the hardest puzzles is where the right kinds of phosphorus chemistry came from.": "audio/2026-12-12/a3-ks1.mp3",
+  "What had been missing was phosphorus in the forms that biology actually uses.": "audio/2026-12-12/a3-ks2.mp3",
+  "Neither triphosphate nor this type of bond had ever been found in a sample from beyond Earth.": "audio/2026-12-12/a3-ks3.mp3",
+  "Both teams propose that as phosphate-rich fluids evaporated, the concentrated chemicals reacted to produce the chains and phosphoesters.": "audio/2026-12-12/a3-ks4.mp3",
+  "Not everyone draws such a hopeful conclusion.": "audio/2026-12-12/a3-ks5.mp3",
+  "Bennu does not tell us how life started, but it suggests that nature makes the raw materials of life more easily than scientists once believed.": "audio/2026-12-12/a3-ks6.mp3"
+ }
+}
