@@ -1,0 +1,2668 @@
+{
+ "date": "2026-12-13",
+ "headline": "Story Bots, a Mystery Rock and Storms at the Equator: When Easy Answers Fail",
+ "teaser": "Does AI make our stories more creative or more alike? How can a rock create a meteor shower? Is a cyclone at the equator a warning or just chance?",
+ "articles": [
+  {
+   "id": "n20261213-1",
+   "topic": "Technology",
+   "title": "Humans + AI Write the Best Stories — Together",
+   "dek": "AI rewrites stories more boldly than people do, but AI-only groups end up sounding alike — so who should be in charge of the story?",
+   "sources": [
+    {
+     "name": "Cornell Chronicle, 9 Dec 2026",
+     "url": "https://news.cornell.edu/node/334034"
+    },
+    {
+     "name": "Goldsmiths, University of London, 9 Dec 2026",
+     "url": "https://gold.ac.uk/news/2026/hybrid-ai-human-societies-could-improve-creativity"
+    },
+    {
+     "name": "ScienceDaily, 11 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    }
+   ],
+   "paras": [
+    "Imagine a game of “telephone” played with stories instead of whispers. One person reads a short tale, rewrites it a little more creatively and passes it on; the next person does the same, round after round. Researchers led by Cornell University used exactly this kind of game to explore a question that matters to every student who has ever opened a chatbot: what happens to creativity when people and artificial intelligence write together? Their answer, published this month in the journal PNAS, is surprisingly balanced. Humans and AI each fell short in their own way, but mixed teams did better than either group alone.",
+    "The experiment began with a seed story only a few sentences long, about a man who discovers his cat playing with his missing house keys. Participants were asked to choose a story written by their “neighbours” in a small online network, “creatively elaborate” on it, and pass the new version along. The process was repeated over 25 rounds. Some networks contained only humans, some contained only AI agents running OpenAI’s GPT-4o, and some mixed the two. In total, 879 people took part in the main experiment, and nearly 600 others later rated how creative the finished stories were.",
+    "On creativity alone, the machines won. The raters judged the AI’s revisions to be more creative than the humans’ versions. Yet the way the AI achieved this was revealing. Human writers tended to keep the heart of the story — the man, the cat and the keys — and make modest changes around it. The AI agents, by contrast, often rewrote the setting entirely, and a surprising number of stories ended up in outer space. Each individual AI story could be bold and original, but as the rounds went on, the AI-only networks drifted towards similar ideas, so their stories became less varied than those produced by the human-only networks.",
+    "This loss of variety, known as homogenization, is what worries the study’s senior author, Nori Jacoby, a psychology professor at Cornell. He described the narrowing of the AI-only networks as a kind of failure, and his concern reaches far beyond a laboratory game. Millions of people now use the same few AI assistants to draft essays, emails and even song lyrics. If all of those users are nudged in the same directions, Jacoby warns, society could lose some of the diversity of thinking on which innovation depends. He called the rapid spread of AI assistants an unfolding global experiment whose collective effects nobody yet understands.",
+    "The mixed networks, however, told a more hopeful story. When humans and AI agents worked in the same network, the results were both highly creative and diverse. The researchers believe the reason lies in the very difference between the two kinds of writers: the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots. Interestingly, people who read AI-written stories went on to produce more varied ideas themselves, even though they did not know which stories had come from a machine. In a related test, mixing two different AI models, GPT and Anthropic’s Claude, also widened the range of ideas.",
+    "Not everyone will read the results in the same way. Supporters of AI in classrooms may see the study as evidence that chatbots can be valuable creative partners rather than shortcuts for cheating. Sceptics can point to the narrowing of the AI-only networks and argue that students who lean too heavily on a single tool risk sounding like everyone else. There are also limits to what one experiment can show. The task involved a single short story, creativity was measured by the judgments of human raters, and most of the AI work was done by one model. Writing a novel or a scientific paper might produce quite different results.",
+    "Still, the study offers a useful way to think about the question. Rather than asking whether AI is “better” or “worse” than humans, it suggests asking how the two can be combined so that each makes up for the other’s weaknesses. Jacoby argues that AI should not simply be designed to behave like people, because the differences between human and machine thinking are exactly what made the mixed teams succeed. For students, the practical lesson may be simple: use AI to generate unexpected ideas, but keep your own voice in charge of the story."
+   ],
+   "words": [
+    {
+     "w": "elaborate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪˈlæbəreɪt/",
+     "syl": [
+      "e",
+      "lab",
+      "o",
+      "rate"
+     ],
+     "def": "to add more details or ideas to something so that it becomes fuller or more developed",
+     "ex": "When the teacher asked her to elaborate, Mei explained each step of her experiment.",
+     "forms": [
+      {
+       "w": "elaboration",
+       "pos": "noun",
+       "ex": "The plan was clear, but it needed more elaboration before the meeting."
+      },
+      {
+       "w": "elaborately",
+       "pos": "adverb",
+       "ex": "The hall was elaborately decorated for the New Year concert."
+      }
+     ]
+    },
+    {
+     "w": "revealing",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/rɪˈviːlɪŋ/",
+     "syl": [
+      "re",
+      "veal",
+      "ing"
+     ],
+     "def": "giving useful or surprising information about something that was not obvious before",
+     "ex": "The survey was revealing: most students studied less than they claimed.",
+     "forms": [
+      {
+       "w": "reveal",
+       "pos": "verb",
+       "ex": "The new data reveal a clear link between sleep and memory."
+      },
+      {
+       "w": "revelation",
+       "pos": "noun",
+       "ex": "It was a revelation to learn how much water a single T-shirt needs."
+      }
+     ]
+    },
+    {
+     "w": "drift",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/drɪft/",
+     "syl": [
+      "drift"
+     ],
+     "def": "to move or change slowly, often without a clear plan, towards a different position or state",
+     "ex": "Over the years the two friends began to drift apart.",
+     "forms": [
+      {
+       "w": "adrift",
+       "pos": "adjective",
+       "ex": "After the engine failed, the small boat was left adrift for hours."
+      }
+     ]
+    },
+    {
+     "w": "homogenization",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/həˌmɒdʒənaɪˈzeɪʃən/",
+     "syl": [
+      "ho",
+      "mog",
+      "e",
+      "ni",
+      "za",
+      "tion"
+     ],
+     "def": "the process by which different things become more and more similar to each other",
+     "ex": "Some critics blame global fast-food chains for the homogenization of city centres.",
+     "forms": [
+      {
+       "w": "homogeneous",
+       "pos": "adjective",
+       "ex": "The class was not a homogeneous group; every student had different interests."
+      },
+      {
+       "w": "homogenize",
+       "pos": "verb",
+       "ex": "Recommendation apps may homogenize the music that young people listen to."
+      }
+     ]
+    },
+    {
+     "w": "nudge",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/nʌdʒ/",
+     "syl": [
+      "nudge"
+     ],
+     "def": "to gently encourage someone to do something or to think in a particular way, often without them noticing",
+     "ex": "Putting fruit near the canteen entrance can nudge students towards healthier choices.",
+     "forms": []
+    },
+    {
+     "w": "collective",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kəˈlektɪv/",
+     "syl": [
+      "col",
+      "lec",
+      "tive"
+     ],
+     "def": "shared or done by all the members of a group together",
+     "ex": "Cleaning up the river was a collective effort by the whole village.",
+     "forms": [
+      {
+       "w": "collectively",
+       "pos": "adverb",
+       "ex": "Collectively, the students raised enough money for a new library."
+      }
+     ]
+    },
+    {
+     "w": "diversity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/daɪˈvɜːsəti/",
+     "syl": [
+      "di",
+      "ver",
+      "si",
+      "ty"
+     ],
+     "def": "a range of many different types of things or people",
+     "ex": "The rainforest is famous for the diversity of its plants and animals.",
+     "forms": [
+      {
+       "w": "diverse",
+       "pos": "adjective",
+       "ex": "Our school has a diverse group of clubs, from robotics to poetry."
+      },
+      {
+       "w": "diversify",
+       "pos": "verb",
+       "ex": "Farmers who diversify their crops are less affected by a single bad harvest."
+      }
+     ]
+    },
+    {
+     "w": "anchor",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈæŋkə/",
+     "syl": [
+      "an",
+      "chor"
+     ],
+     "def": "to keep something firmly connected to a starting point or base so that it does not move too far",
+     "ex": "Good essays anchor every argument in clear evidence.",
+     "forms": []
+    },
+    {
+     "w": "sceptic",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈskeptɪk/",
+     "syl": [
+      "scep",
+      "tic"
+     ],
+     "def": "a person who doubts that a claim or idea is true or useful",
+     "ex": "Even the sceptic in our group agreed that the experiment was well designed.",
+     "forms": [
+      {
+       "w": "sceptical",
+       "pos": "adjective",
+       "ex": "Many parents are sceptical about letting young children use chatbots."
+      },
+      {
+       "w": "scepticism",
+       "pos": "noun",
+       "ex": "The new theory was met with scepticism by other scientists."
+      }
+     ]
+    },
+    {
+     "w": "generate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdʒenəreɪt/",
+     "syl": [
+      "gen",
+      "er",
+      "ate"
+     ],
+     "def": "to produce or create something, such as ideas, energy or text",
+     "ex": "A short brainstorm can generate dozens of ideas in a few minutes.",
+     "forms": [
+      {
+       "w": "generation",
+       "pos": "noun",
+       "ex": "Solar panels are now a cheap form of electricity generation."
+      },
+      {
+       "w": "generative",
+       "pos": "adjective",
+       "ex": "Generative AI can write poems, draw pictures and compose music."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Humans and AI each fell short in their own way, but mixed teams did better than either group alone.",
+     "kind": "Main idea",
+     "note": "This sentence gives the study’s main finding in one line; TOEFL summary questions usually reward exactly this kind of balanced statement."
+    },
+    {
+     "para": 3,
+     "text": "Each individual AI story could be bold and original, but as the rounds went on, the AI-only networks drifted towards similar ideas, so their stories became less varied than those produced by the human-only networks.",
+     "kind": "Cause → effect",
+     "note": "Notice the contrast (individual stories original) and the result (“so” the networks became less varied); questions often test this difference between individual and group."
+    },
+    {
+     "para": 4,
+     "text": "If all of those users are nudged in the same directions, Jacoby warns, society could lose some of the diversity of thinking on which innovation depends.",
+     "kind": "Hedging",
+     "note": "“If” and “could” show a possible risk, not a proven fact; inference questions reward answers that keep this careful tone."
+    },
+    {
+     "para": 5,
+     "text": "The researchers believe the reason lies in the very difference between the two kinds of writers: the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots.",
+     "kind": "Interpretation",
+     "note": "The colon introduces the explanation, and “while” contrasts the two roles; keep track of who did what."
+    },
+    {
+     "para": 6,
+     "text": "There are also limits to what one experiment can show.",
+     "kind": "Critical thinking",
+     "note": "This topic sentence signals the study’s limitations, a common target of rhetorical purpose questions."
+    },
+    {
+     "para": 7,
+     "text": "Rather than asking whether AI is “better” or “worse” than humans, it suggests asking how the two can be combined so that each makes up for the other’s weaknesses.",
+     "kind": "Author’s view",
+     "note": "The conclusion reframes the debate; “Rather than ... it suggests” shows the author’s preferred way of thinking."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word “revealing” in paragraph 3 is closest in meaning to",
+     "opts": [
+      "showing more of the body than usual",
+      "giving useful information about something",
+      "difficult to explain clearly",
+      "officially announced to the public"
+     ],
+     "a": 1,
+     "why": "The sentence introduces a lesson about HOW the AI was more creative: it changed the setting while humans kept the heart of the story, so “revealing” means informative.",
+     "evidence": "Yet the way the AI achieved this was revealing.",
+     "optWhy": [
+      "Wrong (another meaning of the word). “Revealing” clothes show more of the body, but here the word describes “the way the AI achieved this”, not clothing.",
+      "Correct. The next sentences explain what the AI’s method shows us (humans kept the heart of the story, the AI rewrote the setting), so “revealing” = giving useful information.",
+      "Wrong (opposite idea). The paragraph explains the AI’s method very clearly in the following sentences; nothing is hard to explain.",
+      "Wrong (not supported). Nothing in paragraph 3 is about an official announcement; the word describes what the method tells us."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Yet the way the AI achieved this was revealing.",
+       "hl": "revealing"
+      },
+      {
+       "para": 3,
+       "text": "The AI agents, by contrast, often rewrote the setting entirely, and a surprising number of stories ended up in outer space.",
+       "hl": "often rewrote the setting entirely"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 3 says the way the AI achieved its creativity “was revealing“."
+      },
+      {
+       "t": "Read what follows",
+       "x": "The next sentences show what we learn from the AI’s method, so the word means “informative“."
+      },
+      {
+       "t": "Reject other meanings",
+       "x": "The clothing meaning (showing the body) does not fit a description of a method."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what did participants do in each round of the experiment?",
+     "opts": [
+      "They wrote a completely new story about a man and his cat.",
+      "They decided which neighbour’s story was the most creative.",
+      "They corrected mistakes in stories produced by AI agents.",
+      "They picked a neighbour’s story, developed it creatively and passed it on."
+     ],
+     "a": 3,
+     "why": "Paragraph 2 says participants chose a neighbour’s story, “creatively elaborate[d]” on it and passed the new version along.",
+     "evidence": "pass the new version along",
+     "optWhy": [
+      "Wrong (distortion). Only the seed story was about a man and his cat; participants did not write a completely new story but revised a neighbour’s story.",
+      "Wrong (detail swapped). Judging creativity was done by “nearly 600 others” later, not by the participants in each round.",
+      "Wrong (not mentioned). The paragraph never says participants corrected the AI’s mistakes.",
+      "Correct. “choose a story written by their neighbours” = picked a neighbour’s story; “creatively elaborate on it” = developed it creatively; “pass the new version along” = passed it on."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Participants were asked to choose a story written by their “neighbours” in a small online network, “creatively elaborate” on it, and pass the new version along.",
+       "hl": "pass the new version along"
+      },
+      {
+       "para": 2,
+       "text": "In total, 879 people took part in the main experiment, and nearly 600 others later rated how creative the finished stories were.",
+       "hl": "nearly 600 others later rated"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Go to paragraph 2",
+       "x": "Look for the sentence that describes the task participants were asked to do."
+      },
+      {
+       "t": "Match three actions",
+       "x": "Choose a neighbour’s story, elaborate on it creatively, pass it along: the correct option must contain all three."
+      },
+      {
+       "t": "Check who rated",
+       "x": "The rating was done by other people later, which rules out option B."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, all of the following are true of the AI agents EXCEPT:",
+     "opts": [
+      "They usually kept the original characters and events of the story.",
+      "Their revisions were rated as more creative than the humans’ versions.",
+      "They often moved the story to a completely new setting.",
+      "In AI-only networks, their stories became more similar over time."
+     ],
+     "a": 0,
+     "why": "Keeping the heart of the story (the man, the cat and the keys) describes the HUMAN writers, not the AI agents.",
+     "evidence": "Human writers tended to keep the heart of the story",
+     "optWhy": [
+      "Correct. This is NOT true of the AI: “Human writers tended to keep the heart of the story”, while the AI “often rewrote the setting entirely“.",
+      "Wrong (true, so not the answer). “The raters judged the AI’s revisions to be more creative than the humans’ versions.”",
+      "Wrong (true, so not the answer). “The AI agents, by contrast, often rewrote the setting entirely.”",
+      "Wrong (true, so not the answer). “the AI-only networks drifted towards similar ideas” = their stories became more similar."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Human writers tended to keep the heart of the story — the man, the cat and the keys — and make modest changes around it.",
+       "hl": "Human writers tended to keep the heart of the story"
+      },
+      {
+       "para": 3,
+       "text": "The AI agents, by contrast, often rewrote the setting entirely, and a surprising number of stories ended up in outer space.",
+       "hl": "by contrast"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the comparison",
+       "x": "Paragraph 3 compares human writers and AI agents with the signal word “by contrast“."
+      },
+      {
+       "t": "Tick the true options",
+       "x": "Find B, C and D in the paragraph: more creative, new setting, drifted towards similar ideas."
+      },
+      {
+       "t": "Spot the swapped subject",
+       "x": "Option A describes what the humans did, so it is the one that is not true of the AI."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about Nori Jacoby’s view of AI assistants?",
+     "opts": [
+      "He believes they should be banned until scientists fully understand them.",
+      "He thinks they are most useful for writing song lyrics.",
+      "He fears their widespread use could make people’s ideas more alike.",
+      "He is confident that their long-term effects will be positive."
+     ],
+     "a": 2,
+     "why": "Jacoby warns that if millions of users are nudged in the same directions, society could lose diversity of thinking, so he fears ideas becoming more alike.",
+     "evidence": "If all of those users are nudged in the same directions",
+     "optWhy": [
+      "Wrong (too extreme). He calls AI’s spread an “unfolding global experiment” whose effects nobody understands, but he never suggests a ban.",
+      "Wrong (detail distorted). Song lyrics are only one example of what people draft with AI (“essays, emails and even song lyrics”).",
+      "Correct. “nudged in the same directions” and “lose some of the diversity of thinking” = ideas becoming more alike.",
+      "Wrong (opposite). He says the collective effects are something “nobody yet understands”, so he is not confident."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "If all of those users are nudged in the same directions, Jacoby warns, society could lose some of the diversity of thinking on which innovation depends.",
+       "hl": "nudged in the same directions"
+      },
+      {
+       "para": 4,
+       "text": "He called the rapid spread of AI assistants an unfolding global experiment whose collective effects nobody yet understands.",
+       "hl": "nobody yet understands"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find Jacoby’s warning",
+       "x": "Paragraph 4 reports what Jacoby “warns” about millions of AI users."
+      },
+      {
+       "t": "Infer the worry",
+       "x": "Being nudged in the same direction and losing diversity means people’s ideas become more similar."
+      },
+      {
+       "t": "Avoid extremes",
+       "x": "He never calls for a ban and he is not confident, so A and D go too far."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention that “the task involved a single short story” in paragraph 6?",
+     "opts": [
+      "To explain why the AI agents preferred settings in outer space",
+      "To point out a limitation that may stop the results applying to all kinds of writing",
+      "To suggest that short stories are harder to write than novels",
+      "To show that the human raters were not qualified to judge creativity"
+     ],
+     "a": 1,
+     "why": "The detail is one of three limits listed right after “There are also limits to what one experiment can show”; the paragraph ends by saying a novel or a scientific paper might give different results.",
+     "evidence": "There are also limits to what one experiment can show.",
+     "optWhy": [
+      "Wrong (not the purpose). Outer-space settings are mentioned in paragraph 3 and have nothing to do with the list of limitations.",
+      "Correct. It follows “There are also limits to what one experiment can show” and leads to “Writing a novel or a scientific paper might produce quite different results“.",
+      "Wrong (not supported). The paragraph does not compare how hard short stories and novels are to write.",
+      "Wrong (too extreme). The paragraph notes that creativity was measured by human judgments, but it does not say the raters were unqualified."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "There are also limits to what one experiment can show.",
+       "hl": "limits to what one experiment can show"
+      },
+      {
+       "para": 6,
+       "text": "Writing a novel or a scientific paper might produce quite different results.",
+       "hl": "might produce quite different results"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "The phrase is in a list that comes right after “There are also limits“."
+      },
+      {
+       "t": "Ask why it is there",
+       "x": "Each item in the list is a reason the findings might not apply everywhere."
+      },
+      {
+       "t": "Check the last sentence",
+       "x": "The paragraph ends by saying novels or papers might give different results, which confirms B."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "The researchers believe humans and AI write differently because the AI was trained on more adventurous stories.",
+      "According to the researchers, the humans produced daring ideas, while the AI protected the original plots.",
+      "The researchers think humans and AI should write separately because their ideas are too different.",
+      "In the researchers’ view, mixed teams worked because the AI brought bold ideas and the humans kept the stories tied to their beginnings."
+     ],
+     "a": 3,
+     "why": "The sentence explains why mixed teams succeeded: the difference between the writers (AI = daring ideas, humans = anchoring the story).",
+     "evidence": "the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots",
+     "optWhy": [
+      "Wrong (new cause added). The sentence says nothing about how the AI was trained; it explains why mixed teams succeeded.",
+      "Wrong (roles reversed). In the text the AI “supplied daring new ideas” and the humans kept the stories “anchored“.",
+      "Wrong (opposite conclusion). The difference is presented as the reason mixed teams did well, not as a reason to separate them.",
+      "Correct. “the reason lies in the very difference” = mixed teams worked because...; “daring new ideas” = bold ideas; “anchored to their original characters and plots” = tied to their beginnings."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "When humans and AI agents worked in the same network, the results were both highly creative and diverse.",
+       "hl": "both highly creative and diverse"
+      },
+      {
+       "para": 5,
+       "text": "The researchers believe the reason lies in the very difference between the two kinds of writers: the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots.",
+       "hl": "the reason lies in the very difference"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key parts",
+       "x": "The sentence has a claim (the reason is the difference) and two halves joined by “while“."
+      },
+      {
+       "t": "Check who did what",
+       "x": "AI = daring new ideas; humans = keeping the stories anchored."
+      },
+      {
+       "t": "Rule out changes",
+       "x": "Reject options that swap the roles (B), add a cause (A) or reverse the conclusion (C)."
+      }
+     ],
+     "highlight": "The researchers believe the reason lies in the very difference between the two kinds of writers: the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261213-1-k1",
+     "tag": "The design",
+     "fact": "Groups of humans, AI agents or both rewrote a short story over 25 rounds, like a game of telephone.",
+     "q": "How was the experiment organised?",
+     "opts": [
+      "Story rewriting passed along over 25 rounds",
+      "A single essay written by each person",
+      "A test of grammar and spelling"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261213-1-k2",
+     "tag": "AI creativity",
+     "fact": "Raters judged the AI’s revisions more creative, but AI-only networks drifted towards similar ideas.",
+     "q": "What was the problem with AI-only networks?",
+     "opts": [
+      "Their stories were rated boring",
+      "Their stories became less varied",
+      "They refused to change the story"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261213-1-k3",
+     "tag": "Human role",
+     "fact": "Humans tended to keep the heart of the story and make modest changes.",
+     "q": "What did human writers tend to do?",
+     "opts": [
+      "Move the story to outer space",
+      "Keep the core characters and events",
+      "Write much longer stories"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261213-1-k4",
+     "tag": "Mixed teams",
+     "fact": "Mixed human-AI networks were both highly creative and diverse.",
+     "q": "Which groups balanced creativity and diversity best?",
+     "opts": [
+      "Human-only networks",
+      "AI-only networks",
+      "Mixed human-AI networks"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261213-1-k5",
+     "tag": "The warning",
+     "fact": "Jacoby warns that if everyone is nudged the same way by AI, society could lose diversity of thinking.",
+     "q": "What risk does Jacoby describe?",
+     "opts": [
+      "People’s ideas becoming more alike",
+      "AI becoming too expensive",
+      "Students refusing to use AI"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Humans + AI writing",
+    "question": "Who should lead the story?",
+    "branches": [
+     {
+      "title": "The experiment",
+      "paras": "1–2",
+      "blanks": [
+       "a game of telephone with stories",
+       "879 people over 25 rounds"
+      ],
+      "kps": [
+       "n20261213-1-k1"
+      ]
+     },
+     {
+      "title": "AI alone",
+      "paras": "3–4",
+      "blanks": [
+       "rated more creative",
+       "drifted towards similar ideas"
+      ],
+      "kps": [
+       "n20261213-1-k2",
+       "n20261213-1-k5"
+      ]
+     },
+     {
+      "title": "Mixed teams",
+      "paras": "5",
+      "blanks": [
+       "daring ideas plus anchored plots"
+      ],
+      "kps": [
+       "n20261213-1-k3",
+       "n20261213-1-k4"
+      ]
+     },
+     {
+      "title": "Limits and lessons",
+      "paras": "6–7",
+      "blanks": [
+       "one story, mostly one model",
+       "keep your own voice in charge"
+      ],
+      "kps": []
+     }
+    ],
+    "distractors": [
+     "AI writing banned in Cornell classes",
+     "humans rated more creative than AI"
+    ]
+   },
+   "summary": {
+    "intro": "A Cornell-led study tested how people and AI agents change stories when they rewrite them together.",
+    "model": "AI agents produced more creative revisions than humans, but AI-only groups drifted towards similar stories. However, mixed teams balanced creativity and diversity, because the AI added daring ideas while humans kept the stories anchored, so the study suggests combining the two.",
+    "options": [
+     {
+      "t": "AI agents made more creative revisions, but AI-only groups gradually produced similar stories.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "Paragraph 3 gives this central finding about AI alone.",
+      "evidence": "the AI-only networks drifted towards similar ideas"
+     },
+     {
+      "t": "Networks that mixed people and AI produced stories that were both creative and varied.",
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "why": "Paragraph 5 presents the key positive result.",
+      "evidence": "the results were both highly creative and diverse"
+     },
+     {
+      "t": "The researchers suggest combining human and AI strengths instead of asking which is better.",
+      "ok": true,
+      "type": "main",
+      "para": 7,
+      "why": "Paragraph 7 gives the overall lesson.",
+      "evidence": "how the two can be combined"
+     },
+     {
+      "t": "The seed story was about a man who finds his cat playing with his keys.",
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "why": "True, but only a minor detail of the method.",
+      "evidence": "a man who discovers his cat playing with his missing house keys"
+     },
+     {
+      "t": "Students who used AI in the study received lower grades at school.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "Grades are never mentioned in the passage.",
+      "evidence": ""
+     },
+     {
+      "t": "Human-only networks produced the least varied stories of all the groups.",
+      "ok": false,
+      "type": "contra",
+      "para": 3,
+      "why": "The opposite is true: AI-only networks were less varied than human-only ones.",
+      "evidence": "less varied than those produced by the human-only networks"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think students should use AI to help them brainstorm ideas for essays and stories. Others think students should always brainstorm on their own first. Which do you prefer, and why?",
+    "hint": "State your choice; give one reason with a detail from the passage (for example, AI-only groups became similar while mixed groups were the most creative); add a personal example; finish with a short conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we have been discussing a study in which people and AI agents rewrote stories together. AI-only groups were rated more creative but became similar over time, while mixed groups balanced creativity and diversity. Some schools now ban AI for writing assignments; others encourage students to use it as a partner. Which policy do you think is better for students, and why?\nLina: “I think schools should allow AI as a writing partner. The study shows that mixed teams produced the most creative and varied stories. If we learn to use AI well now, we will be better prepared for university and work, where these tools are everywhere.”\nOscar: “I support a ban, at least for younger students. If everyone uses the same chatbot, our essays will start to sound alike, just like the AI-only networks. Students first need to develop their own voice before they can lead a partnership with a machine.”",
+    "steps": [
+     "State your opinion clearly in the first sentence.",
+     "Support it with one specific finding from the passage.",
+     "Respond to Lina or Oscar by name and add a new idea of your own.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261213-2",
+   "topic": "Space",
+   "title": "Tonight’s Geminids Come from a Mysterious Rock",
+   "dek": "The year’s best meteor shower comes from a rock that should not be able to make one — and scientists still cannot agree why.",
+   "sources": [
+    {
+     "name": "NASA via ScienceDaily, 11 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+     "name": "NASA Watch the Skies, 8 Dec 2026",
+     "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+    },
+    {
+     "name": "EarthSky, 11 Dec 2026",
+     "url": "https://earthsky.org/astronomy-essentials/rock-comet-3200-phaethon-geminid-meteor-shower/"
+    },
+    {
+     "name": "NASA, 2023 (Phaethon’s sodium tail)",
+     "url": "https://www.nasa.gov/solar-system/asteroids/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/"
+    }
+   ],
+   "paras": [
+    "If the sky is clear tonight, it is worth stepping outside after dark. The Geminid meteor shower, often called the best of the year, reaches its peak on the night of 13 December and the early morning of 14 December. According to NASA, observers under dark skies may see about 50 meteors an hour, and in exceptionally dark places close to one a minute. This year the conditions are especially good: the thin crescent Moon sets in the evening, so its light will barely interfere. No telescope is needed, only patience, warm clothes and eyes that have had at least 30 minutes to adjust to the dark.",
+    "A meteor shower happens when Earth passes through a stream of debris left behind by another object in space. The tiny particles, most no bigger than grains of sand, hit our atmosphere at high speed and burn up, producing brief streaks of light. Because all of the particles travel along parallel paths, the meteors appear to come from a single point in the sky, called the radiant. For the Geminids, that point lies in the constellation Gemini, which gives the shower its name, although the meteors have nothing to do with the stars of Gemini themselves.",
+    "What makes the Geminids unusual is their parent. Most meteor showers come from comets, icy bodies that heat up as they approach the Sun and release clouds of dust and gas. The Geminids, however, come from 3200 Phaethon, an object that looks much more like an asteroid: a dense, rocky body about five kilometres wide. Phaethon was discovered in 1983, and astronomers soon noticed that its orbit matched the path of the Geminid debris. The match was convincing, but it created a puzzle. A rock does not normally shed enough material to create one of the richest meteor showers in the sky.",
+    "For decades, scientists suspected that Phaethon released dust when it passed close to the Sun. Its orbit, which takes about 524 days, brings it closer to the Sun than the planet Mercury, and its surface is thought to reach about 750 degrees Celsius. In a study published in 2023, however, a team using two spacecraft built to watch the Sun examined Phaethon’s faint tail and found that it was made of sodium gas, not dust. “Phaethon’s comet-like activity cannot be explained by any kind of dust,” said the lead researcher, Qicheng Zhang. The finding solved one mystery but deepened another: if Phaethon is not releasing dust today, where did the Geminids’ estimated billion tonnes of debris come from?",
+    "There are several competing explanations. One idea is that Phaethon loses small amounts of material gradually, each time the Sun’s heat cracks its surface. Another is that a dramatic event, perhaps a collision or a period of very fast spinning that broke pieces off, happened a few thousand years ago and created the stream all at once. A third view, supported by a 2023 study from the University of Helsinki, suggests that minerals in Phaethon’s rock release gases such as carbon dioxide and water vapour when they are heated, which could push material off its surface. Each explanation fits some of the evidence, but none has yet been confirmed.",
+    "The debate matters beyond the night sky. Phaethon is classed as a “potentially hazardous asteroid” because its orbit passes relatively close to Earth’s, although astronomers do not expect it to hit our planet. Understanding how such objects crumble or release material could help scientists predict how they behave and, if it were ever necessary, how to deflect one. Phaethon also blurs the old boundary between comets and asteroids, encouraging astronomers to see them as a range of objects rather than two neat categories. Japan’s space agency is preparing a probe, DESTINY+, designed to fly past Phaethon and study its dust up close.",
+    "For anyone watching tonight, the science only adds to the wonder. Each bright streak is a fragment of a rock whose history is still being written, travelling at about 35 kilometres per second before it vanishes. Light pollution, however, means that many people in cities will see only a handful. Astronomers advise moving away from street lights, lying back to take in as much of the sky as possible and avoiding phone screens, which ruin night vision. The best views usually come around 3 a.m. local time, when the radiant is high overhead. Even a few meteors are a reminder that the sky above us is never completely still."
+   ],
+   "words": [
+    {
+     "w": "interfere",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌɪntəˈfɪə/",
+     "syl": [
+      "in",
+      "ter",
+      "fere"
+     ],
+     "def": "to stop something from happening or working properly",
+     "ex": "Loud music can interfere with your ability to concentrate.",
+     "forms": [
+      {
+       "w": "interference",
+       "pos": "noun",
+       "ex": "Radio interference made the message hard to hear."
+      }
+     ]
+    },
+    {
+     "w": "debris",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈdebriː/",
+     "syl": [
+      "de",
+      "bris"
+     ],
+     "def": "small pieces of something that has been broken or left behind",
+     "ex": "After the storm, volunteers cleared debris from the beach.",
+     "forms": []
+    },
+    {
+     "w": "radiant",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈreɪdiənt/",
+     "syl": [
+      "ra",
+      "di",
+      "ant"
+     ],
+     "def": "the point in the sky from which the meteors of a shower appear to come",
+     "ex": "Look slightly away from the radiant, because meteors near it have short trails.",
+     "forms": [
+      {
+       "w": "radiate",
+       "pos": "verb",
+       "ex": "Heat seemed to radiate from the stone walls after a hot day."
+      },
+      {
+       "w": "radiation",
+       "pos": "noun",
+       "ex": "Astronauts need protection from radiation in space."
+      }
+     ]
+    },
+    {
+     "w": "shed",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ʃed/",
+     "syl": [
+      "shed"
+     ],
+     "def": "to lose or give off something from the surface, such as skin, leaves or material",
+     "ex": "Many trees shed their leaves before winter arrives.",
+     "forms": []
+    },
+    {
+     "w": "convincing",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kənˈvɪnsɪŋ/",
+     "syl": [
+      "con",
+      "vinc",
+      "ing"
+     ],
+     "def": "making you believe that something is true",
+     "ex": "Her argument was so convincing that the whole class changed its mind.",
+     "forms": [
+      {
+       "w": "convince",
+       "pos": "verb",
+       "ex": "It took months to convince the council to build a new park."
+      },
+      {
+       "w": "unconvincing",
+       "pos": "adjective",
+       "ex": "His excuse for being late was completely unconvincing."
+      }
+     ]
+    },
+    {
+     "w": "competing",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/kəmˈpiːtɪŋ/",
+     "syl": [
+      "com",
+      "pet",
+      "ing"
+     ],
+     "def": "(of ideas or explanations) different from each other, so that not all of them can be right",
+     "ex": "Historians have competing theories about why the city was abandoned.",
+     "forms": [
+      {
+       "w": "competition",
+       "pos": "noun",
+       "ex": "There is strong competition between the two phone makers."
+      },
+      {
+       "w": "competitive",
+       "pos": "adjective",
+       "ex": "Getting into that university is extremely competitive."
+      }
+     ]
+    },
+    {
+     "w": "confirm",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kənˈfɜːm/",
+     "syl": [
+      "con",
+      "firm"
+     ],
+     "def": "to show that something is definitely true, especially by providing evidence",
+     "ex": "New tests helped confirm that the painting was more than 300 years old.",
+     "forms": [
+      {
+       "w": "confirmation",
+       "pos": "noun",
+       "ex": "We are still waiting for confirmation of the exam date."
+      },
+      {
+       "w": "unconfirmed",
+       "pos": "adjective",
+       "ex": "The report about a new species is still unconfirmed."
+      }
+     ]
+    },
+    {
+     "w": "deflect",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/dɪˈflekt/",
+     "syl": [
+      "de",
+      "flect"
+     ],
+     "def": "to make something change direction, especially after hitting or pushing it",
+     "ex": "The goalkeeper managed to deflect the ball over the bar.",
+     "forms": [
+      {
+       "w": "deflection",
+       "pos": "noun",
+       "ex": "NASA’s DART test proved that the deflection of an asteroid is possible."
+      }
+     ]
+    },
+    {
+     "w": "blur",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/blɜː/",
+     "syl": [
+      "blur"
+     ],
+     "def": "to make the difference between two things less clear",
+     "ex": "Online games can blur the line between friends and strangers.",
+     "forms": [
+      {
+       "w": "blurry",
+       "pos": "adjective",
+       "ex": "The photo was too blurry to show the bird clearly."
+      }
+     ]
+    },
+    {
+     "w": "fragment",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈfræɡmənt/",
+     "syl": [
+      "frag",
+      "ment"
+     ],
+     "def": "a small piece that has broken off something larger",
+     "ex": "Archaeologists found a fragment of an ancient bowl in the soil.",
+     "forms": [
+      {
+       "w": "fragmented",
+       "pos": "adjective",
+       "ex": "Forests that are fragmented by roads are harder for animals to move through."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "The Geminid meteor shower, often called the best of the year, reaches its peak on the night of 13 December and the early morning of 14 December.",
+     "kind": "Key details",
+     "note": "Dates and times are typical targets for factual information questions; note the exact peak period."
+    },
+    {
+     "para": 2,
+     "text": "Because all of the particles travel along parallel paths, the meteors appear to come from a single point in the sky, called the radiant.",
+     "kind": "Cause → effect",
+     "note": "“Because” introduces the reason for the radiant; TOEFL often asks why something appears the way it does."
+    },
+    {
+     "para": 3,
+     "text": "The match was convincing, but it created a puzzle.",
+     "kind": "Topic sentence",
+     "note": "A short sentence that turns the paragraph from a fact to a problem; the next sentence explains the puzzle."
+    },
+    {
+     "para": 4,
+     "text": "The finding solved one mystery but deepened another: if Phaethon is not releasing dust today, where did the Geminids’ estimated billion tonnes of debris come from?",
+     "kind": "Critical thinking",
+     "note": "The question form shows the central unsolved problem of the passage; summaries must include it."
+    },
+    {
+     "para": 5,
+     "text": "Each explanation fits some of the evidence, but none has yet been confirmed.",
+     "kind": "Hedging",
+     "note": "“None has yet been confirmed” means the debate is open; avoid answer choices that treat one theory as proven."
+    },
+    {
+     "para": 6,
+     "text": "Phaethon also blurs the old boundary between comets and asteroids, encouraging astronomers to see them as a range of objects rather than two neat categories.",
+     "kind": "Interpretation",
+     "note": "This sentence gives the wider scientific meaning of the discovery, a common target of inference questions."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word “shed” in paragraph 3 is closest in meaning to",
+     "opts": [
+      "give off",
+      "a small storage hut",
+      "keep inside",
+      "attract"
+     ],
+     "a": 0,
+     "why": "Comets release dust and gas; a rock normally does not “shed” (give off) enough material to make a big meteor shower.",
+     "evidence": "A rock does not normally shed enough material",
+     "optWhy": [
+      "Correct. To “shed” material = to give it off; this matches comets that “release clouds of dust and gas” earlier in the paragraph.",
+      "Wrong (another meaning of the word). A shed is a small hut for tools, but here “shed” is a verb after “does not normally“.",
+      "Wrong (opposite). Keeping material inside is the opposite of losing it; the puzzle is how the rock lost so much material.",
+      "Wrong (not supported). The paragraph is about material leaving the rock, not material being pulled towards it."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Most meteor showers come from comets, icy bodies that heat up as they approach the Sun and release clouds of dust and gas.",
+       "hl": "release clouds of dust and gas"
+      },
+      {
+       "para": 3,
+       "text": "A rock does not normally shed enough material to create one of the richest meteor showers in the sky.",
+       "hl": "shed enough material"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“shed” follows “does not normally”, so it is a verb, not the noun meaning a hut."
+      },
+      {
+       "t": "Use the comparison",
+       "x": "Comets “release” dust and gas; the rock does not normally do the same, so shed = release, give off."
+      },
+      {
+       "t": "Check the logic",
+       "x": "The puzzle is how material left the rock, which rules out “keep inside” and “attract“."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why do the Geminid meteors seem to come from one point in the sky?",
+     "opts": [
+      "They are produced by the stars of the constellation Gemini.",
+      "They are much larger than ordinary grains of sand.",
+      "The particles travel along parallel paths.",
+      "They all burn up at the same height in the atmosphere."
+     ],
+     "a": 2,
+     "why": "The paragraph explains that BECAUSE the particles travel along parallel paths, the meteors appear to come from a single point.",
+     "evidence": "Because all of the particles travel along parallel paths",
+     "optWhy": [
+      "Wrong (contradiction). The paragraph says the meteors “have nothing to do with the stars of Gemini themselves“.",
+      "Wrong (detail reversed). The particles are “most no bigger than grains of sand”, so they are tiny, not large.",
+      "Correct. “Because all of the particles travel along parallel paths, the meteors appear to come from a single point.”",
+      "Wrong (not mentioned). The text says the particles burn up but never says they do so at the same height."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Because all of the particles travel along parallel paths, the meteors appear to come from a single point in the sky, called the radiant.",
+       "hl": "travel along parallel paths"
+      },
+      {
+       "para": 2,
+       "text": "For the Geminids, that point lies in the constellation Gemini, which gives the shower its name, although the meteors have nothing to do with the stars of Gemini themselves.",
+       "hl": "have nothing to do with the stars of Gemini"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the cause word",
+       "x": "Look for “Because” in paragraph 2: it introduces the reason."
+      },
+      {
+       "t": "Read the full reason",
+       "x": "The particles travel along parallel paths, so the meteors seem to share one point."
+      },
+      {
+       "t": "Watch the trap",
+       "x": "The name comes from Gemini, but the last sentence says the stars are not involved, ruling out A."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 5,
+     "q": "According to paragraph 5, which of the following is NOT one of the explanations offered for the Geminid debris?",
+     "opts": [
+      "Material breaking off little by little as the Sun’s heat cracks the surface",
+      "A sudden event, such as a collision, a few thousand years ago",
+      "Gases from heated minerals pushing material off the surface",
+      "Ice on Phaethon melting as it approaches the Sun"
+     ],
+     "a": 3,
+     "why": "Paragraph 5 lists gradual loss, a dramatic event and gases from heated minerals; melting ice is how COMETS behave (paragraph 3), not an explanation offered for Phaethon.",
+     "evidence": "There are several competing explanations.",
+     "optWhy": [
+      "Wrong (stated). “Phaethon loses small amounts of material gradually, each time the Sun’s heat cracks its surface.”",
+      "Wrong (stated). “a dramatic event, perhaps a collision ... happened a few thousand years ago“.",
+      "Wrong (stated). Minerals “release gases such as carbon dioxide and water vapour when they are heated, which could push material off its surface“.",
+      "Correct. Ice is mentioned only for comets in paragraph 3 (“icy bodies that heat up”); paragraph 5 never suggests that Phaethon has melting ice."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "One idea is that Phaethon loses small amounts of material gradually, each time the Sun’s heat cracks its surface.",
+       "hl": "loses small amounts of material gradually"
+      },
+      {
+       "para": 5,
+       "text": "A third view, supported by a 2023 study from the University of Helsinki, suggests that minerals in Phaethon’s rock release gases such as carbon dioxide and water vapour when they are heated, which could push material off its surface.",
+       "hl": "release gases"
+      },
+      {
+       "para": 3,
+       "text": "Most meteor showers come from comets, icy bodies that heat up as they approach the Sun and release clouds of dust and gas.",
+       "hl": "icy bodies"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Count the explanations",
+       "x": "Paragraph 5 gives three: “One idea”, “Another” and “A third view“."
+      },
+      {
+       "t": "Match options A–C",
+       "x": "Gradual cracking, a dramatic event and heated minerals all appear in the paragraph."
+      },
+      {
+       "t": "Spot the borrowed detail",
+       "x": "Ice belongs to comets in paragraph 3, so D is the answer."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the discovery of Phaethon’s sodium tail?",
+     "opts": [
+      "It proved that Phaethon is actually a comet rather than an asteroid.",
+      "It weakened the idea that Phaethon releases the Geminids’ dust today.",
+      "It was made by a spacecraft that landed on Phaethon.",
+      "It showed that the Geminid stream is smaller than scientists thought."
+     ],
+     "a": 1,
+     "why": "Scientists had suspected Phaethon released dust near the Sun; the tail turned out to be sodium gas, so that explanation became weaker.",
+     "evidence": "if Phaethon is not releasing dust today",
+     "optWhy": [
+      "Wrong (too extreme). The finding “deepened” the mystery; nothing says it proved Phaethon is a comet.",
+      "Correct. The earlier idea was that Phaethon “released dust” near the Sun; the tail was “sodium gas, not dust”, which raises the question “if Phaethon is not releasing dust today“.",
+      "Wrong (detail distorted). The team used “two spacecraft built to watch the Sun”, not a probe that landed on Phaethon.",
+      "Wrong (not supported). The paragraph still estimates a “billion tonnes of debris”; it does not say the stream is smaller."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "For decades, scientists suspected that Phaethon released dust when it passed close to the Sun.",
+       "hl": "suspected that Phaethon released dust"
+      },
+      {
+       "para": 4,
+       "text": "The finding solved one mystery but deepened another: if Phaethon is not releasing dust today, where did the Geminids’ estimated billion tonnes of debris come from?",
+       "hl": "if Phaethon is not releasing dust today"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the old idea",
+       "x": "The paragraph opens with what scientists “suspected”: Phaethon released dust near the Sun."
+      },
+      {
+       "t": "Compare with the finding",
+       "x": "The tail was sodium gas, not dust, so the old idea no longer explains the debris."
+      },
+      {
+       "t": "Avoid overstatement",
+       "x": "The discovery deepened the mystery; it did not prove anything about comets (A)."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention that Phaethon is classed as a “potentially hazardous asteroid” in paragraph 6?",
+     "opts": [
+      "To show that studying Phaethon could be useful for protecting Earth",
+      "To warn readers that watching the Geminids may be dangerous",
+      "To argue that Phaethon is likely to hit Earth in the future",
+      "To explain why Japan decided to build the DESTINY+ probe"
+     ],
+     "a": 0,
+     "why": "The paragraph opens “The debate matters beyond the night sky”; the hazard label leads to the point that understanding such objects could help predict and, if necessary, deflect them.",
+     "evidence": "The debate matters beyond the night sky.",
+     "optWhy": [
+      "Correct. It supports “The debate matters beyond the night sky” and leads to knowing “how to deflect one” = protecting Earth.",
+      "Wrong (misreading). The hazard concerns Phaethon’s orbit, not watching meteors, which paragraph 7 describes as safe and wonderful.",
+      "Wrong (contradiction). The text says “astronomers do not expect it to hit our planet“.",
+      "Wrong (not stated). DESTINY+ is mentioned at the end of the paragraph, but the text never links the hazard label to Japan’s reason for building it."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "The debate matters beyond the night sky.",
+       "hl": "matters beyond the night sky"
+      },
+      {
+       "para": 6,
+       "text": "Understanding how such objects crumble or release material could help scientists predict how they behave and, if it were ever necessary, how to deflect one.",
+       "hl": "how to deflect one"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the topic sentence",
+       "x": "Paragraph 6 begins by saying the debate matters beyond the night sky."
+      },
+      {
+       "t": "Follow the link",
+       "x": "The hazard label leads to how understanding such rocks could help deflect one."
+      },
+      {
+       "t": "Rule out",
+       "x": "The text says Phaethon is not expected to hit Earth, so C is wrong; D adds a reason not given."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 4,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 4? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Phaethon travels from Mercury to the Sun every 524 days, heating up to 750 degrees on the way.",
+      "Because Mercury is so close to the Sun, its surface reaches about 750 degrees Celsius every 524 days.",
+      "On its roughly 524-day orbit, Phaethon passes nearer to the Sun than Mercury does and probably becomes extremely hot.",
+      "Phaethon’s orbit is shorter than Mercury’s, so its surface is hotter than any planet’s."
+     ],
+     "a": 2,
+     "why": "The sentence has three pieces of information: a 524-day orbit, passing closer to the Sun than Mercury, and a very hot surface (“is thought to” = probably).",
+     "evidence": "brings it closer to the Sun than the planet Mercury",
+     "optWhy": [
+      "Wrong (distortion). Phaethon does not travel “from Mercury to the Sun”; it simply comes closer to the Sun than Mercury does.",
+      "Wrong (subject changed). The sentence describes Phaethon’s surface, not Mercury’s.",
+      "Correct. “takes about 524 days” = roughly 524-day orbit; “closer to the Sun than the planet Mercury” = nearer than Mercury; “is thought to reach about 750 degrees” = probably becomes extremely hot.",
+      "Wrong (new comparison). The sentence does not compare the length of the two orbits or say Phaethon is hotter than every planet."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Its orbit, which takes about 524 days, brings it closer to the Sun than the planet Mercury, and its surface is thought to reach about 750 degrees Celsius.",
+       "hl": "brings it closer to the Sun than the planet Mercury"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the information",
+       "x": "Orbit length (524 days), distance (closer than Mercury) and temperature (about 750°C, “is thought to”)."
+      },
+      {
+       "t": "Check the subject",
+       "x": "Everything in the sentence is about Phaethon (“Its orbit”, “its surface”), not Mercury."
+      },
+      {
+       "t": "Reject added ideas",
+       "x": "Options that invent a journey (A) or a new comparison (D) change the meaning."
+      }
+     ],
+     "highlight": "Its orbit, which takes about 524 days, brings it closer to the Sun than the planet Mercury, and its surface is thought to reach about 750 degrees Celsius."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261213-2-k1",
+     "tag": "The peak",
+     "fact": "The Geminids peak on the night of 13–14 December, with about 50 meteors an hour under dark skies.",
+     "q": "How many Geminids can observers see under dark skies?",
+     "opts": [
+      "About 5 an hour",
+      "About 50 an hour",
+      "About 500 an hour"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261213-2-k2",
+     "tag": "The radiant",
+     "fact": "Meteors seem to come from one point, the radiant, because the particles travel on parallel paths.",
+     "q": "What is the radiant?",
+     "opts": [
+      "The brightest meteor of the night",
+      "The point the meteors appear to come from",
+      "The star that produces the meteors"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261213-2-k3",
+     "tag": "Unusual parent",
+     "fact": "The Geminids come from 3200 Phaethon, a rocky object that looks like an asteroid, not a comet.",
+     "q": "What is unusual about the Geminids’ parent?",
+     "opts": [
+      "It is a rocky asteroid-like body",
+      "It is the largest comet known",
+      "It is a moon of Mercury"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261213-2-k4",
+     "tag": "Sodium tail",
+     "fact": "Phaethon’s faint tail is made of sodium gas, not dust.",
+     "q": "What is Phaethon’s tail made of?",
+     "opts": [
+      "Dust",
+      "Ice",
+      "Sodium gas"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261213-2-k5",
+     "tag": "Open question",
+     "fact": "Three competing explanations exist for the Geminid debris, and none has been confirmed.",
+     "q": "Has scientists’ explanation for the debris been confirmed?",
+     "opts": [
+      "Yes, by DESTINY+",
+      "No, it is still debated",
+      "Yes, by the 2023 Helsinki study"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Geminids and Phaethon",
+    "question": "How can a rock make a meteor shower?",
+    "branches": [
+     {
+      "title": "Tonight’s show",
+      "paras": "1–2",
+      "blanks": [
+       "about 50 meteors an hour",
+       "particles on parallel paths"
+      ],
+      "kps": [
+       "n20261213-2-k1",
+       "n20261213-2-k2"
+      ]
+     },
+     {
+      "title": "A strange parent",
+      "paras": "3",
+      "blanks": [
+       "rocky, asteroid-like Phaethon"
+      ],
+      "kps": [
+       "n20261213-2-k3"
+      ]
+     },
+     {
+      "title": "The mystery",
+      "paras": "4–5",
+      "blanks": [
+       "tail of sodium, not dust",
+       "three competing explanations"
+      ],
+      "kps": [
+       "n20261213-2-k4",
+       "n20261213-2-k5"
+      ]
+     },
+     {
+      "title": "Why it matters",
+      "paras": "6–7",
+      "blanks": [
+       "potentially hazardous asteroid",
+       "DESTINY+ will fly past"
+      ],
+      "kps": []
+     }
+    ],
+    "distractors": [
+     "Phaethon will hit Earth in 2093",
+     "a full Moon spoils the view"
+    ]
+   },
+   "summary": {
+    "intro": "The Geminid meteor shower peaks tonight, but the rocky object that produces it remains a scientific puzzle.",
+    "model": "The Geminids come from Phaethon, an asteroid-like rock that should not shed much material. However, its tail is sodium gas rather than dust, so scientists still debate competing explanations, while the answer could also help protect Earth.",
+    "options": [
+     {
+      "t": "Unlike most meteor showers, the Geminids come from a rocky, asteroid-like object rather than a comet.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "Paragraph 3 explains what makes the Geminids unusual.",
+      "evidence": "What makes the Geminids unusual is their parent."
+     },
+     {
+      "t": "The discovery that Phaethon’s tail is sodium gas left the source of the debris unexplained, and several theories compete.",
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "why": "Paragraphs 4–5 describe the central mystery and the competing explanations.",
+      "evidence": "none has yet been confirmed"
+     },
+     {
+      "t": "Understanding Phaethon could help with planetary defence and changes how scientists group comets and asteroids.",
+      "ok": true,
+      "type": "main",
+      "para": 6,
+      "why": "Paragraph 6 explains why the debate matters.",
+      "evidence": "The debate matters beyond the night sky."
+     },
+     {
+      "t": "Observers’ eyes need at least 30 minutes to adjust to the dark.",
+      "ok": false,
+      "type": "detail",
+      "para": 1,
+      "why": "True, but only a practical viewing tip.",
+      "evidence": "at least 30 minutes to adjust to the dark"
+     },
+     {
+      "t": "Chinese astronomers recorded the first Geminids more than a thousand years ago.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "The history of Geminid records is not mentioned.",
+      "evidence": ""
+     },
+     {
+      "t": "Scientists have now confirmed that a collision created the Geminid stream.",
+      "ok": false,
+      "type": "contra",
+      "para": 5,
+      "why": "A collision is only one possible explanation; none has been confirmed.",
+      "evidence": "none has yet been confirmed"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think students should be taken on school trips to dark places to observe events like meteor showers. Others think learning from videos and simulations is just as effective. Which view do you agree with, and why?",
+    "hint": "Choose one view; give a reason with a detail from the passage (for example, eyes need at least 30 minutes to adjust to the dark, and city lights hide meteors); add a personal example; finish with a one-sentence conclusion.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Phaethon reminds us that space science still has basic open questions, even about objects we can see from our backyard. Space agencies have limited budgets. Should they spend more money on missions to small bodies like asteroids, which could teach us about planetary defence and the early solar system, or on missions to planets such as Mars, which may tell us whether life existed beyond Earth?\nHannah: “I think asteroid missions deserve more money. Objects like Phaethon are classed as potentially hazardous, so understanding how they crumble or could be deflected is directly useful for protecting Earth. Finding life on Mars would be exciting, but it will not save anyone.”\nKevin: “I disagree. Missions to Mars inspire young people and could answer one of humanity’s biggest questions. Asteroid research is important, but we can study many asteroids cheaply with telescopes, as the sodium-tail discovery shows.”",
+    "steps": [
+     "State which kind of mission you would fund first.",
+     "Support it with one detail from the passage (e.g. potentially hazardous, sodium tail, DESTINY+).",
+     "Respond to Hannah or Kevin by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261213-3",
+   "topic": "Geography",
+   "title": "Twin Cyclones Hug the Equator — and the Maldives Gets Its First in 150 Years",
+   "dek": "Two storms formed where cyclones almost never do — is it a warning about a warming ocean, or just a rare roll of the dice?",
+   "sources": [
+    {
+     "name": "EarthSky, 11 Dec 2026",
+     "url": "https://earthsky.org/earth/twin-cyclones-churn-equator-kaani-bertrand/"
+    },
+    {
+     "name": "dpa via Yahoo News, 11 Dec 2026",
+     "url": "https://www.yahoo.com/news/weather-news/articles/thousands-evacuated-maldives-cyclone-makes-124830619.html"
+    },
+    {
+     "name": "Down To Earth, 10 Dec 2026",
+     "url": "https://www.downtoearth.org.in/climate-change/twin-cyclones-spinning-close-to-the-equator-intrigue-climate-scientists"
+    },
+    {
+     "name": "AccuWeather, 10–11 Dec 2026",
+     "url": "https://www.accuweather.com/en/hurricane/twin-cyclones-set-new-record-spinning-unusually-close-to-the-equator/1972366"
+    }
+   ],
+   "paras": [
+    "For most of their history, the low coral islands of the Maldives have been considered almost safe from tropical cyclones. On Friday, 11 December, that changed. Cyclone Kaani reached the southern atolls of the Indian Ocean nation, bringing heavy rain, flooding and wind gusts of about 130 kilometres per hour. Authorities described it as the first cyclone to strike the country directly in nearly 150 years. A day earlier, President Mohamed Muizzu had declared a national state of disaster as a precaution, schools were closed, and more than 5,600 people on high-risk islands were moved to shelters. By Friday evening, there were no reports of deaths or major damage.",
+    "What made Kaani remarkable to scientists, however, was not only where it struck but where it formed. At one point the centre of the storm lay at about 1.4 degrees north of the equator, only around 150 kilometres away from it. That matches the record for the closest a Northern Hemisphere cyclone has come to the equator, held by Cyclone Vamei since 2001. At the same time, a second storm, Cyclone Bertrand, was spinning just south of the equator, at around 4 degrees south. Satellite images showed the two storms side by side like mirror images, one turning anticlockwise and the other clockwise.",
+    "To understand why this is so unusual, it helps to know what makes a cyclone spin. As Earth rotates, moving air is deflected to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, an effect known as the Coriolis effect. This deflection is what turns a cluster of thunderstorms into a rotating storm. The Coriolis effect, however, becomes weaker closer to the equator and disappears completely on it. For this reason, tropical cyclones very rarely form within about five degrees of the equator, and no cyclone has ever been observed crossing it.",
+    "So how did Kaani and Bertrand manage it? Scientists point to several factors working together. The ocean surface in the region was unusually warm, providing the heat and moisture that storms feed on. A huge, eastward-moving pattern of clouds and rain in the tropics, known as the Madden-Julian Oscillation, was in a phase that favours storms in this part of the Indian Ocean. An exceptionally strong El Niño in the Pacific may also have played a part. Some forecasters even think the twin storms helped each other: because they spun in opposite directions, the winds between them grew stronger, a little like two gears turning together.",
+    "Whether climate change is part of the story is a harder question. Warmer seas, which are becoming more common as the planet heats up, generally give storms more energy, and some people see Kaani as a warning of what may lie ahead. Other scientists urge caution. Raghu Murtugudde, an emeritus professor at the University of Maryland, noted that twin cyclones are not unusual at this time of year and that the storms’ strength so close to the equator could simply be the result of chance, or what scientists call internal variability. A single storm, researchers point out, cannot prove a long-term trend.",
+    "For the Maldives, the debate is far from academic. The country is made up of about 1,200 small islands, and roughly 80 per cent of its land lies less than one metre above sea level, which makes it one of the most low-lying nations on Earth. Forecasters warned that Kaani could push the sea 1.5 to 2.5 metres above its normal level in some places, enough to flood whole islands. The country’s tourism industry, its most important source of income, also depends on calm seas; resorts were told to suspend boat trips and other excursions as the storm approached.",
+    "Kaani is now weakening and moving away, but the questions it raises will remain. If storms can form in places once thought safe, low-lying nations may need to rethink how they prepare, from early-warning systems to building rules and sea walls. At the same time, scientists stress that one unusual event is a reason to study, not to panic. Kaani and Bertrand may turn out to be a rare coincidence, or the first sign of a new pattern. Only careful observation over many years will tell which."
+   ],
+   "words": [
+    {
+     "w": "atoll",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈætɒl/",
+     "syl": [
+      "at",
+      "oll"
+     ],
+     "def": "a ring-shaped coral island or chain of islands surrounding a lagoon",
+     "ex": "The atoll was so flat that the whole island could be seen from the top of a palm tree.",
+     "forms": []
+    },
+    {
+     "w": "precaution",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/prɪˈkɔːʃən/",
+     "syl": [
+      "pre",
+      "cau",
+      "tion"
+     ],
+     "def": "something done in advance to prevent harm or danger",
+     "ex": "As a precaution, the school kept all students indoors during the storm warning.",
+     "forms": [
+      {
+       "w": "precautionary",
+       "pos": "adjective",
+       "ex": "The beach was closed as a precautionary measure."
+      }
+     ]
+    },
+    {
+     "w": "remarkable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/rɪˈmɑːkəbəl/",
+     "syl": [
+      "re",
+      "mark",
+      "a",
+      "ble"
+     ],
+     "def": "unusual or surprising in a way that makes people notice",
+     "ex": "It is remarkable that the tiny bird flies across the ocean without stopping.",
+     "forms": [
+      {
+       "w": "remarkably",
+       "pos": "adverb",
+       "ex": "The old bridge survived the earthquake remarkably well."
+      }
+     ]
+    },
+    {
+     "w": "excursion",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪkˈskɜːʃən/",
+     "syl": [
+      "ex",
+      "cur",
+      "sion"
+     ],
+     "def": "a short trip, especially one organised for tourists or a group",
+     "ex": "Our class went on an excursion to the science museum.",
+     "forms": []
+    },
+    {
+     "w": "cluster",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈklʌstə/",
+     "syl": [
+      "clus",
+      "ter"
+     ],
+     "def": "a group of similar things that are close together",
+     "ex": "A cluster of small shops stood around the old market square.",
+     "forms": [
+      {
+       "w": "clustered",
+       "pos": "adjective",
+       "ex": "The houses were clustered along the riverbank."
+      }
+     ]
+    },
+    {
+     "w": "favour",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈfeɪvə/",
+     "syl": [
+      "fa",
+      "vour"
+     ],
+     "def": "to create conditions that help something happen or succeed",
+     "ex": "Warm, wet weather tends to favour the growth of mould.",
+     "forms": [
+      {
+       "w": "favourable",
+       "pos": "adjective",
+       "ex": "Favourable winds helped the sailors reach the island early."
+      },
+      {
+       "w": "unfavourable",
+       "pos": "adjective",
+       "ex": "Unfavourable weather forced the climbers to turn back."
+      }
+     ]
+    },
+    {
+     "w": "variability",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌveəriəˈbɪləti/",
+     "syl": [
+      "var",
+      "i",
+      "a",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "def": "the natural tendency of something to change from one time or place to another",
+     "ex": "The variability of rainfall makes farming difficult in this region.",
+     "forms": [
+      {
+       "w": "variable",
+       "pos": "adjective",
+       "ex": "The weather in the mountains is highly variable."
+      },
+      {
+       "w": "vary",
+       "pos": "verb",
+       "ex": "Prices vary a lot from one city to another."
+      }
+     ]
+    },
+    {
+     "w": "low-lying",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˌləʊ ˈlaɪɪŋ/",
+     "syl": [
+      "low",
+      "ly",
+      "ing"
+     ],
+     "def": "(of land) not much higher than the level of the sea or a river",
+     "ex": "Low-lying farmland near the river often floods in spring.",
+     "forms": []
+    },
+    {
+     "w": "suspend",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/səˈspend/",
+     "syl": [
+      "sus",
+      "pend"
+     ],
+     "def": "to stop something for a period of time",
+     "ex": "The airline had to suspend all flights because of the snow.",
+     "forms": [
+      {
+       "w": "suspension",
+       "pos": "noun",
+       "ex": "The suspension of train services caused long delays."
+      }
+     ]
+    },
+    {
+     "w": "coincidence",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/kəʊˈɪnsɪdəns/",
+     "syl": [
+      "co",
+      "in",
+      "ci",
+      "dence"
+     ],
+     "def": "a situation in which two things happen together by chance, in a surprising way",
+     "ex": "By coincidence, my cousin and I were born on the same day.",
+     "forms": [
+      {
+       "w": "coincide",
+       "pos": "verb",
+       "ex": "The festival will coincide with the school holidays."
+      },
+      {
+       "w": "coincidental",
+       "pos": "adjective",
+       "ex": "The similarity between the two designs was purely coincidental."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Authorities described it as the first cyclone to strike the country directly in nearly 150 years.",
+     "kind": "Key details",
+     "note": "This detail explains why the news is important; numbers and time spans are common in factual questions."
+    },
+    {
+     "para": 2,
+     "text": "What made Kaani remarkable to scientists, however, was not only where it struck but where it formed.",
+     "kind": "Topic sentence",
+     "note": "“not only ... but” shifts the focus from the landfall to the location of formation, the scientific puzzle of the passage."
+    },
+    {
+     "para": 3,
+     "text": "The Coriolis effect, however, becomes weaker closer to the equator and disappears completely on it.",
+     "kind": "Cause → effect",
+     "note": "This is the key cause in the explanation; the next sentence (“For this reason”) gives the effect."
+    },
+    {
+     "para": 4,
+     "text": "Scientists point to several factors working together.",
+     "kind": "Main idea",
+     "note": "A topic sentence that announces a list; negative factual questions often test such lists."
+    },
+    {
+     "para": 5,
+     "text": "A single storm, researchers point out, cannot prove a long-term trend.",
+     "kind": "Critical thinking",
+     "note": "A general principle of scientific reasoning; inference questions reward answers that respect it."
+    },
+    {
+     "para": 7,
+     "text": "Kaani and Bertrand may turn out to be a rare coincidence, or the first sign of a new pattern.",
+     "kind": "Hedging",
+     "note": "“may turn out to be” keeps both possibilities open; the author does not choose a side."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word “favours” in paragraph 4 is closest in meaning to",
+     "opts": [
+      "treats more kindly than others",
+      "asks for help from",
+      "looks very similar to",
+      "creates conditions that help"
+     ],
+     "a": 3,
+     "why": "The Madden-Julian Oscillation is listed as one of the “factors” that helped the storms form, so “favours” = creates conditions that help.",
+     "evidence": "was in a phase that favours storms in this part of the Indian Ocean",
+     "optWhy": [
+      "Wrong (another meaning of the word). A teacher who “favours” a student treats them better than others, but a weather pattern cannot treat anyone kindly.",
+      "Wrong (another meaning of the word). “Do me a favour” means help me; the paragraph is not about asking for help.",
+      "Wrong (another meaning of the word). In some English, a child “favours” a parent by looking like them; this has nothing to do with weather.",
+      "Correct. The phase is one of “several factors working together”, so it “favours storms” = creates conditions that help storms form."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Scientists point to several factors working together.",
+       "hl": "several factors working together"
+      },
+      {
+       "para": 4,
+       "text": "A huge, eastward-moving pattern of clouds and rain in the tropics, known as the Madden-Julian Oscillation, was in a phase that favours storms in this part of the Indian Ocean.",
+       "hl": "favours storms"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "“favours” describes what a phase of a weather pattern does to storms."
+      },
+      {
+       "t": "Use the topic sentence",
+       "x": "The paragraph lists “factors working together” that helped the storms form."
+      },
+      {
+       "t": "Reject people meanings",
+       "x": "Treating kindly, asking for help and looking alike all describe people, not weather."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, why do tropical cyclones very rarely form near the equator?",
+     "opts": [
+      "The effect that makes storms rotate is too weak there.",
+      "The ocean near the equator is too cold to feed storms.",
+      "Storms there are quickly pulled into the other hemisphere.",
+      "Thunderstorms cannot develop close to the equator."
+     ],
+     "a": 0,
+     "why": "The Coriolis effect turns thunderstorms into rotating storms, and it becomes weaker near the equator, so cyclones very rarely form there.",
+     "evidence": "becomes weaker closer to the equator and disappears completely on it",
+     "optWhy": [
+      "Correct. The Coriolis effect, which turns thunderstorms into a rotating storm, “becomes weaker closer to the equator“.",
+      "Wrong (contradiction). Paragraph 4 says the ocean in the region was “unusually warm”; temperature is not the reason given in paragraph 3.",
+      "Wrong (contradiction). The paragraph says “no cyclone has ever been observed crossing it“.",
+      "Wrong (distortion). The paragraph mentions “a cluster of thunderstorms”; the problem is that they do not start to rotate, not that they cannot form."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "This deflection is what turns a cluster of thunderstorms into a rotating storm.",
+       "hl": "turns a cluster of thunderstorms into a rotating storm"
+      },
+      {
+       "para": 3,
+       "text": "The Coriolis effect, however, becomes weaker closer to the equator and disappears completely on it.",
+       "hl": "becomes weaker closer to the equator"
+      },
+      {
+       "para": 4,
+       "text": "The ocean surface in the region was unusually warm, providing the heat and moisture that storms feed on.",
+       "hl": "unusually warm"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the reason words",
+       "x": "Paragraph 3 ends with “For this reason”; look at the sentence just before it."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The Coriolis effect makes storms spin, and it weakens near the equator."
+      },
+      {
+       "t": "Check other paragraphs",
+       "x": "Paragraph 4 says the sea was warm, which rules out B."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following may have helped Kaani and Bertrand to form EXCEPT",
+     "opts": [
+      "unusually warm water at the ocean surface",
+      "cold air flowing south from the Asian mainland",
+      "a phase of the Madden-Julian Oscillation",
+      "the two storms strengthening the winds between them"
+     ],
+     "a": 1,
+     "why": "Paragraph 4 lists warm water, the Madden-Julian Oscillation, El Niño and the storms helping each other; cold air from Asia is never mentioned.",
+     "evidence": "Scientists point to several factors working together.",
+     "optWhy": [
+      "Wrong (stated). “The ocean surface in the region was unusually warm.”",
+      "Correct. Cold air from the Asian mainland is not mentioned anywhere in the passage.",
+      "Wrong (stated). The Madden-Julian Oscillation “was in a phase that favours storms“.",
+      "Wrong (stated). “because they spun in opposite directions, the winds between them grew stronger“."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "The ocean surface in the region was unusually warm, providing the heat and moisture that storms feed on.",
+       "hl": "unusually warm"
+      },
+      {
+       "para": 4,
+       "text": "Some forecasters even think the twin storms helped each other: because they spun in opposite directions, the winds between them grew stronger, a little like two gears turning together.",
+       "hl": "the winds between them grew stronger"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the factors",
+       "x": "Paragraph 4 names warm water, the Madden-Julian Oscillation, El Niño and the storms’ interaction."
+      },
+      {
+       "t": "Tick A, C and D",
+       "x": "Each of these appears in the paragraph in other words."
+      },
+      {
+       "t": "Find the outsider",
+       "x": "Cold air from Asia appears nowhere, so B is the answer."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about Raghu Murtugudde?",
+     "opts": [
+      "He is sure that climate change caused Cyclone Kaani.",
+      "He thinks twin cyclones have never happened before.",
+      "He is unwilling to treat Kaani as proof of a long-term change.",
+      "He believes warmer seas make tropical storms weaker."
+     ],
+     "a": 2,
+     "why": "He is one of the scientists who “urge caution”: he says twin cyclones are not unusual and the storms’ strength might be chance, so he would not treat Kaani as proof of a trend.",
+     "evidence": "could simply be the result of chance",
+     "optWhy": [
+      "Wrong (opposite). He belongs to the “Other scientists [who] urge caution” and suggests the result “could simply be the result of chance“.",
+      "Wrong (contradiction). He “noted that twin cyclones are not unusual at this time of year“.",
+      "Correct. “urge caution” + “could simply be the result of chance” = unwilling to treat it as proof of a long-term change.",
+      "Wrong (contradiction). The paragraph says warmer seas “generally give storms more energy”; he does not dispute this."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Other scientists urge caution.",
+       "hl": "urge caution"
+      },
+      {
+       "para": 5,
+       "text": "Raghu Murtugudde, an emeritus professor at the University of Maryland, noted that twin cyclones are not unusual at this time of year and that the storms’ strength so close to the equator could simply be the result of chance, or what scientists call internal variability.",
+       "hl": "could simply be the result of chance"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Place him in the debate",
+       "x": "He is introduced right after “Other scientists urge caution“."
+      },
+      {
+       "t": "Read his two points",
+       "x": "Twin cyclones are not unusual, and the storms’ strength may be chance."
+      },
+      {
+       "t": "Infer his position",
+       "x": "Someone who stresses chance would not call one storm proof of a trend."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 6,
+     "q": "Why does the author mention the Maldives’ tourism industry in paragraph 6?",
+     "opts": [
+      "To suggest that tourists caused damage during the storm",
+      "To explain why the president declared a state of disaster",
+      "To compare the Maldives with other holiday destinations",
+      "To show that the storm threatened the economy as well as the land"
+     ],
+     "a": 3,
+     "why": "After describing the physical risk of flooding, the author adds that tourism, the main source of income, “also” depends on calm seas: the storm is an economic threat too.",
+     "evidence": "its most important source of income, also depends on calm seas",
+     "optWhy": [
+      "Wrong (not supported). The paragraph says resorts suspended trips; nothing suggests tourists caused damage.",
+      "Wrong (detail swapped). The state of disaster is explained in paragraph 1 as “a precaution”, not by tourism.",
+      "Wrong (not mentioned). No other holiday destinations are mentioned.",
+      "Correct. “also depends on calm seas” adds an economic danger (“its most important source of income”) to the danger of flooding."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Forecasters warned that Kaani could push the sea 1.5 to 2.5 metres above its normal level in some places, enough to flood whole islands.",
+       "hl": "enough to flood whole islands"
+      },
+      {
+       "para": 6,
+       "text": "The country’s tourism industry, its most important source of income, also depends on calm seas; resorts were told to suspend boat trips and other excursions as the storm approached.",
+       "hl": "also depends on calm seas"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the sentence before",
+       "x": "The paragraph first describes the danger of flooding the land."
+      },
+      {
+       "t": "Notice “also”",
+       "x": "“also” adds a second kind of danger: to the main source of income."
+      },
+      {
+       "t": "Rule out",
+       "x": "The disaster declaration belongs to paragraph 1, and no other destinations appear."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 1,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 1? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Before the storm arrived, the government took protective steps, such as declaring a disaster, closing schools and evacuating thousands of people.",
+      "After the storm caused a disaster, the president closed schools and moved 5,600 people.",
+      "The president moved to a shelter on a high-risk island the day before the storm.",
+      "Because schools were closed, more than 5,600 people had nowhere to go except shelters."
+     ],
+     "a": 0,
+     "why": "“A day earlier” and “as a precaution” show the measures came before the storm and were protective.",
+     "evidence": "had declared a national state of disaster as a precaution",
+     "optWhy": [
+      "Correct. “A day earlier” = before the storm arrived; “as a precaution” = protective steps; “more than 5,600 people ... were moved to shelters” = evacuating thousands.",
+      "Wrong (time order reversed). The measures came “a day earlier”, before the storm, and there were “no reports of deaths or major damage“.",
+      "Wrong (distortion). It was the people on high-risk islands, not the president, who were moved to shelters.",
+      "Wrong (false cause). The sentence lists three separate measures; it does not say school closures caused people to go to shelters."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "A day earlier, President Mohamed Muizzu had declared a national state of disaster as a precaution, schools were closed, and more than 5,600 people on high-risk islands were moved to shelters.",
+       "hl": "as a precaution"
+      },
+      {
+       "para": 1,
+       "text": "By Friday evening, there were no reports of deaths or major damage.",
+       "hl": "no reports of deaths or major damage"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find time and purpose",
+       "x": "“A day earlier” and “as a precaution” tell you when and why."
+      },
+      {
+       "t": "Keep all three measures",
+       "x": "A disaster declaration, school closures and moving more than 5,600 people."
+      },
+      {
+       "t": "Reject changes",
+       "x": "Options that reverse the timing (B), change who moved (C) or invent a cause (D) are wrong."
+      }
+     ],
+     "highlight": "A day earlier, President Mohamed Muizzu had declared a national state of disaster as a precaution, schools were closed, and more than 5,600 people on high-risk islands were moved to shelters."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261213-3-k1",
+     "tag": "Landfall",
+     "fact": "Cyclone Kaani hit the southern Maldives on 11 December, the first direct hit in nearly 150 years.",
+     "q": "Why was Kaani’s landfall unusual?",
+     "opts": [
+      "It was the first direct hit on the Maldives in nearly 150 years",
+      "It destroyed the capital city",
+      "It crossed the equator"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261213-3-k2",
+     "tag": "Near the equator",
+     "fact": "Kaani formed about 1.4 degrees north of the equator, matching the record held by Cyclone Vamei.",
+     "q": "How close to the equator did Kaani form?",
+     "opts": [
+      "About 14 degrees north",
+      "About 1.4 degrees north",
+      "Exactly on the equator"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261213-3-k3",
+     "tag": "Coriolis effect",
+     "fact": "The Coriolis effect makes storms spin, but it weakens near the equator and disappears on it.",
+     "q": "What happens to the Coriolis effect at the equator?",
+     "opts": [
+      "It is strongest there",
+      "It reverses direction twice a day",
+      "It disappears completely"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261213-3-k4",
+     "tag": "Causes",
+     "fact": "Warm seas, the Madden-Julian Oscillation and the storms’ interaction may have helped them form.",
+     "q": "Which factor is named as helping the storms form?",
+     "opts": [
+      "Unusually warm sea water",
+      "Cold air from Asia",
+      "A volcanic eruption"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261213-3-k5",
+     "tag": "Climate debate",
+     "fact": "Some see Kaani as a climate warning, but others say one storm cannot prove a long-term trend.",
+     "q": "What do cautious scientists say about Kaani?",
+     "opts": [
+      "It proves climate change",
+      "One storm cannot prove a trend",
+      "It will happen every year now"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261213-3-k6",
+     "tag": "Low-lying land",
+     "fact": "About 80 per cent of the Maldives’ land lies less than one metre above sea level.",
+     "q": "Why is the Maldives so vulnerable to storms?",
+     "opts": [
+      "Most of its land is very low",
+      "It has no warning system",
+      "It has very large rivers"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Twin equator cyclones",
+    "question": "Warning sign or rare chance?",
+    "branches": [
+     {
+      "title": "Kaani strikes",
+      "paras": "1",
+      "blanks": [
+       "first in nearly 150 years",
+       "5,600 people moved to shelters"
+      ],
+      "kps": [
+       "n20261213-3-k1"
+      ]
+     },
+     {
+      "title": "Why it’s rare",
+      "paras": "2–3",
+      "blanks": [
+       "1.4 degrees north of the equator",
+       "Coriolis effect disappears"
+      ],
+      "kps": [
+       "n20261213-3-k2",
+       "n20261213-3-k3"
+      ]
+     },
+     {
+      "title": "Possible causes",
+      "paras": "4–5",
+      "blanks": [
+       "warm seas and the MJO",
+       "one storm cannot prove a trend"
+      ],
+      "kps": [
+       "n20261213-3-k4",
+       "n20261213-3-k5"
+      ]
+     },
+     {
+      "title": "Risks ahead",
+      "paras": "6–7",
+      "blanks": [
+       "80% of land below one metre",
+       "tourism depends on calm seas"
+      ],
+      "kps": [
+       "n20261213-3-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "Kaani crossed into the Southern Hemisphere",
+     "dozens killed in the capital, Malé"
+    ]
+   },
+   "summary": {
+    "intro": "Two cyclones formed unusually close to the equator, and one of them, Kaani, struck the Maldives.",
+    "model": "Kaani and Bertrand formed near the equator, where the Coriolis effect is too weak for most storms, so scientists were surprised. However, while warm seas may have helped, experts disagree about the role of climate change, because one storm cannot prove a trend.",
+    "options": [
+     {
+      "t": "Kaani became the first cyclone in nearly 150 years to strike the Maldives directly, though no deaths were reported.",
+      "ok": true,
+      "type": "main",
+      "para": 1,
+      "why": "Paragraph 1 presents the main news event.",
+      "evidence": "the first cyclone to strike the country directly in nearly 150 years"
+     },
+     {
+      "t": "The storms formed close to the equator, where the force that makes storms spin is very weak.",
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "why": "Paragraphs 2–3 explain why the event is scientifically unusual.",
+      "evidence": "becomes weaker closer to the equator"
+     },
+     {
+      "t": "Scientists disagree about whether climate change played a role, since a single storm cannot prove a trend.",
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "why": "Paragraph 5 presents the central debate.",
+      "evidence": "cannot prove a long-term trend"
+     },
+     {
+      "t": "Wind gusts during the storm reached about 130 kilometres per hour.",
+      "ok": false,
+      "type": "detail",
+      "para": 1,
+      "why": "True, but a minor detail.",
+      "evidence": "wind gusts of about 130 kilometres per hour"
+     },
+     {
+      "t": "The Maldives has already started moving its capital to a higher island.",
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "why": "Moving the capital is never mentioned.",
+      "evidence": ""
+     },
+     {
+      "t": "Cyclone Bertrand crossed the equator and joined Kaani.",
+      "ok": false,
+      "type": "contra",
+      "para": 3,
+      "why": "The passage says no cyclone has ever been observed crossing the equator.",
+      "evidence": "no cyclone has ever been observed crossing it"
+     }
+    ]
+   },
+   "speak": {
+    "p": "When a rare natural event like Cyclone Kaani is forecast, some people think governments should evacuate everyone in risky areas, even if the storm later turns out to be weak. Others think this causes unnecessary disruption. Which view do you agree with, and why?",
+    "hint": "Pick a side; give a reason using a detail from the passage (for example, more than 5,600 people were moved and there were no deaths); add an example from your own city; conclude in one sentence.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Cyclone Kaani struck the Maldives, a country where about 80 per cent of the land lies less than one metre above sea level. Low-lying nations face growing risks from storms and rising seas, but they produce only a tiny share of the world’s greenhouse gases. Should wealthy countries, which have produced most of those gases, be responsible for paying to protect places like the Maldives? Why or why not?\nSara: “Yes. It is only fair that the countries that caused most of the warming pay for its effects. The Maldives did almost nothing to create the problem, yet it may lose whole islands to the sea.”\nMing: “I understand the fairness argument, but it is hard to link one storm to climate change. Even scientists say Kaani might be chance. Instead of paying for each disaster, rich countries should share technology, like early-warning systems, that helps everyone.”",
+    "steps": [
+     "State your opinion on who should pay.",
+     "Support it with one detail from the passage (low-lying land, uncertain causes, tourism).",
+     "Respond to Sara or Ming by name and add a new idea.",
+     "Finish with a one-sentence conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks built on today’s stories: a multiple-choice cloze, word families and TOEFL vocabulary in context.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "A night under the meteors",
+    "task": "Read the text and choose the word (A, B, C or D) that best fits each gap.",
+    "text": "Every December, the Geminid meteor shower {1} large crowds to dark-sky sites. To get the most {2} of the show, observers are advised to find a spot well away from city lights and to give their eyes time to adjust. Although the meteors appear to {3} from the constellation Gemini, they have nothing to do with its stars. Instead, they are tiny fragments of rock that {4} into the atmosphere at tremendous speed. Their parent, an asteroid called Phaethon, has long been a {5} of debate among astronomers. For years, the most widely {6} explanation was that the Sun’s heat caused it to release dust. However, recent observations have {7} doubt on this idea, since its tail turns out to be made of sodium gas. Until a space probe visits, the mystery is likely to remain {8}.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "draws",
+       "assembles",
+       "collects",
+       "invites"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "An event “draws” crowds (= attracts them). You assemble or collect people yourself, and a meteor shower cannot invite anyone."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "by",
+       "out",
+       "off",
+       "over"
+      ],
+      "a": 1,
+      "focus": "Fixed phrase",
+      "why": "The fixed phrase is “get the most out of something” (= enjoy or use it as fully as possible)."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "result",
+       "consist",
+       "originate",
+       "depend"
+      ],
+      "a": 2,
+      "focus": "Verb + preposition",
+      "why": "“originate from” means to come from a place. “Consist” takes “of”, “depend” takes “on”, and “result from” describes a cause, not a place."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "sink",
+       "dip",
+       "drown",
+       "plunge"
+      ],
+      "a": 3,
+      "focus": "Meaning in context",
+      "why": "“Plunge into” means to move suddenly and fast into something, which matches “at tremendous speed“. Sink and dip are slow or gentle; drown is about water."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "theme",
+       "subject",
+       "title",
+       "case"
+      ],
+      "a": 1,
+      "focus": "Collocation",
+      "why": "“A subject of debate” is the fixed collocation for something people argue about."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "kept",
+       "taken",
+       "accepted",
+       "gripped"
+      ],
+      "a": 2,
+      "focus": "Collocation",
+      "why": "“A widely accepted explanation” is the usual collocation; the other verbs do not combine with “widely” and “explanation“."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "cast",
+       "made",
+       "put",
+       "laid"
+      ],
+      "a": 0,
+      "focus": "Fixed phrase",
+      "why": "The fixed phrase is “cast doubt on something” (= make it seem less certain)."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "undone",
+       "unmade",
+       "unfinished",
+       "unsolved"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "A mystery remains “unsolved“. Undone and unfinished describe tasks, and unmade describes beds or decisions."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today’s key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today’s word lists; after checking, read the whole word family and learn it.",
+    "text": "When people and AI rewrote stories together, the results were both creative and {9}. Left alone, however, AI groups slowly lost variety, and this {10} of their stories worried the researchers. {11}, the mixed groups did best. Tonight’s Geminids raise a different question: astronomers still have no {12} of how Phaethon produced so much debris. Because its tail is gas, not dust, the old dust explanation now looks {13}, and any future {14} of such an asteroid would depend on knowing what it is made of. Finally, Cyclone Kaani formed {15} close to the equator. The Maldives closed schools as a {16} measure, and conditions near the equator are rarely {17} for storms. Some scientists say the storm’s strength may be {18}, while others see it as a warning.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "DIVERSITY",
+      "ans": [
+       "diverse"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "diversity (n) · diverse (adj) · diversify (v) · diversification (n)",
+      "why": "Word family: diversity (n) · diverse (adj) · diversify (v) · diversification (n). “both creative and ...” needs a second adjective: diverse."
+     },
+     {
+      "n": 10,
+      "stem": "HOMOGENEOUS",
+      "ans": [
+       "homogenization",
+       "homogenisation"
+      ],
+      "focus": "Adjective → noun · CAE & TOEFL",
+      "family": "homogeneous (adj) · homogenize (v) · homogenization (n) · heterogeneous (adj, opposite)",
+      "why": "Word family: homogeneous (adj) · homogenize (v) · homogenization (n) · heterogeneous (adj, opposite). After “this” and before “of” we need a noun for the process of becoming the same: homogenization."
+     },
+     {
+      "n": 11,
+      "stem": "COLLECTIVE",
+      "ans": [
+       "collectively"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "collect (v) · collection (n) · collective (adj) · collectively (adv)",
+      "why": "Word family: collect (v) · collection (n) · collective (adj) · collectively (adv). A sentence adverb is needed before the comma, meaning “taken as a group”: Collectively."
+     },
+     {
+      "n": 12,
+      "stem": "CONFIRM",
+      "ans": [
+       "confirmation"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "confirm (v) · confirmation (n) · confirmed (adj) · unconfirmed (adj)",
+      "why": "Word family: confirm (v) · confirmation (n) · confirmed (adj) · unconfirmed (adj). After “no” and before “of” we need a noun: confirmation."
+     },
+     {
+      "n": 13,
+      "stem": "CONVINCE",
+      "ans": [
+       "unconvincing"
+      ],
+      "focus": "Verb → negative adjective (prefix un-) · CAE & TOEFL",
+      "family": "convince (v) · convincing (adj) · unconvincing (adj) · convinced (adj) · conviction (n)",
+      "why": "Word family: convince (v) · convincing (adj) · unconvincing (adj) · convinced (adj) · conviction (n). The tail is gas, not dust, so the old idea looks weak: we need a negative adjective with un- (not in- or dis-)."
+     },
+     {
+      "n": 14,
+      "stem": "DEFLECT",
+      "ans": [
+       "deflection"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "deflect (v) · deflection (n) · deflector (n)",
+      "why": "Word family: deflect (v) · deflection (n) · deflector (n). After “any future” and before “of” we need a noun for the action: deflection."
+     },
+     {
+      "n": 15,
+      "stem": "REMARKABLE",
+      "ans": [
+       "remarkably"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "remark (v, n) · remarkable (adj) · remarkably (adv) · unremarkable (adj)",
+      "why": "Word family: remark (v, n) · remarkable (adj) · remarkably (adv) · unremarkable (adj). An adverb is needed to modify “close”: remarkably close."
+     },
+     {
+      "n": 16,
+      "stem": "PRECAUTION",
+      "ans": [
+       "precautionary"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "caution (n, v) · precaution (n) · precautionary (adj) · cautious (adj)",
+      "why": "Word family: caution (n, v) · precaution (n) · precautionary (adj) · cautious (adj). Before the noun “measure” we need an adjective: a precautionary measure."
+     },
+     {
+      "n": 17,
+      "stem": "FAVOUR",
+      "ans": [
+       "favourable",
+       "favorable"
+      ],
+      "focus": "Verb → adjective · CAE & TOEFL",
+      "family": "favour (v, n) · favourable (adj) · unfavourable (adj) · favourite (adj, n)",
+      "why": "Word family: favour (v, n) · favourable (adj) · unfavourable (adj) · favourite (adj, n). After “rarely” and before “for storms” we need an adjective meaning helpful: favourable (not favourite)."
+     },
+     {
+      "n": 18,
+      "stem": "COINCIDENCE",
+      "ans": [
+       "coincidental"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "coincide (v) · coincidence (n) · coincidental (adj) · coincidentally (adv)",
+      "why": "Word family: coincide (v) · coincidence (n) · coincidental (adj) · coincidentally (adv). After “may be” we need an adjective meaning “happening by chance”: coincidental."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "According to the Cornell study, AI agents can SUPPLY {19} daring ideas, while human writers keep a story’s heart in place. Left on their own, however, AI networks tended to DRIFT {20} towards the same themes. Tonight, the Geminids promise a STRIKING {21} display, yet the puzzle of their rocky parent is one that scientists have not RESOLVED {22}. Across the Indian Ocean, Maldivian officials moved more than 5,600 people into SHELTERS {23} before Cyclone Kaani arrived. Some experts say the storm’s strength so close to the equator may be the result of CHANCE {24}, although unusually warm water, which storms FEED {25} on, probably helped.",
+    "items": [
+     {
+      "n": 19,
+      "opts": [
+       "provide",
+       "store up",
+       "sell for money",
+       "stock a shop"
+      ],
+      "a": 0,
+      "focus": "Meaning in context · TOEFL vocabulary",
+      "why": "AI agents “supply” ideas = provide them to the group; nothing is stored or sold."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "float on the sea",
+       "move gradually",
+       "pile up like snow",
+       "change suddenly"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Here “drift” means to move slowly and gradually towards something. Floating on water and snowdrifts are other meanings; “suddenly” is the opposite."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "hitting hard",
+       "refusing to work",
+       "very impressive",
+       "lighting a match"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A “striking” display is very impressive. Hitting, going on strike and striking a match are other meanings of the verb strike."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "decided firmly",
+       "shown on a screen",
+       "dissolved in liquid",
+       "found an answer to"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A puzzle that is not “resolved” has no answer yet. “Resolve to do something” (decide firmly) is another meaning that does not fit a puzzle."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "places that give protection",
+       "covered bus stops",
+       "ways to avoid tax",
+       "homes for stray animals"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "People were moved into shelters = safe places that protect them from the storm. Bus shelters, tax shelters and animal shelters are other uses."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "an opportunity",
+       "luck, not a cause",
+       "a risk of loss",
+       "a small hope"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "“The result of chance” means it happened by luck, without a particular cause. “A chance to do” (opportunity) is another meaning."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "give food to",
+       "supply information to",
+       "get energy from",
+       "move into"
+      ],
+      "a": 2,
+      "focus": "Meaning in context · TOEFL vocabulary",
+      "why": "Storms “feed on” warm water = get their energy from it. “Feed someone” (give food) and “feed information” are other uses."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Imagine a game of “telephone” played with stories instead of whispers. One person reads a short tale, rewrites it a little more creatively and passes it on; the next person does the same, round after round. Researchers led by Cornell University used exactly this kind of game to explore a question that matters to every student who has ever opened a chatbot: what happens to creativity when people and artificial intelligence write together? Their answer, published this month in the journal PNAS, is surprisingly balanced. Humans and AI each fell short in their own way, but mixed teams did better than either group alone.": "audio/2026-12-13/a1-p1.mp3",
+  "The experiment began with a seed story only a few sentences long, about a man who discovers his cat playing with his missing house keys. Participants were asked to choose a story written by their “neighbours” in a small online network, “creatively elaborate” on it, and pass the new version along. The process was repeated over 25 rounds. Some networks contained only humans, some contained only AI agents running OpenAI’s GPT-4o, and some mixed the two. In total, 879 people took part in the main experiment, and nearly 600 others later rated how creative the finished stories were.": "audio/2026-12-13/a1-p2.mp3",
+  "On creativity alone, the machines won. The raters judged the AI’s revisions to be more creative than the humans’ versions. Yet the way the AI achieved this was revealing. Human writers tended to keep the heart of the story — the man, the cat and the keys — and make modest changes around it. The AI agents, by contrast, often rewrote the setting entirely, and a surprising number of stories ended up in outer space. Each individual AI story could be bold and original, but as the rounds went on, the AI-only networks drifted towards similar ideas, so their stories became less varied than those produced by the human-only networks.": "audio/2026-12-13/a1-p3.mp3",
+  "This loss of variety, known as homogenization, is what worries the study’s senior author, Nori Jacoby, a psychology professor at Cornell. He described the narrowing of the AI-only networks as a kind of failure, and his concern reaches far beyond a laboratory game. Millions of people now use the same few AI assistants to draft essays, emails and even song lyrics. If all of those users are nudged in the same directions, Jacoby warns, society could lose some of the diversity of thinking on which innovation depends. He called the rapid spread of AI assistants an unfolding global experiment whose collective effects nobody yet understands.": "audio/2026-12-13/a1-p4.mp3",
+  "The mixed networks, however, told a more hopeful story. When humans and AI agents worked in the same network, the results were both highly creative and diverse. The researchers believe the reason lies in the very difference between the two kinds of writers: the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots. Interestingly, people who read AI-written stories went on to produce more varied ideas themselves, even though they did not know which stories had come from a machine. In a related test, mixing two different AI models, GPT and Anthropic’s Claude, also widened the range of ideas.": "audio/2026-12-13/a1-p5.mp3",
+  "Not everyone will read the results in the same way. Supporters of AI in classrooms may see the study as evidence that chatbots can be valuable creative partners rather than shortcuts for cheating. Sceptics can point to the narrowing of the AI-only networks and argue that students who lean too heavily on a single tool risk sounding like everyone else. There are also limits to what one experiment can show. The task involved a single short story, creativity was measured by the judgments of human raters, and most of the AI work was done by one model. Writing a novel or a scientific paper might produce quite different results.": "audio/2026-12-13/a1-p6.mp3",
+  "Still, the study offers a useful way to think about the question. Rather than asking whether AI is “better” or “worse” than humans, it suggests asking how the two can be combined so that each makes up for the other’s weaknesses. Jacoby argues that AI should not simply be designed to behave like people, because the differences between human and machine thinking are exactly what made the mixed teams succeed. For students, the practical lesson may be simple: use AI to generate unexpected ideas, but keep your own voice in charge of the story.": "audio/2026-12-13/a1-p7.mp3",
+  "elaborate": "audio/2026-12-13/a1-w-elaborate.mp3",
+  "When the teacher asked her to elaborate, Mei explained each step of her experiment.": "audio/2026-12-13/a1-ex-elaborate.mp3",
+  "revealing": "audio/2026-12-13/a1-w-revealing.mp3",
+  "The survey was revealing: most students studied less than they claimed.": "audio/2026-12-13/a1-ex-revealing.mp3",
+  "drift": "audio/2026-12-13/a1-w-drift.mp3",
+  "Over the years the two friends began to drift apart.": "audio/2026-12-13/a1-ex-drift.mp3",
+  "homogenization": "audio/2026-12-13/a1-w-homogenization.mp3",
+  "Some critics blame global fast-food chains for the homogenization of city centres.": "audio/2026-12-13/a1-ex-homogenization.mp3",
+  "nudge": "audio/2026-12-13/a1-w-nudge.mp3",
+  "Putting fruit near the canteen entrance can nudge students towards healthier choices.": "audio/2026-12-13/a1-ex-nudge.mp3",
+  "collective": "audio/2026-12-13/a1-w-collective.mp3",
+  "Cleaning up the river was a collective effort by the whole village.": "audio/2026-12-13/a1-ex-collective.mp3",
+  "diversity": "audio/2026-12-13/a1-w-diversity.mp3",
+  "The rainforest is famous for the diversity of its plants and animals.": "audio/2026-12-13/a1-ex-diversity.mp3",
+  "anchor": "audio/2026-12-13/a1-w-anchor.mp3",
+  "Good essays anchor every argument in clear evidence.": "audio/2026-12-13/a1-ex-anchor.mp3",
+  "sceptic": "audio/2026-12-13/a1-w-sceptic.mp3",
+  "Even the sceptic in our group agreed that the experiment was well designed.": "audio/2026-12-13/a1-ex-sceptic.mp3",
+  "generate": "audio/2026-12-13/a1-w-generate.mp3",
+  "A short brainstorm can generate dozens of ideas in a few minutes.": "audio/2026-12-13/a1-ex-generate.mp3",
+  "Humans and AI each fell short in their own way, but mixed teams did better than either group alone.": "audio/2026-12-13/a1-ks1.mp3",
+  "Each individual AI story could be bold and original, but as the rounds went on, the AI-only networks drifted towards similar ideas, so their stories became less varied than those produced by the human-only networks.": "audio/2026-12-13/a1-ks2.mp3",
+  "If all of those users are nudged in the same directions, Jacoby warns, society could lose some of the diversity of thinking on which innovation depends.": "audio/2026-12-13/a1-ks3.mp3",
+  "The researchers believe the reason lies in the very difference between the two kinds of writers: the AI supplied daring new ideas, while the humans kept the stories anchored to their original characters and plots.": "audio/2026-12-13/a1-ks4.mp3",
+  "There are also limits to what one experiment can show.": "audio/2026-12-13/a1-ks5.mp3",
+  "Rather than asking whether AI is “better” or “worse” than humans, it suggests asking how the two can be combined so that each makes up for the other’s weaknesses.": "audio/2026-12-13/a1-ks6.mp3",
+  "If the sky is clear tonight, it is worth stepping outside after dark. The Geminid meteor shower, often called the best of the year, reaches its peak on the night of 13 December and the early morning of 14 December. According to NASA, observers under dark skies may see about 50 meteors an hour, and in exceptionally dark places close to one a minute. This year the conditions are especially good: the thin crescent Moon sets in the evening, so its light will barely interfere. No telescope is needed, only patience, warm clothes and eyes that have had at least 30 minutes to adjust to the dark.": "audio/2026-12-13/a2-p1.mp3",
+  "A meteor shower happens when Earth passes through a stream of debris left behind by another object in space. The tiny particles, most no bigger than grains of sand, hit our atmosphere at high speed and burn up, producing brief streaks of light. Because all of the particles travel along parallel paths, the meteors appear to come from a single point in the sky, called the radiant. For the Geminids, that point lies in the constellation Gemini, which gives the shower its name, although the meteors have nothing to do with the stars of Gemini themselves.": "audio/2026-12-13/a2-p2.mp3",
+  "What makes the Geminids unusual is their parent. Most meteor showers come from comets, icy bodies that heat up as they approach the Sun and release clouds of dust and gas. The Geminids, however, come from 3200 Phaethon, an object that looks much more like an asteroid: a dense, rocky body about five kilometres wide. Phaethon was discovered in 1983, and astronomers soon noticed that its orbit matched the path of the Geminid debris. The match was convincing, but it created a puzzle. A rock does not normally shed enough material to create one of the richest meteor showers in the sky.": "audio/2026-12-13/a2-p3.mp3",
+  "For decades, scientists suspected that Phaethon released dust when it passed close to the Sun. Its orbit, which takes about 524 days, brings it closer to the Sun than the planet Mercury, and its surface is thought to reach about 750 degrees Celsius. In a study published in 2023, however, a team using two spacecraft built to watch the Sun examined Phaethon’s faint tail and found that it was made of sodium gas, not dust. “Phaethon’s comet-like activity cannot be explained by any kind of dust,” said the lead researcher, Qicheng Zhang. The finding solved one mystery but deepened another: if Phaethon is not releasing dust today, where did the Geminids’ estimated billion tonnes of debris come from?": "audio/2026-12-13/a2-p4.mp3",
+  "There are several competing explanations. One idea is that Phaethon loses small amounts of material gradually, each time the Sun’s heat cracks its surface. Another is that a dramatic event, perhaps a collision or a period of very fast spinning that broke pieces off, happened a few thousand years ago and created the stream all at once. A third view, supported by a 2023 study from the University of Helsinki, suggests that minerals in Phaethon’s rock release gases such as carbon dioxide and water vapour when they are heated, which could push material off its surface. Each explanation fits some of the evidence, but none has yet been confirmed.": "audio/2026-12-13/a2-p5.mp3",
+  "The debate matters beyond the night sky. Phaethon is classed as a “potentially hazardous asteroid” because its orbit passes relatively close to Earth’s, although astronomers do not expect it to hit our planet. Understanding how such objects crumble or release material could help scientists predict how they behave and, if it were ever necessary, how to deflect one. Phaethon also blurs the old boundary between comets and asteroids, encouraging astronomers to see them as a range of objects rather than two neat categories. Japan’s space agency is preparing a probe, DESTINY+, designed to fly past Phaethon and study its dust up close.": "audio/2026-12-13/a2-p6.mp3",
+  "For anyone watching tonight, the science only adds to the wonder. Each bright streak is a fragment of a rock whose history is still being written, travelling at about 35 kilometres per second before it vanishes. Light pollution, however, means that many people in cities will see only a handful. Astronomers advise moving away from street lights, lying back to take in as much of the sky as possible and avoiding phone screens, which ruin night vision. The best views usually come around 3 a.m. local time, when the radiant is high overhead. Even a few meteors are a reminder that the sky above us is never completely still.": "audio/2026-12-13/a2-p7.mp3",
+  "interfere": "audio/2026-12-13/a2-w-interfere.mp3",
+  "Loud music can interfere with your ability to concentrate.": "audio/2026-12-13/a2-ex-interfere.mp3",
+  "debris": "audio/2026-12-13/a2-w-debris.mp3",
+  "After the storm, volunteers cleared debris from the beach.": "audio/2026-12-13/a2-ex-debris.mp3",
+  "radiant": "audio/2026-12-13/a2-w-radiant.mp3",
+  "Look slightly away from the radiant, because meteors near it have short trails.": "audio/2026-12-13/a2-ex-radiant.mp3",
+  "shed": "audio/2026-12-13/a2-w-shed.mp3",
+  "Many trees shed their leaves before winter arrives.": "audio/2026-12-13/a2-ex-shed.mp3",
+  "convincing": "audio/2026-12-13/a2-w-convincing.mp3",
+  "Her argument was so convincing that the whole class changed its mind.": "audio/2026-12-13/a2-ex-convincing.mp3",
+  "competing": "audio/2026-12-13/a2-w-competing.mp3",
+  "Historians have competing theories about why the city was abandoned.": "audio/2026-12-13/a2-ex-competing.mp3",
+  "confirm": "audio/2026-12-13/a2-w-confirm.mp3",
+  "New tests helped confirm that the painting was more than 300 years old.": "audio/2026-12-13/a2-ex-confirm.mp3",
+  "deflect": "audio/2026-12-13/a2-w-deflect.mp3",
+  "The goalkeeper managed to deflect the ball over the bar.": "audio/2026-12-13/a2-ex-deflect.mp3",
+  "blur": "audio/2026-12-13/a2-w-blur.mp3",
+  "Online games can blur the line between friends and strangers.": "audio/2026-12-13/a2-ex-blur.mp3",
+  "fragment": "audio/2026-12-13/a2-w-fragment.mp3",
+  "Archaeologists found a fragment of an ancient bowl in the soil.": "audio/2026-12-13/a2-ex-fragment.mp3",
+  "The Geminid meteor shower, often called the best of the year, reaches its peak on the night of 13 December and the early morning of 14 December.": "audio/2026-12-13/a2-ks1.mp3",
+  "Because all of the particles travel along parallel paths, the meteors appear to come from a single point in the sky, called the radiant.": "audio/2026-12-13/a2-ks2.mp3",
+  "The match was convincing, but it created a puzzle.": "audio/2026-12-13/a2-ks3.mp3",
+  "The finding solved one mystery but deepened another: if Phaethon is not releasing dust today, where did the Geminids’ estimated billion tonnes of debris come from?": "audio/2026-12-13/a2-ks4.mp3",
+  "Each explanation fits some of the evidence, but none has yet been confirmed.": "audio/2026-12-13/a2-ks5.mp3",
+  "Phaethon also blurs the old boundary between comets and asteroids, encouraging astronomers to see them as a range of objects rather than two neat categories.": "audio/2026-12-13/a2-ks6.mp3",
+  "For most of their history, the low coral islands of the Maldives have been considered almost safe from tropical cyclones. On Friday, 11 December, that changed. Cyclone Kaani reached the southern atolls of the Indian Ocean nation, bringing heavy rain, flooding and wind gusts of about 130 kilometres per hour. Authorities described it as the first cyclone to strike the country directly in nearly 150 years. A day earlier, President Mohamed Muizzu had declared a national state of disaster as a precaution, schools were closed, and more than 5,600 people on high-risk islands were moved to shelters. By Friday evening, there were no reports of deaths or major damage.": "audio/2026-12-13/a3-p1.mp3",
+  "What made Kaani remarkable to scientists, however, was not only where it struck but where it formed. At one point the centre of the storm lay at about 1.4 degrees north of the equator, only around 150 kilometres away from it. That matches the record for the closest a Northern Hemisphere cyclone has come to the equator, held by Cyclone Vamei since 2001. At the same time, a second storm, Cyclone Bertrand, was spinning just south of the equator, at around 4 degrees south. Satellite images showed the two storms side by side like mirror images, one turning anticlockwise and the other clockwise.": "audio/2026-12-13/a3-p2.mp3",
+  "To understand why this is so unusual, it helps to know what makes a cyclone spin. As Earth rotates, moving air is deflected to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, an effect known as the Coriolis effect. This deflection is what turns a cluster of thunderstorms into a rotating storm. The Coriolis effect, however, becomes weaker closer to the equator and disappears completely on it. For this reason, tropical cyclones very rarely form within about five degrees of the equator, and no cyclone has ever been observed crossing it.": "audio/2026-12-13/a3-p3.mp3",
+  "So how did Kaani and Bertrand manage it? Scientists point to several factors working together. The ocean surface in the region was unusually warm, providing the heat and moisture that storms feed on. A huge, eastward-moving pattern of clouds and rain in the tropics, known as the Madden-Julian Oscillation, was in a phase that favours storms in this part of the Indian Ocean. An exceptionally strong El Niño in the Pacific may also have played a part. Some forecasters even think the twin storms helped each other: because they spun in opposite directions, the winds between them grew stronger, a little like two gears turning together.": "audio/2026-12-13/a3-p4.mp3",
+  "Whether climate change is part of the story is a harder question. Warmer seas, which are becoming more common as the planet heats up, generally give storms more energy, and some people see Kaani as a warning of what may lie ahead. Other scientists urge caution. Raghu Murtugudde, an emeritus professor at the University of Maryland, noted that twin cyclones are not unusual at this time of year and that the storms’ strength so close to the equator could simply be the result of chance, or what scientists call internal variability. A single storm, researchers point out, cannot prove a long-term trend.": "audio/2026-12-13/a3-p5.mp3",
+  "For the Maldives, the debate is far from academic. The country is made up of about 1,200 small islands, and roughly 80 per cent of its land lies less than one metre above sea level, which makes it one of the most low-lying nations on Earth. Forecasters warned that Kaani could push the sea 1.5 to 2.5 metres above its normal level in some places, enough to flood whole islands. The country’s tourism industry, its most important source of income, also depends on calm seas; resorts were told to suspend boat trips and other excursions as the storm approached.": "audio/2026-12-13/a3-p6.mp3",
+  "Kaani is now weakening and moving away, but the questions it raises will remain. If storms can form in places once thought safe, low-lying nations may need to rethink how they prepare, from early-warning systems to building rules and sea walls. At the same time, scientists stress that one unusual event is a reason to study, not to panic. Kaani and Bertrand may turn out to be a rare coincidence, or the first sign of a new pattern. Only careful observation over many years will tell which.": "audio/2026-12-13/a3-p7.mp3",
+  "atoll": "audio/2026-12-13/a3-w-atoll.mp3",
+  "The atoll was so flat that the whole island could be seen from the top of a palm tree.": "audio/2026-12-13/a3-ex-atoll.mp3",
+  "precaution": "audio/2026-12-13/a3-w-precaution.mp3",
+  "As a precaution, the school kept all students indoors during the storm warning.": "audio/2026-12-13/a3-ex-precaution.mp3",
+  "remarkable": "audio/2026-12-13/a3-w-remarkable.mp3",
+  "It is remarkable that the tiny bird flies across the ocean without stopping.": "audio/2026-12-13/a3-ex-remarkable.mp3",
+  "excursion": "audio/2026-12-13/a3-w-excursion.mp3",
+  "Our class went on an excursion to the science museum.": "audio/2026-12-13/a3-ex-excursion.mp3",
+  "cluster": "audio/2026-12-13/a3-w-cluster.mp3",
+  "A cluster of small shops stood around the old market square.": "audio/2026-12-13/a3-ex-cluster.mp3",
+  "favour": "audio/2026-12-13/a3-w-favour.mp3",
+  "Warm, wet weather tends to favour the growth of mould.": "audio/2026-12-13/a3-ex-favour.mp3",
+  "variability": "audio/2026-12-13/a3-w-variability.mp3",
+  "The variability of rainfall makes farming difficult in this region.": "audio/2026-12-13/a3-ex-variability.mp3",
+  "low-lying": "audio/2026-12-13/a3-w-low-lying.mp3",
+  "Low-lying farmland near the river often floods in spring.": "audio/2026-12-13/a3-ex-low-lying.mp3",
+  "suspend": "audio/2026-12-13/a3-w-suspend.mp3",
+  "The airline had to suspend all flights because of the snow.": "audio/2026-12-13/a3-ex-suspend.mp3",
+  "coincidence": "audio/2026-12-13/a3-w-coincidence.mp3",
+  "By coincidence, my cousin and I were born on the same day.": "audio/2026-12-13/a3-ex-coincidence.mp3",
+  "Authorities described it as the first cyclone to strike the country directly in nearly 150 years.": "audio/2026-12-13/a3-ks1.mp3",
+  "What made Kaani remarkable to scientists, however, was not only where it struck but where it formed.": "audio/2026-12-13/a3-ks2.mp3",
+  "The Coriolis effect, however, becomes weaker closer to the equator and disappears completely on it.": "audio/2026-12-13/a3-ks3.mp3",
+  "Scientists point to several factors working together.": "audio/2026-12-13/a3-ks4.mp3",
+  "A single storm, researchers point out, cannot prove a long-term trend.": "audio/2026-12-13/a3-ks5.mp3",
+  "Kaani and Bertrand may turn out to be a rare coincidence, or the first sign of a new pattern.": "audio/2026-12-13/a3-ks6.mp3"
+ }
+}
