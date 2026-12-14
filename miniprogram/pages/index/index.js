@@ -26,7 +26,10 @@ Page({
   load(force) {
     if (!config.READY) { this.setData({ state: 'config' }); return Promise.resolve(); }
     if (!this.data.day) this.setData({ state: 'loading' });
-    return data.loadDays(force).then(() => this.build()).catch(() => this.setData({ state: 'error' }));
+    return data.loadDays(force).then(() => this.build()).catch(e => {
+      console.error('load failed', e);
+      this.setData({ state: 'error', err: String((e && (e.errMsg || e.message)) || e).slice(0, 300) });
+    });
   },
   build() {
     const days = getApp().globalData.days, P = store.load(), t = store.today();

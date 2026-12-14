@@ -10,9 +10,9 @@ function getJSON(path) {
     wx.cloud.downloadFile({
       fileID: config.PREFIX + path,
       success: r => {
-        try { resolve(JSON.parse(fs.readFileSync(r.tempFilePath, 'utf8'))); } catch (e) { reject(e); }
+        try { resolve(JSON.parse(fs.readFileSync(r.tempFilePath, 'utf8'))); } catch (e) { reject(new Error(`${path}: ${e.message || e}`)); }
       },
-      fail: reject
+      fail: e => reject(new Error(`${path}: ${(e && e.errMsg) || e}`))
     });
   });
 }
