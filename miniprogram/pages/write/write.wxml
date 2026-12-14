@@ -1,5 +1,6 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <view class="wrap" wx:if="{{wr}}">
-  <view><view class="eyebrow">Step 7 · Write</view><view class="h2">Think critically</view></view>
+  <view><view class="eyebrow">{{lvStep}} · Write</view><view class="h2">{{lvId === 'a2' ? 'Write a short message' : 'Think critically'}}</view></view>
   <view class="panel">
     <text class="eyebrow">Task</text>
     <view class="task">{{wr.prof}}</view>

@@ -1,0 +1,2087 @@
+{
+ "date": "2026-11-30",
+ "headline": "Rainbows at night, a sleeper train and a very busy vet",
+ "teaser": "Have you ever seen a rainbow at night? What can you see from a night train in the morning? And what strange thing did a tortoise eat?",
+ "articles": [
+  {
+   "id": "k20261130-1",
+   "topic": "Weather",
+   "genre": "Article",
+   "title": "How Does a Rainbow Get Its Colours?",
+   "dek": "Sun, rain and you: a rainbow needs all three. Find out why!",
+   "sources": [
+    {
+     "name": "Met Office: Rainbows",
+     "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows"
+    },
+    {
+     "name": "Simple English Wikipedia: Rainbow",
+     "url": "https://simple.wikipedia.org/wiki/Rainbow"
+    }
+   ],
+   "paras": [
+    "Have you ever seen a rainbow? Most people have. It often appears after a storm, when the sun comes out again. But how does a rainbow get its colours? And why does it only appear at some times? Let's find out step by step.",
+    "First, you need two things: sunlight and rain. Sunlight looks white, but it is really a mix of many colours. When the light goes into a raindrop, it bends. Each colour bends in a slightly different way, so the colours split apart. Then the light hits the back of the drop and comes out again.",
+    "Millions of raindrops do this at the same time. Together, they make a big arc of colour in the sky. The colours are always in the same order: red, orange, yellow, green, blue, indigo and violet. Red is on the outside, and violet is on the inside.",
+    "There is one important rule. The sun must be behind you, and the rain must be in front of you. So you can't see a rainbow if you look towards the sun. The best time is often early morning or late afternoon, when the sun is low in the sky.",
+    "Have you ever seen two rainbows at once? This is called a double rainbow. The second one is bigger, but its light is weaker. Look carefully, and you will notice something strange. Its colours are in the opposite order, with red on the inside!",
+    "Here is another surprise. A rainbow is really a full circle. From the ground, we usually see only half of it, because the ground is in the way. But some people in planes have seen the whole circle from the sky.",
+    "Rainbows can even happen at night! The light comes from a bright moon, not the sun. These night rainbows are called moonbows. They are very rare, and they usually look white. Many people have never seen one. Have you? If you ever see one, take a photo!"
+   ],
+   "words": [
+    {
+     "w": "rainbow",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈreɪn.bəʊ/",
+     "syl": [
+      "rain",
+      "bow"
+     ],
+     "def": "an arc of colours in the sky after rain",
+     "ex": "We saw a rainbow over the school."
+    },
+    {
+     "w": "storm",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/stɔːm/",
+     "syl": [
+      "storm"
+     ],
+     "def": "very bad weather with strong wind and rain",
+     "ex": "The storm stopped our football match."
+    },
+    {
+     "w": "appear",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/əˈpɪə/",
+     "syl": [
+      "ap",
+      "pear"
+     ],
+     "def": "to start to be seen",
+     "ex": "Stars appear in the sky at night."
+    },
+    {
+     "w": "mix",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/mɪks/",
+     "syl": [
+      "mix"
+     ],
+     "def": "different things together",
+     "ex": "This juice is a mix of apple and orange."
+    },
+    {
+     "w": "raindrop",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈreɪn.drɒp/",
+     "syl": [
+      "rain",
+      "drop"
+     ],
+     "def": "one small drop of rain",
+     "ex": "A raindrop fell on my nose."
+    },
+    {
+     "w": "bend",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/bend/",
+     "syl": [
+      "bend"
+     ],
+     "def": "to change direction, not go straight",
+     "ex": "The road starts to bend near the river."
+    },
+    {
+     "w": "arc",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ɑːk/",
+     "syl": [
+      "arc"
+     ],
+     "def": "a curved line, like part of a circle",
+     "ex": "The ball made a high arc in the air."
+    },
+    {
+     "w": "order",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈɔː.də/",
+     "syl": [
+      "or",
+      "der"
+     ],
+     "def": "the way things come one after another",
+     "ex": "Put the words in the right order."
+    },
+    {
+     "w": "opposite",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈɒp.ə.zɪt/",
+     "syl": [
+      "op",
+      "po",
+      "site"
+     ],
+     "def": "completely different, the other way round",
+     "ex": "Hot is the opposite of cold."
+    },
+    {
+     "w": "rare",
+     "level": "Topic word",
+     "pos": "adjective",
+     "ipa": "/reə/",
+     "syl": [
+      "rare"
+     ],
+     "def": "not happening or seen very often",
+     "ex": "Snow is rare in this city."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "Sunlight looks white, but it is really a mix of many colours.",
+     "kind": "Main idea",
+     "note": "All the colours of a rainbow are already inside sunlight."
+    },
+    {
+     "para": 2,
+     "text": "Each colour bends in a slightly different way, so the colours split apart.",
+     "kind": "Cause → effect",
+     "note": "Different bending makes the colours separate."
+    },
+    {
+     "para": 4,
+     "text": "The sun must be behind you, and the rain must be in front of you.",
+     "kind": "Key details",
+     "note": "This is the one rule for seeing a rainbow."
+    },
+    {
+     "para": 7,
+     "text": "Many people have never seen one.",
+     "kind": "Grammar to notice",
+     "note": "have never + seen talks about life experience."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mostly about?",
+     "opts": [
+      "how rainbows are made and when we can see them",
+      "how to take good photos of storms",
+      "why the moon is so bright"
+     ],
+     "a": 0,
+     "why": "全文讲 how does a rainbow get its colours 和 why does it only appear at some times。",
+     "evidence": "But how does a rainbow get its colours?",
+     "optWhy": [
+      "正确。第1段提出两个问题：how … get its colours / why … appear at some times = 选项 how rainbows are made and when we can see them。",
+      "take a photo 只在最后一句出现，文章不是讲拍照。",
+      "moon 只在第7段提到，是细节，不是主题。"
+     ],
+     "traps": [
+      null,
+      "以偏概全",
+      "以偏概全"
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "第1段的两个问题 how… / why… 就是全文要回答的。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "photo 和 moon 只出现在最后一段。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What happens to sunlight inside a raindrop?",
+     "opts": [
+      "It becomes hotter and turns into steam.",
+      "It stops and goes back to the sun.",
+      "It bends and splits into different colours."
+     ],
+     "a": 2,
+     "why": "第2段：the colours split apart。",
+     "evidence": "Each colour bends in a slightly different way, so the colours split apart.",
+     "optWhy": [
+      "文中没说光会变热或变成蒸汽。",
+      "原文说光 comes out again，没说回到太阳。",
+      "正确。原文 bends … the colours split apart = 选项 bends and splits into different colours。"
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "raindrop → 第2段 When the light goes into a raindrop。"
+      },
+      {
+       "h": "找关键词",
+       "t": "it bends … split apart：先弯折，再分开。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "Where must the sun be when you see a rainbow?",
+     "opts": [
+      "in front of you",
+      "behind you",
+      "right above the rain"
+     ],
+     "a": 1,
+     "why": "第4段：The sun must be behind you。",
+     "evidence": "The sun must be behind you, and the rain must be in front of you.",
+     "optWhy": [
+      "in front of you 说的是 rain，不是 sun。",
+      "正确。原文 The sun must be behind you = 选项 behind you。",
+      "文中没说太阳要在雨的正上方。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "rule + sun → 第4段。"
+      },
+      {
+       "h": "分清主语",
+       "t": "sun → behind you；rain → in front of you。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "\"Its colours are in the opposite order.\" What does \"Its\" mean?",
+     "opts": [
+      "the sun",
+      "the first rainbow",
+      "the second rainbow"
+     ],
+     "a": 2,
+     "why": "前文在讲 The second one（第二道彩虹），Its 指它。",
+     "evidence": "Its colours are in the opposite order, with red on the inside!",
+     "optWhy": [
+      "这一段没有讲太阳的颜色。",
+      "第一道彩虹的顺序是正常的（第3段 red on the outside）。",
+      "正确。前文 The second one is bigger … → Its colours = 第二道彩虹的颜色。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前面说 The second one is bigger, but its light is weaker。"
+      },
+      {
+       "h": "代回验证",
+       "t": "第二道彩虹 red on the inside，和第一道相反 ✓。"
+      }
+     ],
+     "marks": [
+      "The second one is bigger"
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 7,
+     "q": "\"They are very rare.\" What does \"rare\" mean?",
+     "opts": [
+      "not seen very often",
+      "very bright and colourful",
+      "very big and round"
+     ],
+     "a": 0,
+     "why": "后面说 Many people have never seen one，所以 rare = 很少见。",
+     "evidence": "They are very rare, and they usually look white.",
+     "optWhy": [
+      "正确。后句 Many people have never seen one → rare = not seen very often。",
+      "原文说 usually look white，不是 colourful。",
+      "这里没有讲大小或形状。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "望文生义"
+     ],
+     "steps": [
+      {
+       "h": "往后找",
+       "t": "Many people have never seen one = 很多人从没见过。"
+      },
+      {
+       "h": "推词义",
+       "t": "很少有人见过 → rare = 罕见的。"
+      }
+     ],
+     "marks": [
+      "Many people have never seen one."
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "In a normal rainbow, violet is on the outside.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第3段：Red is on the outside, and violet is on the inside。",
+     "evidence": "Red is on the outside, and violet is on the inside.",
+     "optWhy": [
+      "原文说 violet 在 inside，不是 outside。",
+      "正确。原文 violet is on the inside，和题干 violet is on the outside 相反 → Wrong。",
+      "原文写得很清楚，所以不是 Doesn't say。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "violet → 第3段最后一句。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文说了相反的 inside → Wrong。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect with ever / never",
+    "rule": "Use have / has + past participle to talk about experiences in your life. Ask with ever: Have you ever …? Say no with never: I have never …. If you say when (yesterday, last week), use the past simple.",
+    "table": [
+     [
+      "question",
+      "Have you ever seen a rainbow?"
+     ],
+     [
+      "short answers",
+      "Yes, I have. / No, I haven't."
+     ],
+     [
+      "never",
+      "Many people have never seen one."
+     ],
+     [
+      "he / she",
+      "She has never seen a moonbow."
+     ],
+     [
+      "past simple + time",
+      "I saw one last summer."
+     ],
+     [
+      "see → seen",
+      "be → been, fly → flown"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Have you ever seen a rainbow?",
+      "mark": "Have you ever seen"
+     },
+     {
+      "para": 5,
+      "text": "Have you ever seen two rainbows at once?",
+      "mark": "Have you ever seen"
+     },
+     {
+      "para": 6,
+      "text": "But some people in planes have seen the whole circle from the sky.",
+      "mark": "have seen"
+     },
+     {
+      "para": 7,
+      "text": "Many people have never seen one.",
+      "mark": "have never seen"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "___ your brother ever seen a double rainbow?",
+      "opts": [
+       "Has",
+       "Have",
+       "Did"
+      ],
+      "a": 0,
+      "why": "Your brother = he, and ever + seen needs Has."
+     },
+     {
+      "type": "mc",
+      "q": "We ___ a big rainbow yesterday after the storm.",
+      "opts": [
+       "have seen",
+       "saw",
+       "have ever seen"
+      ],
+      "a": 1,
+      "why": "Yesterday is a finished time, so use the past simple: saw."
+     },
+     {
+      "type": "fill",
+      "q": "My grandma ___ never ___ a moonbow.",
+      "hint": "(see)",
+      "a": "has, seen",
+      "why": "Grandma = she: has never + seen."
+     },
+     {
+      "type": "fill",
+      "q": "___ you ever ___ in the rain without an umbrella?",
+      "hint": "(walk)",
+      "a": "Have, walked",
+      "why": "Experience question: Have you ever + walked."
+     },
+     {
+      "type": "fill",
+      "q": "I ___ never ___ in a plane, so I haven't seen a round rainbow.",
+      "hint": "(fly)",
+      "a": "have, flown / 've, flown",
+      "why": "fly is irregular: fly → flew → flown."
+     },
+     {
+      "type": "fill",
+      "q": "Look at those dark clouds! I think it ___ soon.",
+      "hint": "(rain, will)",
+      "a": "will rain / 'll rain",
+      "why": "This is a prediction, so use will + verb."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261130-1-k1",
+     "tag": "Sunlight",
+     "fact": "Sunlight looks white, but it is a mix of many colours.",
+     "q": "What is sunlight really?",
+     "opts": [
+      "only yellow light",
+      "a mix of many colours",
+      "a kind of rain"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261130-1-k2",
+     "tag": "Raindrops",
+     "fact": "Light bends in a raindrop, and the colours split apart.",
+     "q": "What does light do in a raindrop?",
+     "opts": [
+      "It bends and splits.",
+      "It stops.",
+      "It gets darker."
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261130-1-k3",
+     "tag": "Rule",
+     "fact": "To see a rainbow, the sun must be behind you.",
+     "q": "Where must the sun be?",
+     "opts": [
+      "in front of you",
+      "under the rain",
+      "behind you"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261130-1-k4",
+     "tag": "Double",
+     "fact": "In a double rainbow, the second one has its colours in the opposite order.",
+     "q": "What is different about the second rainbow?",
+     "opts": [
+      "It has no red.",
+      "Its colours are in the opposite order.",
+      "It is smaller."
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261130-1-k5",
+     "tag": "Moonbow",
+     "fact": "A moonbow is a rare rainbow at night. It usually looks white.",
+     "q": "What colour does a moonbow usually look?",
+     "opts": [
+      "white",
+      "red",
+      "green"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Rainbows",
+    "question": "How does a rainbow happen, and when can we see one?",
+    "branches": [
+     {
+      "title": "How",
+      "paras": "1–2",
+      "blanks": [
+       "sunlight and rain",
+       "light bends"
+      ],
+      "kps": [
+       "k20261130-1-k1",
+       "k20261130-1-k2"
+      ]
+     },
+     {
+      "title": "Colours",
+      "paras": "3",
+      "blanks": [
+       "red on the outside"
+      ],
+      "kps": []
+     },
+     {
+      "title": "Rule",
+      "paras": "4",
+      "blanks": [
+       "sun behind you",
+       "sun is low"
+      ],
+      "kps": [
+       "k20261130-1-k3"
+      ]
+     },
+     {
+      "title": "Surprises",
+      "paras": "5–7",
+      "blanks": [
+       "double rainbow",
+       "moonbows at night"
+      ],
+      "kps": [
+       "k20261130-1-k4",
+       "k20261130-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "only in summer",
+     "sun in front"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the article.",
+    "model": "A rainbow appears because raindrops bend sunlight into colours. You can only see it when the sun is behind you, so mornings are good.",
+    "options": [
+     {
+      "t": "Raindrops bend sunlight and split it into colours.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 2 and 3.",
+      "type": "main",
+      "para": 2,
+      "evidence": "When the light goes into a raindrop, it bends."
+     },
+     {
+      "t": "You see a rainbow only when the sun is behind you.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 4.",
+      "type": "main",
+      "para": 4,
+      "evidence": "There is one important rule."
+     },
+     {
+      "t": "There are also double rainbows, full circles and moonbows.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 5 to 7.",
+      "type": "main",
+      "para": 5,
+      "evidence": "This is called a double rainbow."
+     },
+     {
+      "t": "Indigo is between blue and violet.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 3,
+      "evidence": "The colours are always in the same order: red, orange, yellow, green, blue, indigo and violet."
+     },
+     {
+      "t": "Rainbows last for about two hours.",
+      "ok": false,
+      "why": "The article never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Nobody has ever seen a full circle rainbow.",
+      "ok": false,
+      "why": "Wrong: some people in planes have seen the whole circle.",
+      "type": "contra",
+      "para": 6,
+      "evidence": "But some people in planes have seen the whole circle from the sky."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever seen a rainbow? Where were you, and what did it look like?",
+    "hint": "Yes, I have. I saw one … / No, I've never seen one, but …",
+    "sec": 40
+   },
+   "write": {
+    "p": "You saw a beautiful rainbow today. Write a message to your friend. Write 25 words or more.",
+    "steps": [
+     "Say where you saw the rainbow.",
+     "Say what it looked like.",
+     "Ask if your friend has ever seen one."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · female"
+  },
+  {
+   "id": "k20261130-2",
+   "topic": "Transport",
+   "genre": "Email",
+   "title": "Emails from the Night Train",
+   "dek": "Maya is sleeping on a train for the first time. What has happened so far?",
+   "sources": [],
+   "paras": [
+    "Maya is fourteen. She is travelling with her dad on a night train for the first time. They are going to visit her grandma in the mountains. Read her emails with her best friend, Omar.",
+    "Hi Omar, I'm writing to you from the train! We have just left the city. It's eight o'clock in the evening, and it's already dark outside. Our cabin is really small. There are two beds, one on top of the other. I've already chosen the top bed, of course! Dad hasn't unpacked his bag yet. He's still reading the train map.",
+    "We've just had dinner in the restaurant car. I had pasta and an orange juice. The train moves a lot, so eating is quite difficult! Have you finished the science homework yet? I haven't started it. Write soon, Maya",
+    "Hi Maya, Wow, a night train! That sounds amazing. Yes, I've already finished the science homework. It was easy. I can help you with it next week. Has the train stopped anywhere yet? Have you slept? Tell me everything! Omar",
+    "Hi Omar, Good morning! I've just woken up. It's half past six. I didn't sleep very well, because the train was noisy at the stations. But I don't care. I've just opened the curtain, and I can see snow on the mountains! The conductor has already brought us breakfast: hot chocolate and bread with jam.",
+    "We haven't arrived yet. We have one more hour on the train. Grandma has just sent me a message. She's already waiting at the station with her dog! I'll send you a photo later. Love, Maya"
+   ],
+   "words": [
+    {
+     "w": "cabin",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkæb.ɪn/",
+     "syl": [
+      "cab",
+      "in"
+     ],
+     "def": "a small room for sleeping on a train or ship",
+     "ex": "Our cabin on the ship had a round window."
+    },
+    {
+     "w": "unpack",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/ʌnˈpæk/",
+     "syl": [
+      "un",
+      "pack"
+     ],
+     "def": "to take things out of a bag",
+     "ex": "Please unpack your bag after the trip."
+    },
+    {
+     "w": "conductor",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/kənˈdʌk.tə/",
+     "syl": [
+      "con",
+      "duc",
+      "tor"
+     ],
+     "def": "a person who works on a train and checks tickets",
+     "ex": "The conductor looked at our tickets."
+    },
+    {
+     "w": "station",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈsteɪ.ʃən/",
+     "syl": [
+      "sta",
+      "tion"
+     ],
+     "def": "a place where trains stop for people",
+     "ex": "Meet me at the station at five."
+    },
+    {
+     "w": "mountain",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈmaʊn.tɪn/",
+     "syl": [
+      "moun",
+      "tain"
+     ],
+     "def": "a very high hill",
+     "ex": "We climbed a mountain last summer."
+    },
+    {
+     "w": "homework",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈhəʊm.wɜːk/",
+     "syl": [
+      "home",
+      "work"
+     ],
+     "def": "school work that you do at home",
+     "ex": "I do my homework after dinner."
+    },
+    {
+     "w": "amazing",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/əˈmeɪ.zɪŋ/",
+     "syl": [
+      "a",
+      "maz",
+      "ing"
+     ],
+     "def": "very, very good and surprising",
+     "ex": "The view from the top was amazing."
+    },
+    {
+     "w": "noisy",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈnɔɪ.zi/",
+     "syl": [
+      "noi",
+      "sy"
+     ],
+     "def": "making a lot of loud sounds",
+     "ex": "The classroom is noisy before the lesson."
+    },
+    {
+     "w": "curtain",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkɜː.tən/",
+     "syl": [
+      "cur",
+      "tain"
+     ],
+     "def": "cloth that covers a window",
+     "ex": "Close the curtain, please. The sun is too bright."
+    },
+    {
+     "w": "arrive",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/əˈraɪv/",
+     "syl": [
+      "ar",
+      "rive"
+     ],
+     "def": "to get to a place",
+     "ex": "What time does the bus arrive?"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "She is travelling with her dad on a night train for the first time.",
+     "kind": "Main idea",
+     "note": "This tells us who, how and why it is special."
+    },
+    {
+     "para": 2,
+     "text": "We have just left the city.",
+     "kind": "Grammar to notice",
+     "note": "have just + left = it happened a very short time ago."
+    },
+    {
+     "para": 5,
+     "text": "I didn't sleep very well, because the train was noisy at the stations.",
+     "kind": "Cause → effect",
+     "note": "The noise at the stations woke Maya up."
+    },
+    {
+     "para": 6,
+     "text": "We haven't arrived yet.",
+     "kind": "Time order",
+     "note": "The trip is not finished: one more hour to go."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Writer's purpose",
+     "para": 0,
+     "q": "Why does Maya write to Omar?",
+     "opts": [
+      "to tell him about her trip on the night train",
+      "to ask him to come and visit her grandma",
+      "to say sorry for losing his homework"
+     ],
+     "a": 0,
+     "why": "Maya 的两封邮件都在讲火车上的 cabin、dinner、早晨看到的 snow。",
+     "evidence": "",
+     "optWhy": [
+      "正确。I'm writing to you from the train! 后面全是旅途见闻 = 选项 tell him about her trip。",
+      "Maya 没有邀请 Omar 去奶奶家。",
+      "邮件里没有弄丢作业，也没有道歉。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看整体",
+       "t": "第一句 I'm writing to you from the train! 定下主题。"
+      },
+      {
+       "h": "排除",
+       "t": "B、C 在邮件里都找不到。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Which bed has Maya chosen?",
+     "opts": [
+      "the top bed",
+      "the bottom bed",
+      "a bed in the restaurant car"
+     ],
+     "a": 0,
+     "why": "第2段：I've already chosen the top bed。",
+     "evidence": "I've already chosen the top bed, of course!",
+     "optWhy": [
+      "正确。原文 chosen the top bed = 选项 the top bed。",
+      "原文是 top，不是 bottom。",
+      "restaurant car 是吃饭的地方，没有床。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "bed + chosen → 第2段。"
+      },
+      {
+       "h": "找关键词",
+       "t": "I've already chosen the top bed。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "Maya has finished her science homework.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第3段 Maya 说：I haven't started it。",
+     "evidence": "I haven't started it.",
+     "optWhy": [
+      "完成作业的是 Omar，不是 Maya。",
+      "正确。原文 I haven't started it（还没开始），和题干 has finished 相反 → Wrong。",
+      "原文说得很清楚，不是 Doesn't say。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "分清人物",
+       "t": "Omar 说 I've already finished；Maya 说 I haven't started it。"
+      },
+      {
+       "h": "判断",
+       "t": "题干说 Maya 已完成 → 与原文相反 → Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 5,
+     "q": "How does Maya feel in the morning?",
+     "opts": [
+      "angry, because the train was noisy",
+      "happy, because she can see snow",
+      "sad, because the trip is nearly over"
+     ],
+     "a": 1,
+     "why": "第5段：But I don't care … I can see snow on the mountains!",
+     "evidence": "I've just opened the curtain, and I can see snow on the mountains!",
+     "optWhy": [
+      "火车虽然吵，但她说 But I don't care，所以不生气。",
+      "正确。I don't care + 感叹号 I can see snow on the mountains! = 选项 happy, because she can see snow。",
+      "文中没有说她因为旅途快结束而难过。"
+     ],
+     "traps": [
+      "偷换概念",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看转折",
+       "t": "didn't sleep very well, But I don't care → 心情不坏。"
+      },
+      {
+       "h": "看语气",
+       "t": "snow on the mountains! 感叹号表示开心。"
+      }
+     ],
+     "marks": [
+      "But I don't care."
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 4,
+     "q": "In Omar's email, what does \"It\" mean in \"It was easy.\"?",
+     "opts": [
+      "the night train",
+      "the restaurant car",
+      "the science homework"
+     ],
+     "a": 2,
+     "why": "前一句 I've already finished the science homework，It 指作业。",
+     "evidence": "It was easy.",
+     "optWhy": [
+      "Omar 没坐火车，不能说火车 easy。",
+      "restaurant car 是 Maya 邮件里的，Omar 没提。",
+      "正确。前句 finished the science homework → It was easy = 作业很简单。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "It 前一句：I've already finished the science homework。"
+      },
+      {
+       "h": "代回验证",
+       "t": "The homework was easy ✓，后面又说 I can help you with it。"
+      }
+     ],
+     "marks": [
+      "I've already finished the science homework."
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "Grandma's dog likes trains.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第6段只说奶奶带着狗在车站等，没说狗喜不喜欢火车。",
+     "evidence": "She's already waiting at the station with her dog!",
+     "optWhy": [
+      "原文没说狗喜欢火车，不能选 Right。",
+      "原文也没说狗不喜欢火车，不能选 Wrong。",
+      "正确。只提到 with her dog，没有讲狗的喜好 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "dog → 第6段 waiting at the station with her dog。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "likes trains 文中一字未提 → Doesn't say。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect with just / already / yet",
+    "rule": "Use have / has + past participle for things that happened recently. just = a very short time ago; already = sooner than we think. Use yet at the end of questions and negatives: Have you … yet? / I haven't … yet.",
+    "table": [
+     [
+      "just",
+      "We have just left the city."
+     ],
+     [
+      "already",
+      "I've already chosen the top bed."
+     ],
+     [
+      "yet (negative)",
+      "We haven't arrived yet."
+     ],
+     [
+      "yet (question)",
+      "Has the train stopped yet?"
+     ],
+     [
+      "past simple + time",
+      "I had pasta at seven o'clock."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "We have just left the city.",
+      "mark": "have just left"
+     },
+     {
+      "para": 2,
+      "text": "I've already chosen the top bed, of course!",
+      "mark": "I've already chosen"
+     },
+     {
+      "para": 4,
+      "text": "Has the train stopped anywhere yet?",
+      "mark": "Has the train stopped"
+     },
+     {
+      "para": 6,
+      "text": "We haven't arrived yet.",
+      "mark": "haven't arrived yet"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Is Tom on the bus? No, the bus has ___ left without him.",
+      "opts": [
+       "yet",
+       "already",
+       "ever"
+      ],
+      "a": 1,
+      "why": "It happened sooner than we wanted, in a positive sentence: already."
+     },
+     {
+      "type": "mc",
+      "q": "Have you bought your train ticket ___?",
+      "opts": [
+       "just",
+       "already",
+       "yet"
+      ],
+      "a": 2,
+      "why": "Use yet at the end of a question."
+     },
+     {
+      "type": "fill",
+      "q": "Hurry! The train ___ just ___ at the platform.",
+      "hint": "(arrive)",
+      "a": "has, arrived / 's, arrived",
+      "why": "The train = it: has just + arrived."
+     },
+     {
+      "type": "fill",
+      "q": "I ___ my bag yet. I'll do it after dinner.",
+      "hint": "(not + pack)",
+      "a": "haven't packed / have not packed",
+      "why": "Negative with yet: haven't + packed."
+     },
+     {
+      "type": "fill",
+      "q": "We ___ the night train last summer, and it was great.",
+      "hint": "(take)",
+      "a": "took",
+      "why": "Last summer is a finished time, so use the past simple: took."
+     },
+     {
+      "type": "fill",
+      "q": "___ Omar ___ his homework yet?",
+      "hint": "(finish)",
+      "a": "Has, finished",
+      "why": "Omar = he: Has … finished … yet?"
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261130-2-k1",
+     "tag": "Trip",
+     "fact": "Maya and her dad are going to visit her grandma by night train.",
+     "q": "Who are Maya and her dad going to visit?",
+     "opts": [
+      "her grandma",
+      "Omar",
+      "her teacher"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261130-2-k2",
+     "tag": "Cabin",
+     "fact": "The cabin is small, with two beds, and Maya chose the top one.",
+     "q": "How many beds are in the cabin?",
+     "opts": [
+      "one",
+      "two",
+      "four"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261130-2-k3",
+     "tag": "Homework",
+     "fact": "Omar has already finished the science homework, but Maya hasn't started it.",
+     "q": "Who has finished the homework?",
+     "opts": [
+      "Maya",
+      "both of them",
+      "Omar"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261130-2-k4",
+     "tag": "Morning",
+     "fact": "In the morning, Maya can see snow on the mountains.",
+     "q": "What can Maya see in the morning?",
+     "opts": [
+      "snow on the mountains",
+      "the sea",
+      "a big city"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261130-2-k5",
+     "tag": "Arrival",
+     "fact": "Grandma is already waiting at the station with her dog.",
+     "q": "Who is waiting at the station?",
+     "opts": [
+      "Omar",
+      "Grandma and her dog",
+      "the conductor"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Night train",
+    "question": "What has happened on Maya's night train trip?",
+    "branches": [
+     {
+      "title": "Who",
+      "paras": "1",
+      "blanks": [
+       "Maya and her dad"
+      ],
+      "kps": [
+       "k20261130-2-k1"
+      ]
+     },
+     {
+      "title": "Evening",
+      "paras": "2–3",
+      "blanks": [
+       "small cabin",
+       "dinner on the train"
+      ],
+      "kps": [
+       "k20261130-2-k2"
+      ]
+     },
+     {
+      "title": "Omar",
+      "paras": "4",
+      "blanks": [
+       "finished the homework"
+      ],
+      "kps": [
+       "k20261130-2-k3"
+      ]
+     },
+     {
+      "title": "Morning",
+      "paras": "5–6",
+      "blanks": [
+       "snow on the mountains",
+       "Grandma is waiting"
+      ],
+      "kps": [
+       "k20261130-2-k4",
+       "k20261130-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a long plane trip",
+     "Maya slept very well"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the emails.",
+    "model": "Maya is taking a night train to her grandma's. She didn't sleep well, but she is happy because she can see snowy mountains.",
+    "options": [
+     {
+      "t": "Maya is on a night train for the first time.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 1 and 2.",
+      "type": "main",
+      "para": 1,
+      "evidence": "She is travelling with her dad on a night train for the first time."
+     },
+     {
+      "t": "Omar is excited and asks about the trip.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 4.",
+      "type": "main",
+      "para": 4,
+      "evidence": "Wow, a night train! That sounds amazing."
+     },
+     {
+      "t": "In the morning, Maya sees snow and will arrive soon.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 5 and 6.",
+      "type": "main",
+      "para": 5,
+      "evidence": "I've just opened the curtain, and I can see snow on the mountains!"
+     },
+     {
+      "t": "Maya had pasta and an orange juice for dinner.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 3,
+      "evidence": "I had pasta and an orange juice."
+     },
+     {
+      "t": "Maya's dad works on the train.",
+      "ok": false,
+      "why": "The emails never say this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Maya and her dad have already arrived at Grandma's.",
+      "ok": false,
+      "why": "Wrong: they haven't arrived yet.",
+      "type": "contra",
+      "para": 6,
+      "evidence": "We haven't arrived yet."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever travelled by train? Do you like long journeys? Why or why not?",
+    "hint": "I've travelled by train to … / I like it because I can …",
+    "sec": 40
+   },
+   "write": {
+    "p": "You are on a trip. Write an email to your friend. Write 25 words or more.",
+    "steps": [
+     "Say where you are now.",
+     "Say what you have just done.",
+     "Say what you haven't done yet."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · male"
+  },
+  {
+   "id": "k20261130-3",
+   "topic": "Work & jobs",
+   "genre": "Interview",
+   "title": "A Day in the Life of a Vet",
+   "dek": "Nadia looks after sick animals. What is the strangest thing she has seen?",
+   "sources": [],
+   "paras": [
+    "Dr Nadia Kovač is a vet in a small town. She looks after cats, dogs, rabbits and sometimes even horses. Our reporter, Ben, asked her about her job.",
+    "Ben: How long have you been a vet? Nadia: I've been a vet for twelve years. I finished university in 2014. Then I started work here in 2015. I've worked in this town for eleven years now, and I love it.",
+    "Ben: Why did you choose this job? Nadia: When I was ten, our dog, Max, got very ill. A kind vet saved him. I watched her carefully, and I decided to become a vet too. I've never wanted to do anything else.",
+    "Ben: Have you ever had a really strange patient? Nadia: Yes, I have! Last year, a family brought me their tortoise. It ate a small toy car. We took an X-ray, and we saw the car inside! The tortoise was fine in the end. I've helped thousands of animals, but I'll never forget that one.",
+    "Ben: What is a normal day like? Nadia: I start at eight o'clock. In the morning, I check animals and give them medicine. In the afternoon, I often do operations. Today has been very busy. I've already seen fifteen animals, and it's only two o'clock! This morning, I helped a cat with a broken leg.",
+    "Ben: Is the job ever sad? Nadia: Sometimes, yes. Animals can't tell you where it hurts. You have to watch them very carefully. But most days are happy. Last week, a little girl gave me a drawing of her rabbit. I've put it on my wall.",
+    "Ben: What advice have you got for young people? Nadia: Study science, and be kind to animals. Help at an animal centre at the weekend. I helped at one when I was fourteen, and I learned a lot. Maybe you'll be a vet one day too!"
+   ],
+   "words": [
+    {
+     "w": "vet",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/vet/",
+     "syl": [
+      "vet"
+     ],
+     "def": "a doctor for animals",
+     "ex": "We took our cat to the vet."
+    },
+    {
+     "w": "university",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˌjuː.nɪˈvɜː.sə.ti/",
+     "syl": [
+      "u",
+      "ni",
+      "ver",
+      "si",
+      "ty"
+     ],
+     "def": "a place where you study after school",
+     "ex": "My sister studies history at university."
+    },
+    {
+     "w": "ill",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ɪl/",
+     "syl": [
+      "ill"
+     ],
+     "def": "not well; sick",
+     "ex": "I was ill, so I stayed in bed."
+    },
+    {
+     "w": "patient",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpeɪ.ʃənt/",
+     "syl": [
+      "pa",
+      "tient"
+     ],
+     "def": "a person or animal that a doctor looks after",
+     "ex": "The vet is looking at a new patient."
+    },
+    {
+     "w": "tortoise",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈtɔː.təs/",
+     "syl": [
+      "tor",
+      "toise"
+     ],
+     "def": "a slow animal with a hard shell on its back",
+     "ex": "Our tortoise eats lettuce every day."
+    },
+    {
+     "w": "medicine",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈmed.ɪ.sən/",
+     "syl": [
+      "med",
+      "i",
+      "cine"
+     ],
+     "def": "something you take to get better when you are ill",
+     "ex": "Take this medicine after breakfast."
+    },
+    {
+     "w": "operation",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˌɒp.əˈreɪ.ʃən/",
+     "syl": [
+      "op",
+      "er",
+      "a",
+      "tion"
+     ],
+     "def": "when a doctor cuts the body open to fix it",
+     "ex": "The dog needed an operation on its leg."
+    },
+    {
+     "w": "broken",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈbrəʊ.kən/",
+     "syl": [
+      "bro",
+      "ken"
+     ],
+     "def": "in pieces or not working",
+     "ex": "He can't play football with a broken arm."
+    },
+    {
+     "w": "hurt",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/hɜːt/",
+     "syl": [
+      "hurt"
+     ],
+     "def": "to feel pain",
+     "ex": "My feet hurt after the long walk."
+    },
+    {
+     "w": "centre",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈsen.tə/",
+     "syl": [
+      "cen",
+      "tre"
+     ],
+     "def": "a building for a special activity",
+     "ex": "There is a new sports centre near my school."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "I've been a vet for twelve years.",
+     "kind": "Key details",
+     "note": "Present perfect + for: she started long ago and is still a vet."
+    },
+    {
+     "para": 3,
+     "text": "When I was ten, our dog, Max, got very ill.",
+     "kind": "Cause → effect",
+     "note": "This is why Nadia wanted to become a vet."
+    },
+    {
+     "para": 4,
+     "text": "Last year, a family brought me their tortoise.",
+     "kind": "Grammar to notice",
+     "note": "Last year is a finished time, so we use the past simple."
+    },
+    {
+     "para": 5,
+     "text": "I've already seen fifteen animals, and it's only two o'clock!",
+     "kind": "Grammar to notice",
+     "note": "Today isn't finished, so we use the present perfect."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the interview mostly about?",
+     "opts": [
+      "how to look after a pet tortoise",
+      "why animals get ill in winter",
+      "a vet's life and her work"
+     ],
+     "a": 2,
+     "why": "采访问的是 Nadia 为什么当兽医、一天怎么过、工作难不难。",
+     "evidence": "",
+     "optWhy": [
+      "tortoise 只是第4段的一个故事。",
+      "文中没有讲动物冬天为什么生病。",
+      "正确。Ben asked her about her job，每个问题都和她的工作有关 = 选项 a vet's life and her work。"
+     ],
+     "traps": [
+      "以偏概全",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "Ben asked her about her job → 主题是她的工作。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "tortoise 只出现在一个问答里。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "When did Nadia start work in this town?",
+     "opts": [
+      "in 2014",
+      "twelve years ago",
+      "in 2015"
+     ],
+     "a": 2,
+     "why": "第2段：Then I started work here in 2015。",
+     "evidence": "Then I started work here in 2015.",
+     "optWhy": [
+      "2014 是她大学毕业的年份。",
+      "twelve years 是她当兽医的总时间，不是在这个镇工作的时间。",
+      "正确。原文 started work here in 2015 = 选项 in 2015。"
+     ],
+     "traps": [
+      "数字偷换",
+      "数字偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "start work here → 第2段。"
+      },
+      {
+       "h": "分清数字",
+       "t": "2014 = finished university；2015 = started work here。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "Why did Nadia decide to become a vet?",
+     "opts": [
+      "A vet saved her dog when she was a child.",
+      "Her parents were both vets.",
+      "She loved science at university."
+     ],
+     "a": 0,
+     "why": "第3段：our dog, Max, got very ill. A kind vet saved him。",
+     "evidence": "A kind vet saved him.",
+     "optWhy": [
+      "正确。原文 When I was ten … A kind vet saved him = 选项 A vet saved her dog when she was a child。",
+      "文中没提她父母的工作。",
+      "science 出现在第7段给年轻人的建议里，不是她的理由。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Why did you choose this job? → 第3段。"
+      },
+      {
+       "h": "同义替换",
+       "t": "When I was ten = when she was a child。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 4,
+     "q": "\"Have you ever had a really strange patient?\" Here, a \"patient\" is …",
+     "opts": [
+      "a doctor who works with animals",
+      "an animal that a vet looks after",
+      "a toy for a pet"
+     ],
+     "a": 1,
+     "why": "Nadia 回答时讲的是 a family brought me their tortoise，patient 是她治疗的动物。",
+     "evidence": "Last year, a family brought me their tortoise.",
+     "optWhy": [
+      "doctor 是 Nadia 自己，不是 patient。",
+      "正确。答案里的 tortoise 就是那个 strange patient → patient = 兽医照看的动物。",
+      "toy car 是乌龟吃下去的东西，不是 patient。"
+     ],
+     "traps": [
+      "偷换概念",
+      null,
+      "望文生义"
+     ],
+     "steps": [
+      {
+       "h": "看回答",
+       "t": "问 strange patient，答 a family brought me their tortoise。"
+      },
+      {
+       "h": "推词义",
+       "t": "patient = 来看病的（动物/人）。"
+      }
+     ],
+     "marks": [
+      "Have you ever had a really strange patient?"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Nadia has seen more than ten animals today.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "why": "第5段：I've already seen fifteen animals。",
+     "evidence": "I've already seen fifteen animals, and it's only two o'clock!",
+     "optWhy": [
+      "正确。原文 fifteen animals，15 > 10 = 题干 more than ten → Right。",
+      "15 比 10 多，不是 Wrong。",
+      "原文给出了数字，不是 Doesn't say。"
+     ],
+     "traps": [
+      null,
+      "数字偷换",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "today + animals → 第5段。"
+      },
+      {
+       "h": "比较数字",
+       "t": "fifteen (15) > ten (10) → Right。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 7,
+     "q": "\"I helped at one when I was fourteen.\" What does \"one\" mean?",
+     "opts": [
+      "a university",
+      "an animal centre",
+      "a vet's house"
+     ],
+     "a": 1,
+     "why": "前一句 Help at an animal centre at the weekend，one 指 an animal centre。",
+     "evidence": "I helped at one when I was fourteen, and I learned a lot.",
+     "optWhy": [
+      "university 在第2段，这里没有提到。",
+      "正确。前句 Help at an animal centre → I helped at one = 在一家动物中心帮忙。",
+      "文中没有提到兽医的家。"
+     ],
+     "traps": [
+      "指代错误",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句 Help at an animal centre at the weekend。"
+      },
+      {
+       "h": "代回验证",
+       "t": "I helped at an animal centre when I was fourteen ✓。"
+      }
+     ],
+     "marks": [
+      "Help at an animal centre at the weekend."
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect or past simple?",
+    "rule": "Use the present perfect (have / has + past participle) for life experience or a time that isn't finished: today, this week, for twelve years. Use the past simple with a finished time: in 2014, last year, when I was ten.",
+    "table": [
+     [
+      "life / unfinished time",
+      "I've been a vet for twelve years."
+     ],
+     [
+      "finished time",
+      "I finished university in 2014."
+     ],
+     [
+      "today (not finished)",
+      "I've already seen fifteen animals."
+     ],
+     [
+      "this morning (finished)",
+      "This morning, I helped a cat."
+     ],
+     [
+      "question words",
+      "Have you ever …? / When did you …?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "I finished university in 2014.",
+      "mark": "finished"
+     },
+     {
+      "para": 2,
+      "text": "I've worked in this town for eleven years now, and I love it.",
+      "mark": "I've worked"
+     },
+     {
+      "para": 4,
+      "text": "Last year, a family brought me their tortoise.",
+      "mark": "brought"
+     },
+     {
+      "para": 5,
+      "text": "I've already seen fifteen animals, and it's only two o'clock!",
+      "mark": "I've already seen"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "My uncle ___ a vet in 2010.",
+      "opts": [
+       "has become",
+       "became",
+       "becomes"
+      ],
+      "a": 1,
+      "why": "In 2010 is a finished time, so use the past simple."
+     },
+     {
+      "type": "mc",
+      "q": "I ___ a tortoise, but I'd like one!",
+      "opts": [
+       "have never had",
+       "never had last year",
+       "didn't ever have yesterday"
+      ],
+      "a": 0,
+      "why": "This is life experience with no time, so use have never + had."
+     },
+     {
+      "type": "fill",
+      "q": "___ you ever ___ a horse?",
+      "hint": "(ride)",
+      "a": "Have, ridden",
+      "why": "Experience question: Have you ever + ridden (ride → rode → ridden)."
+     },
+     {
+      "type": "fill",
+      "q": "When ___ you ___ your first pet?",
+      "hint": "(get)",
+      "a": "did, get",
+      "why": "When asks about a finished time, so use did + verb."
+     },
+     {
+      "type": "fill",
+      "q": "This week, the vet ___ three operations so far.",
+      "hint": "(do)",
+      "a": "has done / 's done",
+      "why": "This week is not finished: has + done."
+     },
+     {
+      "type": "fill",
+      "q": "Yesterday our cat ___ out of a tree and ___ its leg.",
+      "hint": "(fall, hurt)",
+      "a": "fell, hurt",
+      "why": "Yesterday is finished: past simple fell and hurt (irregular)."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261130-3-k1",
+     "tag": "Job",
+     "fact": "Nadia has been a vet for twelve years.",
+     "q": "How long has Nadia been a vet?",
+     "opts": [
+      "two years",
+      "twelve years",
+      "twenty years"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261130-3-k2",
+     "tag": "Reason",
+     "fact": "A kind vet saved Nadia's dog when she was ten.",
+     "q": "What happened when Nadia was ten?",
+     "opts": [
+      "A vet saved her dog.",
+      "She got a tortoise.",
+      "She went to university."
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261130-3-k3",
+     "tag": "Patient",
+     "fact": "A tortoise once ate a small toy car, but it was fine.",
+     "q": "What did the tortoise eat?",
+     "opts": [
+      "a pen",
+      "a coin",
+      "a toy car"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261130-3-k4",
+     "tag": "Day",
+     "fact": "Nadia gives medicine in the morning and often does operations in the afternoon.",
+     "q": "What does Nadia often do in the afternoon?",
+     "opts": [
+      "operations",
+      "shopping",
+      "teaching"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261130-3-k5",
+     "tag": "Advice",
+     "fact": "Nadia says young people should study science and help at an animal centre.",
+     "q": "Where can young people help at the weekend?",
+     "opts": [
+      "at a bank",
+      "at an animal centre",
+      "at a train station"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Nadia the vet",
+    "question": "What is Nadia's life as a vet like?",
+    "branches": [
+     {
+      "title": "Past",
+      "paras": "2–3",
+      "blanks": [
+       "vet for twelve years",
+       "a vet saved Max"
+      ],
+      "kps": [
+       "k20261130-3-k1",
+       "k20261130-3-k2"
+      ]
+     },
+     {
+      "title": "Strange patient",
+      "paras": "4",
+      "blanks": [
+       "tortoise ate a car"
+      ],
+      "kps": [
+       "k20261130-3-k3"
+      ]
+     },
+     {
+      "title": "Normal day",
+      "paras": "5",
+      "blanks": [
+       "medicine and operations",
+       "fifteen animals today"
+      ],
+      "kps": [
+       "k20261130-3-k4"
+      ]
+     },
+     {
+      "title": "Advice",
+      "paras": "6–7",
+      "blanks": [
+       "study science",
+       "help at a centre"
+      ],
+      "kps": [
+       "k20261130-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "works in a zoo",
+     "started work in 2010"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the interview.",
+    "model": "Nadia became a vet because a vet saved her dog. Her job is busy and sometimes sad, but she loves it.",
+    "options": [
+     {
+      "t": "Nadia became a vet because a vet once saved her dog.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 3.",
+      "type": "main",
+      "para": 3,
+      "evidence": "A kind vet saved him."
+     },
+     {
+      "t": "Her days are busy with medicine, operations and many animals.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 5.",
+      "type": "main",
+      "para": 5,
+      "evidence": "Today has been very busy."
+     },
+     {
+      "t": "The job is sometimes sad, but most days are happy.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 6.",
+      "type": "main",
+      "para": 6,
+      "evidence": "But most days are happy."
+     },
+     {
+      "t": "A girl gave Nadia a drawing of her rabbit.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 6,
+      "evidence": "Last week, a little girl gave me a drawing of her rabbit."
+     },
+     {
+      "t": "Nadia has got three cats at home.",
+      "ok": false,
+      "why": "The interview never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Nadia wants to change her job soon.",
+      "ok": false,
+      "why": "Wrong: she has never wanted to do anything else.",
+      "type": "contra",
+      "para": 3,
+      "evidence": "I've never wanted to do anything else."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What job would you like to do in the future? Why?",
+    "hint": "I'd like to be a … because … / I've always wanted to …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Your class is going to visit a vet. Write a note to your teacher with questions for the vet. Write 25 words or more.",
+    "steps": [
+     "Ask how long the vet has worked there.",
+     "Ask about the strangest animal.",
+     "Ask what the vet did yesterday."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · female"
+  }
+ ],
+ "audio": {
+  "Have you ever seen a rainbow? Most people have. It often appears after a storm, when the sun comes out again. But how does a rainbow get its colours? And why does it only appear at some times? Let's find out step by step.": "audio/2026-11-30/a1-p1.mp3",
+  "First, you need two things: sunlight and rain. Sunlight looks white, but it is really a mix of many colours. When the light goes into a raindrop, it bends. Each colour bends in a slightly different way, so the colours split apart. Then the light hits the back of the drop and comes out again.": "audio/2026-11-30/a1-p2.mp3",
+  "Millions of raindrops do this at the same time. Together, they make a big arc of colour in the sky. The colours are always in the same order: red, orange, yellow, green, blue, indigo and violet. Red is on the outside, and violet is on the inside.": "audio/2026-11-30/a1-p3.mp3",
+  "There is one important rule. The sun must be behind you, and the rain must be in front of you. So you can't see a rainbow if you look towards the sun. The best time is often early morning or late afternoon, when the sun is low in the sky.": "audio/2026-11-30/a1-p4.mp3",
+  "Have you ever seen two rainbows at once? This is called a double rainbow. The second one is bigger, but its light is weaker. Look carefully, and you will notice something strange. Its colours are in the opposite order, with red on the inside!": "audio/2026-11-30/a1-p5.mp3",
+  "Here is another surprise. A rainbow is really a full circle. From the ground, we usually see only half of it, because the ground is in the way. But some people in planes have seen the whole circle from the sky.": "audio/2026-11-30/a1-p6.mp3",
+  "Rainbows can even happen at night! The light comes from a bright moon, not the sun. These night rainbows are called moonbows. They are very rare, and they usually look white. Many people have never seen one. Have you? If you ever see one, take a photo!": "audio/2026-11-30/a1-p7.mp3",
+  "rainbow": "audio/2026-11-30/a1-w-rainbow.mp3",
+  "We saw a rainbow over the school.": "audio/2026-11-30/a1-ex-rainbow.mp3",
+  "storm": "audio/2026-11-30/a1-w-storm.mp3",
+  "The storm stopped our football match.": "audio/2026-11-30/a1-ex-storm.mp3",
+  "appear": "audio/2026-11-30/a1-w-appear.mp3",
+  "Stars appear in the sky at night.": "audio/2026-11-30/a1-ex-appear.mp3",
+  "mix": "audio/2026-11-30/a1-w-mix.mp3",
+  "This juice is a mix of apple and orange.": "audio/2026-11-30/a1-ex-mix.mp3",
+  "raindrop": "audio/2026-11-30/a1-w-raindrop.mp3",
+  "A raindrop fell on my nose.": "audio/2026-11-30/a1-ex-raindrop.mp3",
+  "bend": "audio/2026-11-30/a1-w-bend.mp3",
+  "The road starts to bend near the river.": "audio/2026-11-30/a1-ex-bend.mp3",
+  "arc": "audio/2026-11-30/a1-w-arc.mp3",
+  "The ball made a high arc in the air.": "audio/2026-11-30/a1-ex-arc.mp3",
+  "order": "audio/2026-11-30/a1-w-order.mp3",
+  "Put the words in the right order.": "audio/2026-11-30/a1-ex-order.mp3",
+  "opposite": "audio/2026-11-30/a1-w-opposite.mp3",
+  "Hot is the opposite of cold.": "audio/2026-11-30/a1-ex-opposite.mp3",
+  "rare": "audio/2026-11-30/a1-w-rare.mp3",
+  "Snow is rare in this city.": "audio/2026-11-30/a1-ex-rare.mp3",
+  "Sunlight looks white, but it is really a mix of many colours.": "audio/2026-11-30/a1-ks1.mp3",
+  "Each colour bends in a slightly different way, so the colours split apart.": "audio/2026-11-30/a1-ks2.mp3",
+  "The sun must be behind you, and the rain must be in front of you.": "audio/2026-11-30/a1-ks3.mp3",
+  "Many people have never seen one.": "audio/2026-11-30/a1-ks4.mp3",
+  "Have you ever seen a rainbow?": "audio/2026-11-30/a1-g1.mp3",
+  "Have you ever seen two rainbows at once?": "audio/2026-11-30/a1-g2.mp3",
+  "But some people in planes have seen the whole circle from the sky.": "audio/2026-11-30/a1-g3.mp3",
+  "Maya is fourteen. She is travelling with her dad on a night train for the first time. They are going to visit her grandma in the mountains. Read her emails with her best friend, Omar.": "audio/2026-11-30/a2-p1.mp3",
+  "Hi Omar, I'm writing to you from the train! We have just left the city. It's eight o'clock in the evening, and it's already dark outside. Our cabin is really small. There are two beds, one on top of the other. I've already chosen the top bed, of course! Dad hasn't unpacked his bag yet. He's still reading the train map.": "audio/2026-11-30/a2-p2.mp3",
+  "We've just had dinner in the restaurant car. I had pasta and an orange juice. The train moves a lot, so eating is quite difficult! Have you finished the science homework yet? I haven't started it. Write soon, Maya": "audio/2026-11-30/a2-p3.mp3",
+  "Hi Maya, Wow, a night train! That sounds amazing. Yes, I've already finished the science homework. It was easy. I can help you with it next week. Has the train stopped anywhere yet? Have you slept? Tell me everything! Omar": "audio/2026-11-30/a2-p4.mp3",
+  "Hi Omar, Good morning! I've just woken up. It's half past six. I didn't sleep very well, because the train was noisy at the stations. But I don't care. I've just opened the curtain, and I can see snow on the mountains! The conductor has already brought us breakfast: hot chocolate and bread with jam.": "audio/2026-11-30/a2-p5.mp3",
+  "We haven't arrived yet. We have one more hour on the train. Grandma has just sent me a message. She's already waiting at the station with her dog! I'll send you a photo later. Love, Maya": "audio/2026-11-30/a2-p6.mp3",
+  "cabin": "audio/2026-11-30/a2-w-cabin.mp3",
+  "Our cabin on the ship had a round window.": "audio/2026-11-30/a2-ex-cabin.mp3",
+  "unpack": "audio/2026-11-30/a2-w-unpack.mp3",
+  "Please unpack your bag after the trip.": "audio/2026-11-30/a2-ex-unpack.mp3",
+  "conductor": "audio/2026-11-30/a2-w-conductor.mp3",
+  "The conductor looked at our tickets.": "audio/2026-11-30/a2-ex-conductor.mp3",
+  "station": "audio/2026-11-30/a2-w-station.mp3",
+  "Meet me at the station at five.": "audio/2026-11-30/a2-ex-station.mp3",
+  "mountain": "audio/2026-11-30/a2-w-mountain.mp3",
+  "We climbed a mountain last summer.": "audio/2026-11-30/a2-ex-mountain.mp3",
+  "homework": "audio/2026-11-30/a2-w-homework.mp3",
+  "I do my homework after dinner.": "audio/2026-11-30/a2-ex-homework.mp3",
+  "amazing": "audio/2026-11-30/a2-w-amazing.mp3",
+  "The view from the top was amazing.": "audio/2026-11-30/a2-ex-amazing.mp3",
+  "noisy": "audio/2026-11-30/a2-w-noisy.mp3",
+  "The classroom is noisy before the lesson.": "audio/2026-11-30/a2-ex-noisy.mp3",
+  "curtain": "audio/2026-11-30/a2-w-curtain.mp3",
+  "Close the curtain, please. The sun is too bright.": "audio/2026-11-30/a2-ex-curtain.mp3",
+  "arrive": "audio/2026-11-30/a2-w-arrive.mp3",
+  "What time does the bus arrive?": "audio/2026-11-30/a2-ex-arrive.mp3",
+  "She is travelling with her dad on a night train for the first time.": "audio/2026-11-30/a2-ks1.mp3",
+  "We have just left the city.": "audio/2026-11-30/a2-ks2.mp3",
+  "I didn't sleep very well, because the train was noisy at the stations.": "audio/2026-11-30/a2-ks3.mp3",
+  "We haven't arrived yet.": "audio/2026-11-30/a2-ks4.mp3",
+  "I've already chosen the top bed, of course!": "audio/2026-11-30/a2-g2.mp3",
+  "Has the train stopped anywhere yet?": "audio/2026-11-30/a2-g3.mp3",
+  "Dr Nadia Kovač is a vet in a small town. She looks after cats, dogs, rabbits and sometimes even horses. Our reporter, Ben, asked her about her job.": "audio/2026-11-30/a3-p1.mp3",
+  "Ben: How long have you been a vet? Nadia: I've been a vet for twelve years. I finished university in 2014. Then I started work here in 2015. I've worked in this town for eleven years now, and I love it.": "audio/2026-11-30/a3-p2.mp3",
+  "Ben: Why did you choose this job? Nadia: When I was ten, our dog, Max, got very ill. A kind vet saved him. I watched her carefully, and I decided to become a vet too. I've never wanted to do anything else.": "audio/2026-11-30/a3-p3.mp3",
+  "Ben: Have you ever had a really strange patient? Nadia: Yes, I have! Last year, a family brought me their tortoise. It ate a small toy car. We took an X-ray, and we saw the car inside! The tortoise was fine in the end. I've helped thousands of animals, but I'll never forget that one.": "audio/2026-11-30/a3-p4.mp3",
+  "Ben: What is a normal day like? Nadia: I start at eight o'clock. In the morning, I check animals and give them medicine. In the afternoon, I often do operations. Today has been very busy. I've already seen fifteen animals, and it's only two o'clock! This morning, I helped a cat with a broken leg.": "audio/2026-11-30/a3-p5.mp3",
+  "Ben: Is the job ever sad? Nadia: Sometimes, yes. Animals can't tell you where it hurts. You have to watch them very carefully. But most days are happy. Last week, a little girl gave me a drawing of her rabbit. I've put it on my wall.": "audio/2026-11-30/a3-p6.mp3",
+  "Ben: What advice have you got for young people? Nadia: Study science, and be kind to animals. Help at an animal centre at the weekend. I helped at one when I was fourteen, and I learned a lot. Maybe you'll be a vet one day too!": "audio/2026-11-30/a3-p7.mp3",
+  "vet": "audio/2026-11-30/a3-w-vet.mp3",
+  "We took our cat to the vet.": "audio/2026-11-30/a3-ex-vet.mp3",
+  "university": "audio/2026-11-30/a3-w-university.mp3",
+  "My sister studies history at university.": "audio/2026-11-30/a3-ex-university.mp3",
+  "ill": "audio/2026-11-30/a3-w-ill.mp3",
+  "I was ill, so I stayed in bed.": "audio/2026-11-30/a3-ex-ill.mp3",
+  "patient": "audio/2026-11-30/a3-w-patient.mp3",
+  "The vet is looking at a new patient.": "audio/2026-11-30/a3-ex-patient.mp3",
+  "tortoise": "audio/2026-11-30/a3-w-tortoise.mp3",
+  "Our tortoise eats lettuce every day.": "audio/2026-11-30/a3-ex-tortoise.mp3",
+  "medicine": "audio/2026-11-30/a3-w-medicine.mp3",
+  "Take this medicine after breakfast.": "audio/2026-11-30/a3-ex-medicine.mp3",
+  "operation": "audio/2026-11-30/a3-w-operation.mp3",
+  "The dog needed an operation on its leg.": "audio/2026-11-30/a3-ex-operation.mp3",
+  "broken": "audio/2026-11-30/a3-w-broken.mp3",
+  "He can't play football with a broken arm.": "audio/2026-11-30/a3-ex-broken.mp3",
+  "hurt": "audio/2026-11-30/a3-w-hurt.mp3",
+  "My feet hurt after the long walk.": "audio/2026-11-30/a3-ex-hurt.mp3",
+  "centre": "audio/2026-11-30/a3-w-centre.mp3",
+  "There is a new sports centre near my school.": "audio/2026-11-30/a3-ex-centre.mp3",
+  "I've been a vet for twelve years.": "audio/2026-11-30/a3-ks1.mp3",
+  "When I was ten, our dog, Max, got very ill.": "audio/2026-11-30/a3-ks2.mp3",
+  "Last year, a family brought me their tortoise.": "audio/2026-11-30/a3-ks3.mp3",
+  "I've already seen fifteen animals, and it's only two o'clock!": "audio/2026-11-30/a3-ks4.mp3",
+  "I finished university in 2014.": "audio/2026-11-30/a3-g1.mp3",
+  "I've worked in this town for eleven years now, and I love it.": "audio/2026-11-30/a3-g2.mp3"
+ }
+}

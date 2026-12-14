@@ -1,3 +1,4 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <template name="segs"><text wx:for="{{segs}}" wx:for-item="g" wx:key="index" class="{{g.hl ? 'mark' : ''}}">{{g.t}}</text></template>
 
 <template name="explain">
@@ -32,7 +33,7 @@
 <view class="wrap" wx:elif="{{v === 'style'}}">
   <view><view class="eyebrow">Questions · {{title}}</view><view class="h2">How do you want to practice?</view></view>
   <view class="choice" data-v="practice" bindtap="style"><text class="h3">Practice mode</text><text class="meta">See the answer and a full explanation after each question.</text></view>
-  <view class="choice" data-v="test" bindtap="style"><view class="h3">Test mode <text class="chip">TOEFL-like</text></view><text class="meta">No feedback until the end. You can change answers and move between questions. Timed.</text></view>
+  <view class="choice" data-v="test" bindtap="style"><view class="h3">Test mode <text class="chip">{{exam}}</text></view><text class="meta">No feedback until the end. You can change answers and move between questions. Timed.</text></view>
 </view>
 
 <view class="wrap" wx:elif="{{v === 'practice'}}">
@@ -48,12 +49,15 @@
       <view class="opts" wx:if="{{!hidePlain}}"><view wx:for="{{opts}}" wx:for-item="o" wx:key="L" class="opt {{o.cls}}" data-i="{{index}}" bindtap="pick"><text class="ol">{{o.L}}</text><text class="flex1">{{o.o}}</text></view></view>
     </block>
     <view class="row nowrap" wx:else>
-      <input class="input flex1" value="{{typed}}" disabled="{{answered}}" focus="{{!answered}}" placeholder="Type the word" bindinput="onSpell" bindconfirm="spell" confirm-type="done"/>
+      <input class="input flex1" value="{{typed}}" disabled="{{answered}}" focus="{{!answered}}" placeholder="{{q.ph}}" bindinput="onSpell" bindconfirm="spell" confirm-type="done"/>
       <view class="btn {{answered ? 'dim' : ''}}" bindtap="spell">Check</view>
     </view>
     <block wx:if="{{answered}}">
-      <view wx:if="{{q.type === 'spell'}}" class="fb {{ok ? 'ok' : 'no'}}">{{ok ? 'Correct' : 'Answer: ' + q.answer}} <text class="say" bindtap="sayAnswer">🔊</text></view>
-      <view wx:if="{{q.type === 'spell' && q.family}}" class="fact">Word family: {{q.family}}</view>
+      <block wx:if="{{q.type === 'spell'}}">
+        <view class="fb {{ok ? 'ok' : 'no'}}">{{ok ? 'Correct' : 'Answer: ' + q.answer}} <text class="say" wx:if="{{!q.noAudio}}" bindtap="sayAnswer">🔊</text></view>
+        <view wx:if="{{q.family}}" class="fact">Word family: {{q.family}}</view>
+        <view wx:if="{{q.fact}}" class="fact">{{q.fact}}</view>
+      </block>
       <block wx:else>
         <view wx:if="{{!ex.rich}}" class="fb {{ok ? 'ok' : 'no'}}">{{ok ? 'Correct' : 'Not quite.'}}</view>
         <template is="explain" data="{{ex}}"/>

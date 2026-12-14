@@ -1,0 +1,19 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
+<view class="wrap" wx:if="{{g}}">
+  <view><view class="eyebrow">{{lvStep}} · Grammar</view><view class="h2">{{g.point}}</view></view>
+  <view class="panel">
+    <text class="eyebrow">The rule</text>
+    <view class="rule">{{g.rule}}</view>
+    <view class="gtab" wx:if="{{g.table.length}}"><view wx:for="{{g.table}}" wx:for-item="r" wx:key="index" class="gr"><text>{{r[0]}}</text><text class="b">{{r[1]}}</text></view></view>
+  </view>
+  <view class="panel">
+    <text class="eyebrow">In the story</text>
+    <view wx:for="{{g.examples}}" wx:for-item="x" wx:key="index" class="gex">
+      <text class="chip">Para {{x.para}}</text>
+      <view class="flex1 serif gt"><text wx:for="{{x.segs}}" wx:for-item="s" wx:key="index" class="{{s.hl ? 'gm' : ''}}">{{s.t}}</text></view>
+      <text class="say" data-t="{{x.text}}" bindtap="say">🔊</text>
+    </view>
+  </view>
+  <view class="panel" wx:if="{{score}}"><view class="spread"><text class="h3">Your score</text><text class="h2">{{score}}</text></view></view>
+  <view class="btn" bindtap="start">{{score ? 'Practice again' : 'Start practice · ' + g.n + ' items'}}</view>
+</view>

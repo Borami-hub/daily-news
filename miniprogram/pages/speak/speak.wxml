@@ -1,5 +1,6 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <view class="wrap" wx:if="{{sp}}">
-  <view><view class="eyebrow">Step 6 · Speak</view><view class="h2">Give your opinion</view></view>
+  <view><view class="eyebrow">{{lvStep}} · Speak</view><view class="h2">{{lvId === 'a2' ? 'Answer the question' : 'Give your opinion'}}</view></view>
   <view class="panel">
     <text class="eyebrow">Question · about {{sp.sec}} seconds</text>
     <view class="h3">{{sp.p}}</view>

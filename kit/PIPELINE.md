@@ -5,6 +5,9 @@ that morning. It reads `content/days/index.json` (list of dates) and `content/da
 day), plus audio from `content/audio/<YYYY-MM-DD>/`. Publishing a day = pushing those files to `main` of
 **Borami-hub/daily-news**; GitHub Actions upload them to WeChat Cloud and publish the web version.
 The claude.ai preview page is no longer updated (teacher's decision, 2026-12-04).
+Since 2026-12-14 the same repo and app also hold the A2 level (`content/a2/`, `kit/a2/`, published by its own
+task); students switch "基础 A2 / 进阶 C1" at the top. This file covers C1 only: never edit anything under
+`content/a2/` or `kit/a2/`.
 
 ## Steps (run from the repository root; keep scratch files outside the repo)
 
@@ -19,7 +22,8 @@ The claude.ai preview page is no longer updated (teacher's decision, 2026-12-04)
    `content/audio/<date>/` first. Validate again.
 5. Add the date to `content/days/index.json` → `{"days": [..., "<date>"], "updated": "<date>"}` (keep older dates).
 6. `git add` only `content/days/<date>.json`, `content/days/index.json` and `content/audio/<date>/` (never tts-model or
-   temp files), commit "Add <date>", push to `main` (no PR, no other branch).
+   temp files), commit "Add <date>", then `git pull --rebase origin main` (the A2 task pushes to the same branch) and
+   push to `main` (no PR, no other branch).
 7. After about a minute check both workflows ("Upload content to WeChat Cloud", "Publish web version (GitHub Pages)")
    with `gh api "repos/Borami-hub/daily-news/actions/runs?per_page=4"`. If Pages fails with a temporary GitHub error,
    start a fresh run with `gh api -X POST repos/Borami-hub/daily-news/actions/workflows/pages.yml/dispatches -f ref=main`

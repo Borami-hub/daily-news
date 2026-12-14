@@ -1,6 +1,7 @@
 const data = require('../../utils/data.js');
 const store = require('../../utils/store.js');
 const util = require('../../utils/util.js');
+const level = require('../../utils/level.js');
 Page({
   data: { a: null, paras: [], hl: { w: true, s: true }, fs: 1, playing: -1, isPlaying: false, sheet: null, result: null, scrollTo: '' },
   onLoad(q) {
@@ -10,7 +11,7 @@ Page({
       const P = store.load();
       const w = util.words(a);
       this.setData({ hl: Object.assign({ w: true, s: true }, P.hl), fs: P.fs || 1,
-        a: { title: a.title, dek: a.dek, topic: a.topic, color: util.topicColor(a.topic), kicker: `${a.topic} · ${store.longDay(a.date)}`, meta: `${w} words · about ${Math.max(2, Math.round(w / 150))} min · tap highlights to learn more`, sources: a.sources.map(s => s.name).join(', ') } });
+        a: { title: a.title, dek: a.dek, topic: a.topic, color: util.topicColor(a.topic), kicker: `${a.topic} · ${store.longDay(a.date)}`, meta: `${w} words · about ${Math.max(2, Math.round(w / 150))} min · tap highlights to learn more`, sources: a.sources.map(s => s.name).join(', '), note: [a.genre, level.get().note, a.voice ? 'Voice: ' + a.voice : ''].filter(Boolean).join(' · ') } });
       this.render();
     });
   },
@@ -51,7 +52,9 @@ Page({
   done() {
     const secs = Math.max(1, Math.round((Date.now() - this.t0) / 1000)), w = util.words(this.a), wpm = Math.round(w / (secs / 60));
     store.markDone(this.id, 'read', { readSecs: secs, wpm });
-    const tip = wpm < 120 ? 'Aim for about 150 words a minute for TOEFL reading.' : wpm > 260 ? 'Very fast. Make sure you can still answer the questions!' : 'Good TOEFL reading pace.';
+    const tip = level.get().id === 'a2'
+      ? (wpm < 60 ? 'Take your time. Try to read a little faster next time.' : wpm > 180 ? 'Very fast. Make sure you can still answer the questions!' : 'Good reading pace.')
+      : wpm < 120 ? 'Aim for about 150 words a minute for TOEFL reading.' : wpm > 260 ? 'Very fast. Make sure you can still answer the questions!' : 'Good TOEFL reading pace.';
     this.setData({ result: { time: `${Math.floor(secs / 60)}:${store.pad(secs % 60)}`, wpm, tip } });
   },
   toQuiz() { wx.redirectTo({ url: `/pages/quiz/quiz?mode=toefl&id=${this.id}` }); }

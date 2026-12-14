@@ -1,3 +1,4 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <template name="branch">
   <view class="mmb" style="border-color:{{b.c}}" data-b="{{b.bi}}" bindtap="open">
     <view class="mmh"><text class="mmn" style="background:{{b.c}}">{{b.bi + 1}}</text><text class="mmt" style="color:{{b.c}}">{{b.title}}</text></view>
@@ -10,7 +11,7 @@
   </view>
 </template>
 <view class="wrap" wx:if="{{mm}}">
-  <view><view class="eyebrow">Step 4 · Mind map</view><view class="h2">Map the article</view><view class="meta">Tap an empty box, then tap the phrase that belongs there. Watch out: two phrases are traps.</view></view>
+  <view><view class="eyebrow">{{lvStep}} · Mind map</view><view class="h2">{{lvId === 'a2' ? 'Map the story' : 'Map the article'}}</view><view class="meta">Tap an empty box, then tap the phrase that belongs there. Watch out: two phrases are traps.</view></view>
   <view class="grid">
     <template is="branch" data="{{b: branches[0], sel, checked}}"/>
     <template is="branch" data="{{b: branches[1], sel, checked}}"/>

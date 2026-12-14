@@ -329,7 +329,18 @@ textarea.ta.short{min-height:110px}
 .uopt.on{border-color:var(--accent);background:var(--soft);font-weight:700}
 .ukey{display:inline-block;font:800 13px -apple-system,sans-serif;letter-spacing:1px;border:2px solid var(--ink);border-radius:5px;padding:1px 8px}
 .uwhy{font-size:13.5px;line-height:1.55;background:var(--soft);border-radius:8px;padding:8px 10px}.uwhy .fix{font-weight:700}
+.lvl{flex-shrink:0;background:var(--accent);padding:0 16px 10px;display:flex;justify-content:center}
+.lvl[hidden]{display:none}
+.lvl .seg{display:flex;background:rgba(255,255,255,.18);border-radius:999px;padding:3px;gap:2px;width:100%;max-width:300px}
+.lvl a{flex:1;text-align:center;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:6px 0;border-radius:999px;opacity:.85}
+.lvl a.on{background:#fff;color:var(--accent);opacity:1}
 </style>
+<script>
+/* open A2 if asked (?level=a2, old A2 link) or if the student last chose A2 */
+(function () { let q = new URLSearchParams(location.search).get('level'), saved = null;
+  try { saved = localStorage.getItem('daily-level'); if (q) localStorage.setItem('daily-level', q); } catch (e) {}
+  if (q === 'a2' || (!q && saved === 'a2')) location.replace('a2/' + location.hash); })();
+</script>
 </head>
 <body>
 
@@ -338,6 +349,7 @@ textarea.ta.short{min-height:110px}
   <div class="phone"><div class="screen">
     <div class="status"><span id="clock">9:41</span><span>●●● WiFi 98%</span></div>
     <div class="nav"><button class="back" id="backBtn" aria-label="Back" hidden>‹</button><span id="navTitle">Daily News</span><span class="capsule">··· ◉</span></div>
+    <nav class="lvl" id="lvl" aria-label="Level"><div class="seg"><a href="a2/" data-level="a2">基础 A2</a><a href="./" data-level="c1" class="on" aria-current="page">进阶 C1</a></div></nav>
     <div class="body" id="body"></div>
     <div class="toast" id="toast" hidden></div>
   </div></div>
@@ -430,12 +442,15 @@ function render(top) {
   const st = cur();
   $('#navTitle').textContent = st.title || TITLE[st.page];
   $('#backBtn').hidden = stack.length < 2;
+  $('#lvl').hidden = stack.length > 1;
   $('#body').innerHTML = PAGES[st.page].view(st);
   if (top) $('#body').scrollTop = 0;
   if (PAGES[st.page].after) PAGES[st.page].after(st);
   const f = $('#body [data-autofocus]'); if (f) f.focus();
 }
 $('#backBtn').onclick = back;
+/* level switch: remember the student's choice (default C1) */
+document.querySelectorAll('#lvl a').forEach(a => a.addEventListener('click', () => { try { localStorage.setItem('daily-level', a.dataset.level); } catch (e) {} }));
 (function tick() { const d = new Date(); $('#clock').textContent = `${d.getHours()}:${pad(d.getMinutes())}`; setTimeout(tick, 30000); })();
 
 let recLive = null;

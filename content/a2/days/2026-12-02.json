@@ -1,0 +1,2097 @@
+{
+ "date": "2026-12-02",
+ "headline": "Clever screens, a lost library card and clay film stars",
+ "teaser": "How does your phone feel your finger? Where is Sam's library card? And how slowly does Tomás make his films?",
+ "articles": [
+  {
+   "id": "k20261202-1",
+   "topic": "Technology",
+   "genre": "Article",
+   "title": "How Does a Touchscreen Know Where You Touch?",
+   "dek": "Your phone feels your finger, but not your gloves. Why?",
+   "sources": [
+    {
+     "name": "Simple English Wikipedia: Touchscreen",
+     "url": "https://simple.wikipedia.org/wiki/Touchscreen"
+    },
+    {
+     "name": "Ask Dr. Universe (Washington State University): How do touch screens work?",
+     "url": "https://askdruniverse.wsu.edu/2021/03/06/touch-screens-work/"
+    }
+   ],
+   "paras": [
+    "You touch your phone screen, and an app opens. You slide your finger, and the photos move. But how does the screen know where your finger is? And why doesn't it work when you wear gloves? Let's find out step by step.",
+    "What is inside the screen? Most phones and tablets today have the same kind of touchscreen. Under the top glass, there are very thin layers. These layers carry a tiny amount of electricity all the time. You can't see it or feel it, and it is safe.",
+    "What happens when you touch it? Your body can carry electricity too, because it has a lot of water and salt inside. So when your finger touches the glass, a very small amount of electricity moves into your finger. The electricity in that one spot changes a little.",
+    "How does the phone find the spot? Sensors at the edges of the screen notice the change. They send a message to a small chip inside the phone. The chip works out the place of your finger. Then it tells the app. All this happens in less than a second! The screen can even feel two fingers at the same time. That's how you make a photo bigger.",
+    "Why don't gloves work? Wool and cotton are insulators. This means electricity can't go through them. So when you wear normal gloves, the electricity can't reach your finger. Some winter gloves have special thread in the fingertips. Electricity can travel through this thread, so you can use your phone outside in the snow.",
+    "Which other things work on a phone screen? Try a banana! A banana has water inside, so it carries electricity like your finger. But a plastic pen doesn't work, because plastic is an insulator too.",
+    "Not every screen is the same. Some machines in shops and banks have a different kind of screen. It works when you press it hard, so you can use it with gloves. But it usually feels only one touch at a time. So next time you tap your phone, remember this: your own electricity does the job!"
+   ],
+   "words": [
+    {
+     "w": "screen",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/skriːn/",
+     "syl": [
+      "screen"
+     ],
+     "def": "the flat glass part of a phone or TV",
+     "ex": "The screen on my tablet is very big."
+    },
+    {
+     "w": "slide",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/slaɪd/",
+     "syl": [
+      "slide"
+     ],
+     "def": "to move smoothly across something",
+     "ex": "Slide your finger to open the phone."
+    },
+    {
+     "w": "electricity",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ɪ.lekˈtrɪs.ə.ti/",
+     "syl": [
+      "e",
+      "lec",
+      "tric",
+      "i",
+      "ty"
+     ],
+     "def": "the power that makes lights and computers work",
+     "ex": "Our house had no electricity after the storm."
+    },
+    {
+     "w": "spot",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/spɒt/",
+     "syl": [
+      "spot"
+     ],
+     "def": "one small place",
+     "ex": "This is a nice spot for a picnic."
+    },
+    {
+     "w": "sensor",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈsen.sə/",
+     "syl": [
+      "sen",
+      "sor"
+     ],
+     "def": "a small part of a machine that notices changes",
+     "ex": "A sensor turns the light on when you walk in."
+    },
+    {
+     "w": "chip",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/tʃɪp/",
+     "syl": [
+      "chip"
+     ],
+     "def": "a very small part that does the thinking in a computer",
+     "ex": "Every phone has a chip inside it."
+    },
+    {
+     "w": "insulator",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈɪn.sjə.leɪ.tə/",
+     "syl": [
+      "in",
+      "su",
+      "la",
+      "tor"
+     ],
+     "def": "a material that electricity cannot go through",
+     "ex": "Rubber is a good insulator."
+    },
+    {
+     "w": "glove",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ɡlʌv/",
+     "syl": [
+      "glove"
+     ],
+     "def": "a thing you wear on your hand to keep it warm",
+     "ex": "I lost one glove on the bus."
+    },
+    {
+     "w": "thread",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/θred/",
+     "syl": [
+      "thread"
+     ],
+     "def": "a long, very thin line of cotton or wool",
+     "ex": "Grandma used red thread to fix my coat."
+    },
+    {
+     "w": "tap",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/tæp/",
+     "syl": [
+      "tap"
+     ],
+     "def": "to touch something quickly and lightly",
+     "ex": "Tap the button to take a photo."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "These layers carry a tiny amount of electricity all the time.",
+     "kind": "Key details",
+     "note": "The screen always has a little electricity in it."
+    },
+    {
+     "para": 3,
+     "text": "So when your finger touches the glass, a very small amount of electricity moves into your finger.",
+     "kind": "Cause → effect",
+     "note": "Your touch takes a little electricity from the screen."
+    },
+    {
+     "para": 4,
+     "text": "Sensors at the edges of the screen notice the change.",
+     "kind": "Main idea",
+     "note": "The sensors find where the change is."
+    },
+    {
+     "para": 5,
+     "text": "Why don't gloves work?",
+     "kind": "Grammar to notice",
+     "note": "Why asks for a reason."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mostly about?",
+     "opts": [
+      "how to choose a good phone",
+      "how a touchscreen feels your finger",
+      "why phones need new batteries"
+     ],
+     "a": 1,
+     "why": "第1段提出问题 how does the screen know where your finger is?，后文一步步回答。",
+     "evidence": "But how does the screen know where your finger is?",
+     "optWhy": [
+      "文章没有教怎么选手机。",
+      "正确。原文 how does the screen know where your finger is = 选项 how a touchscreen feels your finger。",
+      "文章没有讲电池 batteries。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "第1段的问题 how does the screen know where your finger is? 就是主题。"
+      },
+      {
+       "h": "看小标题问题",
+       "t": "后面每段都在回答一个关于触摸屏的问题。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "What happens when your finger touches the screen?",
+     "opts": [
+      "A very small amount of electricity goes into your finger.",
+      "Some water from the glass goes onto your finger.",
+      "The glass gets hot under your finger."
+     ],
+     "a": 0,
+     "why": "第3段：a very small amount of electricity moves into your finger。",
+     "evidence": "So when your finger touches the glass, a very small amount of electricity moves into your finger.",
+     "optWhy": [
+      "正确。原文 a very small amount of electricity moves into your finger = 选项 goes into your finger。",
+      "water 是说身体里有水，不是玻璃上的水跑到手指上。",
+      "文中没说玻璃会变热。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "What happens when you touch it? → 第3段。"
+      },
+      {
+       "h": "找关键词",
+       "t": "moves into your finger：电流进入手指。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 4,
+     "q": "\"They send a message to a small chip inside the phone.\" What does \"They\" mean?",
+     "opts": [
+      "the apps",
+      "your fingers",
+      "the sensors"
+     ],
+     "a": 2,
+     "why": "前一句 Sensors at the edges of the screen notice the change，发消息的是传感器。",
+     "evidence": "They send a message to a small chip inside the phone.",
+     "optWhy": [
+      "app 是芯片最后通知的对象（Then it tells the app），不是发消息的。",
+      "fingers 不会给芯片发消息。",
+      "正确。前句 Sensors … notice the change → They = the sensors。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句的复数主语是 Sensors。"
+      },
+      {
+       "h": "代回验证",
+       "t": "The sensors send a message to a small chip ✓"
+      }
+     ],
+     "marks": [
+      "Sensors at the edges of the screen notice the change."
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 5,
+     "q": "\"Wool and cotton are insulators.\" What are \"insulators\"?",
+     "opts": [
+      "things that make electricity",
+      "things that electricity can't go through",
+      "things that keep your hands cold"
+     ],
+     "a": 1,
+     "why": "下一句直接解释：This means electricity can't go through them。",
+     "evidence": "This means electricity can't go through them.",
+     "optWhy": [
+      "文中没说羊毛和棉花能产生电。",
+      "正确。原文 electricity can't go through them = 选项 things that electricity can't go through。",
+      "手套是保暖的，和 cold 相反，也不是这个词的意思。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "找解释",
+       "t": "This means … 后面就是这个词的意思。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Wool is a thing electricity can't go through ✓"
+      }
+     ],
+     "marks": [
+      "insulators"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "A plastic pen doesn't work on a phone screen.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "why": "第6段：But a plastic pen doesn't work。",
+     "evidence": "But a plastic pen doesn't work, because plastic is an insulator too.",
+     "optWhy": [
+      "正确。原文 a plastic pen doesn't work = 题干 → Right。",
+      "原文和题干意思一样，不是 Wrong。",
+      "原文明确说了，所以不是 Doesn't say。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "plastic pen → 第6段。"
+      },
+      {
+       "h": "对比",
+       "t": "原文 doesn't work 和题干完全一致 → Right。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 7,
+     "q": "The screens in shops and banks are cheaper than phone screens.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第7段只说这种屏幕 works when you press it hard，没提价格。",
+     "evidence": "Some machines in shops and banks have a different kind of screen.",
+     "optWhy": [
+      "文中没有任何关于价格 cheaper 的信息。",
+      "原文也没说它更贵，不能判 Wrong。",
+      "正确。第7段讲按压、手套和一次一个触点，完全没提价格 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "shops and banks → 第7段。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文没说便宜也没说贵 → Doesn't say。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Question words: what, how, why, which",
+    "rule": "Question words start questions that need more than \"yes\" or \"no\". What asks about a thing, how asks about the way, why asks for a reason, which asks you to choose, where asks about a place. After the question word, use do / does / did or be before the subject: How does it work?",
+    "table": [
+     [
+      "what",
+      "What is inside the screen?"
+     ],
+     [
+      "how",
+      "How does the phone find the spot?"
+     ],
+     [
+      "why",
+      "Why don't gloves work?"
+     ],
+     [
+      "which",
+      "Which other things work?"
+     ],
+     [
+      "where",
+      "Where is your finger?"
+     ],
+     [
+      "how many / how long",
+      "How many photos? How long does it take?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "What is inside the screen?",
+      "mark": "What"
+     },
+     {
+      "para": 4,
+      "text": "How does the phone find the spot?",
+      "mark": "How does"
+     },
+     {
+      "para": 5,
+      "text": "Why don't gloves work?",
+      "mark": "Why don't"
+     },
+     {
+      "para": 6,
+      "text": "Which other things work on a phone screen?",
+      "mark": "Which"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "___ phone is yours, the black one or the white one?",
+      "opts": [
+       "What",
+       "Which",
+       "Why"
+      ],
+      "a": 1,
+      "why": "You choose from two phones, so use which."
+     },
+     {
+      "type": "mc",
+      "q": "___ often do you charge your tablet?",
+      "opts": [
+       "How",
+       "What",
+       "Where"
+      ],
+      "a": 0,
+      "why": "How often asks about frequency (every day, twice a week)."
+     },
+     {
+      "type": "fill",
+      "q": "___ ___ your brother use his computer for? — For games and homework.",
+      "hint": "(question word + do/does)",
+      "a": "What does",
+      "why": "The answer is things, so What; he → does."
+     },
+     {
+      "type": "fill",
+      "q": "___ ___ you late for school yesterday? — Because my bus didn't come.",
+      "hint": "(question word + be)",
+      "a": "Why were",
+      "why": "Because → Why; yesterday + you → were."
+     },
+     {
+      "type": "fill",
+      "q": "___ ___ ___ you buy your new headphones? — At the shop near the station.",
+      "hint": "(question word + did)",
+      "a": "Where did / Where",
+      "why": "The answer is a place, so Where did you buy …?"
+     },
+     {
+      "type": "fill",
+      "q": "___ ___ apps have you got on your phone? — About thirty.",
+      "hint": "(how + ?)",
+      "a": "How many",
+      "why": "Apps can be counted, and the answer is a number: How many."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261202-1-k1",
+     "tag": "Layers",
+     "fact": "Thin layers under the glass carry a tiny amount of electricity.",
+     "q": "What is under the top glass?",
+     "opts": [
+      "thin layers with electricity",
+      "a small battery for each finger",
+      "water and salt"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261202-1-k2",
+     "tag": "Your finger",
+     "fact": "Your body carries electricity, so a little electricity moves into your finger.",
+     "q": "Why can your finger take electricity?",
+     "opts": [
+      "It is warm.",
+      "Your body has water and salt inside.",
+      "It is very clean."
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261202-1-k3",
+     "tag": "Sensors",
+     "fact": "Sensors notice the change, and a chip works out where your finger is.",
+     "q": "What works out the place of your finger?",
+     "opts": [
+      "the app",
+      "the glass",
+      "a small chip"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261202-1-k4",
+     "tag": "Gloves",
+     "fact": "Wool and cotton are insulators, so normal gloves don't work.",
+     "q": "Which gloves can you use on a phone?",
+     "opts": [
+      "gloves with special thread in the fingertips",
+      "thick wool gloves",
+      "cotton gloves"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261202-1-k5",
+     "tag": "Other screens",
+     "fact": "Some screens in shops and banks work when you press hard.",
+     "q": "What can you use on these shop screens?",
+     "opts": [
+      "only a banana",
+      "your hand with gloves on",
+      "nothing at all"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Touchscreens",
+    "question": "How does a phone screen know where you touch it?",
+    "branches": [
+     {
+      "title": "Inside",
+      "paras": "2",
+      "blanks": [
+       "thin layers",
+       "tiny electricity"
+      ],
+      "kps": [
+       "k20261202-1-k1"
+      ]
+     },
+     {
+      "title": "Touch",
+      "paras": "3–4",
+      "blanks": [
+       "into your finger",
+       "sensors and chip"
+      ],
+      "kps": [
+       "k20261202-1-k2",
+       "k20261202-1-k3"
+      ]
+     },
+     {
+      "title": "Gloves",
+      "paras": "5",
+      "blanks": [
+       "wool is an insulator",
+       "special thread"
+      ],
+      "kps": [
+       "k20261202-1-k4"
+      ]
+     },
+     {
+      "title": "Other things",
+      "paras": "6–7",
+      "blanks": [
+       "a banana works",
+       "press hard"
+      ],
+      "kps": [
+       "k20261202-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a camera in the glass",
+     "plastic pens work"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the article.",
+    "model": "Your finger takes a little electricity from the screen, so sensors can find it. Gloves don't work because electricity can't go through wool.",
+    "options": [
+     {
+      "t": "The screen has thin layers that carry a little electricity.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 2.",
+      "type": "main",
+      "para": 2,
+      "evidence": "These layers carry a tiny amount of electricity all the time."
+     },
+     {
+      "t": "Your finger changes the electricity, and sensors find the spot.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 3 and 4.",
+      "type": "main",
+      "para": 4,
+      "evidence": "Sensors at the edges of the screen notice the change."
+     },
+     {
+      "t": "Normal gloves don't work because electricity can't go through them.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 5.",
+      "type": "main",
+      "para": 5,
+      "evidence": "This means electricity can't go through them."
+     },
+     {
+      "t": "You can make a photo bigger with two fingers.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "That's how you make a photo bigger."
+     },
+     {
+      "t": "Touchscreens were first made for computer games.",
+      "ok": false,
+      "why": "The article never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "A plastic pen works as well as your finger.",
+      "ok": false,
+      "why": "Wrong: the article says a plastic pen doesn't work.",
+      "type": "contra",
+      "para": 6,
+      "evidence": "But a plastic pen doesn't work, because plastic is an insulator too."
+     }
+    ]
+   },
+   "speak": {
+    "p": "How often do you use a touchscreen? What do you use it for?",
+    "hint": "I use my … every day to … / I sometimes … but I never …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Your friend's phone screen doesn't work in the cold. Write a message to your friend. Write 25 words or more.",
+    "steps": [
+     "Ask what gloves your friend wears.",
+     "Explain why wool gloves don't work.",
+     "Tell your friend what to try."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · female"
+  },
+  {
+   "id": "k20261202-2",
+   "topic": "Services (bank, post office, library)",
+   "genre": "Story",
+   "title": "Sam and the Shark Book",
+   "dek": "Sam wants a library book, but his card has disappeared.",
+   "sources": [],
+   "paras": [
+    "On Saturday morning, Amira's mum gave her a job. \"Please take Sam to the library,\" she said. \"He needs a book about animals for school.\" Sam was eight, and he talked all the time. Amira wasn't very happy, but she took him.",
+    "The town library was quiet and warm. Sam chose a big book about sharks very quickly. Then they went to the desk. The librarian, Mr Okafor, smiled at them. \"Can I see your library card, please?\" he asked. Sam looked in his pockets. Then he looked at Amira. \"I can't find it,\" he said quietly.",
+    "Amira checked her bag, but the card wasn't there. \"Sorry, Sam,\" she said. \"We can't borrow the book without it.\" Sam's face went red. He was nearly crying. \"My teacher wants us to bring an animal book on Monday,\" he said.",
+    "Mr Okafor had an idea. \"Don't worry. You can get a new card today. It's free for children,\" he said. He gave Sam a form. \"Can you fill it in yourself?\" Sam wrote his name and address carefully. Amira helped him with the postcode.",
+    "Mr Okafor took a photo of Sam for the new card. Five minutes later, the card was ready. \"Here you are. Look after it, please,\" he said. Sam held it up and smiled. \"I can borrow books by myself now!\" he said.",
+    "But then Amira turned around, and Sam wasn't there. Where was he? She looked between the shelves. She looked behind the computers. At last, she found him in the children's corner. He was sitting on a big cushion with the shark book. He was reading it to himself.",
+    "On the way home, Sam read shark facts to her. Amira laughed. \"OK, you can teach me,\" she said. That evening, she put his new card in a safe pocket in his school bag. \"Now nobody will lose it,\" she said to herself."
+   ],
+   "words": [
+    {
+     "w": "librarian",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/laɪˈbreə.ri.ən/",
+     "syl": [
+      "li",
+      "brar",
+      "i",
+      "an"
+     ],
+     "def": "a person who works in a library",
+     "ex": "The librarian helped me find a book."
+    },
+    {
+     "w": "borrow",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈbɒr.əʊ/",
+     "syl": [
+      "bor",
+      "row"
+     ],
+     "def": "to take something and give it back later",
+     "ex": "Can I borrow your pencil, please?"
+    },
+    {
+     "w": "shark",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ʃɑːk/",
+     "syl": [
+      "shark"
+     ],
+     "def": "a big fish with sharp teeth",
+     "ex": "We saw a shark at the aquarium."
+    },
+    {
+     "w": "pocket",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈpɒk.ɪt/",
+     "syl": [
+      "pock",
+      "et"
+     ],
+     "def": "a small bag in your clothes for keeping things",
+     "ex": "My keys are in my coat pocket."
+    },
+    {
+     "w": "free",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/friː/",
+     "syl": [
+      "free"
+     ],
+     "def": "costing no money",
+     "ex": "The museum is free on Sundays."
+    },
+    {
+     "w": "form",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/fɔːm/",
+     "syl": [
+      "form"
+     ],
+     "def": "a paper where you write facts about yourself",
+     "ex": "Please write your name on the form."
+    },
+    {
+     "w": "address",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/əˈdres/",
+     "syl": [
+      "ad",
+      "dress"
+     ],
+     "def": "the number and street where you live",
+     "ex": "What is your new address?"
+    },
+    {
+     "w": "postcode",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpəʊst.kəʊd/",
+     "syl": [
+      "post",
+      "code"
+     ],
+     "def": "letters and numbers that help post find your house",
+     "ex": "Don't forget the postcode on the letter."
+    },
+    {
+     "w": "corner",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkɔː.nə/",
+     "syl": [
+      "cor",
+      "ner"
+     ],
+     "def": "the place where two walls or streets meet",
+     "ex": "There is a lamp in the corner of my room."
+    },
+    {
+     "w": "cushion",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkʊʃ.ən/",
+     "syl": [
+      "cush",
+      "ion"
+     ],
+     "def": "a soft thing you sit on or lean on",
+     "ex": "The cat is sleeping on my cushion."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "Sam looked in his pockets.",
+     "kind": "Time order",
+     "note": "This is the moment the problem starts."
+    },
+    {
+     "para": 3,
+     "text": "\"We can't borrow the book without it.\"",
+     "kind": "Cause → effect",
+     "note": "No card means no book."
+    },
+    {
+     "para": 4,
+     "text": "\"Can you fill it in yourself?\"",
+     "kind": "Grammar to notice",
+     "note": "yourself = you, with no help."
+    },
+    {
+     "para": 6,
+     "text": "He was reading it to himself.",
+     "kind": "Key details",
+     "note": "Sam was happy and busy with his book."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "Why did Sam need a book?",
+     "opts": [
+      "for school",
+      "for a birthday present",
+      "for his mum"
+     ],
+     "a": 0,
+     "why": "第1段：He needs a book about animals for school。",
+     "evidence": "He needs a book about animals for school.",
+     "optWhy": [
+      "正确。原文 a book about animals for school = 选项 for school。",
+      "文中没有提到生日礼物。",
+      "是妈妈让 Amira 带他去，书不是给妈妈的。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 needs a book → 第1段妈妈的话。"
+      },
+      {
+       "h": "找关键词",
+       "t": "for school：for 后面是目的。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 3,
+     "q": "How did Sam feel when the card wasn't there?",
+     "opts": [
+      "bored",
+      "excited",
+      "very upset"
+     ],
+     "a": 2,
+     "why": "第3段：Sam's face went red. He was nearly crying。",
+     "evidence": "He was nearly crying.",
+     "optWhy": [
+      "bored 是无聊，快哭了不是无聊。",
+      "excited 是兴奋，和快哭了相反。",
+      "正确。原文 face went red … nearly crying = 选项 very upset。"
+     ],
+     "traps": [
+      "偷换概念",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找表现",
+       "t": "face went red、nearly crying 都是难过的表现。"
+      },
+      {
+       "h": "选同义",
+       "t": "nearly crying ≈ very upset。"
+      }
+     ],
+     "marks": [
+      "Sam's face went red."
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "How much does a library card for children cost?",
+     "opts": [
+      "five pounds",
+      "nothing",
+      "the price of one book"
+     ],
+     "a": 1,
+     "why": "第4段：It's free for children。",
+     "evidence": "It's free for children,",
+     "optWhy": [
+      "文中没有出现 five pounds，five 是第5段的“五分钟”。",
+      "正确。原文 free = 选项 nothing（不要钱）。",
+      "文中没说卡的价格和书一样。"
+     ],
+     "traps": [
+      "数字偷换",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "new card → 第4段 Mr Okafor 的话。"
+      },
+      {
+       "h": "理解词义",
+       "t": "free 在这里是“免费的”= costs nothing。"
+      }
+     ],
+     "marks": [
+      "free"
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "\"Look after it, please.\" What does \"it\" mean?",
+     "opts": [
+      "the new card",
+      "the photo",
+      "the shark book"
+     ],
+     "a": 0,
+     "why": "前文 the card was ready. \"Here you are.\"，交给 Sam 的是新卡。",
+     "evidence": "Look after it, please,",
+     "optWhy": [
+      "正确。前句 the card was ready → it = the new card。",
+      "photo 是做卡用的，不是交给 Sam 要保管的东西。",
+      "书不在这句话里；馆员说的是刚做好的卡。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句 Five minutes later, the card was ready。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Look after the card, please ✓（上次就是丢了卡）"
+      }
+     ],
+     "marks": [
+      "the card was ready"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "Amira found Sam behind the computers.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第6段：she found him in the children's corner，电脑后面她只是找过。",
+     "evidence": "At last, she found him in the children's corner.",
+     "optWhy": [
+      "她 looked behind the computers，但没在那里找到。",
+      "正确。原文 found him in the children's corner，和 behind the computers 不一致 → Wrong。",
+      "原文明确说了在哪里找到，所以不是 Doesn't say。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "computers → 第6段。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "looked behind 是“找过”，found him in 才是“找到”。"
+      }
+     ],
+     "marks": [
+      "She looked behind the computers."
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 7,
+     "q": "Sam's teacher liked the shark book very much.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第7段只写到回家路上和当天晚上，没写老师的看法。",
+     "evidence": "On the way home, Sam read shark facts to her.",
+     "optWhy": [
+      "故事在周六晚上结束，老师还没看到书。",
+      "文中也没说老师不喜欢，不能判 Wrong。",
+      "正确。老师喜不喜欢这本书，原文没写 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看时间",
+       "t": "故事停在 That evening（周六晚上）。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文没提老师的感受 → Doesn't say。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Object and reflexive pronouns",
+    "rule": "Object pronouns come after a verb or a preposition: me, you, him, her, it, us, them. Reflexive pronouns end in -self or -selves: myself, yourself, himself, herself. Use them when the subject and the object are the same person, or to say \"with no help\" (by myself).",
+    "table": [
+     [
+      "I → me → myself",
+      "I can do it by myself."
+     ],
+     [
+      "you → you → yourself",
+      "Can you fill it in yourself?"
+     ],
+     [
+      "he → him → himself",
+      "He was reading to himself."
+     ],
+     [
+      "she → her → herself",
+      "She said to herself …"
+     ],
+     [
+      "we → us → ourselves",
+      "We enjoyed ourselves."
+     ],
+     [
+      "they → them → themselves",
+      "Mr Okafor smiled at them."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "The librarian, Mr Okafor, smiled at them.",
+      "mark": "them"
+     },
+     {
+      "para": 4,
+      "text": "\"Can you fill it in yourself?\"",
+      "mark": "yourself"
+     },
+     {
+      "para": 5,
+      "text": "\"I can borrow books by myself now!\"",
+      "mark": "myself"
+     },
+     {
+      "para": 6,
+      "text": "He was reading it to himself.",
+      "mark": "himself"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "The librarian gave ___ two books about space. We loved them!",
+      "opts": [
+       "we",
+       "us",
+       "ourselves"
+      ],
+      "a": 1,
+      "why": "After the verb gave, use the object pronoun us."
+     },
+     {
+      "type": "mc",
+      "q": "My little sister can't read yet, so I read stories to ___.",
+      "opts": [
+       "her",
+       "she",
+       "herself"
+      ],
+      "a": 0,
+      "why": "After the preposition to, use the object pronoun her."
+     },
+     {
+      "type": "fill",
+      "q": "Be careful with the scissors! Don't hurt ___.",
+      "hint": "(you, one person)",
+      "a": "yourself",
+      "why": "You hurt you: the same person, so use yourself."
+     },
+     {
+      "type": "fill",
+      "q": "Last week, Tom ___ English songs by ___ — with no teacher!",
+      "hint": "(teach) + (he)",
+      "a": "taught, himself",
+      "why": "teach → taught (past simple); Tom did it with no help: by himself."
+     },
+     {
+      "type": "fill",
+      "q": "We ___ ___ at the library party yesterday. It was great fun!",
+      "hint": "(enjoy) + (we)",
+      "a": "enjoyed ourselves",
+      "why": "enjoy + reflexive pronoun: we enjoyed ourselves."
+     },
+     {
+      "type": "fill",
+      "q": "Those are my sister's library books. Can you give ___ to ___, please?",
+      "hint": "(they) + (she)",
+      "a": "them, her",
+      "why": "After give and after to, use object pronouns: them, her."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261202-2-k1",
+     "tag": "The job",
+     "fact": "Amira took her little brother Sam to the library for a school book.",
+     "q": "Who went to the library?",
+     "opts": [
+      "Amira and Sam",
+      "Amira and her mum",
+      "Sam and his teacher"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261202-2-k2",
+     "tag": "The problem",
+     "fact": "Sam couldn't find his library card, so he couldn't borrow the book.",
+     "q": "What was the problem?",
+     "opts": [
+      "The library was closed.",
+      "Sam's card wasn't there.",
+      "The shark book was too big."
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261202-2-k3",
+     "tag": "New card",
+     "fact": "Mr Okafor gave Sam a free new card, and Sam filled in the form himself.",
+     "q": "How much did the new card cost?",
+     "opts": [
+      "a lot of money",
+      "a little money",
+      "nothing"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261202-2-k4",
+     "tag": "Lost again",
+     "fact": "Sam went to the children's corner and read the book to himself.",
+     "q": "Where was Sam?",
+     "opts": [
+      "in the children's corner",
+      "outside the library",
+      "behind the desk"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261202-2-k5",
+     "tag": "Ending",
+     "fact": "At home, Amira put the new card in a safe pocket in Sam's bag.",
+     "q": "Where did Amira put the card?",
+     "opts": [
+      "in her own bag",
+      "in a safe pocket in Sam's bag",
+      "on the kitchen table"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Library card",
+    "question": "How did Sam get his shark book?",
+    "branches": [
+     {
+      "title": "Who",
+      "paras": "1–2",
+      "blanks": [
+       "Amira and Sam",
+       "Mr Okafor"
+      ],
+      "kps": [
+       "k20261202-2-k1"
+      ]
+     },
+     {
+      "title": "Problem",
+      "paras": "2–3",
+      "blanks": [
+       "no library card",
+       "nearly crying"
+      ],
+      "kps": [
+       "k20261202-2-k2"
+      ]
+     },
+     {
+      "title": "Help",
+      "paras": "4–5",
+      "blanks": [
+       "a free card",
+       "fill in a form"
+      ],
+      "kps": [
+       "k20261202-2-k3"
+      ]
+     },
+     {
+      "title": "Ending",
+      "paras": "6–7",
+      "blanks": [
+       "children's corner",
+       "a safe pocket"
+      ],
+      "kps": [
+       "k20261202-2-k4",
+       "k20261202-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a new school bag",
+     "Sam bought the book"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the story.",
+    "model": "Sam lost his library card, so he couldn't borrow a book. But the librarian made him a free new card, and Sam was very happy.",
+    "options": [
+     {
+      "t": "Sam couldn't borrow a book because his card wasn't there.",
+      "ok": true,
+      "why": "This is the problem in paragraphs 2 and 3.",
+      "type": "main",
+      "para": 3,
+      "evidence": "\"We can't borrow the book without it.\""
+     },
+     {
+      "t": "The librarian helped Sam to get a new card.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 4 and 5.",
+      "type": "main",
+      "para": 4,
+      "evidence": "You can get a new card today."
+     },
+     {
+      "t": "Sam enjoyed his book, and Amira kept his card safe.",
+      "ok": true,
+      "why": "This is the ending in paragraphs 6 and 7.",
+      "type": "main",
+      "para": 7,
+      "evidence": "That evening, she put his new card in a safe pocket in his school bag."
+     },
+     {
+      "t": "Amira helped Sam with the postcode.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "Amira helped him with the postcode."
+     },
+     {
+      "t": "Sam found his old card under the cushion.",
+      "ok": false,
+      "why": "The story never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Sam had to pay a lot for his new card.",
+      "ok": false,
+      "why": "Wrong: the card is free for children.",
+      "type": "contra",
+      "para": 4,
+      "evidence": "It's free for children,"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Do you often go to a library? What do you like to read there?",
+    "hint": "I go to the library … / My favourite books are about …",
+    "sec": 35
+   },
+   "write": {
+    "p": "One day, you lost something important in a public place. Write the story. Write 35 words or more.",
+    "steps": [
+     "Say what you lost and where.",
+     "Say who helped you.",
+     "Say how the story ended."
+    ],
+    "minWords": 35
+   },
+   "voice": "British English · male"
+  },
+  {
+   "id": "k20261202-3",
+   "topic": "Entertainment & media",
+   "genre": "Interview",
+   "title": "The Boy Who Makes Clay Films",
+   "dek": "Twelve photos for one second of film? Meet a very patient film maker.",
+   "sources": [],
+   "paras": [
+    "Tomás Rivera is fourteen, and he makes short films in his bedroom. But his film stars aren't people. They are small clay animals! Last month, his film won first prize at the school film club. Our reporter, Mia, asked him about his hobby.",
+    "Mia: How did you start? Tomás: Two years ago, I watched a TV show about clay films. I loved it! My uncle gave me an old camera for my birthday. At first, I worked badly. My animals fell over, and my photos were dark. But I learned quickly.",
+    "Mia: How do you make a film? Tomás: First, I make the animals from clay. Then I build a small world for them from paper and boxes. I take a photo, and I move the animals a tiny bit. Then I take another photo. For one second of film, I take about twelve photos.",
+    "Mia: That sounds slow! Tomás: Yes, it is! I have to work slowly and carefully. If I move an animal too much, it jumps strangely in the film. A one-minute film takes me about three weeks. You need to be very patient.",
+    "Mia: What is your new film about? Tomás: It's about a hungry penguin. He walks sadly around the town because the pizza shop is closed. Then he meets a friendly cat. In the end, they share a pizza happily. My little sister does the voices. She speaks really well!",
+    "Mia: What is the most difficult part? Tomás: The light! The sun moves during the day, so the colours in my photos change. Now I always close the curtains and use two lamps. Then the light stays the same. Also, my cat sometimes walks quietly into my little world and knocks everything over!",
+    "Mia: Have you got any advice for our readers? Tomás: Start with your phone and some clay. Don't worry if you work badly at first. Practise often, and you'll get better. And keep your cat out of the room!"
+   ],
+   "words": [
+    {
+     "w": "clay",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/kleɪ/",
+     "syl": [
+      "clay"
+     ],
+     "def": "soft earth that you can make shapes with",
+     "ex": "We made a cup from clay in art class."
+    },
+    {
+     "w": "prize",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/praɪz/",
+     "syl": [
+      "prize"
+     ],
+     "def": "something you get when you win",
+     "ex": "She won a prize for her painting."
+    },
+    {
+     "w": "camera",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkæm.rə/",
+     "syl": [
+      "cam",
+      "era"
+     ],
+     "def": "a thing you use to take photos",
+     "ex": "Don't drop my camera!"
+    },
+    {
+     "w": "patient",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈpeɪ.ʃənt/",
+     "syl": [
+      "pa",
+      "tient"
+     ],
+     "def": "able to wait a long time and not get angry",
+     "ex": "Our teacher is very patient with us."
+    },
+    {
+     "w": "penguin",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpeŋ.ɡwɪn/",
+     "syl": [
+      "pen",
+      "guin"
+     ],
+     "def": "a black and white bird that swims but cannot fly",
+     "ex": "A penguin lives in a very cold place."
+    },
+    {
+     "w": "share",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ʃeə/",
+     "syl": [
+      "share"
+     ],
+     "def": "to have or use something with another person",
+     "ex": "Let's share this cake."
+    },
+    {
+     "w": "voice",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/vɔɪs/",
+     "syl": [
+      "voice"
+     ],
+     "def": "the sound you make when you speak or sing",
+     "ex": "My brother has a very loud voice."
+    },
+    {
+     "w": "curtain",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkɜː.tən/",
+     "syl": [
+      "cur",
+      "tain"
+     ],
+     "def": "cloth that covers a window",
+     "ex": "Please close the curtain. The sun is too bright."
+    },
+    {
+     "w": "lamp",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/læmp/",
+     "syl": [
+      "lamp"
+     ],
+     "def": "a small light on a table or desk",
+     "ex": "I read with a lamp next to my bed."
+    },
+    {
+     "w": "advice",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ədˈvaɪs/",
+     "syl": [
+      "ad",
+      "vice"
+     ],
+     "def": "words that tell someone what they should do",
+     "ex": "My grandad always gives me good advice."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Last month, his film won first prize at the school film club.",
+     "kind": "Key details",
+     "note": "Tomás is good at his hobby."
+    },
+    {
+     "para": 3,
+     "text": "For one second of film, I take about twelve photos.",
+     "kind": "Main idea",
+     "note": "Clay films need lots and lots of photos."
+    },
+    {
+     "para": 4,
+     "text": "I have to work slowly and carefully.",
+     "kind": "Grammar to notice",
+     "note": "slowly and carefully tell us how he works."
+    },
+    {
+     "para": 6,
+     "text": "The sun moves during the day, so the colours in my photos change.",
+     "kind": "Cause → effect",
+     "note": "Moving sunlight is a problem for his photos."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Writer's purpose",
+     "para": 0,
+     "q": "Why did Mia talk to Tomás?",
+     "opts": [
+      "to sell his films",
+      "to ask him to join the film club",
+      "to learn about his clay film hobby"
+     ],
+     "a": 2,
+     "why": "第1段最后：Our reporter, Mia, asked him about his hobby。",
+     "evidence": "Our reporter, Mia, asked him about his hobby.",
+     "optWhy": [
+      "文中没有说要卖电影。",
+      "他的电影已经在 film club 得了奖，不是被邀请加入。",
+      "正确。原文 asked him about his hobby = 选项 to learn about his clay film hobby。"
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "访谈第1段通常交代采访目的。"
+      },
+      {
+       "h": "找关键词",
+       "t": "asked him about his hobby。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Where did Tomás get his first camera?",
+     "opts": [
+      "from a shop",
+      "from his uncle",
+      "from the film club"
+     ],
+     "a": 1,
+     "why": "第2段：My uncle gave me an old camera for my birthday。",
+     "evidence": "My uncle gave me an old camera for my birthday.",
+     "optWhy": [
+      "文中没说是买的。",
+      "正确。原文 My uncle gave me an old camera = 选项 from his uncle。",
+      "film club 是他得奖的地方，不是相机的来源。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "camera → 第2段。"
+      },
+      {
+       "h": "找关键词",
+       "t": "gave me：谁给的？My uncle。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "What does Tomás do after each photo?",
+     "opts": [
+      "He moves the animals a tiny bit.",
+      "He makes a new animal.",
+      "He watches the film."
+     ],
+     "a": 0,
+     "why": "第3段：I take a photo, and I move the animals a tiny bit。",
+     "evidence": "I take a photo, and I move the animals a tiny bit.",
+     "optWhy": [
+      "正确。原文 I move the animals a tiny bit = 选项。",
+      "做黏土动物是第一步 First，不是每拍一张都做新的。",
+      "文中没说每拍一张就看一次电影。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "How do you make a film? → 第3段。"
+      },
+      {
+       "h": "看顺序",
+       "t": "take a photo → move a tiny bit → another photo。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "A one-minute film takes Tomás about three days.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第4段：A one-minute film takes me about three weeks。",
+     "evidence": "A one-minute film takes me about three weeks.",
+     "optWhy": [
+      "原文是 three weeks，不是 three days。",
+      "正确。原文 three weeks ≠ 题干 three days → Wrong。",
+      "原文给了时间，所以不是 Doesn't say。"
+     ],
+     "traps": [
+      "数字偷换",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "one-minute film → 第4段。"
+      },
+      {
+       "h": "对比细节",
+       "t": "weeks 和 days 不一样 → Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "\"In the end, they share a pizza happily.\" Who are \"they\"?",
+     "opts": [
+      "the penguin and the cat",
+      "Tomás and his sister",
+      "the people in the pizza shop"
+     ],
+     "a": 0,
+     "why": "前一句 Then he meets a friendly cat，he 是企鹅，所以 they = 企鹅和猫。",
+     "evidence": "In the end, they share a pizza happily.",
+     "optWhy": [
+      "正确。前文 a hungry penguin … meets a friendly cat → they = the penguin and the cat。",
+      "Tomás 和妹妹是做电影和配音的人，不在故事里吃披萨。",
+      "披萨店 is closed，店里没有人。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前两句：a hungry penguin、a friendly cat。"
+      },
+      {
+       "h": "代回验证",
+       "t": "The penguin and the cat share a pizza ✓"
+      }
+     ],
+     "marks": [
+      "Then he meets a friendly cat."
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Tomás's little sister wants to make her own clay films.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第5段只说妹妹 does the voices，没说她想不想自己拍。",
+     "evidence": "My little sister does the voices.",
+     "optWhy": [
+      "原文只说她配音，没说她想自己做电影。",
+      "原文也没说她不想，不能判 Wrong。",
+      "正确。妹妹的愿望原文没有提 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "little sister → 第5段。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文只有 does the voices，没说 wants to make films。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Adverbs of manner: slowly, well",
+    "rule": "Adverbs of manner tell us how someone does something. Most are adjective + -ly: slow → slowly, careful → carefully, happy → happily. Some are different: good → well, fast → fast, hard → hard. They usually come after the verb or after the object.",
+    "table": [
+     [
+      "slow → slowly",
+      "I work slowly."
+     ],
+     [
+      "careful → carefully",
+      "I move them carefully."
+     ],
+     [
+      "sad → sadly",
+      "He walks sadly."
+     ],
+     [
+      "happy → happily",
+      "They share a pizza happily."
+     ],
+     [
+      "quiet → quietly",
+      "My cat walks quietly."
+     ],
+     [
+      "good → well",
+      "She speaks really well."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "But I learned quickly.",
+      "mark": "quickly"
+     },
+     {
+      "para": 4,
+      "text": "I have to work slowly and carefully.",
+      "mark": "slowly and carefully"
+     },
+     {
+      "para": 5,
+      "text": "He walks sadly around the town because the pizza shop is closed.",
+      "mark": "sadly"
+     },
+     {
+      "para": 5,
+      "text": "She speaks really well!",
+      "mark": "well"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "My sister is a good singer. She sings very ___.",
+      "opts": [
+       "good",
+       "well",
+       "goodly"
+      ],
+      "a": 1,
+      "why": "The adverb of good is well."
+     },
+     {
+      "type": "mc",
+      "q": "Please close the door ___. The baby is sleeping.",
+      "opts": [
+       "quiet",
+       "quietly",
+       "more quiet"
+      ],
+      "a": 1,
+      "why": "It tells us how to close the door, so use the adverb quietly."
+     },
+     {
+      "type": "fill",
+      "q": "Leo is a careful painter. He always paints ___.",
+      "hint": "(careful)",
+      "a": "carefully",
+      "why": "careful + ly = carefully."
+     },
+     {
+      "type": "fill",
+      "q": "The children ___ ___ when they won the prize yesterday.",
+      "hint": "(laugh) + (happy)",
+      "a": "laughed happily",
+      "why": "Past simple laughed; happy → happily (y → i + ly)."
+     },
+     {
+      "type": "fill",
+      "q": "I can't understand you. Can you speak more ___, please?",
+      "hint": "(slow)",
+      "a": "slowly",
+      "why": "It tells us how to speak: slow → slowly."
+     },
+     {
+      "type": "fill",
+      "q": "Ana is a fast runner, but she ___ ___ badly in the race last week.",
+      "hint": "(run) + (bad)",
+      "a": "ran very badly / ran badly",
+      "why": "Last week → ran; bad → badly. Watch out: fast is also the adverb of fast."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261202-3-k1",
+     "tag": "Tomás",
+     "fact": "Tomás is fourteen and makes films with small clay animals.",
+     "q": "What are the stars of his films?",
+     "opts": [
+      "his friends",
+      "clay animals",
+      "real cats"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261202-3-k2",
+     "tag": "Photos",
+     "fact": "He takes about twelve photos for one second of film.",
+     "q": "How many photos for one second?",
+     "opts": [
+      "about two",
+      "about twelve",
+      "about a hundred"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261202-3-k3",
+     "tag": "Slow work",
+     "fact": "A one-minute film takes him about three weeks.",
+     "q": "How long does a one-minute film take?",
+     "opts": [
+      "about three weeks",
+      "about three days",
+      "about one hour"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261202-3-k4",
+     "tag": "New film",
+     "fact": "His new film is about a hungry penguin and a friendly cat.",
+     "q": "Who does the voices?",
+     "opts": [
+      "his uncle",
+      "Mia",
+      "his little sister"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261202-3-k5",
+     "tag": "Light",
+     "fact": "He closes the curtains and uses two lamps, so the light stays the same.",
+     "q": "Why does he close the curtains?",
+     "opts": [
+      "to keep the light the same",
+      "to keep the cat out",
+      "to sleep"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Clay films",
+    "question": "How does Tomás make his clay films?",
+    "branches": [
+     {
+      "title": "Start",
+      "paras": "1–2",
+      "blanks": [
+       "an old camera",
+       "first prize"
+      ],
+      "kps": [
+       "k20261202-3-k1"
+      ]
+     },
+     {
+      "title": "How",
+      "paras": "3–4",
+      "blanks": [
+       "twelve photos",
+       "three weeks"
+      ],
+      "kps": [
+       "k20261202-3-k2",
+       "k20261202-3-k3"
+      ]
+     },
+     {
+      "title": "New film",
+      "paras": "5",
+      "blanks": [
+       "a hungry penguin",
+       "sister does voices"
+      ],
+      "kps": [
+       "k20261202-3-k4"
+      ]
+     },
+     {
+      "title": "Problems",
+      "paras": "6–7",
+      "blanks": [
+       "changing light",
+       "the cat"
+      ],
+      "kps": [
+       "k20261202-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a big film studio",
+     "one photo a second"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the interview.",
+    "model": "Tomás makes clay films with lots of photos, so the work is very slow. But he is patient, and his films are good.",
+    "options": [
+     {
+      "t": "Tomás makes short films with small clay animals.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 1.",
+      "type": "main",
+      "para": 1,
+      "evidence": "They are small clay animals!"
+     },
+     {
+      "t": "He takes many photos, so his work is very slow.",
+      "ok": true,
+      "why": "This is the main idea of paragraphs 3 and 4.",
+      "type": "main",
+      "para": 4,
+      "evidence": "I have to work slowly and carefully."
+     },
+     {
+      "t": "Light and his cat can cause problems for his films.",
+      "ok": true,
+      "why": "This is the main idea of paragraph 6.",
+      "type": "main",
+      "para": 6,
+      "evidence": "What is the most difficult part?"
+     },
+     {
+      "t": "His little sister does the voices in his new film.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 5,
+      "evidence": "My little sister does the voices."
+     },
+     {
+      "t": "Tomás wants to make films for TV one day.",
+      "ok": false,
+      "why": "The interview never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Tomás was very good at clay films from day one.",
+      "ok": false,
+      "why": "Wrong: at first, he worked badly.",
+      "type": "contra",
+      "para": 2,
+      "evidence": "At first, I worked badly."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What kind of films or videos do you like? Would you like to make one? Why?",
+    "hint": "I really like … because … / I'd like to make a film about …",
+    "sec": 40
+   },
+   "write": {
+    "p": "You made a short video with a friend last weekend. Write an email to your teacher. Write 25 words or more.",
+    "steps": [
+     "Say what your video was about.",
+     "Say how you made it.",
+     "Say what was difficult."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · female"
+  }
+ ],
+ "audio": {
+  "You touch your phone screen, and an app opens. You slide your finger, and the photos move. But how does the screen know where your finger is? And why doesn't it work when you wear gloves? Let's find out step by step.": "audio/2026-12-02/a1-p1.mp3",
+  "What is inside the screen? Most phones and tablets today have the same kind of touchscreen. Under the top glass, there are very thin layers. These layers carry a tiny amount of electricity all the time. You can't see it or feel it, and it is safe.": "audio/2026-12-02/a1-p2.mp3",
+  "What happens when you touch it? Your body can carry electricity too, because it has a lot of water and salt inside. So when your finger touches the glass, a very small amount of electricity moves into your finger. The electricity in that one spot changes a little.": "audio/2026-12-02/a1-p3.mp3",
+  "How does the phone find the spot? Sensors at the edges of the screen notice the change. They send a message to a small chip inside the phone. The chip works out the place of your finger. Then it tells the app. All this happens in less than a second! The screen can even feel two fingers at the same time. That's how you make a photo bigger.": "audio/2026-12-02/a1-p4.mp3",
+  "Why don't gloves work? Wool and cotton are insulators. This means electricity can't go through them. So when you wear normal gloves, the electricity can't reach your finger. Some winter gloves have special thread in the fingertips. Electricity can travel through this thread, so you can use your phone outside in the snow.": "audio/2026-12-02/a1-p5.mp3",
+  "Which other things work on a phone screen? Try a banana! A banana has water inside, so it carries electricity like your finger. But a plastic pen doesn't work, because plastic is an insulator too.": "audio/2026-12-02/a1-p6.mp3",
+  "Not every screen is the same. Some machines in shops and banks have a different kind of screen. It works when you press it hard, so you can use it with gloves. But it usually feels only one touch at a time. So next time you tap your phone, remember this: your own electricity does the job!": "audio/2026-12-02/a1-p7.mp3",
+  "screen": "audio/2026-12-02/a1-w-screen.mp3",
+  "The screen on my tablet is very big.": "audio/2026-12-02/a1-ex-screen.mp3",
+  "slide": "audio/2026-12-02/a1-w-slide.mp3",
+  "Slide your finger to open the phone.": "audio/2026-12-02/a1-ex-slide.mp3",
+  "electricity": "audio/2026-12-02/a1-w-electricity.mp3",
+  "Our house had no electricity after the storm.": "audio/2026-12-02/a1-ex-electricity.mp3",
+  "spot": "audio/2026-12-02/a1-w-spot.mp3",
+  "This is a nice spot for a picnic.": "audio/2026-12-02/a1-ex-spot.mp3",
+  "sensor": "audio/2026-12-02/a1-w-sensor.mp3",
+  "A sensor turns the light on when you walk in.": "audio/2026-12-02/a1-ex-sensor.mp3",
+  "chip": "audio/2026-12-02/a1-w-chip.mp3",
+  "Every phone has a chip inside it.": "audio/2026-12-02/a1-ex-chip.mp3",
+  "insulator": "audio/2026-12-02/a1-w-insulator.mp3",
+  "Rubber is a good insulator.": "audio/2026-12-02/a1-ex-insulator.mp3",
+  "glove": "audio/2026-12-02/a1-w-glove.mp3",
+  "I lost one glove on the bus.": "audio/2026-12-02/a1-ex-glove.mp3",
+  "thread": "audio/2026-12-02/a1-w-thread.mp3",
+  "Grandma used red thread to fix my coat.": "audio/2026-12-02/a1-ex-thread.mp3",
+  "tap": "audio/2026-12-02/a1-w-tap.mp3",
+  "Tap the button to take a photo.": "audio/2026-12-02/a1-ex-tap.mp3",
+  "These layers carry a tiny amount of electricity all the time.": "audio/2026-12-02/a1-ks1.mp3",
+  "So when your finger touches the glass, a very small amount of electricity moves into your finger.": "audio/2026-12-02/a1-ks2.mp3",
+  "Sensors at the edges of the screen notice the change.": "audio/2026-12-02/a1-ks3.mp3",
+  "Why don't gloves work?": "audio/2026-12-02/a1-ks4.mp3",
+  "What is inside the screen?": "audio/2026-12-02/a1-g1.mp3",
+  "How does the phone find the spot?": "audio/2026-12-02/a1-g2.mp3",
+  "Which other things work on a phone screen?": "audio/2026-12-02/a1-g4.mp3",
+  "On Saturday morning, Amira's mum gave her a job. \"Please take Sam to the library,\" she said. \"He needs a book about animals for school.\" Sam was eight, and he talked all the time. Amira wasn't very happy, but she took him.": "audio/2026-12-02/a2-p1.mp3",
+  "The town library was quiet and warm. Sam chose a big book about sharks very quickly. Then they went to the desk. The librarian, Mr Okafor, smiled at them. \"Can I see your library card, please?\" he asked. Sam looked in his pockets. Then he looked at Amira. \"I can't find it,\" he said quietly.": "audio/2026-12-02/a2-p2.mp3",
+  "Amira checked her bag, but the card wasn't there. \"Sorry, Sam,\" she said. \"We can't borrow the book without it.\" Sam's face went red. He was nearly crying. \"My teacher wants us to bring an animal book on Monday,\" he said.": "audio/2026-12-02/a2-p3.mp3",
+  "Mr Okafor had an idea. \"Don't worry. You can get a new card today. It's free for children,\" he said. He gave Sam a form. \"Can you fill it in yourself?\" Sam wrote his name and address carefully. Amira helped him with the postcode.": "audio/2026-12-02/a2-p4.mp3",
+  "Mr Okafor took a photo of Sam for the new card. Five minutes later, the card was ready. \"Here you are. Look after it, please,\" he said. Sam held it up and smiled. \"I can borrow books by myself now!\" he said.": "audio/2026-12-02/a2-p5.mp3",
+  "But then Amira turned around, and Sam wasn't there. Where was he? She looked between the shelves. She looked behind the computers. At last, she found him in the children's corner. He was sitting on a big cushion with the shark book. He was reading it to himself.": "audio/2026-12-02/a2-p6.mp3",
+  "On the way home, Sam read shark facts to her. Amira laughed. \"OK, you can teach me,\" she said. That evening, she put his new card in a safe pocket in his school bag. \"Now nobody will lose it,\" she said to herself.": "audio/2026-12-02/a2-p7.mp3",
+  "librarian": "audio/2026-12-02/a2-w-librarian.mp3",
+  "The librarian helped me find a book.": "audio/2026-12-02/a2-ex-librarian.mp3",
+  "borrow": "audio/2026-12-02/a2-w-borrow.mp3",
+  "Can I borrow your pencil, please?": "audio/2026-12-02/a2-ex-borrow.mp3",
+  "shark": "audio/2026-12-02/a2-w-shark.mp3",
+  "We saw a shark at the aquarium.": "audio/2026-12-02/a2-ex-shark.mp3",
+  "pocket": "audio/2026-12-02/a2-w-pocket.mp3",
+  "My keys are in my coat pocket.": "audio/2026-12-02/a2-ex-pocket.mp3",
+  "free": "audio/2026-12-02/a2-w-free.mp3",
+  "The museum is free on Sundays.": "audio/2026-12-02/a2-ex-free.mp3",
+  "form": "audio/2026-12-02/a2-w-form.mp3",
+  "Please write your name on the form.": "audio/2026-12-02/a2-ex-form.mp3",
+  "address": "audio/2026-12-02/a2-w-address.mp3",
+  "What is your new address?": "audio/2026-12-02/a2-ex-address.mp3",
+  "postcode": "audio/2026-12-02/a2-w-postcode.mp3",
+  "Don't forget the postcode on the letter.": "audio/2026-12-02/a2-ex-postcode.mp3",
+  "corner": "audio/2026-12-02/a2-w-corner.mp3",
+  "There is a lamp in the corner of my room.": "audio/2026-12-02/a2-ex-corner.mp3",
+  "cushion": "audio/2026-12-02/a2-w-cushion.mp3",
+  "The cat is sleeping on my cushion.": "audio/2026-12-02/a2-ex-cushion.mp3",
+  "Sam looked in his pockets.": "audio/2026-12-02/a2-ks1.mp3",
+  "\"We can't borrow the book without it.\"": "audio/2026-12-02/a2-ks2.mp3",
+  "\"Can you fill it in yourself?\"": "audio/2026-12-02/a2-ks3.mp3",
+  "He was reading it to himself.": "audio/2026-12-02/a2-ks4.mp3",
+  "The librarian, Mr Okafor, smiled at them.": "audio/2026-12-02/a2-g1.mp3",
+  "\"I can borrow books by myself now!\"": "audio/2026-12-02/a2-g3.mp3",
+  "Tomás Rivera is fourteen, and he makes short films in his bedroom. But his film stars aren't people. They are small clay animals! Last month, his film won first prize at the school film club. Our reporter, Mia, asked him about his hobby.": "audio/2026-12-02/a3-p1.mp3",
+  "Mia: How did you start? Tomás: Two years ago, I watched a TV show about clay films. I loved it! My uncle gave me an old camera for my birthday. At first, I worked badly. My animals fell over, and my photos were dark. But I learned quickly.": "audio/2026-12-02/a3-p2.mp3",
+  "Mia: How do you make a film? Tomás: First, I make the animals from clay. Then I build a small world for them from paper and boxes. I take a photo, and I move the animals a tiny bit. Then I take another photo. For one second of film, I take about twelve photos.": "audio/2026-12-02/a3-p3.mp3",
+  "Mia: That sounds slow! Tomás: Yes, it is! I have to work slowly and carefully. If I move an animal too much, it jumps strangely in the film. A one-minute film takes me about three weeks. You need to be very patient.": "audio/2026-12-02/a3-p4.mp3",
+  "Mia: What is your new film about? Tomás: It's about a hungry penguin. He walks sadly around the town because the pizza shop is closed. Then he meets a friendly cat. In the end, they share a pizza happily. My little sister does the voices. She speaks really well!": "audio/2026-12-02/a3-p5.mp3",
+  "Mia: What is the most difficult part? Tomás: The light! The sun moves during the day, so the colours in my photos change. Now I always close the curtains and use two lamps. Then the light stays the same. Also, my cat sometimes walks quietly into my little world and knocks everything over!": "audio/2026-12-02/a3-p6.mp3",
+  "Mia: Have you got any advice for our readers? Tomás: Start with your phone and some clay. Don't worry if you work badly at first. Practise often, and you'll get better. And keep your cat out of the room!": "audio/2026-12-02/a3-p7.mp3",
+  "clay": "audio/2026-12-02/a3-w-clay.mp3",
+  "We made a cup from clay in art class.": "audio/2026-12-02/a3-ex-clay.mp3",
+  "prize": "audio/2026-12-02/a3-w-prize.mp3",
+  "She won a prize for her painting.": "audio/2026-12-02/a3-ex-prize.mp3",
+  "camera": "audio/2026-12-02/a3-w-camera.mp3",
+  "Don't drop my camera!": "audio/2026-12-02/a3-ex-camera.mp3",
+  "patient": "audio/2026-12-02/a3-w-patient.mp3",
+  "Our teacher is very patient with us.": "audio/2026-12-02/a3-ex-patient.mp3",
+  "penguin": "audio/2026-12-02/a3-w-penguin.mp3",
+  "A penguin lives in a very cold place.": "audio/2026-12-02/a3-ex-penguin.mp3",
+  "share": "audio/2026-12-02/a3-w-share.mp3",
+  "Let's share this cake.": "audio/2026-12-02/a3-ex-share.mp3",
+  "voice": "audio/2026-12-02/a3-w-voice.mp3",
+  "My brother has a very loud voice.": "audio/2026-12-02/a3-ex-voice.mp3",
+  "curtain": "audio/2026-12-02/a3-w-curtain.mp3",
+  "Please close the curtain. The sun is too bright.": "audio/2026-12-02/a3-ex-curtain.mp3",
+  "lamp": "audio/2026-12-02/a3-w-lamp.mp3",
+  "I read with a lamp next to my bed.": "audio/2026-12-02/a3-ex-lamp.mp3",
+  "advice": "audio/2026-12-02/a3-w-advice.mp3",
+  "My grandad always gives me good advice.": "audio/2026-12-02/a3-ex-advice.mp3",
+  "Last month, his film won first prize at the school film club.": "audio/2026-12-02/a3-ks1.mp3",
+  "For one second of film, I take about twelve photos.": "audio/2026-12-02/a3-ks2.mp3",
+  "I have to work slowly and carefully.": "audio/2026-12-02/a3-ks3.mp3",
+  "The sun moves during the day, so the colours in my photos change.": "audio/2026-12-02/a3-ks4.mp3",
+  "But I learned quickly.": "audio/2026-12-02/a3-g1.mp3",
+  "He walks sadly around the town because the pizza shop is closed.": "audio/2026-12-02/a3-g3.mp3",
+  "She speaks really well!": "audio/2026-12-02/a3-g4.mp3"
+ }
+}

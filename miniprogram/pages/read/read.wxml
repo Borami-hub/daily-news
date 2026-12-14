@@ -1,3 +1,4 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <view class="reader fs{{fs}}" wx:if="{{a}}">
   <view class="rtools">
     <text class="tool" bindtap="playAll">{{isPlaying ? '❚❚ Stop' : '▶ Listen'}}</text>
@@ -14,7 +15,7 @@
       <text class="rpn">{{p.i + 1}}</text>
       <view class="rtext serif"><text wx:for="{{p.segs}}" wx:for-item="sg" wx:key="index" class="{{sg.k != null ? 'ks' : ''}}" data-k="{{sg.k}}" bindtap="tapKs"><text wx:for="{{sg.parts}}" wx:for-item="pt" wx:key="index" class="{{pt.w ? 'kw' : ''}}" data-w="{{pt.w}}" bindtap="tapWord">{{pt.t}}</text></text></view>
     </view>
-    <view class="rsrc">Source: {{a.sources}}. Rewritten for C1 learners.</view>
+    <view class="rsrc">{{a.sources ? 'Source: ' + a.sources + '. ' : ''}}{{a.note}}</view>
   </view>
   <view class="wrap" style="padding-top:0">
     <view class="panel ctr" wx:if="{{result}}">

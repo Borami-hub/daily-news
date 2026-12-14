@@ -1,6 +1,7 @@
 const data = require('../../utils/data.js');
 const store = require('../../utils/store.js');
 const util = require('../../utils/util.js');
+const level = require('../../utils/level.js');
 Page({
   data: { wr: null, text: '', n: 0, at: '' },
   onLoad(q) {
@@ -25,5 +26,5 @@ Page({
     const P = store.load(), at = store.nowLabel(); P.writing[this.id] = { text: this.text, at }; store.save();
     store.markDone(this.id, 'write', { writingWords: n }); this.setData({ at }); wx.showToast({ title: 'Saved', icon: 'none' });
   },
-  copy() { const P = store.load(); util.copy([`[Daily News Writing] ${P.name || '(no name)'} · ${this.a.date} ${this.a.title}`, '', this.text || ''].join('\n')); }
+  copy() { const P = store.load(); util.copy([`[${level.get().tag} Writing] ${P.name || '(no name)'} · ${this.a.date} ${this.a.title}`, '', this.text || ''].join('\n')); }
 });

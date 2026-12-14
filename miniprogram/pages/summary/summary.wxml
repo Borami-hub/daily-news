@@ -1,5 +1,6 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <view class="wrap" wx:if="{{ready}}">
-  <view><view class="eyebrow">Step 5 · Summary</view><view class="h2">Prose summary</view>
+  <view><view class="eyebrow">{{lvStep}} · Summary</view><view class="h2">{{lvId === 'a2' ? 'Main ideas' : 'Prose summary'}}</view>
     <view class="meta">Complete the summary by choosing the THREE statements that express the most important ideas. Some statements are minor details, are not in the article, or contradict it.</view></view>
   <view class="panel sumbox">
     <view class="intro">{{intro}}</view>
@@ -7,7 +8,7 @@
       <block wx:if="{{x.t}}"><text class="bul">•</text><text class="flex1">{{x.t}}</text><text wx:if="{{!checked}}" class="x">×</text></block>
       <text wx:else class="meta">Tap a statement below to add it here</text>
     </view>
-    <block wx:if="{{checked}}"><view class="spread"><text class="h3">Score</text><text class="h2">{{pts}} / 2</text></view><view class="meta">TOEFL scoring: 3 correct = 2 points, 2 correct = 1 point, fewer = 0.</view></block>
+    <block wx:if="{{checked}}"><view class="spread"><text class="h3">Score</text><text class="h2">{{pts}} / 2</text></view><view class="meta">Scoring: 3 correct = 2 points, 2 correct = 1 point, fewer = 0.</view></block>
     <view wx:else class="btn {{n < 3 ? 'dim' : ''}}" bindtap="check">Check · {{n}}/3</view>
   </view>
   <view class="eyebrow">{{checked ? 'All six statements' : 'Statements'}}</view>

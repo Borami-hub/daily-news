@@ -1,14 +1,19 @@
 // Progress, daily review (spaced repetition) and check-ins, kept on the phone. Mirrors the web version.
-const KEY = 'news-mp-v1';
-let P = null;
+// Each level (A2 / C1) has its own record, so reviews and check-ins are counted separately.
+const level = require('./level.js');
+let P = null, PL = '';
 function load() {
-  if (P) return P;
-  P = { name: '', arts: {}, srs: {}, days: {}, rec: {}, writing: {}, hl: { w: true, s: true }, fs: 1 };
-  try { const raw = wx.getStorageSync(KEY); if (raw) P = Object.assign(P, raw); } catch (e) {}
+  const L = level.get();
+  if (P && PL === L.id) return P;
+  P = { name: '', arts: {}, srs: {}, days: {}, rec: {}, writing: {}, hl: { w: true, s: true }, fs: 1 }; PL = L.id;
+  try { const raw = wx.getStorageSync(L.storeKey); if (raw) P = Object.assign(P, raw); } catch (e) {}
+  if (!P.name) { // carry the student's name over from the other level
+    for (const id in level.LEVELS) { if (id === L.id) continue; try { const o = wx.getStorageSync(level.LEVELS[id].storeKey); if (o && o.name) { P.name = o.name; break; } } catch (e) {} }
+  }
   return P;
 }
-function save() { try { wx.setStorageSync(KEY, P); } catch (e) {} }
-function reset() { P = null; try { wx.removeStorageSync(KEY); } catch (e) {} return load(); }
+function save() { if (!P) return; try { wx.setStorageSync(level.LEVELS[PL].storeKey, P); } catch (e) {} }
+function reset() { const L = level.get(); P = null; try { wx.removeStorageSync(L.storeKey); } catch (e) {} return load(); }
 
 const pad = n => (n < 10 ? '0' : '') + n;
 const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -23,8 +28,10 @@ const arec = id => { load(); return P.arts[id] || (P.arts[id] = { done: {} }); }
 const markDone = (id, mod, extra) => { const r = arec(id); r.done[mod] = true; if (extra) Object.assign(r, extra); save(); };
 
 const INTERVAL = [0, 1, 2, 4, 7, 15], CAP = 15;
+// A2 stories also put their grammar items into the daily review.
 const itemsOf = a => a.kps.map(k => ({ id: k.id, kind: 'kp', art: a.id, k }))
-  .concat(a.words.map(w => ({ id: `${a.id}-w-${w.w}`, kind: 'word', art: a.id, w })));
+  .concat(a.words.map(w => ({ id: `${a.id}-w-${w.w}`, kind: 'word', art: a.id, w })),
+    ((a.grammar || {}).items || []).map((g, i) => ({ id: `${a.id}-g${i}`, kind: 'gr', art: a.id, g, i })));
 function itemById(id, arts) { for (const a of arts) { const it = itemsOf(a).find(x => x.id === id); if (it) return it; } return null; }
 function enroll(a, wrongIds) {
   load(); const t = today();
@@ -51,7 +58,8 @@ const starStr = n => '★'.repeat(n) + '☆'.repeat(5 - n);
 function finalize(a) {
   const r = arec(a.id);
   if (r.toefl && r.summary) {
-    const overall = Math.round((r.toefl.c + r.summary.pts) / (r.toefl.t + 2) * 100);
+    const g = r.grammar || { c: 0, t: 0 };
+    const overall = Math.round((r.toefl.c + g.c + r.summary.pts) / (r.toefl.t + g.t + 2) * 100);
     markDone(a.id, 'results', { overall, stars: starsOf(overall), at: nowLabel() });
     enroll(a, []);
   }

@@ -30,4 +30,4 @@
 .wl { display: flex; flex-direction: column; gap: 8rpx; padding-bottom: 16rpx; border-bottom: 2rpx solid var(--line); }
 .cal { display: grid; grid-template-columns: repeat(14, 1fr); gap: 8rpx; width: 100%; }
 .cell { height: 36rpx; border-radius: 8rpx; background: var(--line); }
-.cell.on { background: var(--accent); } .cell.part { background: #8cc7c2; } .cell.today { box-shadow: 0 0 0 3rpx var(--ink); }
+.cell.on { background: var(--accent); } .cell.part { background: var(--accent); opacity: .4; } .cell.today { box-shadow: 0 0 0 3rpx var(--ink); }

@@ -1,0 +1,2016 @@
+{
+ "date": "2026-12-10",
+ "headline": "Wet windows, a class newspaper and talking hands",
+ "teaser": "Where does the water on your window come from? Will the class newspaper be ready by Friday? And how does a two-year-old say 'more biscuits' with his hands?",
+ "articles": [
+  {
+   "id": "k20261210-1",
+   "topic": "House & home",
+   "genre": "Article",
+   "title": "Why Do Windows Get Wet on Cold Mornings?",
+   "dek": "It hasn't rained in your bedroom, so where does the water on the window come from?",
+   "sources": [
+    {
+     "name": "Simple English Wikipedia: Condensation",
+     "url": "https://simple.wikipedia.org/wiki/Condensation"
+    },
+    {
+     "name": "Natural Resources Canada: Condensation on windows",
+     "url": "https://natural-resources.canada.ca/energy-efficiency/products/windows-doors-and-skylights/condensation/18916"
+    }
+   ],
+   "paras": [
+    "Have you ever woken up on a cold winter morning and found water on your bedroom window? Maybe you have drawn a smiley face in it with your finger. But have you ever asked yourself where the water comes from? Many people have never thought about it. It hasn't rained inside your room!",
+    "The answer is in the air. Air always has some water in it, but you can't see it. This water is a gas, and we call it water vapour. Warm air can hold a lot of water vapour. Cold air can hold much less.",
+    "In winter, the air inside your home is warm, but the glass of the window is very cold. When the warm air touches the cold glass, it gets colder quickly. Now the air can't hold all its water vapour. Some of the gas changes into very small drops of water on the glass. Scientists call this condensation.",
+    "So where does all the water vapour come from? A lot of it comes from people! Every time you breathe out, there is a little water in your breath. You sleep for about eight hours, so by the morning the air in your bedroom has got a lot of extra water vapour. Hot showers, cooking and even plants put water into the air too.",
+    "You have probably seen condensation in other places too. Have you ever taken a cold drink out of the fridge on a hot day? After a few minutes, the outside of the glass is wet. It is the same science. And when you breathe on a mirror, it goes white for a moment.",
+    "A few drops on the window in the morning are normal. But if the window is very wet every day, the water can damage the window frame and black mould can grow. Here are two easy tips. Open the window for a few minutes every morning, and wipe the glass with a dry cloth. Have you ever tried this? Try it tomorrow and see the difference!"
+   ],
+   "words": [
+    {
+     "w": "vapour",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈveɪ.pə/",
+     "syl": [
+      "va",
+      "pour"
+     ],
+     "def": "water as a gas in the air",
+     "ex": "Hot soup sends water vapour into the kitchen."
+    },
+    {
+     "w": "condensation",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˌkɒn.denˈseɪ.ʃən/",
+     "syl": [
+      "con",
+      "den",
+      "sa",
+      "tion"
+     ],
+     "def": "small drops of water on something cold",
+     "ex": "There is condensation on the bathroom mirror."
+    },
+    {
+     "w": "drop",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/drɒp/",
+     "syl": [
+      "drop"
+     ],
+     "def": "a very small round bit of water",
+     "ex": "A drop of rain fell on my nose."
+    },
+    {
+     "w": "breath",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/breθ/",
+     "syl": [
+      "breath"
+     ],
+     "def": "the air that goes in and out of your mouth",
+     "ex": "On cold days you can see your breath."
+    },
+    {
+     "w": "mirror",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈmɪr.ə/",
+     "syl": [
+      "mir",
+      "ror"
+     ],
+     "def": "a glass where you can see yourself",
+     "ex": "She looked in the mirror and fixed her hair."
+    },
+    {
+     "w": "normal",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈnɔː.məl/",
+     "syl": [
+      "nor",
+      "mal"
+     ],
+     "def": "usual, not strange",
+     "ex": "It is normal to feel tired after a long walk."
+    },
+    {
+     "w": "frame",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/freɪm/",
+     "syl": [
+      "frame"
+     ],
+     "def": "the wood or metal around a window or picture",
+     "ex": "Our window frame is white."
+    },
+    {
+     "w": "mould",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/məʊld/",
+     "syl": [
+      "mould"
+     ],
+     "def": "a soft black or green thing that grows in wet places",
+     "ex": "There was mould on the old bread."
+    },
+    {
+     "w": "wipe",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/waɪp/",
+     "syl": [
+      "wipe"
+     ],
+     "def": "to clean something with a cloth",
+     "ex": "Please wipe the table after dinner."
+    },
+    {
+     "w": "cloth",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/klɒθ/",
+     "syl": [
+      "cloth"
+     ],
+     "def": "a piece of soft material for cleaning",
+     "ex": "I cleaned my glasses with a cloth."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "But have you ever asked yourself where the water comes from?",
+     "kind": "Main idea",
+     "note": "The whole article answers this question."
+    },
+    {
+     "para": 2,
+     "text": "Warm air can hold a lot of water vapour.",
+     "kind": "Key details",
+     "note": "Warm air holds more water than cold air."
+    },
+    {
+     "para": 3,
+     "text": "Some of the gas changes into very small drops of water on the glass.",
+     "kind": "Cause → effect",
+     "note": "Cold glass makes the water vapour turn into water."
+    },
+    {
+     "para": 5,
+     "text": "Have you ever taken a cold drink out of the fridge on a hot day?",
+     "kind": "Grammar to notice",
+     "note": "Have you ever + past participle asks about any time in your life."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 1,
+     "q": "What is the article mainly about?",
+     "opts": [
+      "why windows get wet on cold mornings",
+      "how to buy new windows for your home",
+      "what to do on a rainy winter day"
+     ],
+     "a": 0,
+     "why": "第1段原文：But have you ever asked yourself where the water comes from? 全文都在回答窗户上的水从哪来。",
+     "evidence": "But have you ever asked yourself where the water comes from?",
+     "optWhy": [
+      "正确。原文 where the water comes from（窗户上的水）= 选项 why windows get wet。",
+      "文章只说开窗、擦玻璃，从没说买新窗户。",
+      "原文 It hasn't rained inside your room!，不是讲下雨天。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "偷换概念"
+     ],
+     "steps": [
+      {
+       "h": "看标题和首段",
+       "t": "标题 Why Do Windows Get Wet…? + 首段的问题。"
+      },
+      {
+       "h": "排除",
+       "t": "buy new windows、rainy day 原文都没讲。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What is true about cold air?",
+     "opts": [
+      "It has more water in it than warm air.",
+      "It can hold less water vapour than warm air.",
+      "It never has any water in it."
+     ],
+     "a": 1,
+     "why": "第2段原文：Warm air can hold a lot of water vapour. Cold air can hold much less.",
+     "evidence": "Cold air can hold much less.",
+     "optWhy": [
+      "与原文相反：暖空气装的水汽更多。",
+      "正确。原文 Cold air can hold much less = 选项 hold less water vapour than warm air。",
+      "原文 Air always has some water in it，空气里总有水。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 Cold air → 第2段最后一句。"
+      },
+      {
+       "h": "比较",
+       "t": "much less 是和前一句的 warm air 比。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 3,
+     "q": "In paragraph 3, what is condensation?",
+     "opts": [
+      "cold glass that breaks",
+      "warm air going out of a window",
+      "water vapour changing into small drops of water"
+     ],
+     "a": 2,
+     "why": "第3段原文：Some of the gas changes into very small drops of water on the glass. Scientists call this condensation.",
+     "evidence": "Some of the gas changes into very small drops of water on the glass.",
+     "optWhy": [
+      "原文从没说玻璃会碎。",
+      "原文说暖空气碰到冷玻璃，不是从窗户出去。",
+      "正确。原文 the gas changes into very small drops of water = 选项 water vapour changing into small drops。"
+     ],
+     "traps": [
+      "无中生有",
+      "望文生义",
+      null
+     ],
+     "marks": [
+      "condensation"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "this 指前一句：气体变成小水珠。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Scientists call this = 科学家把这个叫 condensation。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "Plants take water out of the air in a home.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第4段原文：Hot showers, cooking and even plants put water into the air too. 植物是往空气里加水。",
+     "evidence": "Hot showers, cooking and even plants put water into the air too.",
+     "optWhy": [
+      "原文 put water into the air，与题目方向相反。",
+      "正确。原文 plants put water into the air ≠ 题目 take water out of the air → Wrong。",
+      "原文写清楚了，可以判断，所以不是 Doesn't say。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "plants → 第4段最后一句。"
+      },
+      {
+       "h": "看方向",
+       "t": "put … into ≠ take … out of → Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "In 'It is the same science', what is the same?",
+     "opts": [
+      "Water vapour turns into water on something cold.",
+      "A fridge makes the air in a room warm.",
+      "Cold drinks are better on a hot day."
+     ],
+     "a": 0,
+     "why": "第5段：冷饮杯外面变湿 It is the same science，和窗户一样，都是水汽遇冷变成水。",
+     "evidence": "It is the same science.",
+     "optWhy": [
+      "正确。冷杯子外面变湿 = 窗户上的 condensation：水汽遇到冷东西变成水。",
+      "原文没说冰箱让房间变暖。",
+      "原文没有比较哪种饮料更好。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "偷换概念"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句：the outside of the glass is wet。"
+      },
+      {
+       "h": "联系前文",
+       "t": "和第3段窗户变湿的道理一样。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "Mould only grows on old windows.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第6段只说 if the window is very wet every day … black mould can grow，没提窗户新旧。",
+     "evidence": "But if the window is very wet every day, the water can damage the window frame and black mould can grow.",
+     "optWhy": [
+      "原文没说只长在旧窗户上，不能判 Right。",
+      "原文也没说新窗户会长霉，没法证明是错的。",
+      "正确。原文只讲 very wet every day，新旧窗户完全没提 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "mould → 第6段第二句。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文条件是 very wet，没有 old → Doesn't say。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect with ever / never",
+    "rule": "Use have / has + past participle to talk about experiences at any time in your life. Use ever in questions: Have you ever…? Use never to say 'not at any time': I have never…",
+    "table": [
+     [
+      "question",
+      "Have you ever seen condensation?"
+     ],
+     [
+      "yes",
+      "Yes, I have."
+     ],
+     [
+      "no",
+      "No, I haven't. I've never seen it."
+     ],
+     [
+      "he / she",
+      "She has never drawn on a window."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Have you ever woken up on a cold winter morning and found water on your bedroom window?",
+      "mark": "Have you ever woken up"
+     },
+     {
+      "para": 1,
+      "text": "Many people have never thought about it.",
+      "mark": "have never thought"
+     },
+     {
+      "para": 5,
+      "text": "Have you ever taken a cold drink out of the fridge on a hot day?",
+      "mark": "Have you ever taken"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "___ you ever seen ice on the inside of a window?",
+      "opts": [
+       "Did",
+       "Have",
+       "Has"
+      ],
+      "a": 1,
+      "why": "With you, use Have … ever + past participle (seen)."
+     },
+     {
+      "type": "mc",
+      "q": "I've ___ seen snow. I live in a very hot country.",
+      "opts": [
+       "ever",
+       "never",
+       "yet"
+      ],
+      "a": 1,
+      "why": "Never means 'not at any time', and it goes in a positive sentence."
+     },
+     {
+      "type": "fill",
+      "q": "Has your dad ever ___ the bathroom mirror after a hot shower?",
+      "hint": "(clean)",
+      "a": "cleaned",
+      "why": "Regular verb: has + cleaned."
+     },
+     {
+      "type": "fill",
+      "q": "We ___ mould in our house. Our windows are always dry.",
+      "hint": "(never / see)",
+      "a": "have never seen / 've never seen",
+      "why": "have + never + past participle; see → seen."
+     },
+     {
+      "type": "fill",
+      "q": "Have you ever ___ an ice-cold drink on a very hot day?",
+      "hint": "(drink)",
+      "a": "drunk",
+      "why": "Irregular: drink → drank → drunk."
+     },
+     {
+      "type": "fill",
+      "q": "Warm air can hold ___ water vapour than cold air.",
+      "hint": "(much)",
+      "a": "more",
+      "why": "Comparing two things: much → more … than."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261210-1-k1",
+     "tag": "Air",
+     "fact": "Air always has some water in it, called water vapour.",
+     "q": "What is water vapour?",
+     "opts": [
+      "water as a gas in the air",
+      "a kind of ice",
+      "rain on a window"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261210-1-k2",
+     "tag": "Warm and cold",
+     "fact": "Warm air can hold more water vapour than cold air.",
+     "q": "Which air can hold more water vapour?",
+     "opts": [
+      "cold air",
+      "warm air",
+      "they are the same"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261210-1-k3",
+     "tag": "Condensation",
+     "fact": "When warm air touches cold glass, water vapour changes into small drops.",
+     "q": "Where do the drops appear?",
+     "opts": [
+      "in the warm air",
+      "under the bed",
+      "on the cold glass"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261210-1-k4",
+     "tag": "Where from",
+     "fact": "Our breath, hot showers, cooking and plants put water into the air.",
+     "q": "Which one puts water into the air?",
+     "opts": [
+      "our breath",
+      "a dry cloth",
+      "a cold window"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261210-1-k5",
+     "tag": "Tips",
+     "fact": "Open the window for a few minutes and wipe the glass with a dry cloth.",
+     "q": "What can you do about wet windows?",
+     "opts": [
+      "close all the windows",
+      "wipe the glass every morning",
+      "turn off the lights"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Wet windows",
+    "question": "Why do windows get wet on cold mornings?",
+    "branches": [
+     {
+      "title": "What",
+      "paras": "1–2",
+      "blanks": [
+       "water vapour",
+       "warm air"
+      ],
+      "kps": [
+       "k20261210-1-k1",
+       "k20261210-1-k2"
+      ]
+     },
+     {
+      "title": "How",
+      "paras": "3",
+      "blanks": [
+       "cold glass",
+       "small drops"
+      ],
+      "kps": [
+       "k20261210-1-k3"
+      ]
+     },
+     {
+      "title": "Where from",
+      "paras": "4–5",
+      "blanks": [
+       "our breath",
+       "hot showers"
+      ],
+      "kps": [
+       "k20261210-1-k4"
+      ]
+     },
+     {
+      "title": "Tips",
+      "paras": "6",
+      "blanks": [
+       "a dry cloth"
+      ],
+      "kps": [
+       "k20261210-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "rain from outside",
+     "a hot window"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the article.",
+    "model": "Windows get wet because warm air touches cold glass, so water vapour turns into drops. A little water is normal, but you should open the window and wipe it.",
+    "options": [
+     {
+      "t": "Air has water vapour in it, and warm air holds more than cold air.",
+      "ok": true,
+      "why": "This is the first step of the answer.",
+      "type": "main",
+      "para": 2,
+      "evidence": "Warm air can hold a lot of water vapour."
+     },
+     {
+      "t": "Warm air touches cold glass, and the vapour changes into drops.",
+      "ok": true,
+      "why": "This is how condensation happens.",
+      "type": "main",
+      "para": 3,
+      "evidence": "Some of the gas changes into very small drops of water on the glass."
+     },
+     {
+      "t": "Opening the window and wiping the glass can help.",
+      "ok": true,
+      "why": "The article ends with these tips.",
+      "type": "main",
+      "para": 6,
+      "evidence": "Here are two easy tips."
+     },
+     {
+      "t": "A mirror goes white when you breathe on it.",
+      "ok": false,
+      "why": "True, but it is only one small example.",
+      "type": "detail",
+      "para": 5,
+      "evidence": "And when you breathe on a mirror, it goes white for a moment."
+     },
+     {
+      "t": "Windows in hot countries get wet every night.",
+      "ok": false,
+      "why": "The article never talks about hot countries.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Cold air can hold more water than warm air.",
+      "ok": false,
+      "why": "Wrong: cold air holds much less.",
+      "type": "contra",
+      "para": 2,
+      "evidence": "Cold air can hold much less."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever seen condensation at home or at school? Where did you see it?",
+    "hint": "I've seen it on … / It happens when …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Your English friend asks why your bedroom window is wet every morning. Write an email to your friend. Write 25 words or more.",
+    "steps": [
+     "Say what you see on the window.",
+     "Explain why it happens.",
+     "Tell your friend what you do about it."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · female"
+  },
+  {
+   "id": "k20261210-2",
+   "topic": "School & study",
+   "genre": "Email",
+   "title": "Is the Class Newspaper Ready Yet?",
+   "dek": "Two days, three pages and one broken camera: can the team finish in time?",
+   "sources": [],
+   "paras": [
+    "Hi Mei and Omar, We have to give our class newspaper to Mr Grant on Friday, and it's Wednesday today! I've just finished the front page. It's about our school's new climbing wall. I've already put three photos on it, too. How are your pages going? Have you finished them yet? Daniel",
+    "Hi Daniel, Don't worry! I've already written the sports page. It's about our basketball team's big win last Saturday. But I haven't found a good photo yet. My camera is broken, and the photos on my phone aren't very clear. Can anyone help? Love, Mei",
+    "Hi both, I'm sorry I'm late. I've just come home from my piano lesson. I haven't started my page yet. I wanted to interview the new cook in the school kitchen, but she was too busy on Monday. I'm going to talk to her tomorrow at lunch. Omar",
+    "Hi Omar, Tomorrow is Thursday! That only gives us one day. Here's an idea. Mrs Patel in the library has got lots of photos from the basketball match. Mei, can you ask her? And Omar, can you make a page with a puzzle and some jokes instead? It's quick and fun. Daniel",
+    "Hi Daniel, Great idea! I've just been to the library, and Mrs Patel has already sent me two photos. They're perfect. Omar, I can help you with the puzzle. I know lots of jokes, too! Love, Mei",
+    "Hi everyone, Good news! I've already finished the puzzle page, and Mei's jokes are really funny. And guess what? I've just met the cook in the corridor. She's happy to talk to us next week, so we can put her in our next newspaper! See you tomorrow. Omar"
+   ],
+   "words": [
+    {
+     "w": "newspaper",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈnjuːz.peɪ.pə/",
+     "syl": [
+      "news",
+      "pa",
+      "per"
+     ],
+     "def": "pages with news and stories that people read",
+     "ex": "Our school newspaper comes out every month."
+    },
+    {
+     "w": "front",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/frʌnt/",
+     "syl": [
+      "front"
+     ],
+     "def": "at the start or the most important side",
+     "ex": "Her photo was on the front page."
+    },
+    {
+     "w": "climbing",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈklaɪ.mɪŋ/",
+     "syl": [
+      "climb",
+      "ing"
+     ],
+     "def": "the sport of going up walls or rocks",
+     "ex": "My brother loves climbing at the sports centre."
+    },
+    {
+     "w": "clear",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/klɪə/",
+     "syl": [
+      "clear"
+     ],
+     "def": "easy to see or understand",
+     "ex": "This photo is very clear."
+    },
+    {
+     "w": "interview",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈɪn.tə.vjuː/",
+     "syl": [
+      "in",
+      "ter",
+      "view"
+     ],
+     "def": "to ask someone questions for a newspaper or show",
+     "ex": "We want to interview our head teacher."
+    },
+    {
+     "w": "puzzle",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈpʌz.əl/",
+     "syl": [
+      "puz",
+      "zle"
+     ],
+     "def": "a game where you must think to find the answer",
+     "ex": "I finished the word puzzle in ten minutes."
+    },
+    {
+     "w": "joke",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/dʒəʊk/",
+     "syl": [
+      "joke"
+     ],
+     "def": "a short funny story that makes people laugh",
+     "ex": "Tom told a joke, and everyone laughed."
+    },
+    {
+     "w": "perfect",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈpɜː.fɪkt/",
+     "syl": [
+      "per",
+      "fect"
+     ],
+     "def": "very, very good, with nothing wrong",
+     "ex": "The weather was perfect for a picnic."
+    },
+    {
+     "w": "corridor",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkɒr.ɪ.dɔː/",
+     "syl": [
+      "cor",
+      "ri",
+      "dor"
+     ],
+     "def": "a long narrow space between rooms in a building",
+     "ex": "Don't run in the corridor!"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "We have to give our class newspaper to Mr Grant on Friday, and it's Wednesday today!",
+     "kind": "Main idea",
+     "note": "The team has only a short time to finish."
+    },
+    {
+     "para": 2,
+     "text": "But I haven't found a good photo yet.",
+     "kind": "Grammar to notice",
+     "note": "haven't … yet: it hasn't happened, but Mei is still trying."
+    },
+    {
+     "para": 4,
+     "text": "And Omar, can you make a page with a puzzle and some jokes instead?",
+     "kind": "Key details",
+     "note": "Daniel's new plan for Omar's page."
+    },
+    {
+     "para": 6,
+     "text": "She's happy to talk to us next week, so we can put her in our next newspaper!",
+     "kind": "Cause → effect",
+     "note": "The interview with the cook is not lost, only later."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "What has Daniel already done?",
+     "opts": [
+      "written the sports page",
+      "given the newspaper to Mr Grant",
+      "put photos on the front page"
+     ],
+     "a": 2,
+     "why": "第1段原文：I've just finished the front page. … I've already put three photos on it, too.",
+     "evidence": "I've already put three photos on it, too.",
+     "optWhy": [
+      "写体育版的是 Mei（第2段），不是 Daniel。",
+      "原文 We have to give … on Friday，还没交。",
+      "正确。原文 I've already put three photos on it（it = the front page）= 选项 put photos on the front page。"
+     ],
+     "traps": [
+      "指代错误",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "already → 第1段 I've already put three photos。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "sports page 是 Mei 写的。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What is Mei's problem?",
+     "opts": [
+      "She hasn't got a good photo.",
+      "She hasn't written her page.",
+      "Her basketball team lost a match."
+     ],
+     "a": 0,
+     "why": "第2段原文：But I haven't found a good photo yet.",
+     "evidence": "But I haven't found a good photo yet.",
+     "optWhy": [
+      "正确。原文 I haven't found a good photo yet = 选项 She hasn't got a good photo。",
+      "原文 I've already written the sports page，她写完了。",
+      "原文 our basketball team's big win，是赢了。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "看转折",
+       "t": "But 后面才是问题：haven't found a good photo。"
+      },
+      {
+       "h": "逐个核对",
+       "t": "already written、big win 都排除。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "Omar has already interviewed the new cook.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第3段原文：I haven't started my page yet. … she was too busy on Monday. 他还没采访。",
+     "evidence": "I haven't started my page yet.",
+     "optWhy": [
+      "原文 she was too busy，他还没采访到。",
+      "正确。原文 I haven't started my page yet + too busy ≠ 题目 has already interviewed → Wrong。",
+      "原文写清楚了，可以判断，不是 Doesn't say。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Omar 的第一封邮件 → 第3段。"
+      },
+      {
+       "h": "看时态",
+       "t": "haven't started … yet = 还没开始 → Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Writer's purpose",
+     "para": 4,
+     "q": "Why does Daniel write the fourth email?",
+     "opts": [
+      "to give his friends a new plan",
+      "to say the newspaper is finished",
+      "to ask Mr Grant for more time"
+     ],
+     "a": 0,
+     "why": "第4段原文：Here's an idea. 然后他让 Mei 去问照片，让 Omar 改做谜题页。",
+     "evidence": "Here's an idea.",
+     "optWhy": [
+      "正确。原文 Here's an idea + 给两人分工 = 选项 give his friends a new plan。",
+      "原文 That only gives us one day，还没完成。",
+      "原文没有提到向 Mr Grant 要更多时间。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "找信号词",
+       "t": "Here's an idea. → 后面是计划。"
+      },
+      {
+       "h": "排除",
+       "t": "only one day 说明还没做完。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "In 'They're perfect', what does They mean?",
+     "opts": [
+      "Mei's jokes",
+      "the puzzle pages",
+      "the photos from Mrs Patel"
+     ],
+     "a": 2,
+     "why": "第5段原文：Mrs Patel has already sent me two photos. They're perfect. They 指前一句的 two photos。",
+     "evidence": "They're perfect.",
+     "optWhy": [
+      "jokes 在后面才出现，They 只能指前面的东西。",
+      "puzzle 还没做，也在后面。",
+      "正确。前一句 two photos = They。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "marks": [
+      "Mrs Patel has already sent me two photos"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "They 前面最近的复数名词：two photos。"
+      },
+      {
+       "h": "代回验证",
+       "t": "The photos are perfect. 意思通顺。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 6,
+     "q": "How does Omar feel in the last email?",
+     "opts": [
+      "worried about Friday",
+      "happy with the news",
+      "angry with the cook"
+     ],
+     "a": 1,
+     "why": "第6段原文：Good news! … Mei's jokes are really funny. Omar 很开心。",
+     "evidence": "Good news!",
+     "optWhy": [
+      "页面已经做完，他不再担心。",
+      "正确。原文 Good news! + guess what? = 选项 happy with the news。",
+      "原文 She's happy to talk to us，他没有生气。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看语气",
+       "t": "Good news! 和感叹号表示开心。"
+      },
+      {
+       "h": "排除",
+       "t": "puzzle 已完成 → 不是 worried。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect: just / already / yet",
+    "rule": "Use have / has + past participle for things that happened before now. Just = a very short time ago. Already = sooner than we thought. Yet = until now, at the end of questions and negatives.",
+    "table": [
+     [
+      "just",
+      "I've just finished the front page."
+     ],
+     [
+      "already",
+      "She has already sent the photos."
+     ],
+     [
+      "negative + yet",
+      "I haven't started yet."
+     ],
+     [
+      "question + yet",
+      "Have you finished yet?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "I've just finished the front page.",
+      "mark": "I've just finished"
+     },
+     {
+      "para": 2,
+      "text": "But I haven't found a good photo yet.",
+      "mark": "haven't found a good photo yet"
+     },
+     {
+      "para": 5,
+      "text": "I've just been to the library, and Mrs Patel has already sent me two photos.",
+      "mark": "has already sent"
+     },
+     {
+      "para": 3,
+      "text": "I haven't started my page yet.",
+      "mark": "haven't started my page yet"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Have you finished your homework ___?",
+      "opts": [
+       "already",
+       "yet",
+       "just"
+      ],
+      "a": 1,
+      "why": "Yet goes at the end of a question."
+     },
+     {
+      "type": "mc",
+      "q": "Run! The bus has ___ left. Look, it's at the corner!",
+      "opts": [
+       "just",
+       "yet",
+       "ever"
+      ],
+      "a": 0,
+      "why": "It happened a very short time ago: has just left."
+     },
+     {
+      "type": "fill",
+      "q": "Don't buy a ticket for me. I ___ one.",
+      "hint": "(already / buy)",
+      "a": "have already bought / 've already bought",
+      "why": "have + already + past participle; buy → bought."
+     },
+     {
+      "type": "fill",
+      "q": "Our teacher hasn't ___ our tests yet.",
+      "hint": "(mark)",
+      "a": "marked",
+      "why": "Regular verb: hasn't + marked + yet."
+     },
+     {
+      "type": "fill",
+      "q": "Mei has just ___ an email to Daniel.",
+      "hint": "(write)",
+      "a": "written",
+      "why": "Irregular: write → wrote → written."
+     },
+     {
+      "type": "fill",
+      "q": "Daniel ___ the newspaper to Mr Grant yesterday.",
+      "hint": "(give)",
+      "a": "gave",
+      "why": "Yesterday is a finished time, so use the past simple: give → gave."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261210-2-k1",
+     "tag": "Deadline",
+     "fact": "The class newspaper must go to Mr Grant on Friday.",
+     "q": "When must they give the newspaper to Mr Grant?",
+     "opts": [
+      "on Wednesday",
+      "on Thursday",
+      "on Friday"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261210-2-k2",
+     "tag": "Front page",
+     "fact": "Daniel's front page is about the school's new climbing wall.",
+     "q": "What is the front page about?",
+     "opts": [
+      "a climbing wall",
+      "a basketball match",
+      "the new cook"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261210-2-k3",
+     "tag": "Photo",
+     "fact": "Mei's camera is broken, so Mrs Patel in the library sends her two photos.",
+     "q": "Who sends Mei the photos?",
+     "opts": [
+      "Mr Grant",
+      "Mrs Patel",
+      "Omar"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261210-2-k4",
+     "tag": "Omar's page",
+     "fact": "Omar makes a puzzle page because the cook was too busy.",
+     "q": "What page does Omar make?",
+     "opts": [
+      "a sports page",
+      "a puzzle page",
+      "a weather page"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261210-2-k5",
+     "tag": "Next time",
+     "fact": "The cook will talk to them next week for the next newspaper.",
+     "q": "When will the cook talk to them?",
+     "opts": [
+      "tomorrow at lunch",
+      "on Friday",
+      "next week"
+     ],
+     "a": 2
+    }
+   ],
+   "mindmap": {
+    "center": "Class newspaper",
+    "question": "How does the team finish the newspaper in time?",
+    "branches": [
+     {
+      "title": "When",
+      "paras": "1",
+      "blanks": [
+       "on Friday"
+      ],
+      "kps": [
+       "k20261210-2-k1"
+      ]
+     },
+     {
+      "title": "Daniel",
+      "paras": "1",
+      "blanks": [
+       "the front page",
+       "a climbing wall"
+      ],
+      "kps": [
+       "k20261210-2-k2"
+      ]
+     },
+     {
+      "title": "Mei",
+      "paras": "2, 5",
+      "blanks": [
+       "the sports page",
+       "two photos"
+      ],
+      "kps": [
+       "k20261210-2-k3"
+      ]
+     },
+     {
+      "title": "Omar",
+      "paras": "3, 6",
+      "blanks": [
+       "a puzzle",
+       "next week"
+      ],
+      "kps": [
+       "k20261210-2-k4",
+       "k20261210-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a cooking page",
+     "a new camera"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the emails.",
+    "model": "Three friends must finish their class newspaper by Friday, but Mei has no photo and Omar has no page. Daniel has a new plan, so they finish in time.",
+    "options": [
+     {
+      "t": "Three friends must finish a class newspaper by Friday.",
+      "ok": true,
+      "why": "This is the problem in all the emails.",
+      "type": "main",
+      "para": 1,
+      "evidence": "We have to give our class newspaper to Mr Grant on Friday, and it's Wednesday today!"
+     },
+     {
+      "t": "Mei needs a photo, and Omar hasn't started his page.",
+      "ok": true,
+      "why": "These are the two problems.",
+      "type": "main",
+      "para": 3,
+      "evidence": "I haven't started my page yet."
+     },
+     {
+      "t": "Daniel's new plan helps them finish in time.",
+      "ok": true,
+      "why": "The plan works: photos and a puzzle page.",
+      "type": "main",
+      "para": 4,
+      "evidence": "Here's an idea."
+     },
+     {
+      "t": "Omar has a piano lesson on Wednesday.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 3,
+      "evidence": "I've just come home from my piano lesson."
+     },
+     {
+      "t": "Mr Grant wants a page about the school garden.",
+      "ok": false,
+      "why": "The emails never say this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Mei hasn't written the sports page yet.",
+      "ok": false,
+      "why": "Wrong: she has already written it.",
+      "type": "contra",
+      "para": 2,
+      "evidence": "I've already written the sports page."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever worked on a project with your classmates? How did you share the work?",
+    "hint": "We have just finished … / I was in charge of …",
+    "sec": 40
+   },
+   "write": {
+    "p": "You are making a class poster with your friend. Write an email to your friend. Write 25 words or more.",
+    "steps": [
+     "Say what you have already done.",
+     "Say what you haven't done yet.",
+     "Ask your friend to help with one thing."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · male"
+  },
+  {
+   "id": "k20261210-3",
+   "topic": "Language",
+   "genre": "Interview",
+   "title": "Hana Talks With Her Hands",
+   "dek": "Hana learned a new language for her baby cousin. Now she teaches it at school.",
+   "sources": [],
+   "paras": [
+    "Hana Ito is 14, and she lives in Bristol with her family. Two years ago, her baby cousin Sam was born deaf. Since then, Hana has learned sign language. Now she runs a sign language club at her school. We asked her about it.",
+    "Why did you start learning sign language? \"When Sam was born, my aunt started an online course. I joined her because I wanted to talk to Sam when he got older. I was very nervous at first. I didn't know a single sign!\"",
+    "Has it been difficult? \"Yes, sometimes. In sign language, your face is important too. You use your eyes and your mouth to show feelings. I've practised a lot in front of the mirror. Last year, I made lots of mistakes, but I've got much better.\"",
+    "Can Sam sign now? \"Yes! He's two, and he has already learned about fifty signs. Last week, he signed 'more biscuits, please' to me. I laughed so much! It was the best moment of my year.\"",
+    "Tell us about your club. \"I started it in September. Twelve students have joined so far. We meet every Tuesday at lunch. Each week, we learn signs for one subject, like food or animals. Have you ever tried to sign your name? It's a great first step.\"",
+    "What do you want to do in the future? \"I've never met a deaf teacher, but I'd love to. Maybe one day I'll work as a sign language interpreter. Last month, I went to the theatre, and there was an interpreter on the stage. She was amazing!\""
+   ],
+   "words": [
+    {
+     "w": "deaf",
+     "level": "Topic word",
+     "pos": "adjective",
+     "ipa": "/def/",
+     "syl": [
+      "deaf"
+     ],
+     "def": "not able to hear",
+     "ex": "My grandfather is a little deaf, so I speak loudly."
+    },
+    {
+     "w": "sign",
+     "level": "Topic word",
+     "pos": "noun / verb",
+     "ipa": "/saɪn/",
+     "syl": [
+      "sign"
+     ],
+     "def": "a word you make with your hands; to make one",
+     "ex": "Can you sign 'thank you'?"
+    },
+    {
+     "w": "online",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ɒnˈlaɪn/",
+     "syl": [
+      "on",
+      "line"
+     ],
+     "def": "on the internet",
+     "ex": "I do an online English lesson on Mondays."
+    },
+    {
+     "w": "course",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/kɔːs/",
+     "syl": [
+      "course"
+     ],
+     "def": "a group of lessons about one subject",
+     "ex": "She is taking a cooking course this summer."
+    },
+    {
+     "w": "nervous",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈnɜː.vəs/",
+     "syl": [
+      "ner",
+      "vous"
+     ],
+     "def": "a bit afraid before something happens",
+     "ex": "I always feel nervous before a test."
+    },
+    {
+     "w": "mistake",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/mɪˈsteɪk/",
+     "syl": [
+      "mis",
+      "take"
+     ],
+     "def": "something that is wrong",
+     "ex": "There is a mistake in my homework."
+    },
+    {
+     "w": "biscuit",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈbɪs.kɪt/",
+     "syl": [
+      "bis",
+      "cuit"
+     ],
+     "def": "a small, flat, sweet food that you bake",
+     "ex": "Would you like a biscuit with your tea?"
+    },
+    {
+     "w": "interpreter",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ɪnˈtɜː.prɪ.tə/",
+     "syl": [
+      "in",
+      "ter",
+      "pre",
+      "ter"
+     ],
+     "def": "a person who changes words from one language to another",
+     "ex": "The interpreter helped the doctor talk to the family."
+    },
+    {
+     "w": "stage",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/steɪdʒ/",
+     "syl": [
+      "stage"
+     ],
+     "def": "the high floor where people act or sing",
+     "ex": "The singers walked onto the stage."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Since then, Hana has learned sign language.",
+     "kind": "Main idea",
+     "note": "The interview is about Hana and sign language."
+    },
+    {
+     "para": 2,
+     "text": "I joined her because I wanted to talk to Sam when he got older.",
+     "kind": "Cause → effect",
+     "note": "Sam is the reason Hana started."
+    },
+    {
+     "para": 3,
+     "text": "Last year, I made lots of mistakes, but I've got much better.",
+     "kind": "Grammar to notice",
+     "note": "Last year → past simple; now → present perfect."
+    },
+    {
+     "para": 5,
+     "text": "Twelve students have joined so far.",
+     "kind": "Key details",
+     "note": "Her club is growing."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 1,
+     "q": "What is the interview mainly about?",
+     "opts": [
+      "a deaf boy at Hana's school",
+      "how and why Hana learned sign language",
+      "a language course for teachers"
+     ],
+     "a": 1,
+     "why": "第1段原文：Since then, Hana has learned sign language. Now she runs a sign language club. 全文都在讲 Hana 和手语。",
+     "evidence": "Since then, Hana has learned sign language.",
+     "optWhy": [
+      "Sam 是她的表弟，才两岁，不在她的学校。",
+      "正确。原文 Hana has learned sign language + 后面讲原因和经历 = 选项 how and why Hana learned。",
+      "原文是 Hana 和姨妈的 online course，不是给老师的课程。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "偷换概念"
+     ],
+     "steps": [
+      {
+       "h": "看首段",
+       "t": "Since then, Hana has learned sign language. 点明主题。"
+      },
+      {
+       "h": "排除",
+       "t": "Sam 只是原因，不是主角。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Why did Hana join the online course?",
+     "opts": [
+      "Her teacher asked her to.",
+      "She wanted to become a teacher.",
+      "She wanted to talk to her cousin later."
+     ],
+     "a": 2,
+     "why": "第2段原文：I joined her because I wanted to talk to Sam when he got older.",
+     "evidence": "I joined her because I wanted to talk to Sam when he got older.",
+     "optWhy": [
+      "原文没提老师让她学。",
+      "原文没说想当老师；第6段说也许当 interpreter。",
+      "正确。原文 wanted to talk to Sam when he got older = 选项 talk to her cousin later。"
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找因果词",
+       "t": "because 后面就是原因。"
+      },
+      {
+       "h": "换个说法",
+       "t": "Sam = her cousin；when he got older = later。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "What does Hana say about sign language?",
+     "opts": [
+      "You use your face, not only your hands.",
+      "You don't need to practise much.",
+      "Everybody learns it in one year."
+     ],
+     "a": 0,
+     "why": "第3段原文：In sign language, your face is important too. You use your eyes and your mouth to show feelings.",
+     "evidence": "You use your eyes and your mouth to show feelings.",
+     "optWhy": [
+      "正确。原文 your face is important too + eyes and mouth = 选项 use your face, not only your hands。",
+      "与原文相反：I've practised a lot。",
+      "原文只说她去年犯了很多错，没说一年就能学会。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Has it been difficult? → 第3段。"
+      },
+      {
+       "h": "找关键词",
+       "t": "face is important too → too 表示除了手还有脸。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 4,
+     "q": "How did Hana feel when Sam signed to her last week?",
+     "opts": [
+      "surprised and worried",
+      "a little bored",
+      "very happy"
+     ],
+     "a": 2,
+     "why": "第4段原文：I laughed so much! It was the best moment of my year.",
+     "evidence": "It was the best moment of my year.",
+     "optWhy": [
+      "原文没有担心的意思。",
+      "the best moment 和 bored 相反。",
+      "正确。原文 laughed so much + the best moment of my year = 选项 very happy。"
+     ],
+     "traps": [
+      "无中生有",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找情绪词",
+       "t": "laughed so much、the best moment。"
+      },
+      {
+       "h": "选最贴切的",
+       "t": "最好的时刻 → very happy。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "The sign language club meets twice a week.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第5段原文：We meet every Tuesday at lunch. 每周只有一次。",
+     "evidence": "We meet every Tuesday at lunch.",
+     "optWhy": [
+      "原文 every Tuesday 是一周一次，不是两次。",
+      "正确。原文 every Tuesday（一周一次）≠ 题目 twice a week → Wrong。",
+      "原文给了次数，可以判断，不是 Doesn't say。"
+     ],
+     "traps": [
+      "数字偷换",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "club 什么时候见面 → 第5段。"
+      },
+      {
+       "h": "核对次数",
+       "t": "every Tuesday = once a week ≠ twice → Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "Hana has seen a sign language interpreter at work.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "why": "第6段原文：Last month, I went to the theatre, and there was an interpreter on the stage.",
+     "evidence": "Last month, I went to the theatre, and there was an interpreter on the stage.",
+     "optWhy": [
+      "正确。原文 there was an interpreter on the stage = 题目 has seen an interpreter at work → Right。",
+      "她见过；她没见过的是 a deaf teacher。",
+      "原文写得很清楚，不是 Doesn't say。"
+     ],
+     "traps": [
+      null,
+      "混淆",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "小心干扰",
+       "t": "I've never met a deaf teacher 说的是老师，不是 interpreter。"
+      },
+      {
+       "h": "定位",
+       "t": "Last month … an interpreter on the stage → Right。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect or past simple?",
+    "rule": "Use the past simple for a finished time: last week, two years ago, in September. Use the present perfect (have / has + past participle) when we don't say when, or the time is not finished: so far, since then, this year.",
+    "table": [
+     [
+      "past simple",
+      "I started it in September."
+     ],
+     [
+      "present perfect",
+      "Twelve students have joined so far."
+     ],
+     [
+      "past simple",
+      "Last week, he signed 'more biscuits'."
+     ],
+     [
+      "present perfect",
+      "He has already learned fifty signs."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Since then, Hana has learned sign language.",
+      "mark": "has learned"
+     },
+     {
+      "para": 3,
+      "text": "Last year, I made lots of mistakes, but I've got much better.",
+      "mark": "Last year, I made"
+     },
+     {
+      "para": 4,
+      "text": "Last week, he signed 'more biscuits, please' to me.",
+      "mark": "Last week, he signed"
+     },
+     {
+      "para": 5,
+      "text": "Twelve students have joined so far.",
+      "mark": "have joined so far"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "I ___ to the sign language club last Tuesday.",
+      "opts": [
+       "have gone",
+       "went",
+       "go"
+      ],
+      "a": 1,
+      "why": "Last Tuesday is a finished time: past simple went."
+     },
+     {
+      "type": "mc",
+      "q": "Sam is only two, but he ___ fifty signs so far.",
+      "opts": [
+       "learned",
+       "learns",
+       "has learned"
+      ],
+      "a": 2,
+      "why": "So far = until now, so use the present perfect."
+     },
+     {
+      "type": "fill",
+      "q": "Have you ever ___ a play at the theatre?",
+      "hint": "(see)",
+      "a": "seen",
+      "why": "Have you ever + past participle: see → seen."
+     },
+     {
+      "type": "fill",
+      "q": "When ___ you start your English lessons?",
+      "hint": "(do)",
+      "a": "did",
+      "why": "A question with When asks about a finished time: When did you start…?"
+     },
+     {
+      "type": "fill",
+      "q": "My aunt ___ in Japan two years ago.",
+      "hint": "(live)",
+      "a": "lived",
+      "why": "Two years ago is a finished time: past simple."
+     },
+     {
+      "type": "fill",
+      "q": "We ___ our new English teacher yet. She starts next week.",
+      "hint": "(not / meet)",
+      "a": "haven't met / have not met",
+      "why": "Negative + yet: haven't + past participle; meet → met."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261210-3-k1",
+     "tag": "Why",
+     "fact": "Hana learned sign language because her baby cousin Sam is deaf.",
+     "q": "Why did Hana learn sign language?",
+     "opts": [
+      "for a school test",
+      "for her deaf cousin",
+      "for a theatre job"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261210-3-k2",
+     "tag": "How",
+     "fact": "She did an online course with her aunt.",
+     "q": "Who did the online course with Hana?",
+     "opts": [
+      "her aunt",
+      "her teacher",
+      "Sam"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261210-3-k3",
+     "tag": "Face",
+     "fact": "In sign language, you use your face to show feelings too.",
+     "q": "What else is important in sign language?",
+     "opts": [
+      "your feet",
+      "your voice",
+      "your face"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261210-3-k4",
+     "tag": "Club",
+     "fact": "Hana's club meets every Tuesday, and twelve students have joined.",
+     "q": "How many students have joined the club?",
+     "opts": [
+      "twelve",
+      "fifty",
+      "two"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261210-3-k5",
+     "tag": "Future",
+     "fact": "Hana would like to be a sign language interpreter one day.",
+     "q": "What job does Hana want one day?",
+     "opts": [
+      "a teacher",
+      "an actor",
+      "an interpreter"
+     ],
+     "a": 2
+    }
+   ],
+   "mindmap": {
+    "center": "Hana's signs",
+    "question": "How did sign language change Hana's life?",
+    "branches": [
+     {
+      "title": "Why",
+      "paras": "1–2",
+      "blanks": [
+       "her deaf cousin",
+       "an online course"
+      ],
+      "kps": [
+       "k20261210-3-k1",
+       "k20261210-3-k2"
+      ]
+     },
+     {
+      "title": "Learning",
+      "paras": "3–4",
+      "blanks": [
+       "the mirror",
+       "fifty signs"
+      ],
+      "kps": [
+       "k20261210-3-k3"
+      ]
+     },
+     {
+      "title": "Club",
+      "paras": "5",
+      "blanks": [
+       "every Tuesday",
+       "twelve students"
+      ],
+      "kps": [
+       "k20261210-3-k4"
+      ]
+     },
+     {
+      "title": "Future",
+      "paras": "6",
+      "blanks": [
+       "an interpreter"
+      ],
+      "kps": [
+       "k20261210-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a music club",
+     "every Friday"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the interview.",
+    "model": "Hana learned sign language because her baby cousin is deaf. It was hard at first, but she has got better, so now she runs a club at school.",
+    "options": [
+     {
+      "t": "Hana started sign language because her cousin Sam is deaf.",
+      "ok": true,
+      "why": "This is why she started.",
+      "type": "main",
+      "para": 2,
+      "evidence": "I joined her because I wanted to talk to Sam when he got older."
+     },
+     {
+      "t": "It was difficult at first, but she has practised and got better.",
+      "ok": true,
+      "why": "This is her learning story.",
+      "type": "main",
+      "para": 3,
+      "evidence": "Last year, I made lots of mistakes, but I've got much better."
+     },
+     {
+      "t": "Now she teaches sign language in a club at school.",
+      "ok": true,
+      "why": "This is what she does now.",
+      "type": "main",
+      "para": 5,
+      "evidence": "Twelve students have joined so far."
+     },
+     {
+      "t": "Sam signed 'more biscuits, please' last week.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "Last week, he signed 'more biscuits, please' to me."
+     },
+     {
+      "t": "Hana's mother is a sign language teacher.",
+      "ok": false,
+      "why": "The interview never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Hana has met many deaf teachers.",
+      "ok": false,
+      "why": "Wrong: she has never met a deaf teacher.",
+      "type": "contra",
+      "para": 6,
+      "evidence": "I've never met a deaf teacher, but I'd love to."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever learned something new to help a friend or family member? What was it?",
+    "hint": "I've learned how to … / I started because …",
+    "sec": 40
+   },
+   "write": {
+    "p": "You went to a new club at school last week. Write a short story about your first day. Write 35 words or more.",
+    "steps": [
+     "Say what club it was.",
+     "Say how you felt at first.",
+     "Say what happened and how you feel now."
+    ],
+    "minWords": 35
+   },
+   "voice": "American English · female"
+  }
+ ],
+ "audio": {
+  "Have you ever woken up on a cold winter morning and found water on your bedroom window? Maybe you have drawn a smiley face in it with your finger. But have you ever asked yourself where the water comes from? Many people have never thought about it. It hasn't rained inside your room!": "audio/2026-12-10/a1-p1.mp3",
+  "The answer is in the air. Air always has some water in it, but you can't see it. This water is a gas, and we call it water vapour. Warm air can hold a lot of water vapour. Cold air can hold much less.": "audio/2026-12-10/a1-p2.mp3",
+  "In winter, the air inside your home is warm, but the glass of the window is very cold. When the warm air touches the cold glass, it gets colder quickly. Now the air can't hold all its water vapour. Some of the gas changes into very small drops of water on the glass. Scientists call this condensation.": "audio/2026-12-10/a1-p3.mp3",
+  "So where does all the water vapour come from? A lot of it comes from people! Every time you breathe out, there is a little water in your breath. You sleep for about eight hours, so by the morning the air in your bedroom has got a lot of extra water vapour. Hot showers, cooking and even plants put water into the air too.": "audio/2026-12-10/a1-p4.mp3",
+  "You have probably seen condensation in other places too. Have you ever taken a cold drink out of the fridge on a hot day? After a few minutes, the outside of the glass is wet. It is the same science. And when you breathe on a mirror, it goes white for a moment.": "audio/2026-12-10/a1-p5.mp3",
+  "A few drops on the window in the morning are normal. But if the window is very wet every day, the water can damage the window frame and black mould can grow. Here are two easy tips. Open the window for a few minutes every morning, and wipe the glass with a dry cloth. Have you ever tried this? Try it tomorrow and see the difference!": "audio/2026-12-10/a1-p6.mp3",
+  "vapour": "audio/2026-12-10/a1-w-vapour.mp3",
+  "Hot soup sends water vapour into the kitchen.": "audio/2026-12-10/a1-ex-vapour.mp3",
+  "condensation": "audio/2026-12-10/a1-w-condensation.mp3",
+  "There is condensation on the bathroom mirror.": "audio/2026-12-10/a1-ex-condensation.mp3",
+  "drop": "audio/2026-12-10/a1-w-drop.mp3",
+  "A drop of rain fell on my nose.": "audio/2026-12-10/a1-ex-drop.mp3",
+  "breath": "audio/2026-12-10/a1-w-breath.mp3",
+  "On cold days you can see your breath.": "audio/2026-12-10/a1-ex-breath.mp3",
+  "mirror": "audio/2026-12-10/a1-w-mirror.mp3",
+  "She looked in the mirror and fixed her hair.": "audio/2026-12-10/a1-ex-mirror.mp3",
+  "normal": "audio/2026-12-10/a1-w-normal.mp3",
+  "It is normal to feel tired after a long walk.": "audio/2026-12-10/a1-ex-normal.mp3",
+  "frame": "audio/2026-12-10/a1-w-frame.mp3",
+  "Our window frame is white.": "audio/2026-12-10/a1-ex-frame.mp3",
+  "mould": "audio/2026-12-10/a1-w-mould.mp3",
+  "There was mould on the old bread.": "audio/2026-12-10/a1-ex-mould.mp3",
+  "wipe": "audio/2026-12-10/a1-w-wipe.mp3",
+  "Please wipe the table after dinner.": "audio/2026-12-10/a1-ex-wipe.mp3",
+  "cloth": "audio/2026-12-10/a1-w-cloth.mp3",
+  "I cleaned my glasses with a cloth.": "audio/2026-12-10/a1-ex-cloth.mp3",
+  "But have you ever asked yourself where the water comes from?": "audio/2026-12-10/a1-ks1.mp3",
+  "Warm air can hold a lot of water vapour.": "audio/2026-12-10/a1-ks2.mp3",
+  "Some of the gas changes into very small drops of water on the glass.": "audio/2026-12-10/a1-ks3.mp3",
+  "Have you ever taken a cold drink out of the fridge on a hot day?": "audio/2026-12-10/a1-ks4.mp3",
+  "Have you ever woken up on a cold winter morning and found water on your bedroom window?": "audio/2026-12-10/a1-g1.mp3",
+  "Many people have never thought about it.": "audio/2026-12-10/a1-g2.mp3",
+  "Hi Mei and Omar, We have to give our class newspaper to Mr Grant on Friday, and it's Wednesday today! I've just finished the front page. It's about our school's new climbing wall. I've already put three photos on it, too. How are your pages going? Have you finished them yet? Daniel": "audio/2026-12-10/a2-p1.mp3",
+  "Hi Daniel, Don't worry! I've already written the sports page. It's about our basketball team's big win last Saturday. But I haven't found a good photo yet. My camera is broken, and the photos on my phone aren't very clear. Can anyone help? Love, Mei": "audio/2026-12-10/a2-p2.mp3",
+  "Hi both, I'm sorry I'm late. I've just come home from my piano lesson. I haven't started my page yet. I wanted to interview the new cook in the school kitchen, but she was too busy on Monday. I'm going to talk to her tomorrow at lunch. Omar": "audio/2026-12-10/a2-p3.mp3",
+  "Hi Omar, Tomorrow is Thursday! That only gives us one day. Here's an idea. Mrs Patel in the library has got lots of photos from the basketball match. Mei, can you ask her? And Omar, can you make a page with a puzzle and some jokes instead? It's quick and fun. Daniel": "audio/2026-12-10/a2-p4.mp3",
+  "Hi Daniel, Great idea! I've just been to the library, and Mrs Patel has already sent me two photos. They're perfect. Omar, I can help you with the puzzle. I know lots of jokes, too! Love, Mei": "audio/2026-12-10/a2-p5.mp3",
+  "Hi everyone, Good news! I've already finished the puzzle page, and Mei's jokes are really funny. And guess what? I've just met the cook in the corridor. She's happy to talk to us next week, so we can put her in our next newspaper! See you tomorrow. Omar": "audio/2026-12-10/a2-p6.mp3",
+  "newspaper": "audio/2026-12-10/a2-w-newspaper.mp3",
+  "Our school newspaper comes out every month.": "audio/2026-12-10/a2-ex-newspaper.mp3",
+  "front": "audio/2026-12-10/a2-w-front.mp3",
+  "Her photo was on the front page.": "audio/2026-12-10/a2-ex-front.mp3",
+  "climbing": "audio/2026-12-10/a2-w-climbing.mp3",
+  "My brother loves climbing at the sports centre.": "audio/2026-12-10/a2-ex-climbing.mp3",
+  "clear": "audio/2026-12-10/a2-w-clear.mp3",
+  "This photo is very clear.": "audio/2026-12-10/a2-ex-clear.mp3",
+  "interview": "audio/2026-12-10/a2-w-interview.mp3",
+  "We want to interview our head teacher.": "audio/2026-12-10/a2-ex-interview.mp3",
+  "puzzle": "audio/2026-12-10/a2-w-puzzle.mp3",
+  "I finished the word puzzle in ten minutes.": "audio/2026-12-10/a2-ex-puzzle.mp3",
+  "joke": "audio/2026-12-10/a2-w-joke.mp3",
+  "Tom told a joke, and everyone laughed.": "audio/2026-12-10/a2-ex-joke.mp3",
+  "perfect": "audio/2026-12-10/a2-w-perfect.mp3",
+  "The weather was perfect for a picnic.": "audio/2026-12-10/a2-ex-perfect.mp3",
+  "corridor": "audio/2026-12-10/a2-w-corridor.mp3",
+  "Don't run in the corridor!": "audio/2026-12-10/a2-ex-corridor.mp3",
+  "We have to give our class newspaper to Mr Grant on Friday, and it's Wednesday today!": "audio/2026-12-10/a2-ks1.mp3",
+  "But I haven't found a good photo yet.": "audio/2026-12-10/a2-ks2.mp3",
+  "And Omar, can you make a page with a puzzle and some jokes instead?": "audio/2026-12-10/a2-ks3.mp3",
+  "She's happy to talk to us next week, so we can put her in our next newspaper!": "audio/2026-12-10/a2-ks4.mp3",
+  "I've just finished the front page.": "audio/2026-12-10/a2-g1.mp3",
+  "I've just been to the library, and Mrs Patel has already sent me two photos.": "audio/2026-12-10/a2-g3.mp3",
+  "I haven't started my page yet.": "audio/2026-12-10/a2-g4.mp3",
+  "Hana Ito is 14, and she lives in Bristol with her family. Two years ago, her baby cousin Sam was born deaf. Since then, Hana has learned sign language. Now she runs a sign language club at her school. We asked her about it.": "audio/2026-12-10/a3-p1.mp3",
+  "Why did you start learning sign language? \"When Sam was born, my aunt started an online course. I joined her because I wanted to talk to Sam when he got older. I was very nervous at first. I didn't know a single sign!\"": "audio/2026-12-10/a3-p2.mp3",
+  "Has it been difficult? \"Yes, sometimes. In sign language, your face is important too. You use your eyes and your mouth to show feelings. I've practised a lot in front of the mirror. Last year, I made lots of mistakes, but I've got much better.\"": "audio/2026-12-10/a3-p3.mp3",
+  "Can Sam sign now? \"Yes! He's two, and he has already learned about fifty signs. Last week, he signed 'more biscuits, please' to me. I laughed so much! It was the best moment of my year.\"": "audio/2026-12-10/a3-p4.mp3",
+  "Tell us about your club. \"I started it in September. Twelve students have joined so far. We meet every Tuesday at lunch. Each week, we learn signs for one subject, like food or animals. Have you ever tried to sign your name? It's a great first step.\"": "audio/2026-12-10/a3-p5.mp3",
+  "What do you want to do in the future? \"I've never met a deaf teacher, but I'd love to. Maybe one day I'll work as a sign language interpreter. Last month, I went to the theatre, and there was an interpreter on the stage. She was amazing!\"": "audio/2026-12-10/a3-p6.mp3",
+  "deaf": "audio/2026-12-10/a3-w-deaf.mp3",
+  "My grandfather is a little deaf, so I speak loudly.": "audio/2026-12-10/a3-ex-deaf.mp3",
+  "sign": "audio/2026-12-10/a3-w-sign.mp3",
+  "Can you sign 'thank you'?": "audio/2026-12-10/a3-ex-sign.mp3",
+  "online": "audio/2026-12-10/a3-w-online.mp3",
+  "I do an online English lesson on Mondays.": "audio/2026-12-10/a3-ex-online.mp3",
+  "course": "audio/2026-12-10/a3-w-course.mp3",
+  "She is taking a cooking course this summer.": "audio/2026-12-10/a3-ex-course.mp3",
+  "nervous": "audio/2026-12-10/a3-w-nervous.mp3",
+  "I always feel nervous before a test.": "audio/2026-12-10/a3-ex-nervous.mp3",
+  "mistake": "audio/2026-12-10/a3-w-mistake.mp3",
+  "There is a mistake in my homework.": "audio/2026-12-10/a3-ex-mistake.mp3",
+  "biscuit": "audio/2026-12-10/a3-w-biscuit.mp3",
+  "Would you like a biscuit with your tea?": "audio/2026-12-10/a3-ex-biscuit.mp3",
+  "interpreter": "audio/2026-12-10/a3-w-interpreter.mp3",
+  "The interpreter helped the doctor talk to the family.": "audio/2026-12-10/a3-ex-interpreter.mp3",
+  "stage": "audio/2026-12-10/a3-w-stage.mp3",
+  "The singers walked onto the stage.": "audio/2026-12-10/a3-ex-stage.mp3",
+  "Since then, Hana has learned sign language.": "audio/2026-12-10/a3-ks1.mp3",
+  "I joined her because I wanted to talk to Sam when he got older.": "audio/2026-12-10/a3-ks2.mp3",
+  "Last year, I made lots of mistakes, but I've got much better.": "audio/2026-12-10/a3-ks3.mp3",
+  "Twelve students have joined so far.": "audio/2026-12-10/a3-ks4.mp3",
+  "Last week, he signed 'more biscuits, please' to me.": "audio/2026-12-10/a3-g3.mp3"
+ }
+}

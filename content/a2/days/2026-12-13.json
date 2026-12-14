@@ -1,0 +1,2080 @@
+{
+ "date": "2026-12-13",
+ "headline": "Onion tears, a library club and a clock that stopped",
+ "teaser": "Why do onions make us cry? Can Sam help at the library without reading out loud? And who can fix the old town clock?",
+ "articles": [
+  {
+   "id": "k20261213-1",
+   "topic": "Food & drink",
+   "genre": "Article",
+   "title": "Why Do Onions Make Us Cry?",
+   "dek": "You are not sad, but tears run down your face. What is the onion doing?",
+   "sources": [
+    {
+     "name": "Library of Congress: Why does chopping an onion make you cry?",
+     "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+    },
+    {
+     "name": "Ask Dr. Universe (Washington State University): Why do onions make us cry?",
+     "url": "https://askdruniverse.wsu.edu/2016/08/22/onions-make-us-cry/"
+    }
+   ],
+   "paras": [
+    "Your mum is making soup. She asks you to help, so you start cutting an onion. After a minute, your eyes hurt. Then tears run down your face. But you are not sad! Why does this happen? And how can you stop it?",
+    "An onion is made of lots of very small parts called cells. Inside these cells, there are special chemicals. They are safe when the onion is whole. But if you cut an onion, the knife will break many cells. Then the chemicals mix together and make a new gas.",
+    "This gas is very light, so it goes up into the air. It gets to your face in a few seconds. If the gas gets into your eyes, it will mix with the water there. This makes a weak acid, and it stings. Small nerves in your eyes feel the sting. They send a message to your brain.",
+    "Your brain answers very quickly. It tells your eyes to make more tears. Tears are your eyes' own cleaning water. They wash the gas away and protect your eyes. So crying is not a problem. It is your body doing a good job!",
+    "Some onions make more tears than others. Onions take sulphur from the soil. Sulphur gives them their strong taste, but it also makes the gas. Onions with a lot of sulphur are usually stronger. Sweet onions have less of it, so they don't usually make people cry so much.",
+    "Do you want to cut onions without tears? Here are two easy tips. If you put the onion in the fridge first, the gas will come out more slowly. Cold slows down the chemicals. Or you can cut it under cold water. If you try these tips, you won't cry so much. And if you still cry, don't worry. Your eyes are just looking after themselves!"
+   ],
+   "words": [
+    {
+     "w": "onion",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈʌn.jən/",
+     "syl": [
+      "on",
+      "ion"
+     ],
+     "def": "a round vegetable with a strong taste and smell",
+     "ex": "I put an onion in the soup."
+    },
+    {
+     "w": "tear",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/tɪə/",
+     "syl": [
+      "tear"
+     ],
+     "def": "a drop of water that comes from your eye",
+     "ex": "A tear ran down her face."
+    },
+    {
+     "w": "cell",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/sel/",
+     "syl": [
+      "cell"
+     ],
+     "def": "a very small part of a plant or animal",
+     "ex": "Every plant is made of cells, and one cell is very small."
+    },
+    {
+     "w": "chemical",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkem.ɪ.kəl/",
+     "syl": [
+      "chem",
+      "i",
+      "cal"
+     ],
+     "def": "something that scientists use or make, like a gas or acid",
+     "ex": "Don't touch that chemical without gloves."
+    },
+    {
+     "w": "gas",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ɡæs/",
+     "syl": [
+      "gas"
+     ],
+     "def": "something like air that you cannot hold",
+     "ex": "Balloons can fly because of the gas inside them."
+    },
+    {
+     "w": "sting",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/stɪŋ/",
+     "syl": [
+      "sting"
+     ],
+     "def": "to hurt a little, with a hot feeling",
+     "ex": "Soap can sting if it gets in your eyes."
+    },
+    {
+     "w": "nerve",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/nɜːv/",
+     "syl": [
+      "nerve"
+     ],
+     "def": "a thin part of your body that carries messages to the brain",
+     "ex": "A nerve in my tooth hurts when I drink cold water."
+    },
+    {
+     "w": "protect",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/prəˈtekt/",
+     "syl": [
+      "pro",
+      "tect"
+     ],
+     "def": "to keep someone or something safe",
+     "ex": "Sunglasses protect your eyes from the sun."
+    },
+    {
+     "w": "soil",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/sɔɪl/",
+     "syl": [
+      "soil"
+     ],
+     "def": "the brown top part of the ground where plants grow",
+     "ex": "Grandpa puts the seeds in the soil."
+    },
+    {
+     "w": "fridge",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/frɪdʒ/",
+     "syl": [
+      "fridge"
+     ],
+     "def": "a cold box in the kitchen for keeping food",
+     "ex": "Put the milk back in the fridge, please."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Why does this happen?",
+     "kind": "Main idea",
+     "note": "The article answers this question."
+    },
+    {
+     "para": 2,
+     "text": "But if you cut an onion, the knife will break many cells.",
+     "kind": "Grammar to notice",
+     "note": "If + present, then will: this is what happens next."
+    },
+    {
+     "para": 3,
+     "text": "This makes a weak acid, and it stings.",
+     "kind": "Cause → effect",
+     "note": "Gas + water in your eyes = something that stings."
+    },
+    {
+     "para": 4,
+     "text": "They wash the gas away and protect your eyes.",
+     "kind": "Key details",
+     "note": "Tears are not a problem: they help your eyes."
+    },
+    {
+     "para": 6,
+     "text": "Cold slows down the chemicals.",
+     "kind": "Cause → effect",
+     "note": "A cold onion makes less gas, so you cry less."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mainly about?",
+     "opts": [
+      "why cutting onions makes us cry and how to cry less",
+      "how to cook a good onion soup",
+      "why sweet onions are better for your health"
+     ],
+     "a": 0,
+     "why": "第1段提出问题 Why does this happen? And how can you stop it? 全文就是回答“为什么流泪”和“怎么少流泪”。",
+     "evidence": "",
+     "optWhy": [
+      "正确。原文 Why does this happen? And how can you stop it? = 选项 why … makes us cry and how to cry less。",
+      "第1段只是说妈妈在做汤，作为开头的场景，文章没教做汤。",
+      "文中说甜洋葱让人少流泪，但没说它对健康更好。"
+     ],
+     "traps": [
+      null,
+      "以偏概全",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看问句",
+       "t": "第1段末 Why does this happen? And how can you stop it? 就是全文主题。"
+      },
+      {
+       "h": "看各段",
+       "t": "2–4段讲原因，5段讲不同洋葱，6段给小建议。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "When does an onion make the gas?",
+     "opts": [
+      "when it is in the fridge",
+      "when it grows in the soil",
+      "when a knife breaks its cells"
+     ],
+     "a": 2,
+     "why": "第2段原文：if you cut an onion, the knife will break many cells. Then the chemicals mix together and make a new gas.",
+     "evidence": "But if you cut an onion, the knife will break many cells.",
+     "optWhy": [
+      "第6段说冰箱会让气体出来得更慢，不是产生气体的时候。",
+      "第5段说洋葱从土里吸收 sulphur，但没说在土里时会放出气体。",
+      "正确。原文 the knife will break many cells. Then the chemicals … make a new gas = 选项 when a knife breaks its cells。"
+     ],
+     "traps": [
+      "细节偷换",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "make a new gas → 第2段最后一句。"
+      },
+      {
+       "h": "往前找",
+       "t": "Then 前面一句：the knife will break many cells，这是时间点。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 4,
+     "q": "In 'They wash the gas away', who or what are They?",
+     "opts": [
+      "your nerves",
+      "your tears",
+      "the chemicals"
+     ],
+     "a": 1,
+     "why": "第4段前一句 Tears are your eyes' own cleaning water. 紧接着 They wash the gas away，They 指 tears。",
+     "evidence": "They wash the gas away and protect your eyes.",
+     "optWhy": [
+      "nerves 在第3段，它们的作用是 send a message，不是洗掉气体。",
+      "正确。原文 Tears are your eyes' own cleaning water. They wash … = 选项 your tears。",
+      "chemicals 产生气体，不会把气体洗掉，意思正好相反。"
+     ],
+     "traps": [
+      "指代错误",
+      null,
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "代词 They 指前一句的复数名词 Tears。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Tears wash the gas away = cleaning water，意思通顺。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 3,
+     "q": "In 'This makes a weak acid, and it stings', what does stings mean?",
+     "opts": [
+      "hurts a little",
+      "smells nice",
+      "gets very cold"
+     ],
+     "a": 0,
+     "why": "第3段接着说 Small nerves in your eyes feel the sting. They send a message to your brain. 眼睛觉得“刺痛”，大脑才让眼睛流泪。",
+     "evidence": "This makes a weak acid, and it stings.",
+     "optWhy": [
+      "正确。原文 your eyes hurt（第1段）+ nerves feel the sting = 选项 hurts a little。",
+      "如果气味好闻，眼睛就不会难受流泪了，和上下文相反。",
+      "文中没说酸会让眼睛变冷；cold 出现在第6段，是讲冰箱。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "偷换概念"
+     ],
+     "steps": [
+      {
+       "h": "看上下文",
+       "t": "第1段 your eyes hurt，第3段 nerves feel the sting → 刺痛。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "cold 是第6段的词，别搬到这里。"
+      }
+     ],
+     "marks": [
+      "Small nerves in your eyes feel the sting."
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Sweet onions usually make people cry more than other onions.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第5段原文：Sweet onions have less of it, so they don't usually make people cry so much. 和题目说的相反。",
+     "evidence": "Sweet onions have less of it, so they don't usually make people cry so much.",
+     "optWhy": [
+      "题目说 cry more，原文说 don't … cry so much，意思相反。",
+      "正确。原文 don't usually make people cry so much ≠ 题目 make people cry more → Wrong。",
+      "原文明确写了甜洋葱让人哭得少，可以判断，不是 Doesn't say。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Sweet onions → 第5段最后一句。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文说了，而且和题目相反 → Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 6,
+     "q": "What happens if you put an onion in the fridge before you cut it?",
+     "opts": [
+      "It tastes sweeter.",
+      "It is easier to cut.",
+      "Its gas comes out more slowly."
+     ],
+     "a": 2,
+     "why": "第6段原文：If you put the onion in the fridge first, the gas will come out more slowly.",
+     "evidence": "If you put the onion in the fridge first, the gas will come out more slowly.",
+     "optWhy": [
+      "文中没说冷的洋葱会更甜。",
+      "文中没说冷的洋葱更好切。",
+      "正确。原文 the gas will come out more slowly = 选项 Its gas comes out more slowly。"
+     ],
+     "traps": [
+      "无中生有",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "fridge → 第6段 If you put the onion in the fridge first …"
+      },
+      {
+       "h": "看结果",
+       "t": "逗号后 will 部分就是结果：the gas will come out more slowly。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "First conditional: if + present, will",
+    "rule": "We use if + present simple for something that can happen. Then we use will / won't + verb for the result. The if part can come first (with a comma) or second (no comma). Don't use will in the if part!",
+    "table": [
+     [
+      "if + present",
+      "If you cut an onion, …"
+     ],
+     [
+      "will + verb",
+      "… the knife will break many cells."
+     ],
+     [
+      "won't + verb",
+      "… you won't cry so much."
+     ],
+     [
+      "result first",
+      "You will cry if you cut it."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "But if you cut an onion, the knife will break many cells.",
+      "mark": "if you cut"
+     },
+     {
+      "para": 3,
+      "text": "If the gas gets into your eyes, it will mix with the water there.",
+      "mark": "will mix"
+     },
+     {
+      "para": 6,
+      "text": "If you put the onion in the fridge first, the gas will come out more slowly.",
+      "mark": "If you put"
+     },
+     {
+      "para": 6,
+      "text": "If you try these tips, you won't cry so much.",
+      "mark": "won't cry"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "If you ___ the soup now, it will burn your mouth.",
+      "opts": [
+       "will eat",
+       "eat",
+       "ate"
+      ],
+      "a": 1,
+      "why": "After if we use the present simple, not will."
+     },
+     {
+      "type": "mc",
+      "q": "If it rains tomorrow, we ___ have our picnic in the park.",
+      "opts": [
+       "won't",
+       "don't",
+       "didn't"
+      ],
+      "a": 0,
+      "why": "The result part uses will / won't + verb."
+     },
+     {
+      "type": "fill",
+      "q": "If Mum ___ more onions, she will make a big pot of soup.",
+      "hint": "(buy)",
+      "a": "buys",
+      "why": "If + present simple: Mum buys (he/she/it + -s)."
+     },
+     {
+      "type": "fill",
+      "q": "If you leave the milk on the table, it ___ bad.",
+      "hint": "(go)",
+      "a": "will go / 'll go",
+      "why": "The result part needs will + verb."
+     },
+     {
+      "type": "fill",
+      "q": "You won't feel hungry in class if you ___ a good breakfast.",
+      "hint": "(have)",
+      "a": "have",
+      "why": "The if part can come second, but it still uses the present simple."
+     },
+     {
+      "type": "fill",
+      "q": "If my brother ___ his vegetables, he won't get any ice cream.",
+      "hint": "(not eat)",
+      "a": "doesn't eat / does not eat",
+      "why": "Negative present simple with he: doesn't + verb."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261213-1-k1",
+     "tag": "Cells",
+     "fact": "When you cut an onion, the knife breaks lots of small cells.",
+     "q": "What does the knife break?",
+     "opts": [
+      "the onion's cells",
+      "your eyes",
+      "the soil"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261213-1-k2",
+     "tag": "Gas",
+     "fact": "The chemicals mix and make a light gas that goes up to your eyes.",
+     "q": "Where does the gas go?",
+     "opts": [
+      "down to the floor",
+      "up to your eyes",
+      "into the fridge"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261213-1-k3",
+     "tag": "Tears",
+     "fact": "Your eyes make tears to wash the gas away.",
+     "q": "Why do your eyes make tears?",
+     "opts": [
+      "because you are sad",
+      "because the onion is sweet",
+      "to wash the gas away"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261213-1-k4",
+     "tag": "Sulphur",
+     "fact": "Onions with a lot of sulphur make more tears.",
+     "q": "Which onions usually make people cry less?",
+     "opts": [
+      "sweet onions",
+      "big onions",
+      "old onions"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261213-1-k5",
+     "tag": "Tips",
+     "fact": "A cold onion or cold water can help you cry less.",
+     "q": "Which tip does the article give?",
+     "opts": [
+      "Cut the onion very slowly.",
+      "Put the onion in the fridge first.",
+      "Close your eyes."
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Onion tears",
+    "question": "Why do onions make us cry?",
+    "branches": [
+     {
+      "title": "Cutting",
+      "paras": "2",
+      "blanks": [
+       "breaks many cells",
+       "a new gas"
+      ],
+      "kps": [
+       "k20261213-1-k1"
+      ]
+     },
+     {
+      "title": "Eyes",
+      "paras": "3–4",
+      "blanks": [
+       "a weak acid",
+       "wash the gas away"
+      ],
+      "kps": [
+       "k20261213-1-k2",
+       "k20261213-1-k3"
+      ]
+     },
+     {
+      "title": "Onions",
+      "paras": "5",
+      "blanks": [
+       "sulphur from soil"
+      ],
+      "kps": [
+       "k20261213-1-k4"
+      ]
+     },
+     {
+      "title": "Tips",
+      "paras": "6",
+      "blanks": [
+       "in the fridge",
+       "under cold water"
+      ],
+      "kps": [
+       "k20261213-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a sharp knife",
+     "the gas is heavy"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the article.",
+    "model": "Cutting an onion makes a gas that stings our eyes, so we cry. Tears help because they wash the gas away.",
+    "options": [
+     {
+      "t": "Cutting an onion breaks its cells, and this makes a gas.",
+      "ok": true,
+      "why": "This tells us where the gas comes from.",
+      "type": "main",
+      "para": 2,
+      "evidence": "Then the chemicals mix together and make a new gas."
+     },
+     {
+      "t": "Our eyes make tears to wash the gas away.",
+      "ok": true,
+      "why": "This answers the big question of the article.",
+      "type": "main",
+      "para": 4,
+      "evidence": "They wash the gas away and protect your eyes."
+     },
+     {
+      "t": "Cold onions and cold water can help us cry less.",
+      "ok": true,
+      "why": "This is the useful idea at the end.",
+      "type": "main",
+      "para": 6,
+      "evidence": "Cold slows down the chemicals."
+     },
+     {
+      "t": "Onions take sulphur from the soil.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 5,
+      "evidence": "Onions take sulphur from the soil."
+     },
+     {
+      "t": "Red onions are the best onions for soup.",
+      "ok": false,
+      "why": "The article never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The onion gas is heavy, so it stays on the table.",
+      "ok": false,
+      "why": "Wrong: the gas is light and goes up into the air.",
+      "type": "contra",
+      "para": 3,
+      "evidence": "This gas is very light, so it goes up into the air."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Do you like onions? What food with onions do you often eat?",
+    "hint": "I like / don't like onions because … / My mum often makes … with onions.",
+    "sec": 40
+   },
+   "write": {
+    "p": "You helped to cook dinner at home yesterday. Write an email to your English friend. Write 25 words or more.",
+    "steps": [
+     "Say what you cooked.",
+     "Say what you did to help.",
+     "Say how the food tasted."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · male"
+  },
+  {
+   "id": "k20261213-2",
+   "topic": "Services",
+   "genre": "Email",
+   "title": "Helpers for the Winter Reading Club",
+   "dek": "Lily wants to help at the library. But her friend Sam is worried about one thing.",
+   "sources": [],
+   "paras": [
+    "Dear Mrs Novak, My name is Lily Chen, and I am fourteen. I saw your poster about the Winter Reading Club for young children. I would like to help as a volunteer. I love reading, and I enjoy spending time with my little cousins. I can come on Saturday mornings. Do I need to bring anything? Best wishes, Lily",
+    "Dear Lily, Thank you for your email! We need more helpers this year. About thirty children want to come to the club. Volunteers read stories to small groups and help the children choose books. You don't need to bring much, but please remember to bring your library card. We hope to start on Saturday, 19 December, at 10 a.m. Best wishes, Mrs Novak, Green Street Library",
+    "Hi Sam, Guess what? I'm going to help at the library's reading club! Mrs Novak needs more volunteers. Do you want to help too? It's on Saturday mornings. We can walk there together. Please say yes! Lily",
+    "Hi Lily, Thanks for asking me. It sounds fun, but I'm not sure. I don't mind helping, but I hate reading out loud. My voice goes very quiet, and I always make mistakes. I don't want to look silly in front of little kids! Sam",
+    "Hi Sam, Don't worry! I asked Mrs Novak about you yesterday. She says not every volunteer needs to read. You're great at drawing, right? After the story, the children make pictures about it. Mrs Novak wants someone to help with that part. Lily",
+    "Hi Lily, Really? Then count me in! I enjoy drawing more than anything. I've already started making some animal pictures for the first story. I can't wait to meet the children. See you on Saturday! Sam"
+   ],
+   "words": [
+    {
+     "w": "poster",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpəʊ.stə/",
+     "syl": [
+      "pos",
+      "ter"
+     ],
+     "def": "a big paper with words or pictures on a wall",
+     "ex": "There is a poster about the school concert in the hall."
+    },
+    {
+     "w": "volunteer",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˌvɒl.ənˈtɪə/",
+     "syl": [
+      "vol",
+      "un",
+      "teer"
+     ],
+     "def": "a person who helps for no money",
+     "ex": "My aunt is a volunteer at the animal hospital."
+    },
+    {
+     "w": "library",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈlaɪ.brər.i/",
+     "syl": [
+      "li",
+      "brar",
+      "y"
+     ],
+     "def": "a building where you can borrow books",
+     "ex": "I go to the library every Friday after school."
+    },
+    {
+     "w": "helper",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈhel.pə/",
+     "syl": [
+      "help",
+      "er"
+     ],
+     "def": "a person who helps",
+     "ex": "Our teacher needs a helper to carry the books."
+    },
+    {
+     "w": "enjoy",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ɪnˈdʒɔɪ/",
+     "syl": [
+      "en",
+      "joy"
+     ],
+     "def": "to like doing something",
+     "ex": "Do you enjoy playing board games?"
+    },
+    {
+     "w": "cousin",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkʌz.ən/",
+     "syl": [
+      "cous",
+      "in"
+     ],
+     "def": "the child of your aunt or uncle",
+     "ex": "My cousin lives in Canada."
+    },
+    {
+     "w": "choose",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/tʃuːz/",
+     "syl": [
+      "choose"
+     ],
+     "def": "to decide which one you want",
+     "ex": "You can choose a cake from the box."
+    },
+    {
+     "w": "remember",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/rɪˈmem.bə/",
+     "syl": [
+      "re",
+      "mem",
+      "ber"
+     ],
+     "def": "to not forget",
+     "ex": "Please remember to close the window."
+    },
+    {
+     "w": "mind",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/maɪnd/",
+     "syl": [
+      "mind"
+     ],
+     "def": "to feel unhappy about something",
+     "ex": "I don't mind waiting for you."
+    },
+    {
+     "w": "silly",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈsɪl.i/",
+     "syl": [
+      "sil",
+      "ly"
+     ],
+     "def": "not clever or serious; a bit funny",
+     "ex": "My little brother made a silly face."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "I would like to help as a volunteer.",
+     "kind": "Main idea",
+     "note": "This is why Lily writes to the library."
+    },
+    {
+     "para": 2,
+     "text": "Volunteers read stories to small groups and help the children choose books.",
+     "kind": "Key details",
+     "note": "This is the volunteers' job."
+    },
+    {
+     "para": 4,
+     "text": "I don't mind helping, but I hate reading out loud.",
+     "kind": "Grammar to notice",
+     "note": "mind and hate are followed by verb + -ing."
+    },
+    {
+     "para": 5,
+     "text": "She says not every volunteer needs to read.",
+     "kind": "Cause → effect",
+     "note": "This news changes Sam's answer."
+    },
+    {
+     "para": 6,
+     "text": "Then count me in!",
+     "kind": "Opinion",
+     "note": "Sam is happy to help now."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What are the emails mainly about?",
+     "opts": [
+      "a library that is going to close",
+      "Lily and Sam helping at a children's reading club",
+      "a drawing competition at Sam's school"
+     ],
+     "a": 1,
+     "why": "第1封邮件 Lily 说 I would like to help as a volunteer，后面几封讲她邀请 Sam 一起去 Winter Reading Club 帮忙。",
+     "evidence": "",
+     "optWhy": [
+      "邮件里图书馆在办读书会，没有说要关门。",
+      "正确。原文 help as a volunteer … the Winter Reading Club / Do you want to help too? = 选项 Lily and Sam helping at a children's reading club。",
+      "Sam 会画画，但文中没有任何画画比赛。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "偷换概念"
+     ],
+     "steps": [
+      {
+       "h": "看第一封",
+       "t": "I would like to help as a volunteer → 主题是做志愿者。"
+      },
+      {
+       "h": "看全部",
+       "t": "后面的邮件都在讲 Sam 去不去帮忙，最后 count me in。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What does Mrs Novak ask Lily to bring?",
+     "opts": [
+      "her library card",
+      "some story books",
+      "her little cousins"
+     ],
+     "a": 0,
+     "why": "第2段原文：please remember to bring your library card.",
+     "evidence": "please remember to bring your library card.",
+     "optWhy": [
+      "正确。原文 remember to bring your library card = 选项 her library card。",
+      "孩子们在图书馆 choose books，Lily 不需要带书。",
+      "cousins 出现在第1段，Lily 只是说她喜欢和表弟妹相处，没说要带他们去。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Lily 问 Do I need to bring anything? → 看第2段的回答。"
+      },
+      {
+       "h": "找关键词",
+       "t": "remember to bring 后面就是答案：your library card。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 4,
+     "q": "How does Sam feel about reading stories to the children?",
+     "opts": [
+      "excited",
+      "bored",
+      "worried"
+     ],
+     "a": 2,
+     "why": "第4段原文：I hate reading out loud … I don't want to look silly in front of little kids! Sam 很担心。",
+     "evidence": "I don't want to look silly in front of little kids!",
+     "optWhy": [
+      "Sam 说 I hate reading out loud，并不兴奋。",
+      "Sam 不是觉得无聊，而是怕出错、怕丢脸。",
+      "正确。原文 I always make mistakes / I don't want to look silly = 选项 worried。"
+     ],
+     "traps": [
+      "与原文相反",
+      "偷换概念",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Sam 的第一封回信 → 第4段。"
+      },
+      {
+       "h": "找感受词",
+       "t": "I'm not sure / hate / don't want to look silly → 担心。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 2,
+     "q": "Children have to pay some money to come to the reading club.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第2段只说 About thirty children want to come to the club，以及开始的时间，完全没提钱。",
+     "evidence": "About thirty children want to come to the club.",
+     "optWhy": [
+      "文中没有提到要付钱，不能判断为 Right。",
+      "文中也没说免费，所以不能判断为 Wrong。",
+      "正确。邮件里关于钱一个字都没有 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "pay / money / free 在全文都找不到。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "没说付钱，也没说免费 → Doesn't say。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "In 'Mrs Novak wants someone to help with that part', what is that part?",
+     "opts": [
+      "making pictures after the story",
+      "reading the story out loud",
+      "walking to the library"
+     ],
+     "a": 0,
+     "why": "第5段前一句：After the story, the children make pictures about it. that part 指画画这一部分。",
+     "evidence": "After the story, the children make pictures about it.",
+     "optWhy": [
+      "正确。原文 the children make pictures about it = 选项 making pictures after the story。",
+      "Mrs Novak 说 not every volunteer needs to read，这部分正好不是读故事。",
+      "walk there together 在第3段，是 Lily 的提议，和 that part 无关。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "that part 指前一句的内容：the children make pictures。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Sam 是 great at drawing，帮孩子画画，说得通。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 6,
+     "q": "Sam writes 'count me in'. What does Sam mean?",
+     "opts": [
+      "Sam wants to count the children.",
+      "Sam is happy to join.",
+      "Sam can't come on Saturday."
+     ],
+     "a": 1,
+     "why": "第6段 Sam 接着说 I can't wait to meet the children. See you on Saturday! 说明 Sam 愿意加入。",
+     "evidence": "Then count me in!",
+     "optWhy": [
+      "count 常见意思是“数数”，但这里 count me in 是固定说法，意思是“算我一个”。",
+      "正确。原文 count me in … I can't wait to meet the children = 选项 Sam is happy to join。",
+      "Sam 说 See you on Saturday!，正好相反。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "看上下文",
+       "t": "后面 I can't wait to meet the children → 很想去。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "别只看 count = 数数，整个短语是“算我一个”。"
+      }
+     ],
+     "marks": [
+      "I can't wait to meet the children."
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Verb + -ing or to + verb",
+    "rule": "After some verbs we use verb + -ing: enjoy, love, hate, don't mind, start. After other verbs we use to + verb: want, would like, hope, need, remember. Learn each verb with its pattern!",
+    "table": [
+     [
+      "enjoy / love / hate + -ing",
+      "I enjoy spending time with my cousins."
+     ],
+     [
+      "don't mind + -ing",
+      "I don't mind helping."
+     ],
+     [
+      "want / would like + to",
+      "I would like to help."
+     ],
+     [
+      "hope / need + to",
+      "We hope to start on 19 December."
+     ],
+     [
+      "remember + to",
+      "Remember to bring your library card."
+     ],
+     [
+      "can't wait + to",
+      "I can't wait to meet the children."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "I love reading, and I enjoy spending time with my little cousins.",
+      "mark": "enjoy spending"
+     },
+     {
+      "para": 2,
+      "text": "please remember to bring your library card.",
+      "mark": "remember to bring"
+     },
+     {
+      "para": 4,
+      "text": "I don't mind helping, but I hate reading out loud.",
+      "mark": "don't mind helping"
+     },
+     {
+      "para": 6,
+      "text": "I can't wait to meet the children.",
+      "mark": "can't wait to meet"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "My sister enjoys ___ comics at the library.",
+      "opts": [
+       "to read",
+       "reading",
+       "read"
+      ],
+      "a": 1,
+      "why": "enjoy + -ing: enjoys reading."
+     },
+     {
+      "type": "mc",
+      "q": "We need ___ our library books back on Monday.",
+      "opts": [
+       "to take",
+       "taking",
+       "took"
+      ],
+      "a": 0,
+      "why": "need + to + verb: need to take."
+     },
+     {
+      "type": "fill",
+      "q": "I don't mind ___ the washing-up after dinner.",
+      "hint": "(do)",
+      "a": "doing",
+      "why": "don't mind + -ing."
+     },
+     {
+      "type": "fill",
+      "q": "Tom hopes ___ a volunteer at the zoo next summer.",
+      "hint": "(be)",
+      "a": "to be",
+      "why": "hope + to + verb."
+     },
+     {
+      "type": "fill",
+      "q": "Last year my brother started ___ the guitar, and now he plays very well.",
+      "hint": "(learn)",
+      "a": "learning / to learn",
+      "why": "start can take -ing or to + verb; both are correct."
+     },
+     {
+      "type": "fill",
+      "q": "If you want ___ a library card, you will need a photo.",
+      "hint": "(get)",
+      "a": "to get",
+      "why": "want + to + verb. (Look: this is also a first conditional sentence!)"
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261213-2-k1",
+     "tag": "Lily",
+     "fact": "Lily wants to help at the Winter Reading Club.",
+     "q": "Where does Lily want to help?",
+     "opts": [
+      "at a sports club",
+      "at the Winter Reading Club",
+      "at a café"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261213-2-k2",
+     "tag": "Job",
+     "fact": "Volunteers read stories and help children choose books.",
+     "q": "What do volunteers do?",
+     "opts": [
+      "They sell books.",
+      "They clean the library.",
+      "They read stories to children."
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261213-2-k3",
+     "tag": "Start",
+     "fact": "The club hopes to start on Saturday, 19 December.",
+     "q": "When does the club hope to start?",
+     "opts": [
+      "on Saturday, 19 December",
+      "on Sunday, 19 December",
+      "on Saturday, 9 December"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261213-2-k4",
+     "tag": "Sam",
+     "fact": "Sam hates reading out loud because he makes mistakes.",
+     "q": "What does Sam hate?",
+     "opts": [
+      "drawing pictures",
+      "reading out loud",
+      "little children"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261213-2-k5",
+     "tag": "Answer",
+     "fact": "Sam can help the children with their pictures.",
+     "q": "How can Sam help?",
+     "opts": [
+      "with the children's pictures",
+      "with the library cards",
+      "with the books on the shelves"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Reading club",
+    "question": "How do Lily and Sam help at the library?",
+    "branches": [
+     {
+      "title": "Who",
+      "paras": "1",
+      "blanks": [
+       "Lily Chen, fourteen"
+      ],
+      "kps": [
+       "k20261213-2-k1"
+      ]
+     },
+     {
+      "title": "What",
+      "paras": "2",
+      "blanks": [
+       "read stories",
+       "choose books"
+      ],
+      "kps": [
+       "k20261213-2-k2",
+       "k20261213-2-k3"
+      ]
+     },
+     {
+      "title": "Problem",
+      "paras": "3–4",
+      "blanks": [
+       "reading out loud",
+       "look silly"
+      ],
+      "kps": [
+       "k20261213-2-k4"
+      ]
+     },
+     {
+      "title": "Answer",
+      "paras": "5–6",
+      "blanks": [
+       "help with pictures"
+      ],
+      "kps": [
+       "k20261213-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "sell old books",
+     "Sam says no"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the emails.",
+    "model": "Lily wants to help at the library's reading club, so she asks Sam too. Sam hates reading out loud, but he can help with drawing.",
+    "options": [
+     {
+      "t": "Lily writes to the library because she wants to be a volunteer.",
+      "ok": true,
+      "why": "This is how the emails start.",
+      "type": "main",
+      "para": 1,
+      "evidence": "I would like to help as a volunteer."
+     },
+     {
+      "t": "Sam is worried because he hates reading out loud.",
+      "ok": true,
+      "why": "This is the problem in the emails.",
+      "type": "main",
+      "para": 4,
+      "evidence": "I don't mind helping, but I hate reading out loud."
+     },
+     {
+      "t": "Sam agrees to help the children with their drawings.",
+      "ok": true,
+      "why": "This is the happy ending.",
+      "type": "main",
+      "para": 6,
+      "evidence": "Then count me in!"
+     },
+     {
+      "t": "About thirty children want to come to the club.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 2,
+      "evidence": "About thirty children want to come to the club."
+     },
+     {
+      "t": "Lily's cousins are going to join the club too.",
+      "ok": false,
+      "why": "The emails never say this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Every volunteer must read stories to the children.",
+      "ok": false,
+      "why": "Wrong: Mrs Novak says not every volunteer needs to read.",
+      "type": "contra",
+      "para": 5,
+      "evidence": "She says not every volunteer needs to read."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Do you go to a library? What do you enjoy doing there?",
+    "hint": "I enjoy reading … / I would like to borrow …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Your library needs volunteers. Write an email to the librarian. Write 25 words or more.",
+    "steps": [
+     "Say you would like to help.",
+     "Say what you enjoy doing.",
+     "Say when you can come."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · female"
+  },
+  {
+   "id": "k20261213-3",
+   "topic": "Places & buildings",
+   "genre": "Story",
+   "title": "The Clock That Stopped",
+   "dek": "The town clock stopped at 3:15. Ana's grandpa had an old secret under his bed.",
+   "sources": [],
+   "paras": [
+    "In the middle of Ana's town, there is an old clock tower which is over two hundred years old. Everyone loves it. People who meet in the square always look up at it. But one cold Monday in December, the clock stopped at 3:15.",
+    "Ana noticed it first. She was walking to school with her friend Marco. 'Look!' she said. 'The clock is wrong.' They told their teacher, Ms Duval, who phoned the town hall. A man there said, 'The man who repairs the clock is in hospital. Nobody else knows how to do it.'",
+    "Ana felt sad. Her grandfather, Pavel, worked on the clock when he was young. That evening she asked him about it. Grandpa smiled and opened an old box that was under his bed. Inside, there was a notebook which had drawings of every part of the clock.",
+    "The next day, Grandpa, Ana and Marco went to the town hall. A woman who worked there took them to the tower. They climbed 120 steps. At the top, there was a big room that was full of wheels and dust. It was dark and very quiet.",
+    "Grandpa read his notebook carefully. Then he found the problem. A small wheel which moved the hands was broken. 'We need a new one,' he said. Marco's mother has a workshop that makes metal parts. She made a new wheel in two days.",
+    "On Friday, Grandpa put the wheel in the clock. Ana pushed the big hands to the right time. Then everyone waited. Tick, tock! The clock started again. Down in the square, the people who were watching cheered. 'Thank you, Grandpa!' Ana said. 'You're the person that saved our clock!'"
+   ],
+   "words": [
+    {
+     "w": "tower",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈtaʊ.ə/",
+     "syl": [
+      "tow",
+      "er"
+     ],
+     "def": "a tall, thin building or part of a building",
+     "ex": "You can see the whole city from the top of the tower."
+    },
+    {
+     "w": "square",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/skweə/",
+     "syl": [
+      "square"
+     ],
+     "def": "an open place in a town with buildings around it",
+     "ex": "There is a big Christmas tree in the square."
+    },
+    {
+     "w": "notice",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈnəʊ.tɪs/",
+     "syl": [
+      "no",
+      "tice"
+     ],
+     "def": "to see something for the first time",
+     "ex": "Did you notice Mia's new haircut?"
+    },
+    {
+     "w": "repair",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/rɪˈpeə/",
+     "syl": [
+      "re",
+      "pair"
+     ],
+     "def": "to make something that is broken work again",
+     "ex": "Dad can repair my bike this weekend."
+    },
+    {
+     "w": "hospital",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈhɒs.pɪ.təl/",
+     "syl": [
+      "hos",
+      "pi",
+      "tal"
+     ],
+     "def": "a place where doctors and nurses help ill people",
+     "ex": "My aunt works as a nurse in a hospital."
+    },
+    {
+     "w": "climb",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/klaɪm/",
+     "syl": [
+      "climb"
+     ],
+     "def": "to go up something, using your feet and hands",
+     "ex": "We climb the hill every Sunday."
+    },
+    {
+     "w": "wheel",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/wiːl/",
+     "syl": [
+      "wheel"
+     ],
+     "def": "a round thing that turns, like on a bike",
+     "ex": "My bike has a new front wheel."
+    },
+    {
+     "w": "dust",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/dʌst/",
+     "syl": [
+      "dust"
+     ],
+     "def": "very small dry dirt on old things",
+     "ex": "There is a lot of dust on the old piano."
+    },
+    {
+     "w": "workshop",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈwɜːk.ʃɒp/",
+     "syl": [
+      "work",
+      "shop"
+     ],
+     "def": "a room or building where people make or repair things",
+     "ex": "Grandpa makes chairs in his workshop."
+    },
+    {
+     "w": "cheer",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/tʃɪə/",
+     "syl": [
+      "cheer"
+     ],
+     "def": "to shout because you are happy",
+     "ex": "The fans cheer when their team wins."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "But one cold Monday in December, the clock stopped at 3:15.",
+     "kind": "Main idea",
+     "note": "This is the problem in the story."
+    },
+    {
+     "para": 2,
+     "text": "'The man who repairs the clock is in hospital.",
+     "kind": "Grammar to notice",
+     "note": "who tells us which man."
+    },
+    {
+     "para": 3,
+     "text": "Inside, there was a notebook which had drawings of every part of the clock.",
+     "kind": "Key details",
+     "note": "This old notebook helps them later."
+    },
+    {
+     "para": 5,
+     "text": "A small wheel which moved the hands was broken.",
+     "kind": "Cause → effect",
+     "note": "The broken wheel is why the clock stopped."
+    },
+    {
+     "para": 6,
+     "text": "The clock started again.",
+     "kind": "Time order",
+     "note": "This is the happy ending."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the story mainly about?",
+     "opts": [
+      "a girl who learns to make clocks at school",
+      "a family trip to a famous tower in another city",
+      "how Ana's grandfather helped to repair the town clock"
+     ],
+     "a": 2,
+     "why": "故事从 the clock stopped at 3:15 开始，到 Grandpa 修好钟、The clock started again 结束。",
+     "evidence": "",
+     "optWhy": [
+      "Ana 没有在学校学做钟，是爷爷修好了钟。",
+      "钟楼就在 Ana 自己的镇上（In the middle of Ana's town），不是去别的城市旅行。",
+      "正确。原文 the clock stopped … Grandpa put the wheel in the clock … The clock started again = 选项 how Ana's grandfather helped to repair the town clock。"
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找问题",
+       "t": "第1段 the clock stopped at 3:15 → 故事的问题。"
+      },
+      {
+       "h": "找结局",
+       "t": "第6段 You're the person that saved our clock! → 爷爷解决了问题。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Why couldn't the usual clock man repair the clock?",
+     "opts": [
+      "He was on holiday.",
+      "He was in hospital.",
+      "He lost his notebook."
+     ],
+     "a": 1,
+     "why": "第2段原文：The man who repairs the clock is in hospital.",
+     "evidence": "The man who repairs the clock is in hospital.",
+     "optWhy": [
+      "文中没说他去度假。",
+      "正确。原文 The man who repairs the clock is in hospital = 选项 He was in hospital。",
+      "notebook 是爷爷的，在第3段，和修钟人无关。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "town hall 的人说的话 → 第2段最后。"
+      },
+      {
+       "h": "看关系词",
+       "t": "The man who repairs the clock = 平时修钟的人，is in hospital。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "What was in Grandpa's old box?",
+     "opts": [
+      "a notebook with drawings of the clock",
+      "a small broken wheel",
+      "an old photo of the tower"
+     ],
+     "a": 0,
+     "why": "第3段原文：Inside, there was a notebook which had drawings of every part of the clock.",
+     "evidence": "Inside, there was a notebook which had drawings of every part of the clock.",
+     "optWhy": [
+      "正确。原文 a notebook which had drawings of every part of the clock = 选项 a notebook with drawings of the clock。",
+      "坏掉的小齿轮在钟楼里（第5段），不在盒子里。",
+      "文中没有提到照片。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "old box → 第3段 Inside, there was …"
+      },
+      {
+       "h": "同义替换",
+       "t": "which had drawings = with drawings。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "The room at the top of the tower was clean and bright.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第4段原文：there was a big room that was full of wheels and dust. It was dark and very quiet. 房间满是灰尘而且很黑。",
+     "evidence": "At the top, there was a big room that was full of wheels and dust.",
+     "optWhy": [
+      "原文说 full of … dust（不干净）和 dark（不明亮），和题目相反。",
+      "正确。原文 full of wheels and dust / It was dark ≠ 题目 clean and bright → Wrong。",
+      "原文写得很清楚，可以判断，不是 Doesn't say。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "At the top → 第4段后半。"
+      },
+      {
+       "h": "对比",
+       "t": "dust ↔ clean，dark ↔ bright：都相反 → Wrong。"
+      }
+     ],
+     "marks": [
+      "It was dark and very quiet."
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "In 'She made a new wheel in two days', who is She?",
+     "opts": [
+      "Ana",
+      "the woman from the town hall",
+      "Marco's mother"
+     ],
+     "a": 2,
+     "why": "第5段前一句：Marco's mother has a workshop that makes metal parts. 所以 She 指 Marco 的妈妈。",
+     "evidence": "She made a new wheel in two days.",
+     "optWhy": [
+      "Ana 在第6段负责把指针拨到正确时间，没有做齿轮。",
+      "town hall 的女士在第4段只是带他们上钟楼。",
+      "正确。原文 Marco's mother has a workshop that makes metal parts. She made … = 选项 Marco's mother。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "She 前面最近的女性：Marco's mother。"
+      },
+      {
+       "h": "代回验证",
+       "t": "她有一个做金属零件的 workshop，能做新齿轮，说得通。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 6,
+     "q": "How did the people in the square feel when the clock started again?",
+     "opts": [
+      "happy",
+      "angry",
+      "bored"
+     ],
+     "a": 0,
+     "why": "第6段原文：Down in the square, the people who were watching cheered. cheer 是开心地欢呼。",
+     "evidence": "Down in the square, the people who were watching cheered.",
+     "optWhy": [
+      "正确。原文 cheered（高兴地欢呼）= 选项 happy。",
+      "人们在欢呼，没有生气。",
+      "大家都在看着等钟响，不是无聊。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "the people … in the square → 第6段。"
+      },
+      {
+       "h": "找感受词",
+       "t": "cheered = 因为开心而欢呼。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Relative clauses: who / which / that",
+    "rule": "A relative clause tells us which person or thing we mean. Use who for people and which for things. You can use that for people or things. Don't add he, she or it after who / which / that!",
+    "table": [
+     [
+      "who (people)",
+      "the man who repairs the clock"
+     ],
+     [
+      "which (things)",
+      "a notebook which had drawings"
+     ],
+     [
+      "that (things)",
+      "a workshop that makes metal parts"
+     ],
+     [
+      "that (people)",
+      "the person that saved our clock"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "People who meet in the square always look up at it.",
+      "mark": "who meet"
+     },
+     {
+      "para": 3,
+      "text": "Inside, there was a notebook which had drawings of every part of the clock.",
+      "mark": "which had"
+     },
+     {
+      "para": 5,
+      "text": "Marco's mother has a workshop that makes metal parts.",
+      "mark": "that makes"
+     },
+     {
+      "para": 6,
+      "text": "Down in the square, the people who were watching cheered.",
+      "mark": "who were watching"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "That's the café ___ sells the best hot chocolate in town.",
+      "opts": [
+       "who",
+       "which",
+       "where it"
+      ],
+      "a": 1,
+      "why": "A café is a thing, so we use which (or that)."
+     },
+     {
+      "type": "mc",
+      "q": "Mr Lee is the man ___ works at the station.",
+      "opts": [
+       "which",
+       "who he",
+       "who"
+      ],
+      "a": 2,
+      "why": "A man is a person: who. Don't add he after who."
+     },
+     {
+      "type": "fill",
+      "q": "I've got a friend ___ lives near the old castle.",
+      "hint": "(person)",
+      "a": "who / that",
+      "why": "For a person, use who or that."
+     },
+     {
+      "type": "fill",
+      "q": "The museum has a room ___ is full of old toys.",
+      "hint": "(thing)",
+      "a": "which / that",
+      "why": "For a thing, use which or that."
+     },
+     {
+      "type": "fill",
+      "q": "The girl ___ won the race yesterday is in my class.",
+      "hint": "(person)",
+      "a": "who / that",
+      "why": "We are talking about a person: who or that."
+     },
+     {
+      "type": "fill",
+      "q": "The bus ___ goes to the beach will leave at nine.",
+      "hint": "(thing)",
+      "a": "which / that",
+      "why": "A bus is a thing: which or that."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261213-3-k1",
+     "tag": "Problem",
+     "fact": "The old town clock stopped at 3:15 one Monday.",
+     "q": "When did the clock stop?",
+     "opts": [
+      "at 3:15",
+      "at 5:13",
+      "at 12:00"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261213-3-k2",
+     "tag": "Grandpa",
+     "fact": "Grandpa had a notebook with drawings of the clock.",
+     "q": "What did Grandpa have?",
+     "opts": [
+      "a new wheel",
+      "a notebook with drawings",
+      "the key to the town hall"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261213-3-k3",
+     "tag": "Tower",
+     "fact": "They climbed 120 steps to the top of the tower.",
+     "q": "How many steps did they climb?",
+     "opts": [
+      "12",
+      "200",
+      "120"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261213-3-k4",
+     "tag": "Wheel",
+     "fact": "A small broken wheel stopped the clock.",
+     "q": "What was the problem?",
+     "opts": [
+      "a broken wheel",
+      "a broken window",
+      "no electricity"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261213-3-k5",
+     "tag": "Ending",
+     "fact": "On Friday the clock started again, and people cheered.",
+     "q": "When did the clock start again?",
+     "opts": [
+      "on Monday",
+      "on Friday",
+      "on Sunday"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Town clock",
+    "question": "How did they repair the old clock?",
+    "branches": [
+     {
+      "title": "Problem",
+      "paras": "1–2",
+      "blanks": [
+       "stopped at 3:15",
+       "in hospital"
+      ],
+      "kps": [
+       "k20261213-3-k1"
+      ]
+     },
+     {
+      "title": "Help",
+      "paras": "3",
+      "blanks": [
+       "an old notebook"
+      ],
+      "kps": [
+       "k20261213-3-k2"
+      ]
+     },
+     {
+      "title": "Tower",
+      "paras": "4–5",
+      "blanks": [
+       "120 steps",
+       "a broken wheel"
+      ],
+      "kps": [
+       "k20261213-3-k3",
+       "k20261213-3-k4"
+      ]
+     },
+     {
+      "title": "Ending",
+      "paras": "6",
+      "blanks": [
+       "started again",
+       "people cheered"
+      ],
+      "kps": [
+       "k20261213-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a new clock",
+     "a clean room"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the story.",
+    "model": "The old town clock stopped, but the usual repair man was in hospital. Ana's grandpa had an old notebook, so he could repair it.",
+    "options": [
+     {
+      "t": "The old clock in Ana's town stopped one day.",
+      "ok": true,
+      "why": "This is the problem at the start.",
+      "type": "main",
+      "para": 1,
+      "evidence": "But one cold Monday in December, the clock stopped at 3:15."
+     },
+     {
+      "t": "Grandpa used his old notebook to find the problem.",
+      "ok": true,
+      "why": "This is how they solve the problem.",
+      "type": "main",
+      "para": 5,
+      "evidence": "Grandpa read his notebook carefully."
+     },
+     {
+      "t": "With a new wheel, the clock started again.",
+      "ok": true,
+      "why": "This is the happy ending.",
+      "type": "main",
+      "para": 6,
+      "evidence": "The clock started again."
+     },
+     {
+      "t": "They climbed 120 steps to the top.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "They climbed 120 steps."
+     },
+     {
+      "t": "Ana wants to repair clocks when she grows up.",
+      "ok": false,
+      "why": "The story never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Grandpa made the new wheel in his workshop.",
+      "ok": false,
+      "why": "Wrong: Marco's mother made it in her workshop.",
+      "type": "contra",
+      "para": 5,
+      "evidence": "She made a new wheel in two days."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Is there an old building in your town? Tell me about it.",
+    "hint": "There is a … which is very old. / People who live there …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a story that begins: 'One morning, the clock at my school stopped.' Write 35 words or more.",
+    "steps": [
+     "Say who noticed it first.",
+     "Say what the people did.",
+     "Say how the story ended."
+    ],
+    "minWords": 35
+   },
+   "voice": "American English · male"
+  }
+ ],
+ "audio": {
+  "Your mum is making soup. She asks you to help, so you start cutting an onion. After a minute, your eyes hurt. Then tears run down your face. But you are not sad! Why does this happen? And how can you stop it?": "audio/2026-12-13/a1-p1.mp3",
+  "An onion is made of lots of very small parts called cells. Inside these cells, there are special chemicals. They are safe when the onion is whole. But if you cut an onion, the knife will break many cells. Then the chemicals mix together and make a new gas.": "audio/2026-12-13/a1-p2.mp3",
+  "This gas is very light, so it goes up into the air. It gets to your face in a few seconds. If the gas gets into your eyes, it will mix with the water there. This makes a weak acid, and it stings. Small nerves in your eyes feel the sting. They send a message to your brain.": "audio/2026-12-13/a1-p3.mp3",
+  "Your brain answers very quickly. It tells your eyes to make more tears. Tears are your eyes' own cleaning water. They wash the gas away and protect your eyes. So crying is not a problem. It is your body doing a good job!": "audio/2026-12-13/a1-p4.mp3",
+  "Some onions make more tears than others. Onions take sulphur from the soil. Sulphur gives them their strong taste, but it also makes the gas. Onions with a lot of sulphur are usually stronger. Sweet onions have less of it, so they don't usually make people cry so much.": "audio/2026-12-13/a1-p5.mp3",
+  "Do you want to cut onions without tears? Here are two easy tips. If you put the onion in the fridge first, the gas will come out more slowly. Cold slows down the chemicals. Or you can cut it under cold water. If you try these tips, you won't cry so much. And if you still cry, don't worry. Your eyes are just looking after themselves!": "audio/2026-12-13/a1-p6.mp3",
+  "onion": "audio/2026-12-13/a1-w-onion.mp3",
+  "I put an onion in the soup.": "audio/2026-12-13/a1-ex-onion.mp3",
+  "tear": "audio/2026-12-13/a1-w-tear.mp3",
+  "A tear ran down her face.": "audio/2026-12-13/a1-ex-tear.mp3",
+  "cell": "audio/2026-12-13/a1-w-cell.mp3",
+  "Every plant is made of cells, and one cell is very small.": "audio/2026-12-13/a1-ex-cell.mp3",
+  "chemical": "audio/2026-12-13/a1-w-chemical.mp3",
+  "Don't touch that chemical without gloves.": "audio/2026-12-13/a1-ex-chemical.mp3",
+  "gas": "audio/2026-12-13/a1-w-gas.mp3",
+  "Balloons can fly because of the gas inside them.": "audio/2026-12-13/a1-ex-gas.mp3",
+  "sting": "audio/2026-12-13/a1-w-sting.mp3",
+  "Soap can sting if it gets in your eyes.": "audio/2026-12-13/a1-ex-sting.mp3",
+  "nerve": "audio/2026-12-13/a1-w-nerve.mp3",
+  "A nerve in my tooth hurts when I drink cold water.": "audio/2026-12-13/a1-ex-nerve.mp3",
+  "protect": "audio/2026-12-13/a1-w-protect.mp3",
+  "Sunglasses protect your eyes from the sun.": "audio/2026-12-13/a1-ex-protect.mp3",
+  "soil": "audio/2026-12-13/a1-w-soil.mp3",
+  "Grandpa puts the seeds in the soil.": "audio/2026-12-13/a1-ex-soil.mp3",
+  "fridge": "audio/2026-12-13/a1-w-fridge.mp3",
+  "Put the milk back in the fridge, please.": "audio/2026-12-13/a1-ex-fridge.mp3",
+  "Why does this happen?": "audio/2026-12-13/a1-ks1.mp3",
+  "But if you cut an onion, the knife will break many cells.": "audio/2026-12-13/a1-ks2.mp3",
+  "This makes a weak acid, and it stings.": "audio/2026-12-13/a1-ks3.mp3",
+  "They wash the gas away and protect your eyes.": "audio/2026-12-13/a1-ks4.mp3",
+  "Cold slows down the chemicals.": "audio/2026-12-13/a1-ks5.mp3",
+  "If the gas gets into your eyes, it will mix with the water there.": "audio/2026-12-13/a1-g2.mp3",
+  "If you put the onion in the fridge first, the gas will come out more slowly.": "audio/2026-12-13/a1-g3.mp3",
+  "If you try these tips, you won't cry so much.": "audio/2026-12-13/a1-g4.mp3",
+  "Dear Mrs Novak, My name is Lily Chen, and I am fourteen. I saw your poster about the Winter Reading Club for young children. I would like to help as a volunteer. I love reading, and I enjoy spending time with my little cousins. I can come on Saturday mornings. Do I need to bring anything? Best wishes, Lily": "audio/2026-12-13/a2-p1.mp3",
+  "Dear Lily, Thank you for your email! We need more helpers this year. About thirty children want to come to the club. Volunteers read stories to small groups and help the children choose books. You don't need to bring much, but please remember to bring your library card. We hope to start on Saturday, 19 December, at 10 a.m. Best wishes, Mrs Novak, Green Street Library": "audio/2026-12-13/a2-p2.mp3",
+  "Hi Sam, Guess what? I'm going to help at the library's reading club! Mrs Novak needs more volunteers. Do you want to help too? It's on Saturday mornings. We can walk there together. Please say yes! Lily": "audio/2026-12-13/a2-p3.mp3",
+  "Hi Lily, Thanks for asking me. It sounds fun, but I'm not sure. I don't mind helping, but I hate reading out loud. My voice goes very quiet, and I always make mistakes. I don't want to look silly in front of little kids! Sam": "audio/2026-12-13/a2-p4.mp3",
+  "Hi Sam, Don't worry! I asked Mrs Novak about you yesterday. She says not every volunteer needs to read. You're great at drawing, right? After the story, the children make pictures about it. Mrs Novak wants someone to help with that part. Lily": "audio/2026-12-13/a2-p5.mp3",
+  "Hi Lily, Really? Then count me in! I enjoy drawing more than anything. I've already started making some animal pictures for the first story. I can't wait to meet the children. See you on Saturday! Sam": "audio/2026-12-13/a2-p6.mp3",
+  "poster": "audio/2026-12-13/a2-w-poster.mp3",
+  "There is a poster about the school concert in the hall.": "audio/2026-12-13/a2-ex-poster.mp3",
+  "volunteer": "audio/2026-12-13/a2-w-volunteer.mp3",
+  "My aunt is a volunteer at the animal hospital.": "audio/2026-12-13/a2-ex-volunteer.mp3",
+  "library": "audio/2026-12-13/a2-w-library.mp3",
+  "I go to the library every Friday after school.": "audio/2026-12-13/a2-ex-library.mp3",
+  "helper": "audio/2026-12-13/a2-w-helper.mp3",
+  "Our teacher needs a helper to carry the books.": "audio/2026-12-13/a2-ex-helper.mp3",
+  "enjoy": "audio/2026-12-13/a2-w-enjoy.mp3",
+  "Do you enjoy playing board games?": "audio/2026-12-13/a2-ex-enjoy.mp3",
+  "cousin": "audio/2026-12-13/a2-w-cousin.mp3",
+  "My cousin lives in Canada.": "audio/2026-12-13/a2-ex-cousin.mp3",
+  "choose": "audio/2026-12-13/a2-w-choose.mp3",
+  "You can choose a cake from the box.": "audio/2026-12-13/a2-ex-choose.mp3",
+  "remember": "audio/2026-12-13/a2-w-remember.mp3",
+  "Please remember to close the window.": "audio/2026-12-13/a2-ex-remember.mp3",
+  "mind": "audio/2026-12-13/a2-w-mind.mp3",
+  "I don't mind waiting for you.": "audio/2026-12-13/a2-ex-mind.mp3",
+  "silly": "audio/2026-12-13/a2-w-silly.mp3",
+  "My little brother made a silly face.": "audio/2026-12-13/a2-ex-silly.mp3",
+  "I would like to help as a volunteer.": "audio/2026-12-13/a2-ks1.mp3",
+  "Volunteers read stories to small groups and help the children choose books.": "audio/2026-12-13/a2-ks2.mp3",
+  "I don't mind helping, but I hate reading out loud.": "audio/2026-12-13/a2-ks3.mp3",
+  "She says not every volunteer needs to read.": "audio/2026-12-13/a2-ks4.mp3",
+  "Then count me in!": "audio/2026-12-13/a2-ks5.mp3",
+  "I love reading, and I enjoy spending time with my little cousins.": "audio/2026-12-13/a2-g1.mp3",
+  "please remember to bring your library card.": "audio/2026-12-13/a2-g2.mp3",
+  "I can't wait to meet the children.": "audio/2026-12-13/a2-g4.mp3",
+  "In the middle of Ana's town, there is an old clock tower which is over two hundred years old. Everyone loves it. People who meet in the square always look up at it. But one cold Monday in December, the clock stopped at 3:15.": "audio/2026-12-13/a3-p1.mp3",
+  "Ana noticed it first. She was walking to school with her friend Marco. 'Look!' she said. 'The clock is wrong.' They told their teacher, Ms Duval, who phoned the town hall. A man there said, 'The man who repairs the clock is in hospital. Nobody else knows how to do it.'": "audio/2026-12-13/a3-p2.mp3",
+  "Ana felt sad. Her grandfather, Pavel, worked on the clock when he was young. That evening she asked him about it. Grandpa smiled and opened an old box that was under his bed. Inside, there was a notebook which had drawings of every part of the clock.": "audio/2026-12-13/a3-p3.mp3",
+  "The next day, Grandpa, Ana and Marco went to the town hall. A woman who worked there took them to the tower. They climbed 120 steps. At the top, there was a big room that was full of wheels and dust. It was dark and very quiet.": "audio/2026-12-13/a3-p4.mp3",
+  "Grandpa read his notebook carefully. Then he found the problem. A small wheel which moved the hands was broken. 'We need a new one,' he said. Marco's mother has a workshop that makes metal parts. She made a new wheel in two days.": "audio/2026-12-13/a3-p5.mp3",
+  "On Friday, Grandpa put the wheel in the clock. Ana pushed the big hands to the right time. Then everyone waited. Tick, tock! The clock started again. Down in the square, the people who were watching cheered. 'Thank you, Grandpa!' Ana said. 'You're the person that saved our clock!'": "audio/2026-12-13/a3-p6.mp3",
+  "tower": "audio/2026-12-13/a3-w-tower.mp3",
+  "You can see the whole city from the top of the tower.": "audio/2026-12-13/a3-ex-tower.mp3",
+  "square": "audio/2026-12-13/a3-w-square.mp3",
+  "There is a big Christmas tree in the square.": "audio/2026-12-13/a3-ex-square.mp3",
+  "notice": "audio/2026-12-13/a3-w-notice.mp3",
+  "Did you notice Mia's new haircut?": "audio/2026-12-13/a3-ex-notice.mp3",
+  "repair": "audio/2026-12-13/a3-w-repair.mp3",
+  "Dad can repair my bike this weekend.": "audio/2026-12-13/a3-ex-repair.mp3",
+  "hospital": "audio/2026-12-13/a3-w-hospital.mp3",
+  "My aunt works as a nurse in a hospital.": "audio/2026-12-13/a3-ex-hospital.mp3",
+  "climb": "audio/2026-12-13/a3-w-climb.mp3",
+  "We climb the hill every Sunday.": "audio/2026-12-13/a3-ex-climb.mp3",
+  "wheel": "audio/2026-12-13/a3-w-wheel.mp3",
+  "My bike has a new front wheel.": "audio/2026-12-13/a3-ex-wheel.mp3",
+  "dust": "audio/2026-12-13/a3-w-dust.mp3",
+  "There is a lot of dust on the old piano.": "audio/2026-12-13/a3-ex-dust.mp3",
+  "workshop": "audio/2026-12-13/a3-w-workshop.mp3",
+  "Grandpa makes chairs in his workshop.": "audio/2026-12-13/a3-ex-workshop.mp3",
+  "cheer": "audio/2026-12-13/a3-w-cheer.mp3",
+  "The fans cheer when their team wins.": "audio/2026-12-13/a3-ex-cheer.mp3",
+  "But one cold Monday in December, the clock stopped at 3:15.": "audio/2026-12-13/a3-ks1.mp3",
+  "'The man who repairs the clock is in hospital.": "audio/2026-12-13/a3-ks2.mp3",
+  "Inside, there was a notebook which had drawings of every part of the clock.": "audio/2026-12-13/a3-ks3.mp3",
+  "A small wheel which moved the hands was broken.": "audio/2026-12-13/a3-ks4.mp3",
+  "The clock started again.": "audio/2026-12-13/a3-ks5.mp3",
+  "People who meet in the square always look up at it.": "audio/2026-12-13/a3-g1.mp3",
+  "Marco's mother has a workshop that makes metal parts.": "audio/2026-12-13/a3-g3.mp3",
+  "Down in the square, the people who were watching cheered.": "audio/2026-12-13/a3-g4.mp3"
+ }
+}

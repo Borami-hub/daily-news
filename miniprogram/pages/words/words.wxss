@@ -8,3 +8,4 @@
 .hit { color: var(--accent); font-weight: 700; }
 .ctxt { font-size: 30rpx; line-height: 1.7; } .big2 { font-size: 32rpx; }
 .nowrap { flex-wrap: nowrap; } .dim { opacity: .4; }
+.syl .s.st { background: var(--accent); border-color: var(--accent); color: #fff; }

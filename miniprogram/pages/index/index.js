@@ -2,11 +2,26 @@ const data = require('../../utils/data.js');
 const store = require('../../utils/store.js');
 const util = require('../../utils/util.js');
 const config = require('../../config.js');
+const level = require('../../utils/level.js');
 
 Page({
-  data: { state: 'loading', strip: [], day: null, cards: [], review: {}, name: '' },
-  onLoad() { this.load(); },
+  data: { lv: 'c1', levels: [], state: 'loading', strip: [], day: null, cards: [], review: {}, name: '' },
+  onLoad() { this.showLevel(); this.load(); },
   onShow() { if (this.data.state === 'ok') this.build(); },
+  showLevel() {
+    const L = level.get();
+    this.setData({ lv: L.id, levels: ['a2', 'c1'].map(id => ({ id, label: level.LEVELS[id].label, on: id === L.id })) });
+    wx.setNavigationBarTitle({ title: L.title });
+  },
+  // Top switch: 基础 A2 / 进阶 C1. Each level has its own stories, progress, reviews and check-ins.
+  pickLevel(e) {
+    const id = e.currentTarget.dataset.id;
+    if (id === this.data.lv) return;
+    const L = level.set(id); this.sel = null;
+    this.setData({ lvStyle: L.style, day: null, cards: [], uoe: null });
+    level.paint(); this.showLevel(); this.load();
+    wx.pageScrollTo({ scrollTop: 0, duration: 0 });
+  },
   onPullDownRefresh() { this.load(true).then(() => wx.stopPullDownRefresh()); },
   load(force) {
     if (!config.READY) { this.setData({ state: 'config' }); return Promise.resolve(); }
@@ -23,10 +38,11 @@ Page({
       const done = d.articles.filter(a => P.arts[a.id] && P.arts[a.id].overall != null).length;
       return { date: d.date, wd: d.date === t ? 'Today' : store.WD[new Date(y, m - 1, dd).getDay()].slice(0, 3), num: dd, mon: store.MON[m - 1], on: d.date === sel, dots: d.articles.map((a, i) => i < done) };
     });
+    const nmods = level.get().mods.length;
     const cards = day.articles.map((a, i) => {
       const r = P.arts[a.id], done = r && r.overall != null, steps = r ? Object.keys(r.done).length : 0;
       return { id: a.id, n: i + 1, topic: a.topic, title: a.title, color: util.topicColor(a.topic),
-        status: done ? `${store.starStr(r.stars)} ${r.overall}%` : steps ? `In progress · ${steps}/8` : `${util.words(a)} words · 6 questions · audio` };
+        status: done ? `${store.starStr(r.stars)} ${r.overall}%` : steps ? `In progress · ${steps}/${nmods}` : `${util.words(a)} words · ${a.questions.length} questions · audio` };
     });
     const arts = data.allArts(), due = store.dueIds(arts).length, enrolled = Object.keys(P.srs).length, rec = P.days[t], checked = !!(rec && rec.checked);
     const review = { enrolled, due, checked, streak: store.streak(), cal: store.calendar(), dayLabel: `${store.MON[+t.slice(5, 7) - 1]} ${+t.slice(8)}`,

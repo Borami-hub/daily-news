@@ -1,6 +1,8 @@
-<view class="wrap" wx:if="{{state === 'loading'}}"><view class="panel"><view class="h3">Loading today's stories…</view><view class="bar"><view class="fill" style="width:40%"></view></view></view></view>
+<page-meta page-style="{{lvStyle}}"></page-meta>
+<view class="lvl"><view class="seg"><view wx:for="{{levels}}" wx:key="id" class="sg {{item.on ? 'on' : ''}}" data-id="{{item.id}}" bindtap="pickLevel">{{item.label}}</view></view></view>
+<view class="wrap" wx:if="{{state === 'loading'}}"><view class="panel"><view class="h3">Loading today's {{lv === 'a2' ? 'texts' : 'stories'}}…</view><view class="bar"><view class="fill" style="width:40%"></view></view></view></view>
 <view class="wrap" wx:elif="{{state === 'config'}}"><view class="panel"><view class="h3">还没有连接云存储</view><view class="meta">请在 config.js 里填入 days/index.json 的 File ID。</view></view></view>
-<view class="wrap" wx:elif="{{state === 'error' || state === 'empty'}}"><view class="panel"><view class="h3">{{state === 'empty' ? 'No stories yet' : 'Could not load the stories'}}</view><view class="meta">Check your network, then try again.</view><view class="btn" bindtap="retry">Try again</view></view></view>
+<view class="wrap" wx:elif="{{state === 'error' || state === 'empty'}}"><view class="panel"><view class="h3">{{state === 'empty' ? 'Nothing here yet' : 'Could not load the texts'}}</view><view class="meta">Check your network, then try again.</view><view class="btn" bindtap="retry">Try again</view></view></view>
 
 <view class="wrap" wx:else>
   <scroll-view scroll-x class="dstrip" enhanced show-scrollbar="{{false}}" wx:if="{{strip.length > 1}}">

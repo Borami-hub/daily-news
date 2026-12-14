@@ -24,6 +24,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # GitHub Pages sites must stay under 1 GB: the web version only gets the last 30 days of audio
+      # (older audio stays in the repo and in WeChat Cloud).
+      - name: Keep only recent audio on the web
+        run: |
+          cutoff=$(date -u -d '30 days ago' +%Y-%m-%d)
+          for d in content/audio/*/ content/a2/audio/*/; do
+            [ -d "$d" ] || continue
+            day=$(basename "$d"); if [[ "$day" < "$cutoff" ]]; then rm -rf "$d"; fi
+          done
+          du -sh content
       - uses: actions/upload-pages-artifact@v3
         with:
           path: content

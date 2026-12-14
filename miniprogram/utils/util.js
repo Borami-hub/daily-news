@@ -1,8 +1,9 @@
 // Shared helpers: audio playback, text highlighting segments, shuffling, word count.
 const config = require('../config.js');
+const level = require('./level.js');
 
 const TOPIC = { Economy: '#b35c00', Nature: '#2f9e44', Animals: '#5c940d', Geography: '#1971c2', Space: '#3b5bdb', Environment: '#2b8a3e', Health: '#c2410c', Technology: '#7048e8', Society: '#0b7285', Culture: '#a61e4d', Science: '#0b7a75' };
-const topicColor = t => TOPIC[t] || '#0b7a75';
+const topicColor = t => TOPIC[t] || level.get().color;
 
 // Audio: each mp3 is downloaded from cloud storage with wx.cloud.downloadFile (the same way the lessons load,
 // so no domain whitelist is needed) and played from the local temp file. Files are cached for the session.

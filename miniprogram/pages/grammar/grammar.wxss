@@ -1,0 +1,7 @@
+.rule { font-size: 30rpx; line-height: 1.6; }
+.gtab { display: flex; flex-direction: column; gap: 8rpx; font-size: 28rpx; }
+.gr { display: flex; justify-content: space-between; gap: 24rpx; padding: 12rpx 20rpx; border-radius: 16rpx; background: var(--soft); }
+.b { font-weight: 700; }
+.gex { display: flex; gap: 16rpx; align-items: flex-start; padding-bottom: 16rpx; border-bottom: 2rpx solid var(--line); }
+.gt { font-size: 30rpx; line-height: 1.6; }
+.gm { font-weight: 800; color: var(--accent); background: var(--soft); border-radius: 6rpx; }

@@ -1,3 +1,4 @@
+<page-meta page-style="{{lvStyle}}"></page-meta>
 <view class="wrap" wx:if="{{ready}}">
   <view class="utabs">
     <view wx:for="{{tabs}}" wx:for-item="t" wx:key="i" class="utab {{t.on ? 'on' : ''}}" data-i="{{t.i}}" bindtap="tab"><text>{{t.label}}</text><text class="usub">{{t.sub}}</text></view>
