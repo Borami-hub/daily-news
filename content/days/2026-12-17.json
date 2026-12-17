@@ -1,0 +1,2537 @@
+{
+ "date": "2026-12-17",
+ "headline": "Secret Prices, Silent Beaches and an Island That Forgets: What Can We Really Know?",
+ "teaser": "Should a shop know how much you can afford? Must we act before we know what is killing the turtles? And can the biggest earthquake in history hide its own traces?",
+ "articles": [
+  {
+   "id": "n20261217-1",
+   "topic": "Economy",
+   "title": "Same Product, Different Price? New York City Bans \"Surveillance Pricing\"",
+   "dek": "A new law stops companies from using what they know about you to decide what you pay; will it make prices fairer or simply remove discounts?",
+   "sources": [
+    {
+     "name": "NYC Mayor's Office, 14 Dec 2026",
+     "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici"
+    },
+    {
+     "name": "Insurance Journal, 15 Dec 2026",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/15/895847.htm"
+    },
+    {
+     "name": "AOL, Dec 2026",
+     "url": "https://www.aol.com/articles/york-city-bans-surveillance-pricing-155120000.html"
+    },
+    {
+     "name": "GAICC (background on the Instacart tests)",
+     "url": "https://gaicc.org/blog/surveillance-pricing-instacart-ai-governance/"
+    }
+   ],
+   "paras": [
+    "Imagine two friends standing in the same supermarket aisle, each looking up the same box of cereal on a phone. One is offered it for four dollars; the other, for five. Neither knows that the other is seeing a different figure, and neither can find out why. Concern about situations like this has led New York City to outlaw \"surveillance pricing\", the practice of using personal information to decide how much an individual customer should pay. The measure officially became law on 12 December 2026, and penalties will begin one year later.",
+    "The term is easily confused with dynamic pricing, which is far more familiar. When a concert is about to sell out, or when rain sends everyone looking for a taxi, prices climb because demand has risen, and anyone who checks at that moment sees roughly the same figure. Surveillance pricing works differently. Instead of responding to the market, an algorithm examines the shopper: browsing history, the type of device being used, even signs of income. From such clues it attempts to infer the highest amount that a particular person would accept.",
+    "How widespread the practice is remains unclear. In 2025, staff at the Federal Trade Commission, which protects American consumers, reported that pricing consultants had worked with at least 250 companies. Later that year, an investigation by Consumer Reports and its partners asked about 400 volunteers to order identical groceries through the delivery service Instacart, and some prices diverged by as much as 23 percent. Instacart replied that these were random tests which used no personal data, and it soon ended them. The episode therefore proved little about surveillance, but it did reveal how little customers are able to see.",
+    "Under the new law, businesses may not combine algorithms and personal data to set individual prices. Each violation can cost up to 1,000 dollars, and because every affected customer or transaction counts separately, the total could mount quickly. Ordinary discounts are not threatened: genuine coupons, loyalty programmes and reductions for older people, teachers and members of the military all remain legal. Insurance and credit, where prices have long depended on individual risk, are exempt. Companies that offer personalised discounts must also explain, on request, which data they considered.",
+    "Supporters see the law as a matter of fairness. Mayor Zohran Mamdani argues that what New Yorkers pay should not depend on how much a corporation knows about them. Underlying this argument is an imbalance of information. A shopper at a traditional market can walk to the next stall and compare, whereas an online customer who is shown a single private price has nothing against which to judge it. If that becomes routine, trust in prices themselves may erode.",
+    "Business groups are less enthusiastic. The Business Council of New York accepts that personal data should not be used to raise prices, but it considers the law too broadly written and warns that it could eliminate discounts that help families with the cost of living. Uber, which denies using personalised pricing, maintains that small restaurants with limited marketing budgets would find it harder to reach customers, leaving large chains with an advantage. There is also a theoretical point: a seller able to identify customers with less money might charge them less, not more.",
+    "That last point complicates the debate, since society already accepts some unequal prices. Few people object when a student or a pensioner pays less to enter a museum. Such reductions, however, are public; their rules are known in advance, and anybody can judge whether they are reasonable. A secret price offers no such reassurance. What troubles many people, then, may be less the difference itself than the fact that it is concealed.",
+    "Whether the law succeeds will depend on enforcement. Only the city, not individual shoppers, can take action against offenders, and proving that an algorithm relied on personal data will demand considerable expertise. Meanwhile, the state governor must soon decide whether to approve a similar rule for the whole of New York State. The city is only the second in the United States, after Seattle, to introduce such a ban, so others will be watching closely. The underlying question reaches far beyond one city: as companies learn more and more about us, how much should a price tag be allowed to know?"
+   ],
+   "words": [
+    {
+     "w": "algorithm",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈælɡərɪðəm/",
+     "syl": [
+      "al",
+      "go",
+      "rithm"
+     ],
+     "def": "a set of rules that a computer follows to solve a problem or make a decision",
+     "ex": "The music app uses an algorithm to suggest songs you may like.",
+     "forms": [
+      {
+       "w": "algorithmic",
+       "pos": "adjective",
+       "ex": "Algorithmic decisions can be difficult to explain."
+      }
+     ]
+    },
+    {
+     "w": "infer",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪnˈfɜː/",
+     "syl": [
+      "in",
+      "fer"
+     ],
+     "def": "to form an opinion from evidence rather than from direct statements",
+     "ex": "From the wet umbrellas, we can infer that it is raining outside.",
+     "forms": [
+      {
+       "w": "inference",
+       "pos": "noun",
+       "ex": "Her inference was based on only two clues."
+      }
+     ]
+    },
+    {
+     "w": "diverge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/daɪˈvɜːdʒ/",
+     "syl": [
+      "di",
+      "verge"
+     ],
+     "def": "to become different or move in different directions",
+     "ex": "The twins' interests began to diverge when they started high school.",
+     "forms": [
+      {
+       "w": "divergence",
+       "pos": "noun",
+       "ex": "There is a wide divergence of opinion about homework."
+      },
+      {
+       "w": "divergent",
+       "pos": "adjective",
+       "ex": "The two reports reached divergent conclusions."
+      }
+     ]
+    },
+    {
+     "w": "violation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌvaɪəˈleɪʃən/",
+     "syl": [
+      "vi",
+      "o",
+      "la",
+      "tion"
+     ],
+     "def": "an action that breaks a law, rule or agreement",
+     "ex": "Using a phone during the exam is a serious violation of the rules.",
+     "forms": [
+      {
+       "w": "violate",
+       "pos": "verb",
+       "ex": "Drivers who violate this rule must pay a fine."
+      }
+     ]
+    },
+    {
+     "w": "transaction",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/trænˈzækʃən/",
+     "syl": [
+      "trans",
+      "ac",
+      "tion"
+     ],
+     "def": "an act of buying or selling something",
+     "ex": "The bank records every transaction on your card.",
+     "forms": []
+    },
+    {
+     "w": "exempt",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɪɡˈzempt/",
+     "syl": [
+      "ex",
+      "empt"
+     ],
+     "def": "not required to obey a rule or pay something that others must",
+     "ex": "Children under six are exempt from the entrance fee.",
+     "forms": [
+      {
+       "w": "exemption",
+       "pos": "noun",
+       "ex": "He was given an exemption from sports because of his injury."
+      }
+     ]
+    },
+    {
+     "w": "erode",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪˈrəʊd/",
+     "syl": [
+      "e",
+      "rode"
+     ],
+     "def": "to gradually weaken or destroy something, or be weakened bit by bit",
+     "ex": "Repeated broken promises erode public confidence.",
+     "forms": [
+      {
+       "w": "erosion",
+       "pos": "noun",
+       "ex": "The scandal caused an erosion of trust in the club."
+      }
+     ]
+    },
+    {
+     "w": "conceal",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kənˈsiːl/",
+     "syl": [
+      "con",
+      "ceal"
+     ],
+     "def": "to hide something or keep it secret",
+     "ex": "She tried to conceal her disappointment with a smile.",
+     "forms": [
+      {
+       "w": "concealment",
+       "pos": "noun",
+       "ex": "The concealment of the error made matters worse."
+      }
+     ]
+    },
+    {
+     "w": "enforcement",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪnˈfɔːsmənt/",
+     "syl": [
+      "en",
+      "force",
+      "ment"
+     ],
+     "def": "the act of making people obey a law or rule",
+     "ex": "Without strict enforcement, speed limits are often ignored.",
+     "forms": [
+      {
+       "w": "enforce",
+       "pos": "verb",
+       "ex": "Teachers enforce the uniform policy every morning."
+      },
+      {
+       "w": "enforceable",
+       "pos": "adjective",
+       "ex": "A rule that nobody can check is hardly enforceable."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Concern about situations like this has led New York City to outlaw \"surveillance pricing\", the practice of using personal information to decide how much an individual customer should pay.",
+     "kind": "Main idea",
+     "note": "This sentence gives both the news and a definition. TOEFL passages often define a key term right after introducing it."
+    },
+    {
+     "para": 2,
+     "text": "Instead of responding to the market, an algorithm examines the shopper: browsing history, the type of device being used, even signs of income.",
+     "kind": "Key details",
+     "note": "\"Instead of\" signals the contrast with dynamic pricing, a likely target for a factual question."
+    },
+    {
+     "para": 3,
+     "text": "The episode therefore proved little about surveillance, but it did reveal how little customers are able to see.",
+     "kind": "Interpretation",
+     "note": "The author separates what the evidence shows from what it does not show. Inference questions test exactly this."
+    },
+    {
+     "para": 5,
+     "text": "If that becomes routine, trust in prices themselves may erode.",
+     "kind": "Cause → effect",
+     "note": "\"If\" and \"may\" mark a possible result, not a fact that has already happened."
+    },
+    {
+     "para": 7,
+     "text": "What troubles many people, then, may be less the difference itself than the fact that it is concealed.",
+     "kind": "Author's view",
+     "note": "The structure \"less X than Y\" means that Y, the secrecy, is the more important cause of concern."
+    },
+    {
+     "para": 8,
+     "text": "Whether the law succeeds will depend on enforcement.",
+     "kind": "Topic sentence",
+     "note": "It tells you that the rest of the paragraph will discuss how the law can be put into practice."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"mount\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "be fixed in place",
+      "be made public",
+      "grow larger",
+      "move upstairs"
+     ],
+     "a": 2,
+     "why": "Because every customer or transaction counts separately, the fines add up, so the total becomes larger.",
+     "evidence": "the total could mount quickly",
+     "optWhy": [
+      "Wrong (another meaning of the word). You can mount a picture on a wall, but here the subject is \"the total\" of many fines, which is not attached to anything.",
+      "Wrong (plausible but not a meaning). Fines may well be announced, but the sentence explains that they are counted \"separately\", which is about size, not publicity.",
+      "Correct. \"every affected customer or transaction counts separately\" explains why the total grows larger quickly.",
+      "Wrong (another meaning of the word). \"Mount the stairs\" means go up them; a sum of money can only rise in amount."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Each violation can cost up to 1,000 dollars, and because every affected customer or transaction counts separately, the total could mount quickly.",
+       "hl": "counts separately, the total could mount"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "Paragraph 4, second sentence: \"the total could mount quickly\"."
+      },
+      {
+       "t": "Use the reason",
+       "x": "Each customer or transaction is counted separately, so many fines are added together."
+      },
+      {
+       "t": "Reject other meanings",
+       "x": "Fixing a picture and climbing stairs are real meanings of \"mount\", but neither can describe a total."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what distinguishes dynamic pricing from surveillance pricing?",
+     "opts": [
+      "It reacts to market demand, not to details about the buyer.",
+      "It applies to special events, not to everyday purchases.",
+      "It uses an algorithm to estimate what a shopper earns.",
+      "It keeps customers from noticing that prices have gone up."
+     ],
+     "a": 0,
+     "why": "Dynamic prices climb \"because demand has risen\", while surveillance pricing examines the individual shopper.",
+     "evidence": "prices climb because demand has risen",
+     "optWhy": [
+      "Correct. \"prices climb because demand has risen\" = it reacts to market demand; surveillance pricing \"examines the shopper\" instead.",
+      "Wrong (example turned into a rule). The concert is only one example; the paragraph also mentions taxis on a rainy day.",
+      "Wrong (detail swapped). Looking for \"signs of income\" belongs to surveillance pricing, not to dynamic pricing.",
+      "Wrong (not mentioned). The text says only that \"anyone who checks at that moment sees roughly the same figure\"; nothing is hidden."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "When a concert is about to sell out, or when rain sends everyone looking for a taxi, prices climb because demand has risen, and anyone who checks at that moment sees roughly the same figure.",
+       "hl": "prices climb because demand has risen"
+      },
+      {
+       "para": 2,
+       "text": "Instead of responding to the market, an algorithm examines the shopper: browsing history, the type of device being used, even signs of income.",
+       "hl": "examines the shopper"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the contrast",
+       "x": "\"Surveillance pricing works differently\" divides the paragraph into two halves."
+      },
+      {
+       "t": "Match each half",
+       "x": "First half: demand. Second half: information about the shopper."
+      },
+      {
+       "t": "Check the owner of each detail",
+       "x": "Income and algorithms come after the dividing sentence, so they describe surveillance pricing."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following are true of the new law EXCEPT:",
+     "opts": [
+      "Fines may be counted for each customer affected.",
+      "Teachers may continue to receive group reductions.",
+      "Insurance prices fall outside the rules it sets.",
+      "Firms need approval before they offer a discount."
+     ],
+     "a": 3,
+     "why": "The paragraph says that ordinary discounts remain legal. Firms must explain the data they used if asked, but they do not need approval.",
+     "evidence": "must also explain, on request, which data they considered",
+     "optWhy": [
+      "Wrong (true, so not the answer). \"every affected customer or transaction counts separately\".",
+      "Wrong (true, so not the answer). \"reductions for older people, teachers and members of the military all remain legal\".",
+      "Wrong (true, so not the answer). \"Insurance and credit ... are exempt\" means that the rules do not apply to them.",
+      "Correct. This is the false statement: firms must \"explain, on request, which data they considered\", which is not the same as asking for approval first."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Ordinary discounts are not threatened: genuine coupons, loyalty programmes and reductions for older people, teachers and members of the military all remain legal.",
+       "hl": "teachers and members of the military all remain legal"
+      },
+      {
+       "para": 4,
+       "text": "Insurance and credit, where prices have long depended on individual risk, are exempt.",
+       "hl": "are exempt"
+      },
+      {
+       "para": 4,
+       "text": "Companies that offer personalised discounts must also explain, on request, which data they considered.",
+       "hl": "explain, on request"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the question word",
+       "x": "EXCEPT means three options are true and you need the false one."
+      },
+      {
+       "t": "Tick off true statements",
+       "x": "Separate counting, teachers and insurance can each be matched to a phrase in the paragraph."
+      },
+      {
+       "t": "Test what is left",
+       "x": "\"On request\" means after a customer asks, so no approval in advance is required."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from paragraph 3 about the Instacart case?",
+     "opts": [
+      "Instacart had been studying how much its customers earned.",
+      "Price differences alone do not show that personal data was used.",
+      "The volunteers had been warned that prices were being tested.",
+      "Regulators forced the company to stop its price experiments."
+     ],
+     "a": 1,
+     "why": "Prices differed, yet the author says the case \"proved little about surveillance\", because the company described the tests as random.",
+     "evidence": "The episode therefore proved little about surveillance",
+     "optWhy": [
+      "Wrong (contradicts the company's statement). Instacart said the tests \"used no personal data\", and the author does not claim otherwise.",
+      "Correct. Prices \"diverged by as much as 23 percent\", yet the episode \"proved little about surveillance\" = different prices are not proof by themselves.",
+      "Wrong (not mentioned). The volunteers were asked \"to order identical groceries\"; nothing is said about a warning.",
+      "Wrong (cause invented). The text says only that Instacart \"soon ended them\"; the regulator appears in a separate sentence about an earlier report."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Instacart replied that these were random tests which used no personal data, and it soon ended them.",
+       "hl": "random tests which used no personal data"
+      },
+      {
+       "para": 3,
+       "text": "The episode therefore proved little about surveillance, but it did reveal how little customers are able to see.",
+       "hl": "proved little about surveillance"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the conclusion",
+       "x": "\"Therefore\" in the last sentence introduces the author's own conclusion."
+      },
+      {
+       "t": "Join two facts",
+       "x": "Prices differed, but the case proved little: so a difference is not enough as evidence."
+      },
+      {
+       "t": "Avoid adding a story",
+       "x": "Forced by regulators or warned in advance may sound likely, but neither is in the text."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 7,
+     "q": "Why does the author mention museum prices for students and pensioners?",
+     "opts": [
+      "To suggest that museums should be covered by the new law",
+      "To show how secret discounts can benefit poorer people",
+      "To argue that age is a poor basis for setting prices",
+      "To point out that unequal prices can be widely accepted"
+     ],
+     "a": 3,
+     "why": "The example supports the sentence before it: society already accepts some unequal prices, as long as the rules are public.",
+     "evidence": "society already accepts some unequal prices",
+     "optWhy": [
+      "Wrong (goes beyond the text). The author never proposes adding museums to the law.",
+      "Wrong (opposite detail). These reductions \"are public\"; the author contrasts them with a secret price.",
+      "Wrong (contradicts the text). \"Few people object\" to such reductions, so the example is not a criticism.",
+      "Correct. \"society already accepts some unequal prices\" and \"Few people object\" = unequal prices can be widely accepted."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "That last point complicates the debate, since society already accepts some unequal prices.",
+       "hl": "society already accepts some unequal prices"
+      },
+      {
+       "para": 7,
+       "text": "Few people object when a student or a pensioner pays less to enter a museum.",
+       "hl": "Few people object"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Look one sentence back",
+       "x": "An example usually supports the claim just before it."
+      },
+      {
+       "t": "Name the claim",
+       "x": "The claim is that society accepts some unequal prices."
+      },
+      {
+       "t": "Notice the contrast later",
+       "x": "\"However\" introduces the difference: museum rules are public, but the secret price is not."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Unlike market shoppers, online customers given a private price cannot tell whether it is fair.",
+      "Market shoppers compare prices with care because prices online are usually higher.",
+      "Online customers who are shown private prices rarely want to compare several stalls.",
+      "Neither market shoppers nor online customers can judge a price without visiting sellers."
+     ],
+     "a": 0,
+     "why": "The sentence contrasts market shoppers, who can compare, with online customers, who have nothing to compare a private price with.",
+     "evidence": "has nothing against which to judge it",
+     "optWhy": [
+      "Correct. \"can walk to the next stall and compare, whereas\" = unlike market shoppers; \"has nothing against which to judge it\" = cannot tell whether it is fair.",
+      "Wrong (reason invented). The sentence says nothing about which prices are higher.",
+      "Wrong (meaning changed). Online customers are unable to compare; the sentence does not say that they do not want to.",
+      "Wrong (contrast removed). \"whereas\" separates the two groups; market shoppers can compare."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "A shopper at a traditional market can walk to the next stall and compare, whereas an online customer who is shown a single private price has nothing against which to judge it.",
+       "hl": "whereas an online customer who is shown a single private price has nothing"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the hinge",
+       "x": "\"Whereas\" divides the sentence into two opposite situations."
+      },
+      {
+       "t": "Keep both halves",
+       "x": "One group can compare; the other cannot."
+      },
+      {
+       "t": "Check for changes",
+       "x": "Reject options that add a reason, change \"cannot\" to \"do not want to\", or make the groups the same."
+      }
+     ],
+     "highlight": "A shopper at a traditional market can walk to the next stall and compare, whereas an online customer who is shown a single private price has nothing against which to judge it."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261217-1-k1",
+     "tag": "The law",
+     "fact": "New York City's ban on surveillance pricing became law on 12 December 2026; penalties begin a year later.",
+     "q": "When do penalties start?",
+     "opts": [
+      "One year after it became law",
+      "On the day it became law",
+      "They have already started"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261217-1-k2",
+     "tag": "Two kinds of pricing",
+     "fact": "Dynamic pricing follows demand; surveillance pricing uses information about the individual shopper.",
+     "q": "Which type looks at your browsing history?",
+     "opts": [
+      "Dynamic pricing",
+      "Surveillance pricing",
+      "Neither type"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261217-1-k3",
+     "tag": "Limited evidence",
+     "fact": "In a 2025 test, some identical groceries differed by up to 23 percent, but Instacart said no personal data was used.",
+     "q": "What did the Instacart case clearly show?",
+     "opts": [
+      "That shoppers were being spied on",
+      "That all groceries were overpriced",
+      "That shoppers can see very little"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261217-1-k4",
+     "tag": "The debate",
+     "fact": "Supporters stress fairness, while business groups fear that useful discounts will disappear.",
+     "q": "What do business groups fear?",
+     "opts": [
+      "Losing discounts that help families",
+      "Losing the right to sell online",
+      "Having to raise staff wages"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261217-1-k5",
+     "tag": "Openness",
+     "fact": "Public discounts such as student tickets are widely accepted because their rules are known in advance.",
+     "q": "Why do people accept student tickets?",
+     "opts": [
+      "They are very rare",
+      "Their rules are public",
+      "They are set by algorithms"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Surveillance pricing",
+    "question": "Should companies be allowed to set a different price for each person?",
+    "branches": [
+     {
+      "title": "What it is",
+      "paras": "1–2",
+      "blanks": [
+       "uses personal data to set prices",
+       "different from demand-based pricing"
+      ],
+      "kps": [
+       "n20261217-1-k1",
+       "n20261217-1-k2"
+      ]
+     },
+     {
+      "title": "Evidence and law",
+      "paras": "3–4",
+      "blanks": [
+       "identical groceries, different prices",
+       "fines of up to 1,000 dollars"
+      ],
+      "kps": [
+       "n20261217-1-k3"
+      ]
+     },
+     {
+      "title": "Two sides",
+      "paras": "5–6",
+      "blanks": [
+       "fairness and trust in prices",
+       "fear of losing useful discounts"
+      ],
+      "kps": [
+       "n20261217-1-k4"
+      ]
+     },
+     {
+      "title": "Deeper questions",
+      "paras": "7–8",
+      "blanks": [
+       "public rules versus secret prices",
+       "enforcement needs technical expertise"
+      ],
+      "kps": [
+       "n20261217-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "shoppers suing companies in court themselves",
+     "a limit on concert ticket prices"
+    ]
+   },
+   "summary": {
+    "intro": "New York City has banned surveillance pricing, and the decision has divided opinion.",
+    "model": "New York City has banned prices based on personal data because supporters believe they are unfair and secret. However, businesses fear losing useful discounts, and the law will work only if the city can enforce it.",
+    "options": [
+     {
+      "t": "Surveillance pricing uses information about individual shoppers, and New York City has now made it illegal.",
+      "ok": true,
+      "why": "Main idea: paragraphs 1 and 2 define the practice and report the ban.",
+      "type": "main",
+      "para": 1,
+      "evidence": "the practice of using personal information to decide how much an individual customer should pay"
+     },
+     {
+      "t": "About 400 volunteers ordered the same groceries through one delivery service.",
+      "ok": false,
+      "why": "Minor detail: it describes the method of one investigation.",
+      "type": "detail",
+      "para": 3,
+      "evidence": "asked about 400 volunteers to order identical groceries"
+     },
+     {
+      "t": "Supporters say the law protects fairness, whereas business groups worry about losing discounts and small firms' opportunities.",
+      "ok": true,
+      "why": "Main idea: paragraphs 5 and 6 present the two sides.",
+      "type": "main",
+      "para": 6,
+      "evidence": "warns that it could eliminate discounts that help families with the cost of living"
+     },
+     {
+      "t": "Individual shoppers will be able to take companies to court for breaking the law.",
+      "ok": false,
+      "why": "Contradiction: only the city can take action.",
+      "type": "contra",
+      "para": 8,
+      "evidence": "Only the city, not individual shoppers, can take action against offenders"
+     },
+     {
+      "t": "Secrecy may matter more than unequal prices, and the law will depend on effective enforcement.",
+      "ok": true,
+      "why": "Main idea: paragraphs 7 and 8 develop this conclusion.",
+      "type": "main",
+      "para": 7,
+      "evidence": "may be less the difference itself than the fact that it is concealed"
+     },
+     {
+      "t": "Most New Yorkers have stopped shopping online because of unfair prices.",
+      "ok": false,
+      "why": "Not mentioned: the passage gives no information about changes in shopping habits.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think it is acceptable for a company to charge customers different prices for the same product. Others think everyone should pay the same. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "State your view, give two reasons (for example, fairness and helping people with less money), and use one example such as a student ticket.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Online companies know a great deal about their customers. Some governments now want to stop them from using this information to set prices. Nina says personal prices should be banned because customers cannot tell whether they are being treated fairly. Omar says a ban goes too far, since personal offers can help people save money. In your view, should companies be allowed to use personal data when they set prices? Give reasons and examples.",
+    "steps": [
+     "State your position clearly in one sentence.",
+     "Respond to Nina or Omar by name and say why you agree or disagree.",
+     "Add a new reason or an example of your own, such as a rule that keeps discounts open to all.",
+     "Admit one limit of your view, then finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "n20261217-2",
+   "topic": "Animals",
+   "title": "188 Dead Sea Turtles and No Clear Cause: A Mystery in the Philippines",
+   "dek": "Turtles are washing up dead in record numbers and scientists do not yet know why; should people act before the evidence is complete?",
+   "sources": [
+    {
+     "name": "Philippine Daily Inquirer, 17 Dec 2026",
+     "url": "https://newsinfo.inquirer.net/2358909/fishing-activities-eyed-in-sea-turtle-deaths"
+    },
+    {
+     "name": "Xinhua, 16 Dec 2026",
+     "url": "https://english.news.cn/asiapacific/20261216/3c5b8ec69b8a491a9e4043ce5e09a304/c.html"
+    },
+    {
+     "name": "Nature World News, 16 Dec 2026",
+     "url": "https://www.natureworldnews.com/articles/74547/20261216/romblon-sea-turtle-deaths-reach-159-investigators-wait-lab-results-carcasses-wash-masbate.htm"
+    },
+    {
+     "name": "AFP via Malay Mail, 14 Dec 2026",
+     "url": "https://www.malaymail.com/news/world/2026/12/14/toxins-nets-or-dynamite-over-85-sea-turtles-wash-up-dead-on-philippine-beaches-in-record-die-off/247151"
+    }
+   ],
+   "paras": [
+    "Since late November, people in Romblon, an island province in the central Philippines, have been finding dead sea turtles on their beaches. At first there were only a few; soon there were dozens. By the evening of 16 December, a special task force had counted 188 carcasses, 145 of them green sea turtles. Environment officials describe the event as the largest of its kind that they have recorded. What nobody can yet say with confidence is why it is happening.",
+    "The loss matters far beyond the animals themselves. Green turtles graze on seagrass, keeping underwater meadows healthy, while hawksbill turtles feed on sponges that might otherwise smother coral reefs. Animals like these, whose influence on an ecosystem is greater than their numbers would suggest, are often called keystone species. Sea turtles also grow up slowly, and many do not reproduce until they are decades old, so a population that loses a large number of adults cannot recover quickly. The hawksbill, several of which were found among the dead, is already listed as critically endangered.",
+    "Investigators have started to examine the bodies. Of the first twelve turtles studied, two that were in good condition seemed healthy and had no external injuries. Others had heavy bruising on their shells, and some had froth in their airways, which Dr Rizza Salinas of the environment department called \"suggestive of drowning\". Their stomachs were full, a sign that they had been feeding normally until shortly before they died. Nevertheless, she described the results as inconclusive, because the sample was small and many of the bodies had already begun to decompose.",
+    "Drowning may seem an unlikely fate for an animal that spends its life at sea. Turtles, however, breathe air, and one that is trapped in a net cannot rise to the surface. For the moment, the task force rates contact with fishing gear as the most probable explanation. Toxins produced by sudden growths of algae, and pollution, possibly connected with mining, are considered less likely but still plausible. Officials stress that this ranking merely guides the investigation; it is not a verdict.",
+    "One further clue complicates the picture. Computer simulations of ocean currents suggest that some of the turtles may have died elsewhere and drifted to Romblon. If so, local fishing crews could be blamed for deaths that occurred in distant waters, and the search for answers would have to cover a much wider area. Laboratory tests for poisons, meanwhile, may take up to two weeks.",
+    "Should the authorities act before the results arrive? One view is that they must. Supporters of what is known as the precautionary principle argue that when harm is serious and possibly irreversible, waiting for certainty can be the costliest choice of all. Temporary limits on certain nets, for instance, could be lifted if fishing turned out to be innocent, whereas dead turtles cannot be brought back. From this perspective, a short period of inconvenience is a small price to pay.",
+    "Fishing communities might well see the matter differently. In many coastal villages the daily catch pays for food and school expenses, and a ban based on suspicion could punish families who have done nothing wrong. A hasty measure aimed at the wrong target might also create a false sense of security: if a toxin were responsible, empty nets would not save a single turtle. Recent history offers a warning. In 2023, officials looked into ten turtle deaths in the same area and suspected that fishermen using dynamite were to blame, but they never established the cause.",
+    "These positions are not necessarily incompatible. Extra patrols, training in how to free trapped animals and short restrictions in the worst-affected waters would cost far less than a total ban, and evidence could be collected at the same time. There has been at least one hopeful moment: a live turtle was rescued and placed under observation. The mystery of Romblon is a reminder that science often advances by ruling out wrong answers one at a time, and that public decisions frequently have to be made while the evidence is still incomplete."
+   ],
+   "words": [
+    {
+     "w": "carcass",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈkɑːkəs/",
+     "syl": [
+      "car",
+      "cass"
+     ],
+     "def": "the dead body of an animal",
+     "ex": "Vultures gathered around the carcass of a zebra.",
+     "forms": []
+    },
+    {
+     "w": "smother",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈsmʌðə/",
+     "syl": [
+      "smoth",
+      "er"
+     ],
+     "def": "to cover something completely so that it cannot breathe or grow",
+     "ex": "Fast-growing weeds can smother young plants.",
+     "forms": []
+    },
+    {
+     "w": "decompose",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˌdiːkəmˈpəʊz/",
+     "syl": [
+      "de",
+      "com",
+      "pose"
+     ],
+     "def": "to be slowly broken down by natural processes after death",
+     "ex": "Fallen leaves decompose and make the soil richer.",
+     "forms": [
+      {
+       "w": "decomposition",
+       "pos": "noun",
+       "ex": "Warm weather speeds up decomposition."
+      }
+     ]
+    },
+    {
+     "w": "toxin",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈtɒksɪn/",
+     "syl": [
+      "tox",
+      "in"
+     ],
+     "def": "a poisonous substance, especially one produced by a living thing",
+     "ex": "Some mushrooms contain a toxin that damages the liver.",
+     "forms": [
+      {
+       "w": "toxic",
+       "pos": "adjective",
+       "ex": "Toxic smoke forced people to leave the building."
+      },
+      {
+       "w": "toxicity",
+       "pos": "noun",
+       "ex": "Scientists tested the toxicity of the new paint."
+      }
+     ]
+    },
+    {
+     "w": "inconclusive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌɪnkənˈkluːsɪv/",
+     "syl": [
+      "in",
+      "con",
+      "clu",
+      "sive"
+     ],
+     "def": "not leading to a definite result or decision",
+     "ex": "The first test was inconclusive, so the doctor ordered another.",
+     "forms": [
+      {
+       "w": "conclusive",
+       "pos": "adjective",
+       "ex": "There is no conclusive proof that the letter is real."
+      },
+      {
+       "w": "conclude",
+       "pos": "verb",
+       "ex": "The judges conclude that both teams played fairly."
+      }
+     ]
+    },
+    {
+     "w": "plausible",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈplɔːzəbəl/",
+     "syl": [
+      "plau",
+      "si",
+      "ble"
+     ],
+     "def": "seeming reasonable and likely to be true",
+     "ex": "Traffic is a plausible excuse for being late.",
+     "forms": [
+      {
+       "w": "implausible",
+       "pos": "adjective",
+       "ex": "His story about the missing homework was highly implausible."
+      },
+      {
+       "w": "plausibly",
+       "pos": "adverb",
+       "ex": "She could plausibly win the race this year."
+      }
+     ]
+    },
+    {
+     "w": "verdict",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈvɜːdɪkt/",
+     "syl": [
+      "ver",
+      "dict"
+     ],
+     "def": "a final decision or judgement, originally one made in a court",
+     "ex": "The jury took three days to reach a verdict.",
+     "forms": []
+    },
+    {
+     "w": "irreversible",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌɪrɪˈvɜːsəbəl/",
+     "syl": [
+      "ir",
+      "re",
+      "vers",
+      "i",
+      "ble"
+     ],
+     "def": "impossible to change back to an earlier state",
+     "ex": "Too much sun can cause irreversible damage to the skin.",
+     "forms": [
+      {
+       "w": "reverse",
+       "pos": "verb",
+       "ex": "The school may reverse its decision next week."
+      },
+      {
+       "w": "irreversibly",
+       "pos": "adverb",
+       "ex": "The painting was irreversibly damaged by water."
+      }
+     ]
+    },
+    {
+     "w": "hasty",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈheɪsti/",
+     "syl": [
+      "has",
+      "ty"
+     ],
+     "def": "done too quickly and without enough thought",
+     "ex": "Do not make a hasty decision about your future course.",
+     "forms": [
+      {
+       "w": "hastily",
+       "pos": "adverb",
+       "ex": "He hastily wrote his name at the top of the paper."
+      },
+      {
+       "w": "haste",
+       "pos": "noun",
+       "ex": "In her haste, she forgot her passport."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "What nobody can yet say with confidence is why it is happening.",
+     "kind": "Main idea",
+     "note": "The introduction ends with the open question that the rest of the passage explores."
+    },
+    {
+     "para": 2,
+     "text": "The loss matters far beyond the animals themselves.",
+     "kind": "Topic sentence",
+     "note": "Expect reasons to follow: the paragraph explains why these turtles are important to whole ecosystems."
+    },
+    {
+     "para": 4,
+     "text": "Officials stress that this ranking merely guides the investigation; it is not a verdict.",
+     "kind": "Hedging",
+     "note": "\"Merely\" and \"not a verdict\" warn you not to treat the leading theory as a proven fact."
+    },
+    {
+     "para": 5,
+     "text": "If so, local fishing crews could be blamed for deaths that occurred in distant waters, and the search for answers would have to cover a much wider area.",
+     "kind": "Cause → effect",
+     "note": "\"If so\" refers back to the drifting turtles; two possible results follow."
+    },
+    {
+     "para": 6,
+     "text": "Supporters of what is known as the precautionary principle argue that when harm is serious and possibly irreversible, waiting for certainty can be the costliest choice of all.",
+     "kind": "Critical thinking",
+     "note": "This is the key argument on one side. Notice that it is presented as the supporters' view, not the author's."
+    },
+    {
+     "para": 8,
+     "text": "These positions are not necessarily incompatible.",
+     "kind": "Author's view",
+     "note": "The author moves from two opposite views to a middle way, a common pattern in final paragraphs."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Factual information",
+     "para": 4,
+     "q": "According to paragraph 4, how does the task force regard pollution as an explanation?",
+     "opts": [
+      "It has been ruled out by early tests on the bodies.",
+      "It remains possible but is not the leading theory.",
+      "It is the likeliest cause because of mining nearby.",
+      "It is a concern only where algae have also grown."
+     ],
+     "a": 1,
+     "why": "Pollution is \"less likely but still plausible\", while fishing gear is \"the most probable explanation\".",
+     "evidence": "are considered less likely but still plausible",
+     "optWhy": [
+      "Wrong (contradicts the text). \"still plausible\" means that pollution has not been ruled out.",
+      "Correct. \"less likely but still plausible\" = possible, but not the leading theory, which is fishing gear.",
+      "Wrong (detail swapped). \"the most probable explanation\" is contact with fishing gear; mining is only \"possibly\" connected with pollution.",
+      "Wrong (two causes mixed). Algae and pollution are listed as two separate possibilities."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "For the moment, the task force rates contact with fishing gear as the most probable explanation.",
+       "hl": "the most probable explanation"
+      },
+      {
+       "para": 4,
+       "text": "Toxins produced by sudden growths of algae, and pollution, possibly connected with mining, are considered less likely but still plausible.",
+       "hl": "less likely but still plausible"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key word",
+       "x": "\"Pollution\" appears in the fourth sentence of the paragraph."
+      },
+      {
+       "t": "Read the whole judgement",
+       "x": "It has two parts: less likely, but still plausible."
+      },
+      {
+       "t": "Check the ranking",
+       "x": "Fishing gear is first, so pollution cannot be the likeliest cause."
+      }
+     ]
+    },
+    {
+     "type": "Vocabulary",
+     "para": 7,
+     "q": "The word \"established\" in paragraph 7 is closest in meaning to",
+     "opts": [
+      "set up formally",
+      "explained politely",
+      "made permanent",
+      "found for certain"
+     ],
+     "a": 3,
+     "why": "Officials had a suspicion about dynamite but never discovered with certainty what killed the turtles.",
+     "evidence": "but they never established the cause",
+     "optWhy": [
+      "Wrong (another meaning of the word). A company or school can be established, but a cause of death is not set up by officials.",
+      "Wrong (plausible but not a meaning). Nothing in the sentence is about how officials spoke.",
+      "Wrong (another meaning of the word). \"Established\" can describe something lasting, but a cause is not made to last.",
+      "Correct. Officials only \"suspected\" dynamite; \"never established the cause\" = never found it for certain."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "In 2023, officials looked into ten turtle deaths in the same area and suspected that fishermen using dynamite were to blame, but they never established the cause.",
+       "hl": "suspected that fishermen using dynamite were to blame, but they never established"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the contrast",
+       "x": "\"Suspected ..., but they never established\" sets a guess against something stronger."
+      },
+      {
+       "t": "Replace the word",
+       "x": "Try \"found the cause for certain\": the sentence still makes sense."
+      },
+      {
+       "t": "Reject other meanings",
+       "x": "\"Set up\" and \"made permanent\" fit organisations or traditions, not causes."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from the fact that the turtles' stomachs were full?",
+     "opts": [
+      "They had swallowed food containing a harmful chemical.",
+      "They had recently left an area where food was scarce.",
+      "They had probably not been ill for a long time.",
+      "They had all been hunting the same kind of prey."
+     ],
+     "a": 2,
+     "why": "A full stomach shows normal feeding \"until shortly before they died\", so a long illness is unlikely.",
+     "evidence": "they had been feeding normally until shortly before they died",
+     "optWhy": [
+      "Wrong (not supported). Poisons are still being tested for; the paragraph does not link the food with a chemical.",
+      "Wrong (not mentioned). Nothing is said about where the turtles had been or how much food was there.",
+      "Correct. \"feeding normally until shortly before they died\" suggests that they had not been weak or ill for long.",
+      "Wrong (too specific). The paragraph says the stomachs were full, not that the contents were the same."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Their stomachs were full, a sign that they had been feeding normally until shortly before they died.",
+       "hl": "feeding normally until shortly before they died"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the clue",
+       "x": "\"A sign that\" introduces what the full stomachs mean."
+      },
+      {
+       "t": "Take one small step",
+       "x": "An animal that has been ill for weeks usually eats little, so normal feeding points to a sudden death."
+      },
+      {
+       "t": "Do not jump further",
+       "x": "Chemicals, travel and shared prey all need information that the paragraph does not give."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 4,
+     "q": "Why does the author point out that turtles breathe air?",
+     "opts": [
+      "To explain how a sea animal could drown",
+      "To prove that the turtles died in nets",
+      "To show why turtles come onto beaches",
+      "To contrast turtles with other reptiles"
+     ],
+     "a": 0,
+     "why": "The author first says drowning seems \"unlikely\" for a sea animal and then removes the reader's doubt.",
+     "evidence": "one that is trapped in a net cannot rise to the surface",
+     "optWhy": [
+      "Correct. \"Drowning may seem an unlikely fate ... Turtles, however, breathe air\" = the fact explains how they could drown.",
+      "Wrong (too extreme). Nets are only \"the most probable explanation\" and \"not a verdict\", so nothing is proved.",
+      "Wrong (true idea, not in the text). The paragraph does not discuss why living turtles visit beaches.",
+      "Wrong (not mentioned). No other reptiles are compared with turtles."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Drowning may seem an unlikely fate for an animal that spends its life at sea.",
+       "hl": "may seem an unlikely fate"
+      },
+      {
+       "para": 4,
+       "text": "Turtles, however, breathe air, and one that is trapped in a net cannot rise to the surface.",
+       "hl": "breathe air"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the sentence before",
+       "x": "It raises a doubt: how can a sea animal drown?"
+      },
+      {
+       "t": "Notice \"however\"",
+       "x": "The fact about breathing air answers that doubt."
+      },
+      {
+       "t": "Watch strong verbs",
+       "x": "\"Prove\" is much stronger than \"most probable\", so it cannot be right."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Limits on nets should be lifted once the number of dead turtles stops rising.",
+      "Fishing limits can be undone if they prove unnecessary, but lost turtles are gone for good.",
+      "If fishing is innocent, then limits on nets will do nothing to bring the turtles back.",
+      "Certain nets may be used again later, as long as fishing crews can show they are innocent."
+     ],
+     "a": 1,
+     "why": "The sentence contrasts something that can be reversed (limits) with something that cannot (death).",
+     "evidence": "whereas dead turtles cannot be brought back",
+     "optWhy": [
+      "Wrong (condition changed). The limits could be lifted if fishing is shown to be innocent, not when the number stops rising.",
+      "Correct. \"could be lifted if fishing turned out to be innocent\" = can be undone if unnecessary; \"cannot be brought back\" = gone for good.",
+      "Wrong (logic changed). The sentence contrasts two things with \"whereas\"; it does not say that the limits are useless.",
+      "Wrong (contrast missing, burden added). Nothing says that crews must prove their innocence, and the turtles have disappeared from the sentence."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Temporary limits on certain nets, for instance, could be lifted if fishing turned out to be innocent, whereas dead turtles cannot be brought back.",
+       "hl": "whereas dead turtles cannot be brought back"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the hinge",
+       "x": "\"Whereas\" sets limits that can be removed against deaths that cannot."
+      },
+      {
+       "t": "Keep the condition",
+       "x": "The limits end \"if fishing turned out to be innocent\"."
+      },
+      {
+       "t": "Look for both halves",
+       "x": "Only one option keeps the condition and the permanent loss without adding anything."
+      }
+     ],
+     "highlight": "Temporary limits on certain nets, for instance, could be lifted if fishing turned out to be innocent, whereas dead turtles cannot be brought back."
+    },
+    {
+     "type": "Negative factual information",
+     "para": 7,
+     "q": "In paragraph 7, all of the following are given as arguments against a quick ban EXCEPT:",
+     "opts": [
+      "Families depend on what they catch each day.",
+      "The real danger to turtles might go unnoticed.",
+      "A similar ban failed to protect turtles in 2023.",
+      "People might be penalised without being at fault."
+     ],
+     "a": 2,
+     "why": "In 2023 officials investigated ten deaths and never found the cause. No ban is mentioned.",
+     "evidence": "officials looked into ten turtle deaths in the same area",
+     "optWhy": [
+      "Wrong (stated, so not the answer). \"the daily catch pays for food and school expenses\".",
+      "Wrong (stated, so not the answer). \"a false sense of security: if a toxin were responsible, empty nets would not save a single turtle\".",
+      "Correct. This is not in the text: in 2023 officials \"looked into\" deaths, but no ban is mentioned.",
+      "Wrong (stated, so not the answer). \"could punish families who have done nothing wrong\"."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "In many coastal villages the daily catch pays for food and school expenses, and a ban based on suspicion could punish families who have done nothing wrong.",
+       "hl": "the daily catch pays for food and school expenses"
+      },
+      {
+       "para": 7,
+       "text": "A hasty measure aimed at the wrong target might also create a false sense of security: if a toxin were responsible, empty nets would not save a single turtle.",
+       "hl": "a false sense of security"
+      },
+      {
+       "para": 7,
+       "text": "In 2023, officials looked into ten turtle deaths in the same area and suspected that fishermen using dynamite were to blame, but they never established the cause.",
+       "hl": "looked into ten turtle deaths"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the question word",
+       "x": "EXCEPT means you need the argument that the paragraph does not give."
+      },
+      {
+       "t": "Tick off the three",
+       "x": "Income, a hidden danger and unfair punishment each match a phrase."
+      },
+      {
+       "t": "Check the date",
+       "x": "The year 2023 is in the text, but it belongs to an investigation, not to a ban."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261217-2-k1",
+     "tag": "The event",
+     "fact": "By 16 December 2026, 188 dead sea turtles had been counted in Romblon, most of them green turtles.",
+     "q": "Which kind of turtle died most?",
+     "opts": [
+      "Hawksbill turtles",
+      "Green turtles",
+      "The kinds are unknown"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261217-2-k2",
+     "tag": "Keystone species",
+     "fact": "Sea turtles influence their ecosystem more than their numbers suggest, by eating seagrass or sponges.",
+     "q": "What is a keystone species?",
+     "opts": [
+      "One with an unusually large influence",
+      "One with an unusually large population",
+      "One with an unusually hard shell"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261217-2-k3",
+     "tag": "Leading theory",
+     "fact": "Contact with fishing gear is rated the most probable cause, but nothing has been proved.",
+     "q": "How certain is the fishing-gear theory?",
+     "opts": [
+      "It has been proved",
+      "It has been rejected",
+      "It is probable, not proved"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261217-2-k4",
+     "tag": "Precautionary principle",
+     "fact": "The precautionary principle says it can be right to act before the evidence is complete if the harm is serious.",
+     "q": "When does the principle support action?",
+     "opts": [
+      "Only after full proof",
+      "Before full proof, if harm is serious",
+      "Only when action costs nothing"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261217-2-k5",
+     "tag": "The other side",
+     "fact": "A ban aimed at the wrong cause could hurt fishing families without saving any turtles.",
+     "q": "Why might a quick ban fail?",
+     "opts": [
+      "It could target the wrong cause",
+      "It would be ignored by scientists",
+      "It would attract more turtles"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Turtle mystery",
+    "question": "Why are so many turtles dying, and should people act before they know?",
+    "branches": [
+     {
+      "title": "The event",
+      "paras": "1–2",
+      "blanks": [
+       "188 dead turtles counted",
+       "important for seagrass and coral"
+      ],
+      "kps": [
+       "n20261217-2-k1",
+       "n20261217-2-k2"
+      ]
+     },
+     {
+      "title": "The clues",
+      "paras": "3–5",
+      "blanks": [
+       "signs that suggest drowning",
+       "some bodies may have drifted"
+      ],
+      "kps": [
+       "n20261217-2-k3"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "6–7",
+      "blanks": [
+       "act early to prevent permanent loss",
+       "avoid punishing innocent families"
+      ],
+      "kps": [
+       "n20261217-2-k4",
+       "n20261217-2-k5"
+      ]
+     },
+     {
+      "title": "A middle way",
+      "paras": "8",
+      "blanks": [
+       "patrols and short local limits"
+      ],
+      "kps": [
+       "n20261217-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a disease spreading from other islands",
+     "laboratory proof that nets are responsible"
+    ]
+   },
+   "summary": {
+    "intro": "A record number of sea turtles have died in one Philippine province, and the cause is still unknown.",
+    "model": "Many sea turtles have died in Romblon, and fishing gear is the leading but unproved explanation. Some people want immediate protection because the losses are permanent, while others fear that hasty bans would harm innocent families.",
+    "options": [
+     {
+      "t": "Sea turtles, which are vital to marine ecosystems, have died in record numbers in Romblon.",
+      "ok": true,
+      "why": "Main idea: paragraphs 1 and 2 present the event and why it matters.",
+      "type": "main",
+      "para": 1,
+      "evidence": "the largest of its kind that they have recorded"
+     },
+     {
+      "t": "Investigators have proved that the turtles were killed by fishing nets.",
+      "ok": false,
+      "why": "Contradiction: fishing gear is only the most probable explanation.",
+      "type": "contra",
+      "para": 4,
+      "evidence": "it is not a verdict"
+     },
+     {
+      "t": "Early evidence points towards fishing gear, but the results are inconclusive and some bodies may have drifted.",
+      "ok": true,
+      "why": "Main idea: paragraphs 3 to 5 weigh the evidence.",
+      "type": "main",
+      "para": 3,
+      "evidence": "she described the results as inconclusive"
+     },
+     {
+      "t": "Laboratory tests for poisons may take up to two weeks.",
+      "ok": false,
+      "why": "Minor detail: it only tells you about timing.",
+      "type": "detail",
+      "para": 5,
+      "evidence": "may take up to two weeks"
+     },
+     {
+      "t": "Tourists have been asked to stay away from the beaches of Romblon.",
+      "ok": false,
+      "why": "Not mentioned: the passage says nothing about tourists.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "People disagree on whether to act before the cause is known, though limited measures could satisfy both sides.",
+      "ok": true,
+      "why": "Main idea: paragraphs 6 to 8 discuss what should be done.",
+      "type": "main",
+      "para": 8,
+      "evidence": "These positions are not necessarily incompatible."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Do you agree or disagree with the following statement? Governments should protect animals even when this makes life harder for some local people. Use details and examples to support your answer.",
+    "hint": "State your view, give two reasons (for example, permanent loss and fair support for families), and suggest a compromise.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Sometimes an environmental problem appears before scientists understand its cause. Lina says governments should act at once, because damage to nature is often permanent. Marco says they should wait for clear evidence, since a mistaken rule can harm people and solve nothing. In your view, should governments act before the evidence is complete? Give reasons and examples.",
+    "steps": [
+     "State your position clearly in one sentence.",
+     "Respond to Lina or Marco by name and say why you agree or disagree.",
+     "Add a new reason or an example of your own, such as a temporary measure with an end date.",
+     "Admit one limit of your view, then finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_sarah"
+  },
+  {
+   "id": "n20261217-3",
+   "topic": "Geography",
+   "title": "The Biggest Earthquake Ever Recorded Is Erasing Its Own Evidence",
+   "dek": "Two Chilean islands were lifted metres into the air in 1960, yet the proof is already fading; what else might the ground have forgotten?",
+   "sources": [
+    {
+     "name": "EurekAlert / Seismological Society of America, 15 Dec 2026",
+     "url": "https://www.eurekalert.org/news-releases/1156073"
+    },
+    {
+     "name": "Geology Page, 16 Dec 2026",
+     "url": "https://www.geologypage.com/2026/12/1960-chile-earthquake-fading-uplift-guafo-guamblin.html"
+    }
+   ],
+   "paras": [
+    "In May 1960, southern Chile was struck by the most powerful earthquake ever measured, with a magnitude of 9.5. It moved the land so violently that two remote islands off the coast, Guamblin and Guafo, were pushed upwards, by about 5.7 metres in the first case and by as much as 3.6 metres in the second. One might expect changes on such a scale to remain visible for centuries. A study published on 15 December 2026 suggests otherwise: within roughly fifty years, much of the evidence had already faded.",
+    "The cause of the disaster lies deep beneath the Pacific coast, in a subduction zone, where the Nazca Plate slides under South America. For long periods the two plates are locked together, and strain accumulates as they continue to push against each other. When the lock finally fails, the energy is released within minutes, and nearby islands may be thrust out of the sea. The uplift leaves distinctive traces. Rock platforms that were once washed by waves are left high and dry, and land plants gradually take them over.",
+    "In 1968 the geologist George Plafker surveyed Guamblin and recorded such traces in detail. His work became a benchmark, partly because his methods helped scientists to recognise the signs of much older earthquakes. Four decades later, between 2007 and 2009, a team led by Marco Cisternas returned to the two islands. Guided by Plafker's handwritten notebook and his colour slides, the researchers compared what he had seen with what was still there. They even tracked down the assistant who had accompanied him in 1968.",
+    "The comparison was startling. The plants and soils that had colonised the raised platforms had either sunk beneath the waves or survived only in scattered patches. Soft rock had worn away, and sea creatures had moved back in. On Guafo, markers along the shore indicated that the island had dropped by at least 1.2 metres relative to the sea since 1960, and satellite positioning confirmed that it is still sinking. The rising sea, Cisternas points out, is only part of the story, because the land itself is constantly in motion.",
+    "Why did this happen so quickly? The authors suggest an explanation in two stages. After the earthquake, hot rock in the mantle, the thick layer below the crust, slowly relaxed, allowing the surface above it to settle. Then the boundary between the plates appears to have locked again fairly soon, and the renewed strain began to drag the island downwards. In other words, the process that prepares the next great earthquake may be helping to erase the record of the last one.",
+    "This matters because written records of earthquakes cover only a few centuries in many regions, and modern instruments little more than one. To discover how often giant earthquakes occur, geologists search coastlines for raised platforms and buried soils, and their conclusions can influence building rules and evacuation plans. If the evidence can disappear within decades, an empty page in the geological record cannot be read as proof that nothing happened. Some coasts may be more dangerous than their quiet appearance implies.",
+    "There are, however, good reasons for caution. Every subduction zone behaves differently, and the researchers themselves warn that it is hard to generalise from what happened in Chile. The type of rock, the force of the waves and the plants and animals present all affect how long traces survive. Moreover, a missing patch of soil does not prove that the whole uplift has been reversed. Comparing several sites, rather than relying on a single island, is therefore a safer approach.",
+    "How should governments respond to such uncertainty? Some would argue that limited funds ought to go to well-documented threats, since schools and hospitals have urgent needs too. Others would reply that to underestimate a rare disaster can cost far more than preparing for it, and that many precautions, such as clear escape routes and regular drills, are relatively cheap. Perhaps the most valuable lesson of Guafo is a modest one. Scientists should record what they see today with great care, because tomorrow the landscape may no longer tell the same story."
+   ],
+   "words": [
+    {
+     "w": "subduction",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/səbˈdʌkʃən/",
+     "syl": [
+      "sub",
+      "duc",
+      "tion"
+     ],
+     "def": "the process in which one plate of the Earth's crust slides under another",
+     "ex": "Japan's volcanoes are a result of subduction.",
+     "forms": []
+    },
+    {
+     "w": "accumulate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈkjuːmjəleɪt/",
+     "syl": [
+      "ac",
+      "cu",
+      "mu",
+      "late"
+     ],
+     "def": "to build up gradually over time",
+     "ex": "Dust will accumulate quickly if you leave the window open.",
+     "forms": [
+      {
+       "w": "accumulation",
+       "pos": "noun",
+       "ex": "The accumulation of snow blocked the mountain road."
+      },
+      {
+       "w": "cumulative",
+       "pos": "adjective",
+       "ex": "Lack of sleep has a cumulative effect on health."
+      }
+     ]
+    },
+    {
+     "w": "uplift",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈʌplɪft/",
+     "syl": [
+      "up",
+      "lift"
+     ],
+     "def": "the raising of part of the Earth's surface",
+     "ex": "The uplift of the region created a chain of mountains.",
+     "forms": []
+    },
+    {
+     "w": "benchmark",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈbentʃmɑːk/",
+     "syl": [
+      "bench",
+      "mark"
+     ],
+     "def": "something used as a standard for judging or measuring other things",
+     "ex": "Her essay became the benchmark for the rest of the class.",
+     "forms": []
+    },
+    {
+     "w": "colonise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkɒlənaɪz/",
+     "syl": [
+      "col",
+      "o",
+      "nise"
+     ],
+     "def": "(of plants or animals) to spread into a new area and live there",
+     "ex": "Mosses are often the first plants to colonise bare rock.",
+     "forms": [
+      {
+       "w": "colony",
+       "pos": "noun",
+       "ex": "A colony of ants lives under the old tree."
+      },
+      {
+       "w": "colonisation",
+       "pos": "noun",
+       "ex": "The colonisation of the island by birds took only ten years."
+      }
+     ]
+    },
+    {
+     "w": "mantle",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈmæntəl/",
+     "syl": [
+      "man",
+      "tle"
+     ],
+     "def": "the thick layer of hot rock between the Earth's crust and its core",
+     "ex": "Scientists study the mantle by measuring earthquake waves.",
+     "forms": []
+    },
+    {
+     "w": "evacuation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪˌvækjuˈeɪʃən/",
+     "syl": [
+      "e",
+      "vac",
+      "u",
+      "a",
+      "tion"
+     ],
+     "def": "the act of moving people out of a dangerous place",
+     "ex": "The evacuation of the building took less than five minutes.",
+     "forms": [
+      {
+       "w": "evacuate",
+       "pos": "verb",
+       "ex": "Police had to evacuate the whole street."
+      },
+      {
+       "w": "evacuee",
+       "pos": "noun",
+       "ex": "Each evacuee was given food and a blanket."
+      }
+     ]
+    },
+    {
+     "w": "generalise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdʒenərəlaɪz/",
+     "syl": [
+      "gen",
+      "er",
+      "al",
+      "ise"
+     ],
+     "def": "to form a broad opinion from a small number of examples",
+     "ex": "It is unwise to generalise about a country after one short visit.",
+     "forms": [
+      {
+       "w": "generalisation",
+       "pos": "noun",
+       "ex": "\"All teenagers are lazy\" is an unfair generalisation."
+      }
+     ]
+    },
+    {
+     "w": "underestimate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌʌndərˈestɪmeɪt/",
+     "syl": [
+      "un",
+      "der",
+      "es",
+      "ti",
+      "mate"
+     ],
+     "def": "to think that something is smaller, weaker or less important than it really is",
+     "ex": "Never underestimate the time you need for a science project.",
+     "forms": [
+      {
+       "w": "estimate",
+       "pos": "verb",
+       "ex": "Experts estimate that the bridge is 200 years old."
+      },
+      {
+       "w": "overestimate",
+       "pos": "verb",
+       "ex": "Many drivers overestimate their own skill."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "A study published on 15 December 2026 suggests otherwise: within roughly fifty years, much of the evidence had already faded.",
+     "kind": "Main idea",
+     "note": "\"Suggests otherwise\" overturns the expectation in the sentence before it and introduces the main finding."
+    },
+    {
+     "para": 2,
+     "text": "When the lock finally fails, the energy is released within minutes, and nearby islands may be thrust out of the sea.",
+     "kind": "Cause → effect",
+     "note": "This sentence explains the mechanism: lock fails, energy is released, land rises."
+    },
+    {
+     "para": 5,
+     "text": "In other words, the process that prepares the next great earthquake may be helping to erase the record of the last one.",
+     "kind": "Interpretation",
+     "note": "\"In other words\" signals a summary of a difficult explanation. Read such sentences carefully in the TOEFL."
+    },
+    {
+     "para": 6,
+     "text": "If the evidence can disappear within decades, an empty page in the geological record cannot be read as proof that nothing happened.",
+     "kind": "Critical thinking",
+     "note": "The author warns against a common mistake: treating a lack of evidence as proof."
+    },
+    {
+     "para": 7,
+     "text": "There are, however, good reasons for caution.",
+     "kind": "Topic sentence",
+     "note": "\"However\" shows that the passage now turns to the limits of the study."
+    },
+    {
+     "para": 8,
+     "text": "Perhaps the most valuable lesson of Guafo is a modest one.",
+     "kind": "Author's view",
+     "note": "\"Perhaps\" makes the opinion polite and careful; the next sentence explains the lesson."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "q": "Why does the author mention Plafker's notebook and colour slides?",
+     "opts": [
+      "To show that modern equipment was too costly for the team",
+      "To suggest that some of his measurements were mistaken",
+      "To explain how he identified signs of older earthquakes",
+      "To indicate how the past and the present were compared"
+     ],
+     "a": 3,
+     "why": "The notebook and slides guided the team when they compared the islands in 1968 with the islands forty years later.",
+     "evidence": "the researchers compared what he had seen with what was still there",
+     "optWhy": [
+      "Wrong (not mentioned). The text says nothing about equipment costs, and paragraph 4 even mentions satellite positioning.",
+      "Wrong (contradicts the tone). His work is called \"a benchmark\", and no error is mentioned.",
+      "Wrong (detail swapped). \"his methods helped scientists to recognise the signs of much older earthquakes\" is true, but the notebook and slides were used for a different purpose.",
+      "Correct. \"compared what he had seen with what was still there\" = how the past and the present were compared."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Guided by Plafker's handwritten notebook and his colour slides, the researchers compared what he had seen with what was still there.",
+       "hl": "compared what he had seen with what was still there"
+      },
+      {
+       "para": 3,
+       "text": "His work became a benchmark, partly because his methods helped scientists to recognise the signs of much older earthquakes.",
+       "hl": "signs of much older earthquakes"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the detail",
+       "x": "The notebook and slides are in the fourth sentence of paragraph 3."
+      },
+      {
+       "t": "Read the main verb",
+       "x": "They guided the researchers, who \"compared\" two moments in time."
+      },
+      {
+       "t": "Separate nearby details",
+       "x": "Older earthquakes appear in an earlier sentence about his methods."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 4,
+     "q": "According to paragraph 4, which of the following is true of Guafo?",
+     "opts": [
+      "It has begun to rise again after sinking for decades.",
+      "Its downward movement has continued to the present.",
+      "It is losing height only because the sea is rising.",
+      "Its raised platforms are now covered with thick soil."
+     ],
+     "a": 1,
+     "why": "Satellite positioning shows that the island \"is still sinking\".",
+     "evidence": "satellite positioning confirmed that it is still sinking",
+     "optWhy": [
+      "Wrong (contradicts the text). The island is \"still sinking\", so it has not begun to rise.",
+      "Correct. \"it is still sinking\" = its downward movement has continued to the present.",
+      "Wrong (too extreme). The rising sea is \"only part of the story, because the land itself is constantly in motion\".",
+      "Wrong (contradicts the text). Soils \"had either sunk beneath the waves or survived only in scattered patches\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "On Guafo, markers along the shore indicated that the island had dropped by at least 1.2 metres relative to the sea since 1960, and satellite positioning confirmed that it is still sinking.",
+       "hl": "it is still sinking"
+      },
+      {
+       "para": 4,
+       "text": "The rising sea, Cisternas points out, is only part of the story, because the land itself is constantly in motion.",
+       "hl": "only part of the story"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the name",
+       "x": "\"On Guafo\" opens the fourth sentence of the paragraph."
+      },
+      {
+       "t": "Note the time words",
+       "x": "\"Since 1960\" and \"still\" show a movement that has not stopped."
+      },
+      {
+       "t": "Beware of \"only\"",
+       "x": "An option with \"only because\" needs strong support; here the text says the opposite."
+      }
+     ]
+    },
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The word \"settle\" in paragraph 5 is closest in meaning to",
+     "opts": [
+      "move slowly lower",
+      "come to an agreement",
+      "choose a new home",
+      "become less excited"
+     ],
+     "a": 0,
+     "why": "As the hot rock below relaxed, the surface above it sank gradually. The whole paragraph explains a downward movement.",
+     "evidence": "allowing the surface above it to settle",
+     "optWhy": [
+      "Correct. The paragraph explains why the island sank; when the rock below relaxed, the surface slowly moved lower.",
+      "Wrong (another meaning of the word). People settle an argument, but a land surface cannot agree to anything.",
+      "Wrong (another meaning of the word). Families settle in a new town; here the subject is \"the surface\".",
+      "Wrong (another meaning of the word). Children may settle down after a game, but rock is not excited."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "After the earthquake, hot rock in the mantle, the thick layer below the crust, slowly relaxed, allowing the surface above it to settle.",
+       "hl": "slowly relaxed, allowing the surface above it to settle"
+      },
+      {
+       "para": 5,
+       "text": "Then the boundary between the plates appears to have locked again fairly soon, and the renewed strain began to drag the island downwards.",
+       "hl": "drag the island downwards"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the subject",
+       "x": "It is \"the surface\" of the land that settles."
+      },
+      {
+       "t": "Use the topic",
+       "x": "The paragraph explains why the island went down so quickly."
+      },
+      {
+       "t": "Reject human meanings",
+       "x": "Agreeing, finding a home and calming down all need people."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Because evidence fades within decades, scientists can never prove that an ancient earthquake happened.",
+      "When the geological record is empty, it proves that the evidence of an earthquake has disappeared.",
+      "Since traces can vanish so fast, a lack of them does not show that no earthquake took place.",
+      "If nothing happens for several decades, the geological record will contain no signs of earthquakes."
+     ],
+     "a": 2,
+     "why": "The sentence says that missing evidence is not proof that no earthquake happened, because evidence can disappear quickly.",
+     "evidence": "cannot be read as proof that nothing happened",
+     "optWhy": [
+      "Wrong (too extreme). The sentence is about empty records; it does not say that proof is never possible.",
+      "Wrong (logic reversed). An empty record does not prove nothing happened, but it does not prove that something happened either.",
+      "Correct. \"can disappear within decades\" = can vanish so fast; \"cannot be read as proof that nothing happened\" = does not show that no earthquake took place.",
+      "Wrong (condition changed). The condition is that evidence disappears, not that nothing happens."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "If the evidence can disappear within decades, an empty page in the geological record cannot be read as proof that nothing happened.",
+       "hl": "cannot be read as proof that nothing happened"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Explain the image",
+       "x": "\"An empty page\" means that no traces of an earthquake have been found."
+      },
+      {
+       "t": "Follow the logic",
+       "x": "Traces can vanish quickly, so finding none does not settle the question."
+      },
+      {
+       "t": "Check the negatives",
+       "x": "Reject options that turn \"not proof\" into proof of something else."
+      }
+     ],
+     "highlight": "If the evidence can disappear within decades, an empty page in the geological record cannot be read as proof that nothing happened."
+    },
+    {
+     "type": "Negative factual information",
+     "para": 7,
+     "q": "Paragraph 7 mentions all of the following as reasons for caution EXCEPT:",
+     "opts": [
+      "differences between one plate boundary and another",
+      "the influence of local rock, waves and living things",
+      "the fact that lost soil may not mean lost height",
+      "doubts about the accuracy of the survey from 1968"
+     ],
+     "a": 3,
+     "why": "The paragraph never questions the 1968 survey. Paragraph 3 actually calls it a benchmark.",
+     "evidence": "Every subduction zone behaves differently",
+     "optWhy": [
+      "Wrong (stated, so not the answer). \"Every subduction zone behaves differently\".",
+      "Wrong (stated, so not the answer). \"The type of rock, the force of the waves and the plants and animals present all affect how long traces survive.\"",
+      "Wrong (stated, so not the answer). \"a missing patch of soil does not prove that the whole uplift has been reversed\".",
+      "Correct. This is not mentioned: paragraph 3 calls the 1968 work \"a benchmark\", and no doubts are raised."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Every subduction zone behaves differently, and the researchers themselves warn that it is hard to generalise from what happened in Chile.",
+       "hl": "Every subduction zone behaves differently"
+      },
+      {
+       "para": 7,
+       "text": "Moreover, a missing patch of soil does not prove that the whole uplift has been reversed.",
+       "hl": "does not prove that the whole uplift has been reversed"
+      },
+      {
+       "para": 3,
+       "text": "His work became a benchmark, partly because his methods helped scientists to recognise the signs of much older earthquakes.",
+       "hl": "became a benchmark"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the question word",
+       "x": "EXCEPT means you need the reason that is not in paragraph 7."
+      },
+      {
+       "t": "Match the paraphrases",
+       "x": "Plate boundary = subduction zone; living things = plants and animals; lost height = uplift reversed."
+      },
+      {
+       "t": "Test the last option",
+       "x": "The 1968 survey belongs to paragraph 3, where it is praised."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about the sinking of Guafo?",
+     "opts": [
+      "It proves that another great earthquake is about to strike.",
+      "It may be a sign that strain is building up once more.",
+      "It will stop when the mantle below has fully cooled down.",
+      "It took place before the earthquake energy was released."
+     ],
+     "a": 1,
+     "why": "The plates seem to have locked again, and the \"renewed strain\" is dragging the island down, so the sinking may show that strain is accumulating.",
+     "evidence": "the renewed strain began to drag the island downwards",
+     "optWhy": [
+      "Wrong (too extreme). The process \"prepares\" the next earthquake, but nothing says when it will come, and the authors only \"suggest\" their explanation.",
+      "Correct. The plates \"locked again\" and \"the renewed strain began to drag the island downwards\" = strain is building up once more.",
+      "Wrong (not mentioned). The text says the mantle \"relaxed\"; cooling is never discussed.",
+      "Wrong (order reversed). Both stages happen \"After the earthquake\"."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Then the boundary between the plates appears to have locked again fairly soon, and the renewed strain began to drag the island downwards.",
+       "hl": "the renewed strain began to drag the island downwards"
+      },
+      {
+       "para": 2,
+       "text": "For long periods the two plates are locked together, and strain accumulates as they continue to push against each other.",
+       "hl": "strain accumulates"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the two stages",
+       "x": "First the mantle relaxes; then the plates lock and strain returns."
+      },
+      {
+       "t": "Link to paragraph 2",
+       "x": "There you learned that locked plates accumulate strain."
+      },
+      {
+       "t": "Prefer careful words",
+       "x": "\"May be a sign\" matches \"suggest\" and \"appears to have\"; \"proves\" does not."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261217-3-k1",
+     "tag": "The earthquake",
+     "fact": "The 1960 Chile earthquake, magnitude 9.5, is the most powerful ever measured.",
+     "q": "Where did the strongest recorded earthquake happen?",
+     "opts": [
+      "Japan",
+      "Alaska",
+      "Chile"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261217-3-k2",
+     "tag": "Uplift",
+     "fact": "The earthquake raised Guamblin by about 5.7 metres and Guafo by up to 3.6 metres.",
+     "q": "What did the earthquake do to the two islands?",
+     "opts": [
+      "It lifted them",
+      "It sank them",
+      "It split them in two"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261217-3-k3",
+     "tag": "Fading evidence",
+     "fact": "Within about fifty years, many signs of the uplift had eroded, sunk or been covered by sea life.",
+     "q": "How long did it take for much of the evidence to fade?",
+     "opts": [
+      "About five years",
+      "About fifty years",
+      "About five centuries"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261217-3-k4",
+     "tag": "Why Guafo sinks",
+     "fact": "Relaxing rock in the mantle and newly locked plates are the suggested reasons why Guafo is sinking.",
+     "q": "What may be pulling Guafo down now?",
+     "opts": [
+      "Renewed strain between the plates",
+      "The weight of its forests",
+      "A growing volcano"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261217-3-k5",
+     "tag": "The lesson",
+     "fact": "A lack of geological evidence does not prove that no great earthquake happened.",
+     "q": "If no traces are found on a coast, what can we conclude?",
+     "opts": [
+      "It is certainly safe",
+      "It was never struck",
+      "We cannot be sure"
+     ],
+     "a": 2
+    }
+   ],
+   "mindmap": {
+    "center": "Fading earthquake evidence",
+    "question": "If the ground hides its own history, how can we judge the risk?",
+    "branches": [
+     {
+      "title": "1960 earthquake",
+      "paras": "1–2",
+      "blanks": [
+       "islands lifted by several metres",
+       "strain between two locked plates"
+      ],
+      "kps": [
+       "n20261217-3-k1",
+       "n20261217-3-k2"
+      ]
+     },
+     {
+      "title": "Going back",
+      "paras": "3–4",
+      "blanks": [
+       "old notebook and slides as guides",
+       "traces sunk, eroded or scattered"
+      ],
+      "kps": [
+       "n20261217-3-k3"
+      ]
+     },
+     {
+      "title": "Reasons",
+      "paras": "5",
+      "blanks": [
+       "mantle relaxes, plates lock again"
+      ],
+      "kps": [
+       "n20261217-3-k4"
+      ]
+     },
+     {
+      "title": "What it means",
+      "paras": "6–8",
+      "blanks": [
+       "missing evidence is not proof",
+       "hard to generalise from one place"
+      ],
+      "kps": [
+       "n20261217-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "islands rising faster than before",
+     "tourists damaging the rock platforms"
+    ]
+   },
+   "summary": {
+    "intro": "Islands raised by the huge 1960 earthquake in Chile are losing the traces of that event.",
+    "model": "The 1960 earthquake lifted two Chilean islands, but much of the evidence faded within fifty years because the land sank and eroded. A lack of traces therefore does not prove safety, although the findings may not apply everywhere.",
+    "options": [
+     {
+      "t": "A geologist's former assistant was found many years after the first survey.",
+      "ok": false,
+      "why": "Minor detail: an interesting extra about how the team worked.",
+      "type": "detail",
+      "para": 3,
+      "evidence": "tracked down the assistant who had accompanied him in 1968"
+     },
+     {
+      "t": "Much of the evidence that the 1960 earthquake raised two islands disappeared within about fifty years.",
+      "ok": true,
+      "why": "Main idea: paragraphs 1 to 4 describe the event and the later comparison.",
+      "type": "main",
+      "para": 1,
+      "evidence": "within roughly fifty years, much of the evidence had already faded"
+     },
+     {
+      "t": "The sinking may result from relaxing rock and from plates that have locked together again.",
+      "ok": true,
+      "why": "Main idea: paragraph 5 gives the suggested explanation.",
+      "type": "main",
+      "para": 5,
+      "evidence": "the renewed strain began to drag the island downwards"
+     },
+     {
+      "t": "The researchers are confident that the same thing happens in every subduction zone.",
+      "ok": false,
+      "why": "Contradiction: the researchers warn against generalising.",
+      "type": "contra",
+      "para": 7,
+      "evidence": "it is hard to generalise from what happened in Chile"
+     },
+     {
+      "t": "Missing traces do not prove that a coast is safe, so risks should be judged with care.",
+      "ok": true,
+      "why": "Main idea: paragraphs 6 to 8 discuss the meaning and limits of the finding.",
+      "type": "main",
+      "para": 6,
+      "evidence": "cannot be read as proof that nothing happened"
+     },
+     {
+      "t": "The Chilean government plans to move everyone away from the southern coast.",
+      "ok": false,
+      "why": "Not mentioned: the passage discusses government choices in general, not a plan of this kind.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people believe schools should spend more time preparing students for rare disasters such as earthquakes. Others believe this time would be better used for ordinary lessons. Which view do you agree with, and why?",
+    "hint": "State your view, give two reasons (for example, low cost and calm behaviour in a real emergency), and describe a drill you remember.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Governments have limited money. Some of it can be used to prepare for rare but terrible disasters. Elena says preparation is essential because one great earthquake can destroy decades of progress. Kenji says everyday needs such as hospitals and schools should come first. In your view, how much should governments spend on disasters that may not happen for centuries? Give reasons and examples.",
+    "steps": [
+     "State your position clearly in one sentence.",
+     "Respond to Elena or Kenji by name and say why you agree or disagree.",
+     "Add a new reason or an example of your own, such as cheap measures that save lives.",
+     "Admit one limit of your view, then finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short parts built on today's stories: an open cloze, word families and vocabulary in context.",
+  "parts": [
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "Prices, turtles and a restless island",
+    "task": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+    "text": "New York City has banned companies from using personal data to set prices, a decision that has been welcomed by {1} who believe that everyone should pay the same. Business groups, on the other {2}, fear that useful discounts will disappear. In the Philippines, investigators are trying to find {3} why so many sea turtles have died. Fishing nets may be to {4}, but until the laboratory tests have {5} completed, nobody can be certain. Finally, researchers in Chile have returned to two islands {6} were lifted by the great earthquake of 1960. In {7} of the size of that event, many of its traces have already faded. The study reminds us that a coast may be less safe {8} it looks.",
+    "items": [
+     {
+      "n": 1,
+      "ans": [
+       "those",
+       "people",
+       "many",
+       "some"
+      ],
+      "focus": "Pronoun · those who",
+      "why": "\"Those who\" means \"the people who\"; \"people who\", \"many who\" and \"some who\" are also possible here."
+     },
+     {
+      "n": 2,
+      "ans": [
+       "hand"
+      ],
+      "focus": "Linking phrase · on the other hand",
+      "why": "\"On the other hand\" introduces a contrasting view, here the worries of business groups."
+     },
+     {
+      "n": 3,
+      "ans": [
+       "out"
+      ],
+      "focus": "Phrasal verb · find out",
+      "why": "\"Find out\" means to discover information; \"find why\" without \"out\" is not correct."
+     },
+     {
+      "n": 4,
+      "ans": [
+       "blame"
+      ],
+      "focus": "Fixed expression · be to blame",
+      "why": "\"To be to blame (for something)\" means to be responsible for something bad."
+     },
+     {
+      "n": 5,
+      "ans": [
+       "been"
+      ],
+      "focus": "Present perfect passive",
+      "why": "The tests are completed by someone, so we need the passive: have been completed."
+     },
+     {
+      "n": 6,
+      "ans": [
+       "that",
+       "which"
+      ],
+      "focus": "Relative pronoun",
+      "why": "A relative pronoun is needed as the subject of \"were lifted\"; both \"that\" and \"which\" refer to things."
+     },
+     {
+      "n": 7,
+      "ans": [
+       "spite"
+      ],
+      "focus": "Linking phrase · in spite of",
+      "why": "\"In spite of\" + noun expresses a surprising contrast: the event was huge, yet the traces faded."
+     },
+     {
+      "n": 8,
+      "ans": [
+       "than"
+      ],
+      "focus": "Comparative structure · less ... than",
+      "why": "\"Less safe\" is a comparative, so the second part begins with \"than\"."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "Under New York's new law, companies that {9} the rules may have to pay up to 1,000 dollars each time. Supporters hope the ban will prevent a further {10} of public trust, but others wonder whether a rule about hidden algorithms is really {11}. In Romblon, warm weather has sped up the {12} of the dead turtles, so it is difficult to find {13} proof of what killed them. Experts are still testing for {14} chemicals, and they ask the public not to draw conclusions too {15}. In Chile, geologists have shown how the slow {16} of strain between two plates can pull an island down again. Their warning is simple: to say that a quiet coast is always a safe one would be a dangerous {17}.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "VIOLATION",
+      "ans": [
+       "violate"
+      ],
+      "focus": "Noun → verb · CAE & TOEFL",
+      "family": "violate (v) · violation (n) · violator (n)",
+      "why": "Word family: violate (v) · violation (n) · violator (n). After \"companies that\" we need a plural verb: companies that violate the rules."
+     },
+     {
+      "n": 10,
+      "stem": "ERODE",
+      "ans": [
+       "erosion"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "erode (v) · erosion (n) · eroded (adj)",
+      "why": "Word family: erode (v) · erosion (n) · eroded (adj). After \"a further\" and before \"of\" we need a noun: erosion."
+     },
+     {
+      "n": 11,
+      "stem": "ENFORCEMENT",
+      "ans": [
+       "enforceable"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "enforce (v) · enforcement (n) · enforceable (adj) · unenforceable (adj)",
+      "why": "Word family: enforce (v) · enforcement (n) · enforceable (adj) · unenforceable (adj). After \"is really\" we need an adjective meaning \"able to be enforced\"."
+     },
+     {
+      "n": 12,
+      "stem": "DECOMPOSE",
+      "ans": [
+       "decomposition",
+       "decomposing"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "decompose (v) · decomposition (n) · decomposed (adj)",
+      "why": "Word family: decompose (v) · decomposition (n) · decomposed (adj). After \"the\" and before \"of\" we need a noun: decomposition."
+     },
+     {
+      "n": 13,
+      "stem": "INCONCLUSIVE",
+      "ans": [
+       "conclusive"
+      ],
+      "focus": "Remove the negative prefix in- · CAE & TOEFL",
+      "family": "conclude (v) · conclusion (n) · conclusive (adj) · inconclusive (adj) · conclusively (adv)",
+      "why": "Word family: conclude (v) · conclusion (n) · conclusive (adj) · inconclusive (adj) · conclusively (adv). Prefix trap: \"difficult to find\" already gives the negative idea, so the positive adjective is needed."
+     },
+     {
+      "n": 14,
+      "stem": "TOXIN",
+      "ans": [
+       "toxic"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "toxin (n) · toxic (adj) · toxicity (n) · non-toxic (adj)",
+      "why": "Word family: toxin (n) · toxic (adj) · toxicity (n) · non-toxic (adj). Before the noun \"chemicals\" we need an adjective: toxic."
+     },
+     {
+      "n": 15,
+      "stem": "HASTY",
+      "ans": [
+       "hastily"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "haste (n) · hasty (adj) · hastily (adv)",
+      "why": "Word family: haste (n) · hasty (adj) · hastily (adv). The gap describes how people draw conclusions, so we need an adverb; note the spelling change y → i."
+     },
+     {
+      "n": 16,
+      "stem": "ACCUMULATE",
+      "ans": [
+       "accumulation"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "accumulate (v) · accumulation (n) · cumulative (adj)",
+      "why": "Word family: accumulate (v) · accumulation (n) · cumulative (adj). After the adjective \"slow\" and before \"of\" we need a noun: accumulation."
+     },
+     {
+      "n": 17,
+      "stem": "GENERALISE",
+      "ans": [
+       "generalisation",
+       "generalization"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "general (adj) · generalise (v) · generalisation (n) · generally (adv)",
+      "why": "Word family: general (adj) · generalise (v) · generalisation (n) · generally (adv). After \"a dangerous\" we need a singular noun: generalisation."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "Uber MAINTAINS {18} that small restaurants will suffer under New York's new pricing rule, and business groups say the law is too BROADLY {19} written. In Romblon, a special task force RATES {20} fishing gear as the likeliest cause of the turtle deaths, although it STRESSES {21} that nothing has been proved. Some people think that waiting could be the COSTLIEST {22} choice of all. On Guafo, plants now survive only in scattered PATCHES {23}, and rocks have WORN AWAY {24}. The researchers hope that their work will help others to read the geological RECORD {25} with more care.",
+    "items": [
+     {
+      "n": 18,
+      "opts": [
+       "keeps in good repair",
+       "says firmly",
+       "pays for regularly",
+       "continues without stopping"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Followed by \"that\", \"maintain\" means to state an opinion firmly; \"maintain a car\" means to keep it in good repair."
+     },
+     {
+      "n": 19,
+      "opts": [
+       "in a way that covers too much",
+       "with a wide smile",
+       "in a strong local accent",
+       "in very large letters"
+      ],
+      "a": 0,
+      "focus": "Adverb · TOEFL vocabulary",
+      "why": "A law that is too broadly written covers more situations than it should; the other ideas do not describe the content of a law."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "pays a price for",
+       "deserves",
+       "speeds up",
+       "judges to be"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "\"Rate something as\" means to judge it to have a certain level or quality; \"rate\" as a noun can also refer to price or speed."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "feels worried",
+       "puts weight on an object",
+       "makes it very clear",
+       "repeats by mistake"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "\"Stress that\" means to emphasise a point; as a noun, \"stress\" can mean worry or physical pressure."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "most popular",
+       "with the worst consequences",
+       "most carefully planned",
+       "with the highest shop price"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Here the cost is the harm caused by waiting, not an amount of money in a shop."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "small separate areas",
+       "pieces of cloth used for repairs",
+       "short periods of time",
+       "corrections to a computer program"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "\"Scattered patches\" of plants are small areas apart from one another; cloth and software patches are other meanings."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "become fashionable",
+       "been dressed",
+       "grown very tired",
+       "gradually disappeared"
+      ],
+      "a": 3,
+      "focus": "Phrasal verb · TOEFL vocabulary",
+      "why": "When rock wears away, it is slowly removed by wind and water; \"worn out\" is the form that can mean very tired."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "the best result ever achieved",
+       "a disc that plays music",
+       "evidence preserved from the past",
+       "a list of crimes"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "The geological record is the evidence of past events preserved in rocks and soils, not a sporting record or a disc."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Imagine two friends standing in the same supermarket aisle, each looking up the same box of cereal on a phone. One is offered it for four dollars; the other, for five. Neither knows that the other is seeing a different figure, and neither can find out why. Concern about situations like this has led New York City to outlaw \"surveillance pricing\", the practice of using personal information to decide how much an individual customer should pay. The measure officially became law on 12 December 2026, and penalties will begin one year later.": "audio/2026-12-17/a1-p1.mp3",
+  "The term is easily confused with dynamic pricing, which is far more familiar. When a concert is about to sell out, or when rain sends everyone looking for a taxi, prices climb because demand has risen, and anyone who checks at that moment sees roughly the same figure. Surveillance pricing works differently. Instead of responding to the market, an algorithm examines the shopper: browsing history, the type of device being used, even signs of income. From such clues it attempts to infer the highest amount that a particular person would accept.": "audio/2026-12-17/a1-p2.mp3",
+  "How widespread the practice is remains unclear. In 2025, staff at the Federal Trade Commission, which protects American consumers, reported that pricing consultants had worked with at least 250 companies. Later that year, an investigation by Consumer Reports and its partners asked about 400 volunteers to order identical groceries through the delivery service Instacart, and some prices diverged by as much as 23 percent. Instacart replied that these were random tests which used no personal data, and it soon ended them. The episode therefore proved little about surveillance, but it did reveal how little customers are able to see.": "audio/2026-12-17/a1-p3.mp3",
+  "Under the new law, businesses may not combine algorithms and personal data to set individual prices. Each violation can cost up to 1,000 dollars, and because every affected customer or transaction counts separately, the total could mount quickly. Ordinary discounts are not threatened: genuine coupons, loyalty programmes and reductions for older people, teachers and members of the military all remain legal. Insurance and credit, where prices have long depended on individual risk, are exempt. Companies that offer personalised discounts must also explain, on request, which data they considered.": "audio/2026-12-17/a1-p4.mp3",
+  "Supporters see the law as a matter of fairness. Mayor Zohran Mamdani argues that what New Yorkers pay should not depend on how much a corporation knows about them. Underlying this argument is an imbalance of information. A shopper at a traditional market can walk to the next stall and compare, whereas an online customer who is shown a single private price has nothing against which to judge it. If that becomes routine, trust in prices themselves may erode.": "audio/2026-12-17/a1-p5.mp3",
+  "Business groups are less enthusiastic. The Business Council of New York accepts that personal data should not be used to raise prices, but it considers the law too broadly written and warns that it could eliminate discounts that help families with the cost of living. Uber, which denies using personalised pricing, maintains that small restaurants with limited marketing budgets would find it harder to reach customers, leaving large chains with an advantage. There is also a theoretical point: a seller able to identify customers with less money might charge them less, not more.": "audio/2026-12-17/a1-p6.mp3",
+  "That last point complicates the debate, since society already accepts some unequal prices. Few people object when a student or a pensioner pays less to enter a museum. Such reductions, however, are public; their rules are known in advance, and anybody can judge whether they are reasonable. A secret price offers no such reassurance. What troubles many people, then, may be less the difference itself than the fact that it is concealed.": "audio/2026-12-17/a1-p7.mp3",
+  "Whether the law succeeds will depend on enforcement. Only the city, not individual shoppers, can take action against offenders, and proving that an algorithm relied on personal data will demand considerable expertise. Meanwhile, the state governor must soon decide whether to approve a similar rule for the whole of New York State. The city is only the second in the United States, after Seattle, to introduce such a ban, so others will be watching closely. The underlying question reaches far beyond one city: as companies learn more and more about us, how much should a price tag be allowed to know?": "audio/2026-12-17/a1-p8.mp3",
+  "algorithm": "audio/2026-12-17/a1-w-algorithm.mp3",
+  "The music app uses an algorithm to suggest songs you may like.": "audio/2026-12-17/a1-ex-algorithm.mp3",
+  "infer": "audio/2026-12-17/a1-w-infer.mp3",
+  "From the wet umbrellas, we can infer that it is raining outside.": "audio/2026-12-17/a1-ex-infer.mp3",
+  "diverge": "audio/2026-12-17/a1-w-diverge.mp3",
+  "The twins' interests began to diverge when they started high school.": "audio/2026-12-17/a1-ex-diverge.mp3",
+  "violation": "audio/2026-12-17/a1-w-violation.mp3",
+  "Using a phone during the exam is a serious violation of the rules.": "audio/2026-12-17/a1-ex-violation.mp3",
+  "transaction": "audio/2026-12-17/a1-w-transaction.mp3",
+  "The bank records every transaction on your card.": "audio/2026-12-17/a1-ex-transaction.mp3",
+  "exempt": "audio/2026-12-17/a1-w-exempt.mp3",
+  "Children under six are exempt from the entrance fee.": "audio/2026-12-17/a1-ex-exempt.mp3",
+  "erode": "audio/2026-12-17/a1-w-erode.mp3",
+  "Repeated broken promises erode public confidence.": "audio/2026-12-17/a1-ex-erode.mp3",
+  "conceal": "audio/2026-12-17/a1-w-conceal.mp3",
+  "She tried to conceal her disappointment with a smile.": "audio/2026-12-17/a1-ex-conceal.mp3",
+  "enforcement": "audio/2026-12-17/a1-w-enforcement.mp3",
+  "Without strict enforcement, speed limits are often ignored.": "audio/2026-12-17/a1-ex-enforcement.mp3",
+  "Concern about situations like this has led New York City to outlaw \"surveillance pricing\", the practice of using personal information to decide how much an individual customer should pay.": "audio/2026-12-17/a1-ks1.mp3",
+  "Instead of responding to the market, an algorithm examines the shopper: browsing history, the type of device being used, even signs of income.": "audio/2026-12-17/a1-ks2.mp3",
+  "The episode therefore proved little about surveillance, but it did reveal how little customers are able to see.": "audio/2026-12-17/a1-ks3.mp3",
+  "If that becomes routine, trust in prices themselves may erode.": "audio/2026-12-17/a1-ks4.mp3",
+  "What troubles many people, then, may be less the difference itself than the fact that it is concealed.": "audio/2026-12-17/a1-ks5.mp3",
+  "Whether the law succeeds will depend on enforcement.": "audio/2026-12-17/a1-ks6.mp3",
+  "Since late November, people in Romblon, an island province in the central Philippines, have been finding dead sea turtles on their beaches. At first there were only a few; soon there were dozens. By the evening of 16 December, a special task force had counted 188 carcasses, 145 of them green sea turtles. Environment officials describe the event as the largest of its kind that they have recorded. What nobody can yet say with confidence is why it is happening.": "audio/2026-12-17/a2-p1.mp3",
+  "The loss matters far beyond the animals themselves. Green turtles graze on seagrass, keeping underwater meadows healthy, while hawksbill turtles feed on sponges that might otherwise smother coral reefs. Animals like these, whose influence on an ecosystem is greater than their numbers would suggest, are often called keystone species. Sea turtles also grow up slowly, and many do not reproduce until they are decades old, so a population that loses a large number of adults cannot recover quickly. The hawksbill, several of which were found among the dead, is already listed as critically endangered.": "audio/2026-12-17/a2-p2.mp3",
+  "Investigators have started to examine the bodies. Of the first twelve turtles studied, two that were in good condition seemed healthy and had no external injuries. Others had heavy bruising on their shells, and some had froth in their airways, which Dr Rizza Salinas of the environment department called \"suggestive of drowning\". Their stomachs were full, a sign that they had been feeding normally until shortly before they died. Nevertheless, she described the results as inconclusive, because the sample was small and many of the bodies had already begun to decompose.": "audio/2026-12-17/a2-p3.mp3",
+  "Drowning may seem an unlikely fate for an animal that spends its life at sea. Turtles, however, breathe air, and one that is trapped in a net cannot rise to the surface. For the moment, the task force rates contact with fishing gear as the most probable explanation. Toxins produced by sudden growths of algae, and pollution, possibly connected with mining, are considered less likely but still plausible. Officials stress that this ranking merely guides the investigation; it is not a verdict.": "audio/2026-12-17/a2-p4.mp3",
+  "One further clue complicates the picture. Computer simulations of ocean currents suggest that some of the turtles may have died elsewhere and drifted to Romblon. If so, local fishing crews could be blamed for deaths that occurred in distant waters, and the search for answers would have to cover a much wider area. Laboratory tests for poisons, meanwhile, may take up to two weeks.": "audio/2026-12-17/a2-p5.mp3",
+  "Should the authorities act before the results arrive? One view is that they must. Supporters of what is known as the precautionary principle argue that when harm is serious and possibly irreversible, waiting for certainty can be the costliest choice of all. Temporary limits on certain nets, for instance, could be lifted if fishing turned out to be innocent, whereas dead turtles cannot be brought back. From this perspective, a short period of inconvenience is a small price to pay.": "audio/2026-12-17/a2-p6.mp3",
+  "Fishing communities might well see the matter differently. In many coastal villages the daily catch pays for food and school expenses, and a ban based on suspicion could punish families who have done nothing wrong. A hasty measure aimed at the wrong target might also create a false sense of security: if a toxin were responsible, empty nets would not save a single turtle. Recent history offers a warning. In 2023, officials looked into ten turtle deaths in the same area and suspected that fishermen using dynamite were to blame, but they never established the cause.": "audio/2026-12-17/a2-p7.mp3",
+  "These positions are not necessarily incompatible. Extra patrols, training in how to free trapped animals and short restrictions in the worst-affected waters would cost far less than a total ban, and evidence could be collected at the same time. There has been at least one hopeful moment: a live turtle was rescued and placed under observation. The mystery of Romblon is a reminder that science often advances by ruling out wrong answers one at a time, and that public decisions frequently have to be made while the evidence is still incomplete.": "audio/2026-12-17/a2-p8.mp3",
+  "carcass": "audio/2026-12-17/a2-w-carcass.mp3",
+  "Vultures gathered around the carcass of a zebra.": "audio/2026-12-17/a2-ex-carcass.mp3",
+  "smother": "audio/2026-12-17/a2-w-smother.mp3",
+  "Fast-growing weeds can smother young plants.": "audio/2026-12-17/a2-ex-smother.mp3",
+  "decompose": "audio/2026-12-17/a2-w-decompose.mp3",
+  "Fallen leaves decompose and make the soil richer.": "audio/2026-12-17/a2-ex-decompose.mp3",
+  "toxin": "audio/2026-12-17/a2-w-toxin.mp3",
+  "Some mushrooms contain a toxin that damages the liver.": "audio/2026-12-17/a2-ex-toxin.mp3",
+  "inconclusive": "audio/2026-12-17/a2-w-inconclusive.mp3",
+  "The first test was inconclusive, so the doctor ordered another.": "audio/2026-12-17/a2-ex-inconclusive.mp3",
+  "plausible": "audio/2026-12-17/a2-w-plausible.mp3",
+  "Traffic is a plausible excuse for being late.": "audio/2026-12-17/a2-ex-plausible.mp3",
+  "verdict": "audio/2026-12-17/a2-w-verdict.mp3",
+  "The jury took three days to reach a verdict.": "audio/2026-12-17/a2-ex-verdict.mp3",
+  "irreversible": "audio/2026-12-17/a2-w-irreversible.mp3",
+  "Too much sun can cause irreversible damage to the skin.": "audio/2026-12-17/a2-ex-irreversible.mp3",
+  "hasty": "audio/2026-12-17/a2-w-hasty.mp3",
+  "Do not make a hasty decision about your future course.": "audio/2026-12-17/a2-ex-hasty.mp3",
+  "What nobody can yet say with confidence is why it is happening.": "audio/2026-12-17/a2-ks1.mp3",
+  "The loss matters far beyond the animals themselves.": "audio/2026-12-17/a2-ks2.mp3",
+  "Officials stress that this ranking merely guides the investigation; it is not a verdict.": "audio/2026-12-17/a2-ks3.mp3",
+  "If so, local fishing crews could be blamed for deaths that occurred in distant waters, and the search for answers would have to cover a much wider area.": "audio/2026-12-17/a2-ks4.mp3",
+  "Supporters of what is known as the precautionary principle argue that when harm is serious and possibly irreversible, waiting for certainty can be the costliest choice of all.": "audio/2026-12-17/a2-ks5.mp3",
+  "These positions are not necessarily incompatible.": "audio/2026-12-17/a2-ks6.mp3",
+  "In May 1960, southern Chile was struck by the most powerful earthquake ever measured, with a magnitude of 9.5. It moved the land so violently that two remote islands off the coast, Guamblin and Guafo, were pushed upwards, by about 5.7 metres in the first case and by as much as 3.6 metres in the second. One might expect changes on such a scale to remain visible for centuries. A study published on 15 December 2026 suggests otherwise: within roughly fifty years, much of the evidence had already faded.": "audio/2026-12-17/a3-p1.mp3",
+  "The cause of the disaster lies deep beneath the Pacific coast, in a subduction zone, where the Nazca Plate slides under South America. For long periods the two plates are locked together, and strain accumulates as they continue to push against each other. When the lock finally fails, the energy is released within minutes, and nearby islands may be thrust out of the sea. The uplift leaves distinctive traces. Rock platforms that were once washed by waves are left high and dry, and land plants gradually take them over.": "audio/2026-12-17/a3-p2.mp3",
+  "In 1968 the geologist George Plafker surveyed Guamblin and recorded such traces in detail. His work became a benchmark, partly because his methods helped scientists to recognise the signs of much older earthquakes. Four decades later, between 2007 and 2009, a team led by Marco Cisternas returned to the two islands. Guided by Plafker's handwritten notebook and his colour slides, the researchers compared what he had seen with what was still there. They even tracked down the assistant who had accompanied him in 1968.": "audio/2026-12-17/a3-p3.mp3",
+  "The comparison was startling. The plants and soils that had colonised the raised platforms had either sunk beneath the waves or survived only in scattered patches. Soft rock had worn away, and sea creatures had moved back in. On Guafo, markers along the shore indicated that the island had dropped by at least 1.2 metres relative to the sea since 1960, and satellite positioning confirmed that it is still sinking. The rising sea, Cisternas points out, is only part of the story, because the land itself is constantly in motion.": "audio/2026-12-17/a3-p4.mp3",
+  "Why did this happen so quickly? The authors suggest an explanation in two stages. After the earthquake, hot rock in the mantle, the thick layer below the crust, slowly relaxed, allowing the surface above it to settle. Then the boundary between the plates appears to have locked again fairly soon, and the renewed strain began to drag the island downwards. In other words, the process that prepares the next great earthquake may be helping to erase the record of the last one.": "audio/2026-12-17/a3-p5.mp3",
+  "This matters because written records of earthquakes cover only a few centuries in many regions, and modern instruments little more than one. To discover how often giant earthquakes occur, geologists search coastlines for raised platforms and buried soils, and their conclusions can influence building rules and evacuation plans. If the evidence can disappear within decades, an empty page in the geological record cannot be read as proof that nothing happened. Some coasts may be more dangerous than their quiet appearance implies.": "audio/2026-12-17/a3-p6.mp3",
+  "There are, however, good reasons for caution. Every subduction zone behaves differently, and the researchers themselves warn that it is hard to generalise from what happened in Chile. The type of rock, the force of the waves and the plants and animals present all affect how long traces survive. Moreover, a missing patch of soil does not prove that the whole uplift has been reversed. Comparing several sites, rather than relying on a single island, is therefore a safer approach.": "audio/2026-12-17/a3-p7.mp3",
+  "How should governments respond to such uncertainty? Some would argue that limited funds ought to go to well-documented threats, since schools and hospitals have urgent needs too. Others would reply that to underestimate a rare disaster can cost far more than preparing for it, and that many precautions, such as clear escape routes and regular drills, are relatively cheap. Perhaps the most valuable lesson of Guafo is a modest one. Scientists should record what they see today with great care, because tomorrow the landscape may no longer tell the same story.": "audio/2026-12-17/a3-p8.mp3",
+  "subduction": "audio/2026-12-17/a3-w-subduction.mp3",
+  "Japan's volcanoes are a result of subduction.": "audio/2026-12-17/a3-ex-subduction.mp3",
+  "accumulate": "audio/2026-12-17/a3-w-accumulate.mp3",
+  "Dust will accumulate quickly if you leave the window open.": "audio/2026-12-17/a3-ex-accumulate.mp3",
+  "uplift": "audio/2026-12-17/a3-w-uplift.mp3",
+  "The uplift of the region created a chain of mountains.": "audio/2026-12-17/a3-ex-uplift.mp3",
+  "benchmark": "audio/2026-12-17/a3-w-benchmark.mp3",
+  "Her essay became the benchmark for the rest of the class.": "audio/2026-12-17/a3-ex-benchmark.mp3",
+  "colonise": "audio/2026-12-17/a3-w-colonise.mp3",
+  "Mosses are often the first plants to colonise bare rock.": "audio/2026-12-17/a3-ex-colonise.mp3",
+  "mantle": "audio/2026-12-17/a3-w-mantle.mp3",
+  "Scientists study the mantle by measuring earthquake waves.": "audio/2026-12-17/a3-ex-mantle.mp3",
+  "evacuation": "audio/2026-12-17/a3-w-evacuation.mp3",
+  "The evacuation of the building took less than five minutes.": "audio/2026-12-17/a3-ex-evacuation.mp3",
+  "generalise": "audio/2026-12-17/a3-w-generalise.mp3",
+  "It is unwise to generalise about a country after one short visit.": "audio/2026-12-17/a3-ex-generalise.mp3",
+  "underestimate": "audio/2026-12-17/a3-w-underestimate.mp3",
+  "Never underestimate the time you need for a science project.": "audio/2026-12-17/a3-ex-underestimate.mp3",
+  "A study published on 15 December 2026 suggests otherwise: within roughly fifty years, much of the evidence had already faded.": "audio/2026-12-17/a3-ks1.mp3",
+  "When the lock finally fails, the energy is released within minutes, and nearby islands may be thrust out of the sea.": "audio/2026-12-17/a3-ks2.mp3",
+  "In other words, the process that prepares the next great earthquake may be helping to erase the record of the last one.": "audio/2026-12-17/a3-ks3.mp3",
+  "If the evidence can disappear within decades, an empty page in the geological record cannot be read as proof that nothing happened.": "audio/2026-12-17/a3-ks4.mp3",
+  "There are, however, good reasons for caution.": "audio/2026-12-17/a3-ks5.mp3",
+  "Perhaps the most valuable lesson of Guafo is a modest one.": "audio/2026-12-17/a3-ks6.mp3"
+ }
+}
