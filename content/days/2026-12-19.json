@@ -1,0 +1,2653 @@
+{
+ "date": "2026-12-19",
+ "headline": "Hidden Metals, an Ancient Star and Tree-Ring Diaries: Reading the Clues",
+ "teaser": "Should AI or clean energy get the world's scarce metals first? Can one strange star reveal the first stars? And is good news about forests a reason to relax?",
+ "articles": [
+  {
+   "id": "n20261219-1",
+   "topic": "Economy",
+   "title": "AI vs. Clean Energy: The Race for the Same Metals",
+   "dek": "Data centres and wind farms need the same copper, rare earths and gallium; when there is not enough for both, who should decide who gets them?",
+   "sources": [
+    {
+     "name": "Nature Climate Change, 18 Dec 2026 (Gudipudi et al.)",
+     "url": "https://www.nature.com/articles/s41558-026-02812-9"
+    },
+    {
+     "name": "IIASA press release via BrightSurf, 18 Dec 2026",
+     "url": "https://www.brightsurf.com/news/1EOM2XQL/ai-infrastructure-scaling-without-scientific-guardrails-risks-undermining-the-energy-transition.html"
+    }
+   ],
+   "paras": [
+    "Every time someone asks a chatbot a question, the answer travels through a data centre: a vast building packed with computer chips, cables and cooling systems. These buildings are usually imagined as consumers of electricity, but they are also made of metal. A new commentary published on 18 December 2026 in the journal Nature Climate Change argues that this hidden material appetite deserves far more attention. According to its authors, the rapid expansion of artificial intelligence is now competing with the clean energy transition for the same limited supply of critical minerals, and the world has barely begun to measure the consequences.",
+    "Critical minerals are raw materials that modern economies depend on but that are difficult to obtain in large quantities, either because they are rare, because only a few places produce them, or because processing them is slow and expensive. Copper carries electricity through power lines, motors and circuit boards. Rare earth elements are used to make the powerful magnets inside wind turbines and electric car motors. Gallium, a soft silvery metal, is essential for certain high-performance chips. The same materials that allow a country to build solar farms and electric buses are also needed to construct and equip data centres.",
+    "The scale of investment explains why researchers are worried. The commentary, led by Ramana Gudipudi and including the climate scientist Hans Joachim Schellnhuber, notes that cumulative spending on data centres could reach about 4.2 trillion US dollars by 2030. Copper supply already looks tight: before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce. Electricity is another pressure point, since extra demand from data centres could absorb nearly one in every twelve units of renewable electricity added between 2024 and 2030.",
+    "At first glance, the numbers seem to suggest that AI is a relatively small player. For copper and magnet rare earths, the energy transition is expected to add roughly six times more new demand than AI by 2030. Gallium, however, tells a different story. Because about 99 per cent of the world's gallium is produced in China, supply is highly concentrated, and AI is projected to use roughly 2 to 8 percentage points of the available supply ceiling, compared with less than one point for clean energy. In other words, for some minerals the competition is already real, and the weakest link may not be the most famous metal.",
+    "The authors also raise a question of power, not just of supply. They point out that five companies, Amazon, Google, Meta, Microsoft and Oracle, controlled an estimated 71 per cent of global AI computing capacity at the end of 2025. If a handful of wealthy firms can outbid everyone else for scarce materials, poorer countries trying to build electricity grids or wind farms could find themselves paying more or waiting longer. Mining also has local costs, including damage to land, water supplies and wildlife, which tend to fall on communities far from the users who benefit.",
+    "Not everyone sees the situation as a contest with a single loser. Supporters of rapid AI growth argue that the technology can speed up the energy transition itself, for example by designing better batteries, forecasting wind and solar output, or discovering new materials that replace scarce ones. From this perspective, limiting data centres to save copper could slow down the very innovations that would make clean energy cheaper. Others add that high prices usually encourage new mines, more recycling and substitute materials, so shortages may prove temporary.",
+    "The commentary's authors accept that AI could bring benefits, but they argue that markets alone cannot be trusted to share out minerals wisely, because the decisions being made today will shape infrastructure for decades. They recommend that governments estimate how much of each mineral their AI and energy plans will require, that scientific panels on AI work alongside the Intergovernmental Panel on Climate Change, and that companies follow a principle of demand-oriented management: building only the capacity that is genuinely needed, with independent audits.",
+    "Perhaps the most striking point is that nobody yet knows how much mineral supply AI can absorb without damaging the energy transition, because no systematic assessment exists. That gap matters. A chatbot answer may feel weightless, but behind it lies a chain that stretches from data centres back to mines. Deciding how to divide limited resources between digital intelligence and a cleaner energy system may become one of the defining economic choices of the coming decade."
+   ],
+   "words": [
+    {
+     "w": "cumulative",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈkjuːmjələtɪv/",
+     "syl": [
+      "cu",
+      "mu",
+      "la",
+      "tive"
+     ],
+     "def": "increasing by one addition after another; counted as a total over time",
+     "ex": "The cumulative effect of small daily habits can be surprisingly large.",
+     "forms": [
+      {
+       "w": "accumulate",
+       "pos": "verb",
+       "ex": "Dust began to accumulate on the old shelves."
+      },
+      {
+       "w": "cumulatively",
+       "pos": "adverb",
+       "ex": "The delays, cumulatively, cost the company millions."
+      }
+     ]
+    },
+    {
+     "w": "concentrated",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈkɑːnsəntreɪtɪd/",
+     "syl": [
+      "con",
+      "cen",
+      "tra",
+      "ted"
+     ],
+     "def": "existing or happening mainly in one place or among a few people",
+     "ex": "Wealth in the region is concentrated in a few large cities.",
+     "forms": [
+      {
+       "w": "concentration",
+       "pos": "noun",
+       "ex": "The concentration of factories along the river polluted the water."
+      },
+      {
+       "w": "concentrate",
+       "pos": "verb",
+       "ex": "Most of the population tends to concentrate near the coast."
+      }
+     ]
+    },
+    {
+     "w": "scarce",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/skers/",
+     "syl": [
+      "scarce"
+     ],
+     "def": "available only in small amounts, so that there is not enough",
+     "ex": "Clean water becomes scarce during the long dry season.",
+     "forms": [
+      {
+       "w": "scarcity",
+       "pos": "noun",
+       "ex": "The scarcity of housing pushed rents higher."
+      },
+      {
+       "w": "scarcely",
+       "pos": "adverb",
+       "ex": "She could scarcely believe the test results."
+      }
+     ]
+    },
+    {
+     "w": "absorb",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əbˈzɔːrb/",
+     "syl": [
+      "ab",
+      "sorb"
+     ],
+     "def": "to take in something such as liquid, energy or resources, or to use up a large part of it",
+     "ex": "The new hospital will absorb most of the city's health budget.",
+     "forms": [
+      {
+       "w": "absorption",
+       "pos": "noun",
+       "ex": "Vitamin C helps the absorption of iron from food."
+      },
+      {
+       "w": "absorbent",
+       "pos": "adjective",
+       "ex": "Use an absorbent cloth to clean up the spill."
+      }
+     ]
+    },
+    {
+     "w": "transition",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/trænˈzɪʃn/",
+     "syl": [
+      "tran",
+      "si",
+      "tion"
+     ],
+     "def": "the process of changing from one state or system to another",
+     "ex": "The transition from primary to secondary school can be stressful.",
+     "forms": [
+      {
+       "w": "transitional",
+       "pos": "adjective",
+       "ex": "The country is going through a transitional period."
+      }
+     ]
+    },
+    {
+     "w": "substitute",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈsʌbstɪtuːt/",
+     "syl": [
+      "sub",
+      "sti",
+      "tute"
+     ],
+     "def": "a thing or person that is used instead of another",
+     "ex": "Honey can be used as a substitute for sugar in this recipe.",
+     "forms": [
+      {
+       "w": "substitution",
+       "pos": "noun",
+       "ex": "The coach made a late substitution in the second half."
+      }
+     ]
+    },
+    {
+     "w": "infrastructure",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɪnfrəstrʌktʃər/",
+     "syl": [
+      "in",
+      "fra",
+      "struc",
+      "ture"
+     ],
+     "def": "the basic systems and structures, such as roads, power lines and networks, that a country or organisation needs",
+     "ex": "Poor infrastructure makes it hard for farmers to reach the market.",
+     "forms": []
+    },
+    {
+     "w": "outbid",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˌaʊtˈbɪd/",
+     "syl": [
+      "out",
+      "bid"
+     ],
+     "def": "to offer more money than someone else for something",
+     "ex": "A rich collector managed to outbid the museum for the painting.",
+     "forms": [
+      {
+       "w": "bid",
+       "pos": "noun",
+       "ex": "The company made a bid for the stadium contract."
+      }
+     ]
+    },
+    {
+     "w": "audit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɔːdɪt/",
+     "syl": [
+      "au",
+      "dit"
+     ],
+     "def": "an official, independent examination of an organisation's accounts or claims",
+     "ex": "An independent audit showed that the charity had spent the money properly.",
+     "forms": [
+      {
+       "w": "auditor",
+       "pos": "noun",
+       "ex": "The auditor found several errors in the accounts."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "According to its authors, the rapid expansion of artificial intelligence is now competing with the clean energy transition for the same limited supply of critical minerals, and the world has barely begun to measure the consequences.",
+     "kind": "Main idea",
+     "note": "This is the thesis of the passage. \"Competing … for the same limited supply\" sets up the conflict that every later paragraph develops."
+    },
+    {
+     "para": 3,
+     "text": "Copper supply already looks tight: before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce.",
+     "kind": "Key details",
+     "note": "The colon introduces evidence for \"tight\". TOEFL factual questions often test exactly which number belongs to which claim."
+    },
+    {
+     "para": 4,
+     "text": "Gallium, however, tells a different story.",
+     "kind": "Topic sentence",
+     "note": "\"However\" signals a turn: after numbers that make AI look small, the paragraph shows where AI already matters. Contrast words often mark the answer to inference questions."
+    },
+    {
+     "para": 5,
+     "text": "If a handful of wealthy firms can outbid everyone else for scarce materials, poorer countries trying to build electricity grids or wind farms could find themselves paying more or waiting longer.",
+     "kind": "Cause → effect",
+     "note": "A conditional (\"If … could\") links market power to its effect on poorer countries. Notice the hedging: \"could\", not \"will\"."
+    },
+    {
+     "para": 6,
+     "text": "From this perspective, limiting data centres to save copper could slow down the very innovations that would make clean energy cheaper.",
+     "kind": "Critical thinking",
+     "note": "This is the opposing view. \"From this perspective\" tells you the author is reporting someone else's argument, not giving their own opinion."
+    },
+    {
+     "para": 8,
+     "text": "Perhaps the most striking point is that nobody yet knows how much mineral supply AI can absorb without damaging the energy transition, because no systematic assessment exists.",
+     "kind": "Author's view",
+     "note": "\"Perhaps the most striking point\" shows the author's evaluation. The sentence also explains why the debate cannot yet be settled."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 2,
+     "q": "The word \"obtain\" in paragraph 2 is closest in meaning to",
+     "opts": [
+      "be in effect",
+      "refine",
+      "get",
+      "transport"
+     ],
+     "a": 2,
+     "why": "\"Difficult to obtain in large quantities\" means difficult to get in large amounts, because minerals are rare, produced in few places or slow to process.",
+     "evidence": "difficult to obtain in large quantities",
+     "optWhy": [
+      "Wrong (another meaning of the word). In formal English \"obtain\" can mean \"to exist or be in effect\" (\"rules that obtain\"), but here it has an object, \"large quantities\", so it means \"get\".",
+      "Wrong (related idea). Processing is mentioned later in the sentence as one reason for difficulty, but \"obtain\" itself does not mean to purify a metal.",
+      "Correct. \"difficult to obtain in large quantities\" = difficult to get in large amounts.",
+      "Wrong (related idea). Moving materials is not mentioned; the reasons given are rarity, few producers and slow processing."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Critical minerals are raw materials that modern economies depend on but that are difficult to obtain in large quantities, either because they are rare, because only a few places produce them, or because processing them is slow and expensive.",
+       "hl": "difficult to obtain in large quantities"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"obtain\" is in the first sentence of paragraph 2."
+      },
+      {
+       "t": "Use the context",
+       "x": "The reasons that follow (rare, few producers, slow processing) all explain why it is hard to get the minerals."
+      },
+      {
+       "t": "Rule out the other meaning",
+       "x": "\"Be in effect\" is a real but formal meaning that does not fit a word with an object."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what is true about copper?",
+     "opts": [
+      "Even before recycling is counted, demand in 2024 was already greater than the output expected from mines announced for 2030.",
+      "Recycling has already closed the gap between the demand for copper and the amount that mines can supply.",
+      "Data centres are expected to use about one in every twelve tonnes of copper that will be mined by 2030.",
+      "Mines announced for 2030 are expected to produce about 4.2 trillion US dollars' worth of new copper."
+     ],
+     "a": 0,
+     "why": "Paragraph 3 says that \"before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce\".",
+     "evidence": "before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce",
+     "optWhy": [
+      "Correct. \"demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce\" = 2024 demand was greater than the expected output of those mines.",
+      "Wrong (contradiction). The text says the comparison is made \"before recycling is counted\", so it does not say recycling has closed the gap; it says supply \"already looks tight\".",
+      "Wrong (detail swapped). \"One in every twelve\" refers to \"units of renewable electricity\", not to tonnes of copper.",
+      "Wrong (number swapped). The figure of 4.2 trillion dollars is \"cumulative spending on data centres\", not the value of copper from new mines."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Copper supply already looks tight: before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce.",
+       "hl": "demand in 2024 was already larger"
+      },
+      {
+       "para": 3,
+       "text": "Electricity is another pressure point, since extra demand from data centres could absorb nearly one in every twelve units of renewable electricity added between 2024 and 2030.",
+       "hl": "one in every twelve units of renewable electricity"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Scan for the key word",
+       "x": "Find \"Copper\" in paragraph 3; the answer is in that sentence."
+      },
+      {
+       "t": "Match each number",
+       "x": "4.2 trillion belongs to data-centre spending and \"one in twelve\" to electricity, not copper."
+      },
+      {
+       "t": "Check the condition",
+       "x": "\"before recycling is counted\" means recycling is left out of the comparison, so option B is wrong."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 2,
+     "q": "According to paragraph 2, all of the following can make a mineral difficult to obtain EXCEPT",
+     "opts": [
+      "it exists only in small amounts",
+      "its production takes place in only a few places",
+      "it takes a long time and a lot of money to process",
+      "it cannot be reused once it has been made into a product"
+     ],
+     "a": 3,
+     "why": "Paragraph 2 gives three reasons (rare, few producers, slow and expensive processing). Reuse or recycling is not one of them.",
+     "evidence": "either because they are rare, because only a few places produce them, or because processing them is slow and expensive",
+     "optWhy": [
+      "Wrong (it is mentioned). \"because they are rare\" = it exists only in small amounts.",
+      "Wrong (it is mentioned). \"because only a few places produce them\" = production happens in few places.",
+      "Wrong (it is mentioned). \"processing them is slow and expensive\" = takes a long time and a lot of money to process.",
+      "Correct. Not mentioned: paragraph 2 never says minerals cannot be reused; recycling appears only in paragraph 3 and paragraph 6, as something that can help supply."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Critical minerals are raw materials that modern economies depend on but that are difficult to obtain in large quantities, either because they are rare, because only a few places produce them, or because processing them is slow and expensive.",
+       "hl": "either because they are rare, because only a few places produce them, or because processing them is slow and expensive"
+      },
+      {
+       "para": 6,
+       "text": "Others add that high prices usually encourage new mines, more recycling and substitute materials, so shortages may prove temporary.",
+       "hl": "more recycling"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "Paragraph 2 lists three reasons, linked by \"either … or\"."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "Match A, B and C to \"rare\", \"only a few places\" and \"slow and expensive\"."
+      },
+      {
+       "t": "Choose the one left",
+       "x": "Nothing says minerals cannot be reused; paragraph 6 even mentions more recycling."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about gallium?",
+     "opts": [
+      "AI will need more gallium in total than the energy transition will need copper.",
+      "Its supply could be disrupted more easily than that of a metal produced in many countries.",
+      "China plans to limit its gallium exports so that it can protect its own clean energy industry.",
+      "Clean energy technologies cannot work without very large amounts of the metal."
+     ],
+     "a": 1,
+     "why": "Because about 99 per cent of gallium comes from China, supply is \"highly concentrated\"; a supply that depends on one country is easier to disrupt than one spread across many producers.",
+     "evidence": "Because about 99 per cent of the world's gallium is produced in China, supply is highly concentrated",
+     "optWhy": [
+      "Wrong (false comparison). The paragraph compares AI and clean energy for each mineral; it never compares AI's gallium use with the transition's copper use.",
+      "Correct. \"about 99 per cent … is produced in China, supply is highly concentrated\" implies that one disruption could affect almost all of it, unlike a metal spread across many countries.",
+      "Wrong (not mentioned). The paragraph says nothing about Chinese export plans; it only states where gallium is produced.",
+      "Wrong (contradiction). Clean energy uses \"less than one point\" of the supply ceiling, so it does not need very large amounts."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Because about 99 per cent of the world's gallium is produced in China, supply is highly concentrated, and AI is projected to use roughly 2 to 8 percentage points of the available supply ceiling, compared with less than one point for clean energy.",
+       "hl": "supply is highly concentrated"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find gallium",
+       "x": "The sentence starting \"Because about 99 per cent\" explains gallium's situation."
+      },
+      {
+       "t": "Think one step further",
+       "x": "If almost all supply comes from one place, any problem there affects nearly everyone."
+      },
+      {
+       "t": "Rule out by the numbers",
+       "x": "Clean energy uses \"less than one point\", so D is the opposite of the text."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention that five companies controlled an estimated 71 per cent of global AI computing capacity?",
+     "opts": [
+      "To show that competition for minerals could favour a few wealthy firms over poorer countries",
+      "To argue that these five companies should be banned from building any more data centres",
+      "To explain why the price of copper and gallium has fallen since the end of 2025",
+      "To praise these companies for leading the world's transition to cleaner energy"
+     ],
+     "a": 0,
+     "why": "The figure supports the paragraph's point about \"a question of power\": a handful of wealthy firms could outbid poorer countries for scarce materials.",
+     "evidence": "If a handful of wealthy firms can outbid everyone else for scarce materials, poorer countries trying to build electricity grids or wind farms could find themselves paying more or waiting longer.",
+     "optWhy": [
+      "Correct. The 71 per cent figure shows how concentrated AI power is, which leads to the point that \"a handful of wealthy firms can outbid everyone else\".",
+      "Wrong (too extreme). The authors recommend \"building only the capacity that is genuinely needed\" (paragraph 7), not banning the companies.",
+      "Wrong (not mentioned). Nothing says prices have fallen; paragraph 6 actually talks about \"high prices\".",
+      "Wrong (opposite attitude). The paragraph raises a concern about power; it does not praise the companies."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "The authors also raise a question of power, not just of supply.",
+       "hl": "a question of power"
+      },
+      {
+       "para": 5,
+       "text": "If a handful of wealthy firms can outbid everyone else for scarce materials, poorer countries trying to build electricity grids or wind farms could find themselves paying more or waiting longer.",
+       "hl": "a handful of wealthy firms can outbid everyone else"
+      },
+      {
+       "para": 7,
+       "text": "They recommend that governments estimate how much of each mineral their AI and energy plans will require, that scientific panels on AI work alongside the Intergovernmental Panel on Climate Change, and that companies follow a principle of demand-oriented management: building only the capacity that is genuinely needed, with independent audits.",
+       "hl": "building only the capacity that is genuinely needed"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the topic sentence",
+       "x": "Paragraph 5 opens with \"a question of power, not just of supply\"."
+      },
+      {
+       "t": "Link the fact to the point",
+       "x": "The 71 per cent figure leads straight into wealthy firms outbidding poorer countries."
+      },
+      {
+       "t": "Check the tone",
+       "x": "The authors want limits and audits, not bans or praise."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Because AI brings no real benefits, the authors want to stop markets from deciding how any minerals are used.",
+      "The authors believe today's decisions about infrastructure matter little, since markets will correct any mistakes later.",
+      "Although the authors admit AI may be useful, they think markets should not decide alone how minerals are shared, as today's choices will last.",
+      "The authors argue that AI will shape infrastructure for decades, so it should receive the minerals it needs first."
+     ],
+     "a": 2,
+     "why": "The sentence has three parts: a concession (AI could bring benefits), a claim (markets alone cannot be trusted to share out minerals) and a reason (today's decisions will shape infrastructure for decades). Only C keeps all three.",
+     "evidence": "markets alone cannot be trusted to share out minerals wisely",
+     "optWhy": [
+      "Wrong (contradiction). The authors \"accept that AI could bring benefits\", and they object to markets deciding \"alone\", not to markets having any role.",
+      "Wrong (reason reversed). The text says today's decisions \"will shape infrastructure for decades\", so they matter a great deal.",
+      "Correct. \"accept that AI could bring benefits\" = admit AI may be useful; \"markets alone cannot be trusted\" = markets should not decide alone; \"shape infrastructure for decades\" = today's choices will last.",
+      "Wrong (meaning distorted). It is the decisions, not AI, that will shape infrastructure, and the authors never say AI should get minerals first."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "The commentary's authors accept that AI could bring benefits, but they argue that markets alone cannot be trusted to share out minerals wisely, because the decisions being made today will shape infrastructure for decades.",
+       "hl": "markets alone cannot be trusted"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Concession (\"accept that AI could bring benefits\"), main claim (\"but … markets alone cannot be trusted\"), reason (\"because …\")."
+      },
+      {
+       "t": "Keep all three parts",
+       "x": "The correct choice must include the concession, the claim and the reason."
+      },
+      {
+       "t": "Watch the subject",
+       "x": "In the reason, \"the decisions\", not AI, shape infrastructure for decades."
+      }
+     ],
+     "highlight": "The commentary's authors accept that AI could bring benefits, but they argue that markets alone cannot be trusted to share out minerals wisely, because the decisions being made today will shape infrastructure for decades."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261219-1-k1",
+     "tag": "Key metals",
+     "fact": "Copper, magnet rare earths and gallium are needed both for AI data centres and for clean energy.",
+     "q": "Which metal is essential for certain high-performance chips?",
+     "opts": [
+      "Gallium",
+      "Lead",
+      "Silver"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261219-1-k2",
+     "tag": "Spending",
+     "fact": "Data-centre spending could reach about 4.2 trillion US dollars in total by 2030.",
+     "q": "About how much could data-centre spending total by 2030?",
+     "opts": [
+      "4.2 billion dollars",
+      "4.2 trillion dollars",
+      "71 trillion dollars"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-1-k3",
+     "tag": "Gallium",
+     "fact": "About 99 per cent of gallium is produced in China, so its supply is highly concentrated.",
+     "q": "Why is gallium supply described as concentrated?",
+     "opts": [
+      "Most of it is recycled",
+      "Almost all of it comes from one country",
+      "It is only used by AI"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-1-k4",
+     "tag": "Power",
+     "fact": "Five companies controlled about 71 per cent of global AI computing capacity at the end of 2025.",
+     "q": "What share of AI computing capacity did five firms control?",
+     "opts": [
+      "About 17 per cent",
+      "About 50 per cent",
+      "About 71 per cent"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261219-1-k5",
+     "tag": "Other view",
+     "fact": "Supporters say AI could speed up the energy transition, for example by designing better batteries.",
+     "q": "What do supporters of AI growth argue?",
+     "opts": [
+      "AI could help clean energy",
+      "AI uses no minerals",
+      "Mining has no costs"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261219-1-k6",
+     "tag": "Proposal",
+     "fact": "The authors call for demand-oriented management: building only the capacity that is genuinely needed.",
+     "q": "What does \"demand-oriented management\" mean here?",
+     "opts": [
+      "Building as much as possible",
+      "Building only what is needed",
+      "Stopping all data centres"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "AI vs. clean energy",
+    "question": "When metals are scarce, should AI or clean energy come first?",
+    "branches": [
+     {
+      "title": "Shared metals",
+      "paras": "1–2",
+      "blanks": [
+       "copper, rare earths and gallium",
+       "data centres are made of metal"
+      ],
+      "kps": [
+       "n20261219-1-k1"
+      ]
+     },
+     {
+      "title": "The numbers",
+      "paras": "3–4",
+      "blanks": [
+       "4.2 trillion dollars by 2030",
+       "99 per cent from China"
+      ],
+      "kps": [
+       "n20261219-1-k2",
+       "n20261219-1-k3"
+      ]
+     },
+     {
+      "title": "Who wins?",
+      "paras": "5",
+      "blanks": [
+       "five firms hold 71 per cent",
+       "poorer countries may wait longer"
+      ],
+      "kps": [
+       "n20261219-1-k4"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "6–7",
+      "blanks": [
+       "AI can speed up clean energy",
+       "build only what is needed"
+      ],
+      "kps": [
+       "n20261219-1-k5",
+       "n20261219-1-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "gallium is mined mostly in Europe",
+     "AI needs more copper than clean energy"
+    ]
+   },
+   "summary": {
+    "intro": "The rapid growth of artificial intelligence is competing with clean energy for scarce critical minerals.",
+    "model": "AI data centres need the same copper, rare earths and gallium as clean energy, and for gallium the competition is already real. While supporters say AI will help the energy transition, the authors argue that markets alone cannot share minerals fairly, so governments should plan demand.",
+    "options": [
+     {
+      "t": "Data centres and clean energy technologies depend on the same limited critical minerals, such as copper, rare earths and gallium.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1–2 set out the shared demand.",
+      "para": 2,
+      "evidence": "The same materials that allow a country to build solar farms and electric buses are also needed to construct and equip data centres."
+     },
+     {
+      "t": "Although clean energy will add more demand for most metals, AI already competes strongly for gallium, whose supply is highly concentrated.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 4 explains where the competition is already real.",
+      "para": 4,
+      "evidence": "for some minerals the competition is already real"
+     },
+     {
+      "t": "The authors accept that AI may help, but they want governments to plan mineral demand because markets alone may not share resources wisely.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 6–7 give the debate and the authors' recommendations.",
+      "para": 7,
+      "evidence": "markets alone cannot be trusted to share out minerals wisely"
+     },
+     {
+      "t": "Copper carries electricity through power lines, motors and circuit boards.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: it explains what copper is used for but is not a main point of the argument.",
+      "para": 2,
+      "evidence": "Copper carries electricity through power lines, motors and circuit boards."
+     },
+     {
+      "t": "Several governments have already passed laws that limit how much copper data centres may buy.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the passage only describes recommendations, not laws.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Scientists have already measured exactly how much mineral supply AI can use without harming the energy transition.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: paragraph 8 says nobody yet knows, because no systematic assessment exists.",
+      "para": 8,
+      "evidence": "nobody yet knows how much mineral supply AI can absorb"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think governments should decide how scarce resources such as metals are shared between different industries. Others think companies should be free to buy whatever they can afford. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Give your view, one reason about fairness (poorer countries, local communities) and one about efficiency (markets, prices, innovation), then add an example such as sharing limited computers in a school.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: A new commentary warns that AI data centres are competing with wind farms, solar panels and electric cars for the same scarce metals, such as copper and gallium. Some people say clean energy should get priority, because climate change is the bigger threat. Others say AI should not be limited, because it may invent the very technologies that make clean energy cheaper. Which should come first when metals are scarce, and why?\nAisha: I think clean energy must come first. Climate change is already harming people, while many uses of AI, like making funny pictures, are not essential. Governments should make sure wind farms and power grids get the metals they need.\nTom: I disagree. AI is helping scientists design better batteries and find new materials. If we limit AI now, we might slow down the solutions to climate change. High prices will also encourage more recycling and new mines.",
+    "steps": [
+     "State clearly which should come first, or whether there is a middle way.",
+     "Respond to Aisha or Tom by name, agreeing or disagreeing with one specific point.",
+     "Add a new reason or example, such as building only the data centres that are really needed, or recycling old phones.",
+     "Admit one weakness of your view, then finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261219-2",
+   "topic": "Space",
+   "title": "A Star Older Than 13 Billion Years Holds Clues to the First Stars",
+   "dek": "An ancient, iron-poor star carries a chemical message from the universe's first stars, but is it telling us about the early cosmos or only about its own strange history?",
+   "sources": [
+    {
+     "name": "ESO release via Nanowerk, 18 Dec 2026",
+     "url": "https://www.nanowerk.com/news2/space/newsid=70834.php"
+    },
+    {
+     "name": "Orbital Wire, 18 Dec 2026",
+     "url": "https://orbital-wire.com/astronomy-astrophysics/astronomers-identify-iron-poor-star-desi-1917/"
+    }
+   ],
+   "paras": [
+    "Astronomers have found a star that seems to have been born from the ashes of the universe's very first generation of stars. Known as DESI 1917, it contains less than one-millionth as much iron as the Sun, which places it among the most iron-poor stars ever detected. Its discovery, reported on 18 December 2026 in The Astrophysical Journal Letters, gives scientists a rare chemical window onto a period that no telescope can observe directly. Yet the star also carries a surprise that existing theories cannot explain.",
+    "To understand why iron matters, it helps to know how the universe acquired its chemistry. Shortly after the Big Bang, about 13.8 billion years ago, the cosmos contained almost nothing but hydrogen and helium. Heavier elements, such as carbon, oxygen and iron, were forged later inside stars and scattered into space when those stars exploded as supernovae. Each new generation of stars formed from gas that had been enriched by earlier ones. As a result, a star's iron content works rather like a birth certificate: the less iron it has, the earlier it probably formed.",
+    "The very first stars, which astronomers call Population III, are thought to have been enormous and short-lived, burning out within a few million years. None has ever been seen, and probably none survives today. Their chemical fingerprints, however, may persist in the next generation of small, long-lived stars that formed from their debris. Hunting for such stars is like searching for the grandchildren of people who left no photographs: researchers cannot see the ancestors, but they can study what was passed down.",
+    "DESI 1917 was first picked out from data collected by the Dark Energy Spectroscopic Instrument, a survey that records the light of millions of objects. A team led by David Aguado of the Instituto de Astrofísica de Canarias then examined it in detail using the UVES instrument on the European Southern Observatory's Very Large Telescope in Chile and the OSIRIS instrument on the Gran Telescopio Canarias in Spain. By splitting the starlight into a spectrum, they could identify the dark lines that each element leaves behind and measure how much of it the star contains. The team suggests the star may be more than 13 billion years old, although its exact birth date cannot yet be pinned down.",
+    "The puzzle lies in two heavier elements, strontium and barium. Compared with its tiny amount of iron, DESI 1917 holds surprisingly large quantities of both, a combination that has never been seen in a star this poor in iron. Current models of the supernovae that should have enriched such early gas cannot produce these amounts. \"I never saw a star with such chemical signatures,\" said Francesca Primas, an astronomer at the European Southern Observatory who was not involved in the research.",
+    "Researchers have proposed two main explanations, and they lead in different directions. One possibility is that unusual nuclear reactions took place in the outer layers of the original first-generation star before it exploded as a supernova, creating strontium and barium in ways that current models leave out. If so, the first stars were more chemically complex than scientists assumed. The other possibility is less dramatic: DESI 1917 may once have had a companion star that transferred material onto its surface, in which case its odd chemistry reveals more about a stellar partnership than about the early universe.",
+    "Distinguishing between these ideas will require more examples. Sergey Koposov of the University of Edinburgh, a co-author, says that few stars this iron-poor are known, but that more extreme ones will almost certainly be found. New surveys, such as the 4MOST instrument on ESO's VISTA telescope, are already gathering spectra from hundreds of stars every night, and the faintest candidates will need the Extremely Large Telescope now under construction in Chile.",
+    "Some scientists caution that a single strange star should not be over-interpreted, since one object can reflect an unusual local history rather than a general rule. Even so, the discovery shows why the patient study of old, faint stars matters. As co-author Carlos Allende Prieto suggests, the atmospheres of such stars may still preserve traces left by the first stars, turning them into messengers that have carried information across almost the entire history of the cosmos."
+   ],
+   "words": [
+    {
+     "w": "generation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌdʒenəˈreɪʃn/",
+     "syl": [
+      "gen",
+      "er",
+      "a",
+      "tion"
+     ],
+     "def": "all the members of a group that were born or formed at about the same time",
+     "ex": "Each generation of phones is thinner than the last.",
+     "forms": [
+      {
+       "w": "generate",
+       "pos": "verb",
+       "ex": "Wind turbines generate electricity without burning fuel."
+      }
+     ]
+    },
+    {
+     "w": "enrich",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪnˈrɪtʃ/",
+     "syl": [
+      "en",
+      "rich"
+     ],
+     "def": "to add something to a substance so that it contains more of a useful element; to improve the quality of something",
+     "ex": "Farmers enrich the soil by adding compost every spring.",
+     "forms": [
+      {
+       "w": "enrichment",
+       "pos": "noun",
+       "ex": "The school offers music and art as enrichment activities."
+      }
+     ]
+    },
+    {
+     "w": "persist",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/pərˈsɪst/",
+     "syl": [
+      "per",
+      "sist"
+     ],
+     "def": "to continue to exist for a long time",
+     "ex": "Some symptoms can persist for weeks after the infection has gone.",
+     "forms": [
+      {
+       "w": "persistent",
+       "pos": "adjective",
+       "ex": "A persistent cough kept him awake all night."
+      },
+      {
+       "w": "persistence",
+       "pos": "noun",
+       "ex": "Her persistence finally earned her a place on the team."
+      }
+     ]
+    },
+    {
+     "w": "debris",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/dəˈbriː/",
+     "syl": [
+      "de",
+      "bris"
+     ],
+     "def": "pieces of material left after something has been destroyed or has exploded",
+     "ex": "Volunteers cleared the debris from the beach after the storm.",
+     "forms": []
+    },
+    {
+     "w": "supernova",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌsuːpərˈnoʊvə/",
+     "syl": [
+      "su",
+      "per",
+      "no",
+      "va"
+     ],
+     "def": "a huge explosion of a star that suddenly makes it extremely bright (plural: supernovae)",
+     "ex": "A supernova can briefly shine more brightly than a whole galaxy.",
+     "forms": [
+      {
+       "w": "supernovae",
+       "pos": "noun (plural)",
+       "ex": "Many of the elements in your body were made in ancient supernovae."
+      }
+     ]
+    },
+    {
+     "w": "spectrum",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈspektrəm/",
+     "syl": [
+      "spec",
+      "trum"
+     ],
+     "def": "the band of colours produced when light is split up, used to show what something is made of (plural: spectra)",
+     "ex": "A prism splits sunlight into a spectrum of colours.",
+     "forms": [
+      {
+       "w": "spectra",
+       "pos": "noun (plural)",
+       "ex": "The telescope recorded the spectra of thousands of galaxies."
+      },
+      {
+       "w": "spectroscopic",
+       "pos": "adjective",
+       "ex": "The spectroscopic tests revealed traces of sodium in the sample."
+      }
+     ]
+    },
+    {
+     "w": "acquire",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈkwaɪər/",
+     "syl": [
+      "ac",
+      "quire"
+     ],
+     "def": "to get or develop something, often gradually over time",
+     "ex": "Children acquire language by listening to the people around them.",
+     "forms": [
+      {
+       "w": "acquisition",
+       "pos": "noun",
+       "ex": "The acquisition of new skills takes practice."
+      }
+     ]
+    },
+    {
+     "w": "distinguish",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/dɪˈstɪŋɡwɪʃ/",
+     "syl": [
+      "dis",
+      "tin",
+      "guish"
+     ],
+     "def": "to recognise the difference between two people, ideas or things",
+     "ex": "Young children cannot always distinguish fact from fiction.",
+     "forms": [
+      {
+       "w": "distinction",
+       "pos": "noun",
+       "ex": "The law makes a clear distinction between adults and children."
+      },
+      {
+       "w": "distinguishable",
+       "pos": "adjective",
+       "ex": "The twins are barely distinguishable from each other."
+      }
+     ]
+    },
+    {
+     "w": "caution",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkɔːʃn/",
+     "syl": [
+      "cau",
+      "tion"
+     ],
+     "def": "to warn someone to be careful or not to do something",
+     "ex": "Experts caution that one cold winter does not disprove global warming.",
+     "forms": [
+      {
+       "w": "cautious",
+       "pos": "adjective",
+       "ex": "Investors remain cautious after the market fall."
+      },
+      {
+       "w": "cautiously",
+       "pos": "adverb",
+       "ex": "She cautiously opened the old wooden box."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Its discovery, reported on 18 December 2026 in The Astrophysical Journal Letters, gives scientists a rare chemical window onto a period that no telescope can observe directly.",
+     "kind": "Main idea",
+     "note": "This sentence explains why the star matters: it is indirect evidence about a time we cannot see. \"Window onto\" is a common academic metaphor."
+    },
+    {
+     "para": 2,
+     "text": "As a result, a star's iron content works rather like a birth certificate: the less iron it has, the earlier it probably formed.",
+     "kind": "Cause → effect",
+     "note": "\"As a result\" links the history of element-making to a practical rule for dating stars. The pattern \"the less …, the earlier …\" is often tested in sentence simplification."
+    },
+    {
+     "para": 3,
+     "text": "Their chemical fingerprints, however, may persist in the next generation of small, long-lived stars that formed from their debris.",
+     "kind": "Hedging",
+     "note": "\"may persist\" shows uncertainty. In TOEFL, hedged statements should not be turned into certainties in the answer options."
+    },
+    {
+     "para": 5,
+     "text": "Current models of the supernovae that should have enriched such early gas cannot produce these amounts.",
+     "kind": "Key details",
+     "note": "This is the puzzle of the passage: observation and theory disagree. Questions often ask what scientists cannot yet explain."
+    },
+    {
+     "para": 6,
+     "text": "Researchers have proposed two main explanations, and they lead in different directions.",
+     "kind": "Topic sentence",
+     "note": "This topic sentence tells you the structure of the paragraph: two explanations will follow, with different consequences."
+    },
+    {
+     "para": 8,
+     "text": "Some scientists caution that a single strange star should not be over-interpreted, since one object can reflect an unusual local history rather than a general rule.",
+     "kind": "Critical thinking",
+     "note": "A scientific caution: one example is weak evidence. This kind of limitation is a common target for inference questions."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 2,
+     "q": "The word \"forged\" in paragraph 2 is closest in meaning to",
+     "opts": [
+      "copied illegally",
+      "created",
+      "shaped by hammering",
+      "discovered"
+     ],
+     "a": 1,
+     "why": "Heavier elements \"were forged later inside stars\" means they were created inside stars; the universe at first had only hydrogen and helium.",
+     "evidence": "were forged later inside stars",
+     "optWhy": [
+      "Wrong (another meaning of the word). \"Forge\" can mean to make an illegal copy (a forged signature), but elements are not copies of anything.",
+      "Correct. \"Heavier elements … were forged later inside stars\" = they were created inside stars.",
+      "Wrong (literal meaning). A blacksmith forges metal by heating and hammering it, but nothing is hammered inside a star; here the word is used figuratively.",
+      "Wrong (wrong sense). The elements were made, not found; the text contrasts the early universe, with \"almost nothing but hydrogen and helium\", with elements made \"later\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Shortly after the Big Bang, about 13.8 billion years ago, the cosmos contained almost nothing but hydrogen and helium.",
+       "hl": "almost nothing but hydrogen and helium"
+      },
+      {
+       "para": 2,
+       "text": "Heavier elements, such as carbon, oxygen and iron, were forged later inside stars and scattered into space when those stars exploded as supernovae.",
+       "hl": "were forged later inside stars"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"forged\" is in the third sentence of paragraph 2."
+      },
+      {
+       "t": "Use the contrast",
+       "x": "At first there was almost only hydrogen and helium; heavier elements appeared \"later\", so they were made."
+      },
+      {
+       "t": "Reject other meanings",
+       "x": "\"Copied illegally\" and \"shaped by hammering\" are real meanings of forge that do not fit stars."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, why do astronomers study small, long-lived stars to learn about Population III stars?",
+     "opts": [
+      "Small stars are much easier to see with telescopes than very large ones are.",
+      "Population III stars are still visible today but are too far away to study.",
+      "Small, long-lived stars formed before the first stars and caused their birth.",
+      "These stars may still carry the chemical fingerprints of the first stars' debris."
+     ],
+     "a": 3,
+     "why": "The first stars have burned out, but \"their chemical fingerprints … may persist in the next generation of small, long-lived stars that formed from their debris\".",
+     "evidence": "Their chemical fingerprints, however, may persist in the next generation of small, long-lived stars that formed from their debris.",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph does not compare how easy small and large stars are to see.",
+      "Wrong (contradiction). The text says \"None has ever been seen, and probably none survives today.\"",
+      "Wrong (order reversed). The small stars are \"the next generation\" that formed \"from their debris\", so they came after the first stars.",
+      "Correct. \"chemical fingerprints … may persist in the next generation of small, long-lived stars\" = these stars may still carry the first stars' chemical traces."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "None has ever been seen, and probably none survives today.",
+       "hl": "None has ever been seen"
+      },
+      {
+       "para": 3,
+       "text": "Their chemical fingerprints, however, may persist in the next generation of small, long-lived stars that formed from their debris.",
+       "hl": "may persist in the next generation"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find Population III",
+       "x": "Paragraph 3 describes the first stars and why they cannot be seen."
+      },
+      {
+       "t": "Find the reason",
+       "x": "The word \"however\" introduces why later stars are useful: they keep the chemical fingerprints."
+      },
+      {
+       "t": "Check the order",
+       "x": "\"next generation\" and \"from their debris\" show the small stars came afterwards."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following were used to find or study DESI 1917 EXCEPT",
+     "opts": [
+      "the Extremely Large Telescope",
+      "data from the Dark Energy Spectroscopic Instrument",
+      "the UVES instrument on the Very Large Telescope",
+      "the OSIRIS instrument on the Gran Telescopio Canarias"
+     ],
+     "a": 0,
+     "why": "Paragraph 4 names DESI data, UVES on the VLT and OSIRIS on the GTC. The Extremely Large Telescope appears only in paragraph 7, as a future telescope \"now under construction\".",
+     "evidence": "DESI 1917 was first picked out from data collected by the Dark Energy Spectroscopic Instrument",
+     "optWhy": [
+      "Correct. The Extremely Large Telescope is mentioned only in paragraph 7 and is \"now under construction\", so it was not used for this study.",
+      "Wrong (it is mentioned). \"first picked out from data collected by the Dark Energy Spectroscopic Instrument\".",
+      "Wrong (it is mentioned). \"using the UVES instrument on the European Southern Observatory's Very Large Telescope\".",
+      "Wrong (it is mentioned). \"the OSIRIS instrument on the Gran Telescopio Canarias in Spain\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "A team led by David Aguado of the Instituto de Astrofísica de Canarias then examined it in detail using the UVES instrument on the European Southern Observatory's Very Large Telescope in Chile and the OSIRIS instrument on the Gran Telescopio Canarias in Spain.",
+       "hl": "using the UVES instrument"
+      },
+      {
+       "para": 7,
+       "text": "New surveys, such as the 4MOST instrument on ESO's VISTA telescope, are already gathering spectra from hundreds of stars every night, and the faintest candidates will need the Extremely Large Telescope now under construction in Chile.",
+       "hl": "the Extremely Large Telescope now under construction"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the tools",
+       "x": "Paragraph 4 names three: DESI, UVES on the VLT and OSIRIS on the GTC."
+      },
+      {
+       "t": "Check the odd one out",
+       "x": "The Extremely Large Telescope appears in paragraph 7, not paragraph 4."
+      },
+      {
+       "t": "Confirm with time words",
+       "x": "\"now under construction\" means it cannot have been used yet."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about the companion-star explanation?",
+     "opts": [
+      "It would prove that the first stars were more chemically complex than scientists believed.",
+      "It has already been confirmed by the team that studied DESI 1917 in detail.",
+      "It would make DESI 1917 less useful as evidence about conditions in the early universe.",
+      "It suggests that strontium and barium were produced during the Big Bang itself."
+     ],
+     "a": 2,
+     "why": "If material came from a companion, the star's chemistry \"reveals more about a stellar partnership than about the early universe\", so it would tell us less about the first stars.",
+     "evidence": "in which case its odd chemistry reveals more about a stellar partnership than about the early universe",
+     "optWhy": [
+      "Wrong (explanations swapped). Chemical complexity belongs to the first explanation, the one about \"unusual nuclear reactions\".",
+      "Wrong (not supported). The text calls it only a \"possibility\", and paragraph 7 says that distinguishing the ideas \"will require more examples\".",
+      "Correct. \"reveals more about a stellar partnership than about the early universe\" implies the star would be weaker evidence about the early universe.",
+      "Wrong (not mentioned). Neither explanation involves the Big Bang; paragraph 2 says it produced almost only hydrogen and helium."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "If so, the first stars were more chemically complex than scientists assumed.",
+       "hl": "more chemically complex"
+      },
+      {
+       "para": 6,
+       "text": "The other possibility is less dramatic: DESI 1917 may once have had a companion star that transferred material onto its surface, in which case its odd chemistry reveals more about a stellar partnership than about the early universe.",
+       "hl": "reveals more about a stellar partnership than about the early universe"
+      },
+      {
+       "para": 7,
+       "text": "Distinguishing between these ideas will require more examples.",
+       "hl": "will require more examples"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Separate the two ideas",
+       "x": "Paragraph 6 gives \"One possibility\" (nuclear reactions) and \"The other possibility\" (a companion star)."
+      },
+      {
+       "t": "Read the consequence",
+       "x": "\"in which case … more about a stellar partnership than about the early universe\"."
+      },
+      {
+       "t": "Infer",
+       "x": "Less information about the early universe = less useful as evidence about it."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "q": "Why does the author compare the search for these stars to \"searching for the grandchildren of people who left no photographs\"?",
+     "opts": [
+      "To show that the search for the first stars is completely impossible",
+      "To suggest that the first stars had families of planets around them",
+      "To argue that photographs of the early universe cannot be trusted",
+      "To illustrate how scientists learn about ancestors they cannot observe"
+     ],
+     "a": 3,
+     "why": "The comparison explains the method: the first stars (the ancestors) cannot be seen, but their descendants can be studied for what was \"passed down\".",
+     "evidence": "researchers cannot see the ancestors, but they can study what was passed down",
+     "optWhy": [
+      "Wrong (too extreme). The comparison says the ancestors cannot be seen, but adds that researchers \"can study what was passed down\", so the search is possible.",
+      "Wrong (literal misreading). \"Grandchildren\" refers to later generations of stars, not to planets.",
+      "Wrong (not mentioned). The text says the people \"left no photographs\"; it does not say any photographs are unreliable.",
+      "Correct. \"cannot see the ancestors, but they can study what was passed down\" = scientists learn about the first stars indirectly, through their descendants."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Hunting for such stars is like searching for the grandchildren of people who left no photographs: researchers cannot see the ancestors, but they can study what was passed down.",
+       "hl": "they can study what was passed down"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the comparison",
+       "x": "It is the last sentence of paragraph 3."
+      },
+      {
+       "t": "Read past the colon",
+       "x": "The explanation after the colon tells you the purpose of the comparison."
+      },
+      {
+       "t": "Reject literal readings",
+       "x": "Grandchildren = later stars, photographs = direct observation."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 2,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 2? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Stars that contain more iron are probably older, as their birth certificates clearly show.",
+      "A star's iron level gives a rough guide to its age, with less iron suggesting an earlier birth.",
+      "Scientists record each star's iron content on an official certificate when the star first forms.",
+      "Iron is the only element that can show scientists exactly when a particular star was formed."
+     ],
+     "a": 1,
+     "why": "The sentence compares iron content to a birth certificate: less iron means the star probably formed earlier. B keeps both the comparison's meaning and the hedge \"probably\" (\"rough guide\").",
+     "evidence": "the less iron it has, the earlier it probably formed",
+     "optWhy": [
+      "Wrong (relationship reversed). The text says \"the less iron it has, the earlier it probably formed\", so more iron means younger, not older.",
+      "Correct. \"works rather like a birth certificate\" = gives a rough guide to age; \"the less iron …, the earlier it probably formed\" = less iron suggests an earlier birth.",
+      "Wrong (literal misreading). The birth certificate is a comparison (\"rather like\"), not a real document.",
+      "Wrong (too extreme). \"probably\" and \"rather like\" show the guide is approximate, and the text never says iron is the only clue or gives an exact date; paragraph 4 says the date \"cannot yet be pinned down\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "As a result, a star's iron content works rather like a birth certificate: the less iron it has, the earlier it probably formed.",
+       "hl": "the less iron it has, the earlier it probably formed"
+      },
+      {
+       "para": 4,
+       "text": "The team suggests the star may be more than 13 billion years old, although its exact birth date cannot yet be pinned down.",
+       "hl": "cannot yet be pinned down"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the core relationship",
+       "x": "\"the less iron …, the earlier …\" is a \"the more/the less\" pattern."
+      },
+      {
+       "t": "Keep the hedge",
+       "x": "\"rather like\" and \"probably\" mean the guide is approximate."
+      },
+      {
+       "t": "Rule out extremes",
+       "x": "\"exactly\" and \"only\" are too strong; \"more iron = older\" is reversed."
+      }
+     ],
+     "highlight": "As a result, a star's iron content works rather like a birth certificate: the less iron it has, the earlier it probably formed."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261219-2-k1",
+     "tag": "Iron",
+     "fact": "DESI 1917 has less than one-millionth as much iron as the Sun.",
+     "q": "How much iron does DESI 1917 have compared with the Sun?",
+     "opts": [
+      "About half",
+      "Less than one-millionth",
+      "Ten times more"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-2-k2",
+     "tag": "Early universe",
+     "fact": "Shortly after the Big Bang, the universe contained almost nothing but hydrogen and helium.",
+     "q": "What did the early universe contain almost only?",
+     "opts": [
+      "Iron and carbon",
+      "Hydrogen and helium",
+      "Strontium and barium"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-2-k3",
+     "tag": "Dating stars",
+     "fact": "The less iron a star has, the earlier it probably formed.",
+     "q": "A star with very little iron probably formed…",
+     "opts": [
+      "very early",
+      "very recently",
+      "inside the Sun"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261219-2-k4",
+     "tag": "The puzzle",
+     "fact": "DESI 1917 has surprisingly large amounts of strontium and barium, which current models cannot explain.",
+     "q": "Which elements make DESI 1917 a puzzle?",
+     "opts": [
+      "Hydrogen and helium",
+      "Strontium and barium",
+      "Oxygen and carbon"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-2-k5",
+     "tag": "Explanations",
+     "fact": "The two explanations are unusual nuclear reactions in a first star or material from a companion star.",
+     "q": "Which is one proposed explanation?",
+     "opts": [
+      "A companion star transferred material",
+      "The star is very young",
+      "The Sun gave it iron"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261219-2-k6",
+     "tag": "Next steps",
+     "fact": "More examples are needed, and the Extremely Large Telescope will study the faintest candidates.",
+     "q": "What is needed to tell the explanations apart?",
+     "opts": [
+      "More examples",
+      "A new theory of gravity",
+      "Nothing more"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "An iron-poor star",
+    "question": "Can one strange star teach us about the first stars?",
+    "branches": [
+     {
+      "title": "Iron as a clock",
+      "paras": "1–2",
+      "blanks": [
+       "less iron means older",
+       "elements forged inside stars"
+      ],
+      "kps": [
+       "n20261219-2-k1",
+       "n20261219-2-k2",
+       "n20261219-2-k3"
+      ]
+     },
+     {
+      "title": "Lost first stars",
+      "paras": "3–4",
+      "blanks": [
+       "Population III never seen",
+       "more than 13 billion years old"
+      ],
+      "kps": []
+     },
+     {
+      "title": "The puzzle",
+      "paras": "5–6",
+      "blanks": [
+       "too much strontium and barium",
+       "nuclear reactions or a companion"
+      ],
+      "kps": [
+       "n20261219-2-k4",
+       "n20261219-2-k5"
+      ]
+     },
+     {
+      "title": "What next",
+      "paras": "7–8",
+      "blanks": [
+       "more examples are needed",
+       "one star may mislead"
+      ],
+      "kps": [
+       "n20261219-2-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "the first stars are still visible",
+     "the star contains more iron than the Sun"
+    ]
+   },
+   "summary": {
+    "intro": "Astronomers have found an ancient, extremely iron-poor star that may carry clues about the universe's first stars.",
+    "model": "DESI 1917 has almost no iron, so it probably formed very early from the debris of the first stars. However, its high strontium and barium cannot be explained by current models, so more examples are needed to decide between two explanations.",
+    "options": [
+     {
+      "t": "Because heavier elements were made in stars over time, a star with very little iron, such as DESI 1917, probably formed very early.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1–2 explain why the star's low iron matters.",
+      "para": 2,
+      "evidence": "the less iron it has, the earlier it probably formed"
+     },
+     {
+      "t": "The star contains unexpectedly large amounts of strontium and barium, which current supernova models cannot explain.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 5 presents the central puzzle.",
+      "para": 5,
+      "evidence": "Current models of the supernovae that should have enriched such early gas cannot produce these amounts."
+     },
+     {
+      "t": "Scientists propose two explanations with different meanings, and more examples will be needed to decide between them.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 6–7 describe the explanations and the next steps.",
+      "para": 7,
+      "evidence": "Distinguishing between these ideas will require more examples."
+     },
+     {
+      "t": "The OSIRIS instrument is located on the Gran Telescopio Canarias in Spain.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: it names one instrument but does not explain the discovery's importance.",
+      "para": 4,
+      "evidence": "the OSIRIS instrument on the Gran Telescopio Canarias in Spain"
+     },
+     {
+      "t": "The researchers plan to send a space probe to collect material from DESI 1917.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the passage only describes telescopes and surveys.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Astronomers have directly observed several Population III stars in nearby galaxies.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: paragraph 3 says none has ever been seen.",
+      "para": 3,
+      "evidence": "None has ever been seen"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think governments should spend large amounts of money on telescopes that study the distant past of the universe. Others think the money would be better spent on problems on Earth. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Give your view, one reason about practical benefits (new technology, inspiration for young scientists) and one about costs or priorities, then add an example such as a discovery that later proved useful.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: Astronomers have found a star, DESI 1917, whose strange chemistry may tell us about the universe's first stars, or may only reflect its own unusual history. Some people think scientists should announce surprising results like this quickly, even when they are uncertain. Others think scientists should wait until they have more evidence. Which approach do you prefer, and why?\nLeo: I think scientists should share results quickly. If they publish early, other researchers can look for similar stars and test the ideas. Science moves faster when people share.\nMina: I disagree. If scientists announce something exciting and it turns out to be wrong, the public may stop trusting science. One strange star is not enough evidence, so they should wait.",
+    "steps": [
+     "State clearly whether results should be shared early or later.",
+     "Respond to Leo or Mina by name and explain one point you agree or disagree with.",
+     "Add a new idea, for example that early results can be shared if uncertainty is clearly explained.",
+     "Mention one weakness of your view and finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261219-3",
+   "topic": "Environment",
+   "title": "Tree Rings Show Forests Are 'Breathing In' More CO₂ Than Models Predict",
+   "dek": "Tree rings suggest forests have absorbed more carbon than climate models assumed; is this good news, or a reason we might wrongly relax about emissions?",
+   "sources": [
+    {
+     "name": "Oregon State University Newsroom, 18 Dec 2026",
+     "url": "https://news.oregonstate.edu/news/research-shows-why-forests-are-even-more-beneficial-climate-models-suggest"
+    },
+    {
+     "name": "Phys.org, 18 Dec 2026",
+     "url": "https://phys.org/news/2026-12-tree-forests-strongly.html"
+    }
+   ],
+   "paras": [
+    "Trees keep a diary. Every year a new ring of wood is added beneath the bark, and locked inside that ring is chemical information about how the tree lived that year. By reading these diaries from forests around the world, researchers at Oregon State University have concluded that trees have responded to rising carbon dioxide far more strongly than many climate models assume. Their study, published in Science Advances and announced on 18 December 2026, suggests that leaf-level photosynthesis rose by roughly 25 per cent between 1901 and 2014.",
+    "Photosynthesis is the process by which plants use sunlight to turn carbon dioxide and water into sugars. Carbon dioxide enters a leaf through tiny pores called stomata, but every time these pores open, water escapes. Trees therefore face a constant trade-off between taking in carbon and losing water. As the amount of carbon dioxide in the air has climbed since the Industrial Revolution, trees have become more efficient at using water, a trend scientists have recognised for years. What remained unclear was why.",
+    "There are two possible explanations. Trees might be partly closing their stomata, saving water while taking in roughly the same amount of carbon. Alternatively, they might be keeping their pores open and making more food from the extra carbon dioxide. Both routes improve water-use efficiency, yet they have very different implications for the climate, because only the second means that forests are actually absorbing more carbon.",
+    "To separate the two, the team led by Marja Haagsma analysed carbon isotopes, slightly different forms of carbon atoms, preserved in tree rings from 140 species at nearly 500 forest sites, from cold northern forests to tropical rainforests. They combined these records with reconstructions of past climate. The results showed that stomatal conductance, a measure of how freely gases pass through the pores, fell by about 12 per cent, while photosynthesis rose by about 25 per cent. More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.",
+    "This finding sits uncomfortably beside the computer models that scientists use to project future climate. One widely used model, the Community Land Model Version 5, simulates a slight decline in leaf-level photosynthesis over the same period. If the tree rings are right, such models may systematically underestimate how responsive forests are, and therefore how much carbon the land can absorb. A forest ecologist at Michigan Technological University put it simply: forests appear more responsive to rising carbon dioxide than is built into many leading climate models.",
+    "At first sight, this sounds like excellent news: if forests are hungrier for carbon than expected, they could slow global warming more than predicted. Some people may even see it as a reason to worry less about emissions. The researchers, however, warn against that conclusion. Haagsma said it was encouraging that trees have taken advantage of rising carbon dioxide, but she stressed that this does not reduce the need to cut emissions.",
+    "There are also scientific reasons for caution. Higher photosynthesis does not automatically mean faster growth or more carbon stored for the long term. As senior author Christopher Still explained, trees can allocate additional carbon to roots, reproduction, storage and canopy development, and some of that carbon may return to the air quickly. Moreover, the study reconstructs the past rather than measuring it directly, and it ends in 2014. A separate study published in June found that trees in the United States stopped growing months before photosynthesis stopped, suggesting that heat and drought increasingly limit how much carbon becomes wood.",
+    "The debate, then, is not about whether the tree rings are interesting but about what they mean for the future. Optimists see forests as a stronger ally than expected; sceptics note that a warming, drier world could weaken that ally just when it is most needed. Either way, the study offers a clear lesson for climate science: models must be tested against real-world evidence, and sometimes the most valuable data are hidden in plain sight, ring by ring, inside the trunks of trees."
+   ],
+   "words": [
+    {
+     "w": "photosynthesis",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌfoʊtoʊˈsɪnθəsɪs/",
+     "syl": [
+      "pho",
+      "to",
+      "syn",
+      "the",
+      "sis"
+     ],
+     "def": "the process by which green plants use sunlight to make food from carbon dioxide and water",
+     "ex": "Without photosynthesis, there would be almost no oxygen in the air.",
+     "forms": [
+      {
+       "w": "photosynthetic",
+       "pos": "adjective",
+       "ex": "Tiny photosynthetic organisms in the ocean produce much of the world's oxygen."
+      }
+     ]
+    },
+    {
+     "w": "trade-off",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈtreɪd ɔːf/",
+     "syl": [
+      "trade",
+      "off"
+     ],
+     "def": "a balance between two things you cannot have at the same time, where gaining one means losing some of the other",
+     "ex": "There is a trade-off between speed and accuracy when you take a test.",
+     "forms": [
+      {
+       "w": "trade off",
+       "pos": "phrasal verb",
+       "ex": "Some students trade off sleep for extra study time."
+      }
+     ]
+    },
+    {
+     "w": "implication",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌɪmplɪˈkeɪʃn/",
+     "syl": [
+      "im",
+      "pli",
+      "ca",
+      "tion"
+     ],
+     "def": "a possible effect or result of an action or decision",
+     "ex": "One implication of the new rule is that small shops may have to close.",
+     "forms": [
+      {
+       "w": "imply",
+       "pos": "verb",
+       "ex": "His silence seemed to imply that he agreed."
+      }
+     ]
+    },
+    {
+     "w": "isotope",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈaɪsətoʊp/",
+     "syl": [
+      "i",
+      "so",
+      "tope"
+     ],
+     "def": "one of two or more forms of the same chemical element whose atoms have different numbers of neutrons",
+     "ex": "Carbon-14 is an isotope that scientists use to date ancient bones.",
+     "forms": [
+      {
+       "w": "isotopic",
+       "pos": "adjective",
+       "ex": "An isotopic analysis showed where the ancient traveller had grown up."
+      }
+     ]
+    },
+    {
+     "w": "reconstruct",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌriːkənˈstrʌkt/",
+     "syl": [
+      "re",
+      "con",
+      "struct"
+     ],
+     "def": "to build up a picture of a past event or situation from the evidence available",
+     "ex": "Police tried to reconstruct the events of that night from camera footage.",
+     "forms": [
+      {
+       "w": "reconstruction",
+       "pos": "noun",
+       "ex": "The museum shows a reconstruction of a Roman kitchen."
+      }
+     ]
+    },
+    {
+     "w": "underestimate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌʌndərˈestɪmeɪt/",
+     "syl": [
+      "un",
+      "der",
+      "es",
+      "ti",
+      "mate"
+     ],
+     "def": "to think that something is smaller, less important or weaker than it really is",
+     "ex": "Never underestimate how long a group project will take.",
+     "forms": [
+      {
+       "w": "estimate",
+       "pos": "noun",
+       "ex": "The builder gave us an estimate of the total cost."
+      },
+      {
+       "w": "overestimate",
+       "pos": "verb",
+       "ex": "Many drivers overestimate their own skill."
+      }
+     ]
+    },
+    {
+     "w": "responsive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/rɪˈspɑːnsɪv/",
+     "syl": [
+      "re",
+      "spon",
+      "sive"
+     ],
+     "def": "reacting quickly or strongly to something",
+     "ex": "The new touchscreen is much more responsive than the old one.",
+     "forms": [
+      {
+       "w": "respond",
+       "pos": "verb",
+       "ex": "The patient did not respond to the first treatment."
+      },
+      {
+       "w": "responsiveness",
+       "pos": "noun",
+       "ex": "Customers praised the responsiveness of the support team."
+      }
+     ]
+    },
+    {
+     "w": "allocate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈæləkeɪt/",
+     "syl": [
+      "al",
+      "lo",
+      "cate"
+     ],
+     "def": "to give or direct something to a particular person or purpose",
+     "ex": "The school will allocate more money to science equipment next year.",
+     "forms": [
+      {
+       "w": "allocation",
+       "pos": "noun",
+       "ex": "Each class received an equal allocation of computers."
+      }
+     ]
+    },
+    {
+     "w": "systematically",
+     "level": "Academic",
+     "pos": "adverb",
+     "ipa": "/ˌsɪstəˈmætɪkli/",
+     "syl": [
+      "sys",
+      "te",
+      "mat",
+      "i",
+      "cal",
+      "ly"
+     ],
+     "def": "in a way that happens repeatedly or follows a fixed pattern, not by chance",
+     "ex": "The old scales systematically showed every weight as slightly too high.",
+     "forms": [
+      {
+       "w": "systematic",
+       "pos": "adjective",
+       "ex": "We need a systematic approach to revising for exams."
+      }
+     ]
+    },
+    {
+     "w": "ally",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈælaɪ/",
+     "syl": [
+      "al",
+      "ly"
+     ],
+     "def": "a person, group or thing that helps and supports you in a difficult situation",
+     "ex": "Regular exercise is a powerful ally against stress.",
+     "forms": [
+      {
+       "w": "alliance",
+       "pos": "noun",
+       "ex": "The two countries formed an alliance after the war."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "By reading these diaries from forests around the world, researchers at Oregon State University have concluded that trees have responded to rising carbon dioxide far more strongly than many climate models assume.",
+     "kind": "Main idea",
+     "note": "This sentence gives the main finding and the contrast with models. The metaphor \"diaries\" refers back to tree rings."
+    },
+    {
+     "para": 2,
+     "text": "Trees therefore face a constant trade-off between taking in carbon and losing water.",
+     "kind": "Cause → effect",
+     "note": "\"Therefore\" shows this is a consequence of how stomata work. Understanding the trade-off is needed for the questions on paragraphs 3 and 4."
+    },
+    {
+     "para": 3,
+     "text": "Both routes improve water-use efficiency, yet they have very different implications for the climate, because only the second means that forests are actually absorbing more carbon.",
+     "kind": "Critical thinking",
+     "note": "\"Yet\" and \"only\" carry the logic: the same result can have different causes with different consequences, a classic inference point."
+    },
+    {
+     "para": 4,
+     "text": "More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.",
+     "kind": "Key details",
+     "note": "This is the decisive result. \"Rather than\" tells you which of the two explanations won."
+    },
+    {
+     "para": 5,
+     "text": "If the tree rings are right, such models may systematically underestimate how responsive forests are, and therefore how much carbon the land can absorb.",
+     "kind": "Hedging",
+     "note": "\"If\" and \"may\" keep the claim careful. Do not choose answers that say the models are definitely wrong."
+    },
+    {
+     "para": 7,
+     "text": "Higher photosynthesis does not automatically mean faster growth or more carbon stored for the long term.",
+     "kind": "Interpretation",
+     "note": "This sentence limits the main finding. Negative factual and inference questions often test such limits."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 5,
+     "q": "The phrase \"sits uncomfortably beside\" in paragraph 5 is closest in meaning to",
+     "opts": [
+      "does not fit easily with",
+      "rests on a seat next to",
+      "waits impatiently for",
+      "is officially discussed together with"
+     ],
+     "a": 0,
+     "why": "The tree-ring finding (photosynthesis up 25 per cent) conflicts with the model, which simulates \"a slight decline\", so it does not fit easily with the models.",
+     "evidence": "This finding sits uncomfortably beside the computer models that scientists use to project future climate.",
+     "optWhy": [
+      "Correct. The finding and the models disagree (a rise versus \"a slight decline\"), so the finding \"sits uncomfortably beside\" them = does not fit easily with them.",
+      "Wrong (literal meaning). \"Sit\" can mean to rest on a seat, but a finding cannot sit on a chair.",
+      "Wrong (unrelated meaning). Nothing in the paragraph suggests waiting.",
+      "Wrong (another meaning of the word). A parliament or court \"sits\" when it meets officially, but the paragraph is about disagreement, not a meeting."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "This finding sits uncomfortably beside the computer models that scientists use to project future climate.",
+       "hl": "sits uncomfortably beside"
+      },
+      {
+       "para": 5,
+       "text": "One widely used model, the Community Land Model Version 5, simulates a slight decline in leaf-level photosynthesis over the same period.",
+       "hl": "a slight decline"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "It opens paragraph 5."
+      },
+      {
+       "t": "Look at the next sentence",
+       "x": "The model shows \"a slight decline\" while tree rings show a 25 per cent rise: the two disagree."
+      },
+      {
+       "t": "Reject literal and official meanings",
+       "x": "Sitting on a seat or a parliament sitting do not fit a scientific finding."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 4,
+     "q": "According to paragraph 4, what did the researchers find?",
+     "opts": [
+      "Stomatal conductance increased by about 12 per cent over the period they studied.",
+      "Most of the gain in water-use efficiency came from greater photosynthesis.",
+      "Photosynthesis rose by about 25 per cent in every decade after 1901.",
+      "Tree rings from about 500 different species were examined around the world."
+     ],
+     "a": 1,
+     "why": "Paragraph 4 says \"More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.\"",
+     "evidence": "More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.",
+     "optWhy": [
+      "Wrong (direction reversed). Stomatal conductance \"fell by about 12 per cent\"; it did not increase.",
+      "Correct. \"More than 60 per cent of the improvement … came from increased photosynthesis\" = most of the gain came from greater photosynthesis.",
+      "Wrong (detail distorted). The rise of about 25 per cent covers the whole period from 1901 to 2014 (paragraph 1), not each decade.",
+      "Wrong (numbers swapped). There were 140 species at \"nearly 500 forest sites\"; 500 is the number of sites, not species."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "To separate the two, the team led by Marja Haagsma analysed carbon isotopes, slightly different forms of carbon atoms, preserved in tree rings from 140 species at nearly 500 forest sites, from cold northern forests to tropical rainforests.",
+       "hl": "140 species at nearly 500 forest sites"
+      },
+      {
+       "para": 4,
+       "text": "The results showed that stomatal conductance, a measure of how freely gases pass through the pores, fell by about 12 per cent, while photosynthesis rose by about 25 per cent.",
+       "hl": "fell by about 12 per cent"
+      },
+      {
+       "para": 4,
+       "text": "More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.",
+       "hl": "came from increased photosynthesis"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the results",
+       "x": "Paragraph 4 gives three numbers: 12, 25 and 60 per cent."
+      },
+      {
+       "t": "Match the direction",
+       "x": "Conductance \"fell\"; photosynthesis \"rose\"."
+      },
+      {
+       "t": "Match the numbers",
+       "x": "140 is the number of species and about 500 the number of sites."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 7,
+     "q": "In paragraph 7, all of the following are given as reasons to be careful about the study's results EXCEPT",
+     "opts": [
+      "trees may use extra carbon for roots, reproduction or storage instead of wood",
+      "the study reconstructs past changes instead of measuring them directly",
+      "the study's records stop in the year 2014",
+      "the tree-ring samples came from too few regions of the world"
+     ],
+     "a": 3,
+     "why": "Paragraph 7 gives carbon allocation, reconstruction rather than direct measurement, the 2014 end date and the June study. It never says the samples covered too few regions; paragraph 4 says they came from nearly 500 sites across many forest types.",
+     "evidence": "the study reconstructs the past rather than measuring it directly, and it ends in 2014",
+     "optWhy": [
+      "Wrong (it is mentioned). \"trees can allocate additional carbon to roots, reproduction, storage and canopy development\".",
+      "Wrong (it is mentioned). \"the study reconstructs the past rather than measuring it directly\".",
+      "Wrong (it is mentioned). \"and it ends in 2014\".",
+      "Correct. Not mentioned, and contradicted by paragraph 4: samples came from \"nearly 500 forest sites, from cold northern forests to tropical rainforests\"."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "As senior author Christopher Still explained, trees can allocate additional carbon to roots, reproduction, storage and canopy development, and some of that carbon may return to the air quickly.",
+       "hl": "allocate additional carbon to roots, reproduction, storage"
+      },
+      {
+       "para": 7,
+       "text": "Moreover, the study reconstructs the past rather than measuring it directly, and it ends in 2014.",
+       "hl": "reconstructs the past rather than measuring it directly"
+      },
+      {
+       "para": 4,
+       "text": "To separate the two, the team led by Marja Haagsma analysed carbon isotopes, slightly different forms of carbon atoms, preserved in tree rings from 140 species at nearly 500 forest sites, from cold northern forests to tropical rainforests.",
+       "hl": "nearly 500 forest sites"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the cautions",
+       "x": "Paragraph 7 uses \"also\", \"Moreover\" and a separate study to list reasons for caution."
+      },
+      {
+       "t": "Tick off A–C",
+       "x": "Match each option to a phrase in paragraph 7."
+      },
+      {
+       "t": "Check the leftover",
+       "x": "Paragraph 4 shows the samples covered many regions, so D is not a caution."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from paragraph 3?",
+     "opts": [
+      "Closing their stomata would cause trees to take in much more carbon than before.",
+      "Neither explanation would change how efficiently trees use water.",
+      "If trees were only closing their stomata, forests would not be absorbing much extra carbon.",
+      "Scientists had already proved the second explanation before this study began."
+     ],
+     "a": 2,
+     "why": "The paragraph says \"only the second\" route means forests are absorbing more carbon; so under the first route alone (closing stomata), carbon intake stays \"roughly the same\".",
+     "evidence": "only the second means that forests are actually absorbing more carbon",
+     "optWhy": [
+      "Wrong (contradiction). Closing stomata means \"taking in roughly the same amount of carbon\", not much more.",
+      "Wrong (contradiction). \"Both routes improve water-use efficiency.\"",
+      "Correct. \"only the second means that forests are actually absorbing more carbon\" implies that the first route alone, closing the pores, would not add much carbon.",
+      "Wrong (contradiction). Paragraph 2 ends \"What remained unclear was why\", so nothing had been proved."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Trees might be partly closing their stomata, saving water while taking in roughly the same amount of carbon.",
+       "hl": "roughly the same amount of carbon"
+      },
+      {
+       "para": 3,
+       "text": "Both routes improve water-use efficiency, yet they have very different implications for the climate, because only the second means that forests are actually absorbing more carbon.",
+       "hl": "only the second means"
+      },
+      {
+       "para": 2,
+       "text": "What remained unclear was why.",
+       "hl": "remained unclear"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify the two routes",
+       "x": "Route 1: close the stomata; route 2: keep them open and make more food."
+      },
+      {
+       "t": "Focus on \"only\"",
+       "x": "Only route 2 means more carbon, so route 1 alone does not."
+      },
+      {
+       "t": "Check against paragraph 2",
+       "x": "The cause was \"unclear\", so D cannot be right."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "q": "Why does the author begin paragraph 1 by saying \"Trees keep a diary\"?",
+     "opts": [
+      "To suggest that trees are aware of the changes in their climate",
+      "To introduce the idea that tree rings keep a yearly record of a tree's life",
+      "To compare the speed of tree growth with the speed of human writing",
+      "To show that the study depended on notes written by forest workers"
+     ],
+     "a": 1,
+     "why": "The next sentence explains the metaphor: every year a new ring is added, and it holds \"chemical information about how the tree lived that year\".",
+     "evidence": "Every year a new ring of wood is added beneath the bark, and locked inside that ring is chemical information about how the tree lived that year.",
+     "optWhy": [
+      "Wrong (too literal). A diary is a metaphor; the passage never says trees are aware of anything.",
+      "Correct. \"Every year a new ring … chemical information about how the tree lived that year\" = tree rings keep a yearly record, like a diary.",
+      "Wrong (not mentioned). The passage does not compare speeds of growth and writing.",
+      "Wrong (literal misreading). The \"diaries\" are tree rings analysed for \"carbon isotopes\" (paragraph 4), not written notes."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Every year a new ring of wood is added beneath the bark, and locked inside that ring is chemical information about how the tree lived that year.",
+       "hl": "how the tree lived that year"
+      },
+      {
+       "para": 1,
+       "text": "By reading these diaries from forests around the world, researchers at Oregon State University have concluded that trees have responded to rising carbon dioxide far more strongly than many climate models assume.",
+       "hl": "By reading these diaries"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the next sentence",
+       "x": "It explains what the \"diary\" is: a yearly ring with chemical information."
+      },
+      {
+       "t": "Name the device",
+       "x": "\"Trees keep a diary\" is a metaphor that opens the topic in a vivid way."
+      },
+      {
+       "t": "Reject literal readings",
+       "x": "Trees are not aware, and nobody wrote notes."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 8,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 8? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Some people think forests will help more than expected, but others warn that heat and drought could reduce that help when it matters most.",
+      "Optimists and sceptics agree that forests will become weaker allies as the world grows warmer and drier in the coming decades.",
+      "Sceptics believe that forests have never helped to slow climate change, while optimists believe they are the most important solution.",
+      "Because the world is becoming warmer and drier, forests will be needed even more than the optimists expect them to be."
+     ],
+     "a": 0,
+     "why": "The sentence contrasts two views: optimists (forests are a stronger ally than expected) and sceptics (a warmer, drier world could weaken that ally when it is most needed). Only A keeps both.",
+     "evidence": "Optimists see forests as a stronger ally than expected",
+     "optWhy": [
+      "Correct. \"Optimists see forests as a stronger ally than expected\" = some think forests will help more; \"could weaken that ally just when it is most needed\" = heat and drought could reduce the help when it matters most.",
+      "Wrong (contradiction). The two groups do not agree: the semicolon separates two different views.",
+      "Wrong (too extreme). Sceptics only say a warmer world \"could weaken\" forests; nobody says forests never helped or are \"the most important solution\".",
+      "Wrong (meaning distorted). It turns the sceptics' warning into a claim about need and leaves out the optimists' view."
+     ],
+     "ctx": [
+      {
+       "para": 8,
+       "text": "Optimists see forests as a stronger ally than expected; sceptics note that a warming, drier world could weaken that ally just when it is most needed.",
+       "hl": "could weaken that ally"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split at the semicolon",
+       "x": "Part 1 is the optimists' view; part 2 is the sceptics' view."
+      },
+      {
+       "t": "Keep both views",
+       "x": "A correct answer must include the contrast and the idea of \"when it is most needed\"."
+      },
+      {
+       "t": "Rule out extremes",
+       "x": "\"never\", \"most important\" and \"agree\" all change the meaning."
+      }
+     ],
+     "highlight": "Optimists see forests as a stronger ally than expected; sceptics note that a warming, drier world could weaken that ally just when it is most needed."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261219-3-k1",
+     "tag": "Main result",
+     "fact": "Leaf-level photosynthesis rose by roughly 25 per cent between 1901 and 2014.",
+     "q": "By about how much did leaf-level photosynthesis rise from 1901 to 2014?",
+     "opts": [
+      "5 per cent",
+      "12 per cent",
+      "25 per cent"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261219-3-k2",
+     "tag": "Stomata",
+     "fact": "Stomata are tiny leaf pores that let carbon dioxide in but also let water out.",
+     "q": "What do stomata let out when they open?",
+     "opts": [
+      "Water",
+      "Sugar",
+      "Wood"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261219-3-k3",
+     "tag": "Method",
+     "fact": "The team studied carbon isotopes in tree rings from 140 species at nearly 500 sites.",
+     "q": "What did the researchers analyse in tree rings?",
+     "opts": [
+      "Carbon isotopes",
+      "Leaf colours",
+      "Insect damage"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261219-3-k4",
+     "tag": "Models",
+     "fact": "The Community Land Model Version 5 simulates a slight decline in photosynthesis over the same period.",
+     "q": "What does the climate model show for photosynthesis?",
+     "opts": [
+      "A large rise",
+      "A slight decline",
+      "No data"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-3-k5",
+     "tag": "Caution",
+     "fact": "More photosynthesis does not automatically mean faster growth or more long-term carbon storage.",
+     "q": "Does more photosynthesis always mean more wood?",
+     "opts": [
+      "Yes, always",
+      "No, not automatically"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261219-3-k6",
+     "tag": "Emissions",
+     "fact": "The lead author says the finding does not reduce the need to cut emissions.",
+     "q": "According to Haagsma, does this finding reduce the need to cut emissions?",
+     "opts": [
+      "Yes",
+      "No"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Tree-ring diaries",
+    "question": "Are forests a reason for hope, or a reason not to relax?",
+    "branches": [
+     {
+      "title": "The finding",
+      "paras": "1",
+      "blanks": [
+       "photosynthesis up about 25 per cent",
+       "stronger response than models"
+      ],
+      "kps": [
+       "n20261219-3-k1"
+      ]
+     },
+     {
+      "title": "Two routes",
+      "paras": "2–4",
+      "blanks": [
+       "close pores or make more food",
+       "isotopes from 500 sites"
+      ],
+      "kps": [
+       "n20261219-3-k2",
+       "n20261219-3-k3"
+      ]
+     },
+     {
+      "title": "Models vs. data",
+      "paras": "5",
+      "blanks": [
+       "model shows a slight decline",
+       "land may absorb more carbon"
+      ],
+      "kps": [
+       "n20261219-3-k4"
+      ]
+     },
+     {
+      "title": "Reasons for caution",
+      "paras": "6–8",
+      "blanks": [
+       "still need to cut emissions",
+       "heat and drought limit growth"
+      ],
+      "kps": [
+       "n20261219-3-k5",
+       "n20261219-3-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "trees closed their pores completely",
+     "forests will stop climate change alone"
+    ]
+   },
+   "summary": {
+    "intro": "Tree rings suggest that forests have responded more strongly to rising carbon dioxide than climate models assume.",
+    "model": "Tree-ring isotopes show that rising carbon dioxide increased photosynthesis by about 25 per cent, which models largely missed. However, because extra photosynthesis may not become stored wood and heat and drought may weaken forests, the researchers say emissions still need to be cut.",
+    "options": [
+     {
+      "t": "Tree-ring isotopes show that trees became more water-efficient mainly because they made more food from extra carbon dioxide, not because they closed their pores.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 3–4 explain the method and the decisive result.",
+      "para": 4,
+      "evidence": "came from increased photosynthesis rather than from reduced water loss"
+     },
+     {
+      "t": "A widely used climate model shows a slight decline instead, so models may underestimate how much carbon forests can absorb.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 5 explains the conflict with models.",
+      "para": 5,
+      "evidence": "such models may systematically underestimate how responsive forests are"
+     },
+     {
+      "t": "The researchers warn that the result does not reduce the need to cut emissions, since extra carbon may not be stored and drought may limit growth.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 6–7 give the reasons for caution.",
+      "para": 6,
+      "evidence": "this does not reduce the need to cut emissions"
+     },
+     {
+      "t": "Stomatal conductance is a measure of how freely gases pass through leaf pores.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: a definition that supports the method but is not a main point.",
+      "para": 4,
+      "evidence": "a measure of how freely gases pass through the pores"
+     },
+     {
+      "t": "The researchers plant new forests to test how young trees respond to carbon dioxide.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the study used existing tree rings, not new forests.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The study shows that rising carbon dioxide has made trees grow faster everywhere.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: paragraph 7 says higher photosynthesis does not automatically mean faster growth.",
+      "para": 7,
+      "evidence": "Higher photosynthesis does not automatically mean faster growth"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think planting trees is the best way for ordinary people to fight climate change. Others think it is more important to reduce what we consume, for example by flying or buying less. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Give your view, one reason from the tree-ring story (forests help, but extra carbon may not be stored, and drought can weaken trees) and one about everyday choices, then add a personal example.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: A new study of tree rings suggests that forests have absorbed more carbon dioxide than many climate models predicted. Some people see this as good news that gives us more time to deal with climate change. Others worry that it may make people relax and cut emissions more slowly. How should we react to this kind of good news about the climate, and why?\nSofia: I think we should celebrate it. Too much climate news is negative, and people give up when they feel hopeless. Good news can encourage people to protect forests and keep trying.\nDaniel: I am more cautious. The study ends in 2014, and heat and drought may weaken forests in the future. If politicians think nature will fix the problem, they will delay difficult decisions on emissions.",
+    "steps": [
+     "State your position on how to react to good climate news.",
+     "Respond to Sofia or Daniel by name, using one detail from the study.",
+     "Add a new reason or example, such as how news headlines shape what people do.",
+     "Admit a weakness in your view and end with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short parts built on today's stories: a multiple-choice cloze, word families and vocabulary in context.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "Metals behind the machines",
+    "task": "Read the text and choose the word (A, B, C or D) that best fits each gap.",
+    "text": "Few people {1} a second thought to the metals inside a data centre. Yet a new commentary argues that the boom in artificial intelligence is now {2} with clean energy for copper, rare earths and gallium. Almost all of the world's gallium comes from a single country, which puts its supply at {3}. The authors do not {4} the possibility that AI could help the energy transition, for instance by designing better batteries. However, they warn that the market alone cannot be {5} to divide scarce resources fairly. Instead, they call on governments to {6} stock of how much of each mineral their plans will require. Companies, meanwhile, should build only what is genuinely needed and allow independent auditors to {7} their claims to the test. Without such steps, the authors fear, the world could {8} up locked into new dependencies that last for decades.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "give",
+       "make",
+       "take",
+       "pay"
+      ],
+      "a": 0,
+      "focus": "Fixed phrase · give something a second thought",
+      "why": "The fixed phrase is \"give something a second thought\" (= think about it again). \"Pay\" goes with attention, and \"make\" and \"take\" do not form this phrase."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "racing",
+       "opposing",
+       "competing",
+       "rivalling"
+      ],
+      "a": 2,
+      "focus": "Verb + preposition · compete with … for",
+      "why": "\"Compete with someone for something\" is the correct pattern. \"Oppose\" and \"rival\" take a direct object without \"with\", and \"race with … for\" is not used this way."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "danger",
+       "risk",
+       "threat",
+       "hazard"
+      ],
+      "a": 1,
+      "focus": "Fixed phrase · at risk",
+      "why": "\"Put something at risk\" is the fixed phrase. We say \"in danger\" and \"under threat\", but not \"at danger\", \"at threat\" or \"at hazard\"."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "give out",
+       "turn out",
+       "put out",
+       "rule out"
+      ],
+      "a": 3,
+      "focus": "Phrasal verb · rule out",
+      "why": "\"Rule out a possibility\" means to say it cannot happen; \"do not rule out\" means they accept it could happen. The other phrasal verbs do not go with \"possibility\"."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "trusted",
+       "relied",
+       "believed",
+       "depended"
+      ],
+      "a": 0,
+      "focus": "Verb pattern · be trusted to do",
+      "why": "Only \"trusted\" is followed directly by a to-infinitive here (\"be trusted to divide\"). \"Relied\" and \"depended\" need \"on\", and \"believed to divide\" would mean something different."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "make",
+       "take",
+       "do",
+       "keep"
+      ],
+      "a": 1,
+      "focus": "Fixed phrase · take stock of",
+      "why": "\"Take stock of something\" means to think carefully about a situation and measure it. The other verbs do not combine with \"stock\" in this meaning."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "set",
+       "bring",
+       "put",
+       "place"
+      ],
+      "a": 2,
+      "focus": "Fixed phrase · put something to the test",
+      "why": "The fixed phrase is \"put something to the test\" (= check whether it is true or works). The other verbs are not used in this expression."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "come",
+       "make",
+       "set",
+       "end"
+      ],
+      "a": 3,
+      "focus": "Phrasal verb · end up",
+      "why": "\"End up\" + adjective or -ing means to finally be in a situation you did not plan. \"Come up\", \"make up\" and \"set up\" have different meanings."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "A new commentary warns that AI is competing with clean energy for critical minerals. Some people hope that high prices will encourage recycling and the {9} of scarce metals with cheaper ones. Gallium causes particular worry because of the {10} of its supply in one country, and the authors fear that {11} could hit poorer nations hardest. They also want companies to be checked by independent {12}. In astronomy, a star called DESI 1917 may hold a {13} chemical record of the very first stars. With only one example, however, its two possible explanations remain almost {14}, so researchers say the result should be treated {15}. Finally, tree rings suggest that forests are far more {16} to carbon dioxide than climate models assume, which means the models may have been {17} the land's ability to absorb carbon. Still, the {18} of that extra carbon to roots, seeds or wood remains uncertain.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "SUBSTITUTE",
+      "ans": [
+       "substitution"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "substitute (n, v) · substitution (n)",
+      "why": "Word family: substitute (n, v) · substitution (n). After \"the\" and before \"of scarce metals with cheaper ones\" we need the noun for the process of replacing: substitution."
+     },
+     {
+      "n": 10,
+      "stem": "CONCENTRATED",
+      "ans": [
+       "concentration"
+      ],
+      "focus": "Adjective → noun",
+      "family": "concentrate (v) · concentrated (adj) · concentration (n)",
+      "why": "Word family: concentrate (v) · concentrated (adj) · concentration (n). After \"the\" and before \"of its supply\" we need a noun: concentration."
+     },
+     {
+      "n": 11,
+      "stem": "SCARCE",
+      "ans": [
+       "scarcity"
+      ],
+      "focus": "Adjective → noun · suffix -ity",
+      "family": "scarce (adj) · scarcity (n) · scarcely (adv)",
+      "why": "Word family: scarce (adj) · scarcity (n) · scarcely (adv). The gap is the subject of \"could hit\", so we need a noun: scarcity."
+     },
+     {
+      "n": 12,
+      "stem": "AUDIT",
+      "ans": [
+       "auditors"
+      ],
+      "focus": "Noun → person noun (plural)",
+      "family": "audit (n, v) · auditor (n)",
+      "why": "Word family: audit (n, v) · auditor (n). After \"independent\" and \"checked by\" we need people; with no article, the plural auditors fits."
+     },
+     {
+      "n": 13,
+      "stem": "PERSIST",
+      "ans": [
+       "persistent"
+      ],
+      "focus": "Verb → adjective",
+      "family": "persist (v) · persistent (adj) · persistence (n) · persistently (adv)",
+      "why": "Word family: persist (v) · persistent (adj) · persistence (n) · persistently (adv). Between \"a\" and \"chemical record\" we need an adjective: persistent (= lasting a long time)."
+     },
+     {
+      "n": 14,
+      "stem": "DISTINGUISH",
+      "ans": [
+       "indistinguishable"
+      ],
+      "focus": "Verb → negative adjective · prefix in-",
+      "family": "distinguish (v) · distinction (n) · distinguishable (adj) · indistinguishable (adj)",
+      "why": "Word family: distinguish (v) · distinction (n) · distinguishable (adj) · indistinguishable (adj). \"With only one example\" and \"almost\" show that the explanations cannot be told apart, so we need the negative adjective."
+     },
+     {
+      "n": 15,
+      "stem": "CAUTION",
+      "ans": [
+       "cautiously"
+      ],
+      "focus": "Noun → adverb",
+      "family": "caution (n, v) · cautious (adj) · cautiously (adv)",
+      "why": "Word family: caution (n, v) · cautious (adj) · cautiously (adv). The gap describes how the result \"should be treated\", so we need an adverb: cautiously."
+     },
+     {
+      "n": 16,
+      "stem": "RESPOND",
+      "ans": [
+       "responsive"
+      ],
+      "focus": "Verb → adjective · suffix -ive",
+      "family": "respond (v) · response (n) · responsive (adj) · responsiveness (n)",
+      "why": "Word family: respond (v) · response (n) · responsive (adj) · responsiveness (n). After \"far more\" and before \"to carbon dioxide\" we need an adjective: responsive."
+     },
+     {
+      "n": 17,
+      "stem": "ESTIMATE",
+      "ans": [
+       "underestimating"
+      ],
+      "focus": "Verb → prefixed verb (-ing) · prefix under-",
+      "family": "estimate (n, v) · underestimate (v) · overestimate (v) · estimation (n)",
+      "why": "Word family: estimate (n, v) · underestimate (v) · overestimate (v) · estimation (n). The models showed too little photosynthesis, so they judged the land's ability as too small; after \"have been\" we need the -ing form: underestimating."
+     },
+     {
+      "n": 18,
+      "stem": "ALLOCATE",
+      "ans": [
+       "allocation"
+      ],
+      "focus": "Verb → noun",
+      "family": "allocate (v) · allocation (n)",
+      "why": "Word family: allocate (v) · allocation (n). After \"the\" and before \"of that extra carbon\" we need a noun: allocation."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "Data centres have a hidden APPETITE {19} for metals, and copper supply already looks TIGHT {20}. For gallium, AI could take up to eight points of the supply CEILING {21}. Meanwhile, the star DESI 1917 opens a rare WINDOW {22} onto the early universe, because its chemical FINGERPRINTS {23} may come from the very first stars. On Earth, as carbon dioxide has CLIMBED {24} since the Industrial Revolution, trees have taken in more of it, so forests may be a stronger ALLY {25} than models suggest, at least for now.",
+    "items": [
+     {
+      "n": 19,
+      "opts": [
+       "a natural hunger for food",
+       "a strong demand",
+       "a feeling of excitement",
+       "a healthy body"
+      ],
+      "a": 1,
+      "focus": "Meaning in context · TOEFL vocabulary",
+      "why": "A data centre's \"appetite for metals\" is its strong demand for them. Hunger for food is the literal meaning, which does not fit a building."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "fitting closely to the body",
+       "firmly fixed in place",
+       "limited and hard to get",
+       "strict about spending money"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "When supply is \"tight\", there is only just enough, so it is limited. Tight clothes or a tight knot are other meanings that do not fit supply."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "the upper limit",
+       "the top surface of a room",
+       "the highest level of cloud",
+       "a type of government tax"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A \"supply ceiling\" is the upper limit of what can be supplied. The top surface of a room is the everyday meaning, which does not fit here."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "a glass opening in a wall",
+       "an area on a computer screen",
+       "a short period of time",
+       "a way of seeing or learning about something"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A \"window onto the early universe\" is a way of learning about it. A window of opportunity (a short period) or a screen window are other meanings that do not fit \"onto\" a place in history."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "distinctive traces that identify something",
+       "marks left by a person's fingers",
+       "official police records",
+       "signs of physical damage"
+      ],
+      "a": 0,
+      "focus": "Meaning in context · TOEFL vocabulary",
+      "why": "Chemical \"fingerprints\" are distinctive traces that show where something came from. Marks left by fingers are the literal meaning, which does not apply to stars."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "went up a slope",
+       "grew up along a wall",
+       "increased",
+       "moved upwards using hands and feet"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "When an amount \"climbs\", it increases. Climbing a hill, a plant climbing a wall and climbing with hands and feet are physical meanings that do not fit carbon dioxide levels."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "a country in a military agreement",
+       "a narrow street between buildings",
+       "a member of the same sports team",
+       "a helpful supporter"
+      ],
+      "a": 3,
+      "focus": "Meaning in context · TOEFL vocabulary",
+      "why": "Here an \"ally\" is something that helps us against climate change, a helpful supporter. A military partner is another meaning, and \"a narrow street\" is the similar-looking word \"alley\"."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Every time someone asks a chatbot a question, the answer travels through a data centre: a vast building packed with computer chips, cables and cooling systems. These buildings are usually imagined as consumers of electricity, but they are also made of metal. A new commentary published on 18 December 2026 in the journal Nature Climate Change argues that this hidden material appetite deserves far more attention. According to its authors, the rapid expansion of artificial intelligence is now competing with the clean energy transition for the same limited supply of critical minerals, and the world has barely begun to measure the consequences.": "audio/2026-12-19/a1-p1.mp3",
+  "Critical minerals are raw materials that modern economies depend on but that are difficult to obtain in large quantities, either because they are rare, because only a few places produce them, or because processing them is slow and expensive. Copper carries electricity through power lines, motors and circuit boards. Rare earth elements are used to make the powerful magnets inside wind turbines and electric car motors. Gallium, a soft silvery metal, is essential for certain high-performance chips. The same materials that allow a country to build solar farms and electric buses are also needed to construct and equip data centres.": "audio/2026-12-19/a1-p2.mp3",
+  "The scale of investment explains why researchers are worried. The commentary, led by Ramana Gudipudi and including the climate scientist Hans Joachim Schellnhuber, notes that cumulative spending on data centres could reach about 4.2 trillion US dollars by 2030. Copper supply already looks tight: before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce. Electricity is another pressure point, since extra demand from data centres could absorb nearly one in every twelve units of renewable electricity added between 2024 and 2030.": "audio/2026-12-19/a1-p3.mp3",
+  "At first glance, the numbers seem to suggest that AI is a relatively small player. For copper and magnet rare earths, the energy transition is expected to add roughly six times more new demand than AI by 2030. Gallium, however, tells a different story. Because about 99 per cent of the world's gallium is produced in China, supply is highly concentrated, and AI is projected to use roughly 2 to 8 percentage points of the available supply ceiling, compared with less than one point for clean energy. In other words, for some minerals the competition is already real, and the weakest link may not be the most famous metal.": "audio/2026-12-19/a1-p4.mp3",
+  "The authors also raise a question of power, not just of supply. They point out that five companies, Amazon, Google, Meta, Microsoft and Oracle, controlled an estimated 71 per cent of global AI computing capacity at the end of 2025. If a handful of wealthy firms can outbid everyone else for scarce materials, poorer countries trying to build electricity grids or wind farms could find themselves paying more or waiting longer. Mining also has local costs, including damage to land, water supplies and wildlife, which tend to fall on communities far from the users who benefit.": "audio/2026-12-19/a1-p5.mp3",
+  "Not everyone sees the situation as a contest with a single loser. Supporters of rapid AI growth argue that the technology can speed up the energy transition itself, for example by designing better batteries, forecasting wind and solar output, or discovering new materials that replace scarce ones. From this perspective, limiting data centres to save copper could slow down the very innovations that would make clean energy cheaper. Others add that high prices usually encourage new mines, more recycling and substitute materials, so shortages may prove temporary.": "audio/2026-12-19/a1-p6.mp3",
+  "The commentary's authors accept that AI could bring benefits, but they argue that markets alone cannot be trusted to share out minerals wisely, because the decisions being made today will shape infrastructure for decades. They recommend that governments estimate how much of each mineral their AI and energy plans will require, that scientific panels on AI work alongside the Intergovernmental Panel on Climate Change, and that companies follow a principle of demand-oriented management: building only the capacity that is genuinely needed, with independent audits.": "audio/2026-12-19/a1-p7.mp3",
+  "Perhaps the most striking point is that nobody yet knows how much mineral supply AI can absorb without damaging the energy transition, because no systematic assessment exists. That gap matters. A chatbot answer may feel weightless, but behind it lies a chain that stretches from data centres back to mines. Deciding how to divide limited resources between digital intelligence and a cleaner energy system may become one of the defining economic choices of the coming decade.": "audio/2026-12-19/a1-p8.mp3",
+  "cumulative": "audio/2026-12-19/a1-w-cumulative.mp3",
+  "The cumulative effect of small daily habits can be surprisingly large.": "audio/2026-12-19/a1-ex-cumulative.mp3",
+  "concentrated": "audio/2026-12-19/a1-w-concentrated.mp3",
+  "Wealth in the region is concentrated in a few large cities.": "audio/2026-12-19/a1-ex-concentrated.mp3",
+  "scarce": "audio/2026-12-19/a1-w-scarce.mp3",
+  "Clean water becomes scarce during the long dry season.": "audio/2026-12-19/a1-ex-scarce.mp3",
+  "absorb": "audio/2026-12-19/a1-w-absorb.mp3",
+  "The new hospital will absorb most of the city's health budget.": "audio/2026-12-19/a1-ex-absorb.mp3",
+  "transition": "audio/2026-12-19/a1-w-transition.mp3",
+  "The transition from primary to secondary school can be stressful.": "audio/2026-12-19/a1-ex-transition.mp3",
+  "substitute": "audio/2026-12-19/a1-w-substitute.mp3",
+  "Honey can be used as a substitute for sugar in this recipe.": "audio/2026-12-19/a1-ex-substitute.mp3",
+  "infrastructure": "audio/2026-12-19/a1-w-infrastructure.mp3",
+  "Poor infrastructure makes it hard for farmers to reach the market.": "audio/2026-12-19/a1-ex-infrastructure.mp3",
+  "outbid": "audio/2026-12-19/a1-w-outbid.mp3",
+  "A rich collector managed to outbid the museum for the painting.": "audio/2026-12-19/a1-ex-outbid.mp3",
+  "audit": "audio/2026-12-19/a1-w-audit.mp3",
+  "An independent audit showed that the charity had spent the money properly.": "audio/2026-12-19/a1-ex-audit.mp3",
+  "According to its authors, the rapid expansion of artificial intelligence is now competing with the clean energy transition for the same limited supply of critical minerals, and the world has barely begun to measure the consequences.": "audio/2026-12-19/a1-ks1.mp3",
+  "Copper supply already looks tight: before recycling is counted, demand in 2024 was already larger than the amount that mines announced for 2030 are expected to produce.": "audio/2026-12-19/a1-ks2.mp3",
+  "Gallium, however, tells a different story.": "audio/2026-12-19/a1-ks3.mp3",
+  "If a handful of wealthy firms can outbid everyone else for scarce materials, poorer countries trying to build electricity grids or wind farms could find themselves paying more or waiting longer.": "audio/2026-12-19/a1-ks4.mp3",
+  "From this perspective, limiting data centres to save copper could slow down the very innovations that would make clean energy cheaper.": "audio/2026-12-19/a1-ks5.mp3",
+  "Perhaps the most striking point is that nobody yet knows how much mineral supply AI can absorb without damaging the energy transition, because no systematic assessment exists.": "audio/2026-12-19/a1-ks6.mp3",
+  "Astronomers have found a star that seems to have been born from the ashes of the universe's very first generation of stars. Known as DESI 1917, it contains less than one-millionth as much iron as the Sun, which places it among the most iron-poor stars ever detected. Its discovery, reported on 18 December 2026 in The Astrophysical Journal Letters, gives scientists a rare chemical window onto a period that no telescope can observe directly. Yet the star also carries a surprise that existing theories cannot explain.": "audio/2026-12-19/a2-p1.mp3",
+  "To understand why iron matters, it helps to know how the universe acquired its chemistry. Shortly after the Big Bang, about 13.8 billion years ago, the cosmos contained almost nothing but hydrogen and helium. Heavier elements, such as carbon, oxygen and iron, were forged later inside stars and scattered into space when those stars exploded as supernovae. Each new generation of stars formed from gas that had been enriched by earlier ones. As a result, a star's iron content works rather like a birth certificate: the less iron it has, the earlier it probably formed.": "audio/2026-12-19/a2-p2.mp3",
+  "The very first stars, which astronomers call Population III, are thought to have been enormous and short-lived, burning out within a few million years. None has ever been seen, and probably none survives today. Their chemical fingerprints, however, may persist in the next generation of small, long-lived stars that formed from their debris. Hunting for such stars is like searching for the grandchildren of people who left no photographs: researchers cannot see the ancestors, but they can study what was passed down.": "audio/2026-12-19/a2-p3.mp3",
+  "DESI 1917 was first picked out from data collected by the Dark Energy Spectroscopic Instrument, a survey that records the light of millions of objects. A team led by David Aguado of the Instituto de Astrofísica de Canarias then examined it in detail using the UVES instrument on the European Southern Observatory's Very Large Telescope in Chile and the OSIRIS instrument on the Gran Telescopio Canarias in Spain. By splitting the starlight into a spectrum, they could identify the dark lines that each element leaves behind and measure how much of it the star contains. The team suggests the star may be more than 13 billion years old, although its exact birth date cannot yet be pinned down.": "audio/2026-12-19/a2-p4.mp3",
+  "The puzzle lies in two heavier elements, strontium and barium. Compared with its tiny amount of iron, DESI 1917 holds surprisingly large quantities of both, a combination that has never been seen in a star this poor in iron. Current models of the supernovae that should have enriched such early gas cannot produce these amounts. \"I never saw a star with such chemical signatures,\" said Francesca Primas, an astronomer at the European Southern Observatory who was not involved in the research.": "audio/2026-12-19/a2-p5.mp3",
+  "Researchers have proposed two main explanations, and they lead in different directions. One possibility is that unusual nuclear reactions took place in the outer layers of the original first-generation star before it exploded as a supernova, creating strontium and barium in ways that current models leave out. If so, the first stars were more chemically complex than scientists assumed. The other possibility is less dramatic: DESI 1917 may once have had a companion star that transferred material onto its surface, in which case its odd chemistry reveals more about a stellar partnership than about the early universe.": "audio/2026-12-19/a2-p6.mp3",
+  "Distinguishing between these ideas will require more examples. Sergey Koposov of the University of Edinburgh, a co-author, says that few stars this iron-poor are known, but that more extreme ones will almost certainly be found. New surveys, such as the 4MOST instrument on ESO's VISTA telescope, are already gathering spectra from hundreds of stars every night, and the faintest candidates will need the Extremely Large Telescope now under construction in Chile.": "audio/2026-12-19/a2-p7.mp3",
+  "Some scientists caution that a single strange star should not be over-interpreted, since one object can reflect an unusual local history rather than a general rule. Even so, the discovery shows why the patient study of old, faint stars matters. As co-author Carlos Allende Prieto suggests, the atmospheres of such stars may still preserve traces left by the first stars, turning them into messengers that have carried information across almost the entire history of the cosmos.": "audio/2026-12-19/a2-p8.mp3",
+  "generation": "audio/2026-12-19/a2-w-generation.mp3",
+  "Each generation of phones is thinner than the last.": "audio/2026-12-19/a2-ex-generation.mp3",
+  "enrich": "audio/2026-12-19/a2-w-enrich.mp3",
+  "Farmers enrich the soil by adding compost every spring.": "audio/2026-12-19/a2-ex-enrich.mp3",
+  "persist": "audio/2026-12-19/a2-w-persist.mp3",
+  "Some symptoms can persist for weeks after the infection has gone.": "audio/2026-12-19/a2-ex-persist.mp3",
+  "debris": "audio/2026-12-19/a2-w-debris.mp3",
+  "Volunteers cleared the debris from the beach after the storm.": "audio/2026-12-19/a2-ex-debris.mp3",
+  "supernova": "audio/2026-12-19/a2-w-supernova.mp3",
+  "A supernova can briefly shine more brightly than a whole galaxy.": "audio/2026-12-19/a2-ex-supernova.mp3",
+  "spectrum": "audio/2026-12-19/a2-w-spectrum.mp3",
+  "A prism splits sunlight into a spectrum of colours.": "audio/2026-12-19/a2-ex-spectrum.mp3",
+  "acquire": "audio/2026-12-19/a2-w-acquire.mp3",
+  "Children acquire language by listening to the people around them.": "audio/2026-12-19/a2-ex-acquire.mp3",
+  "distinguish": "audio/2026-12-19/a2-w-distinguish.mp3",
+  "Young children cannot always distinguish fact from fiction.": "audio/2026-12-19/a2-ex-distinguish.mp3",
+  "caution": "audio/2026-12-19/a2-w-caution.mp3",
+  "Experts caution that one cold winter does not disprove global warming.": "audio/2026-12-19/a2-ex-caution.mp3",
+  "Its discovery, reported on 18 December 2026 in The Astrophysical Journal Letters, gives scientists a rare chemical window onto a period that no telescope can observe directly.": "audio/2026-12-19/a2-ks1.mp3",
+  "As a result, a star's iron content works rather like a birth certificate: the less iron it has, the earlier it probably formed.": "audio/2026-12-19/a2-ks2.mp3",
+  "Their chemical fingerprints, however, may persist in the next generation of small, long-lived stars that formed from their debris.": "audio/2026-12-19/a2-ks3.mp3",
+  "Current models of the supernovae that should have enriched such early gas cannot produce these amounts.": "audio/2026-12-19/a2-ks4.mp3",
+  "Researchers have proposed two main explanations, and they lead in different directions.": "audio/2026-12-19/a2-ks5.mp3",
+  "Some scientists caution that a single strange star should not be over-interpreted, since one object can reflect an unusual local history rather than a general rule.": "audio/2026-12-19/a2-ks6.mp3",
+  "Trees keep a diary. Every year a new ring of wood is added beneath the bark, and locked inside that ring is chemical information about how the tree lived that year. By reading these diaries from forests around the world, researchers at Oregon State University have concluded that trees have responded to rising carbon dioxide far more strongly than many climate models assume. Their study, published in Science Advances and announced on 18 December 2026, suggests that leaf-level photosynthesis rose by roughly 25 per cent between 1901 and 2014.": "audio/2026-12-19/a3-p1.mp3",
+  "Photosynthesis is the process by which plants use sunlight to turn carbon dioxide and water into sugars. Carbon dioxide enters a leaf through tiny pores called stomata, but every time these pores open, water escapes. Trees therefore face a constant trade-off between taking in carbon and losing water. As the amount of carbon dioxide in the air has climbed since the Industrial Revolution, trees have become more efficient at using water, a trend scientists have recognised for years. What remained unclear was why.": "audio/2026-12-19/a3-p2.mp3",
+  "There are two possible explanations. Trees might be partly closing their stomata, saving water while taking in roughly the same amount of carbon. Alternatively, they might be keeping their pores open and making more food from the extra carbon dioxide. Both routes improve water-use efficiency, yet they have very different implications for the climate, because only the second means that forests are actually absorbing more carbon.": "audio/2026-12-19/a3-p3.mp3",
+  "To separate the two, the team led by Marja Haagsma analysed carbon isotopes, slightly different forms of carbon atoms, preserved in tree rings from 140 species at nearly 500 forest sites, from cold northern forests to tropical rainforests. They combined these records with reconstructions of past climate. The results showed that stomatal conductance, a measure of how freely gases pass through the pores, fell by about 12 per cent, while photosynthesis rose by about 25 per cent. More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.": "audio/2026-12-19/a3-p4.mp3",
+  "This finding sits uncomfortably beside the computer models that scientists use to project future climate. One widely used model, the Community Land Model Version 5, simulates a slight decline in leaf-level photosynthesis over the same period. If the tree rings are right, such models may systematically underestimate how responsive forests are, and therefore how much carbon the land can absorb. A forest ecologist at Michigan Technological University put it simply: forests appear more responsive to rising carbon dioxide than is built into many leading climate models.": "audio/2026-12-19/a3-p5.mp3",
+  "At first sight, this sounds like excellent news: if forests are hungrier for carbon than expected, they could slow global warming more than predicted. Some people may even see it as a reason to worry less about emissions. The researchers, however, warn against that conclusion. Haagsma said it was encouraging that trees have taken advantage of rising carbon dioxide, but she stressed that this does not reduce the need to cut emissions.": "audio/2026-12-19/a3-p6.mp3",
+  "There are also scientific reasons for caution. Higher photosynthesis does not automatically mean faster growth or more carbon stored for the long term. As senior author Christopher Still explained, trees can allocate additional carbon to roots, reproduction, storage and canopy development, and some of that carbon may return to the air quickly. Moreover, the study reconstructs the past rather than measuring it directly, and it ends in 2014. A separate study published in June found that trees in the United States stopped growing months before photosynthesis stopped, suggesting that heat and drought increasingly limit how much carbon becomes wood.": "audio/2026-12-19/a3-p7.mp3",
+  "The debate, then, is not about whether the tree rings are interesting but about what they mean for the future. Optimists see forests as a stronger ally than expected; sceptics note that a warming, drier world could weaken that ally just when it is most needed. Either way, the study offers a clear lesson for climate science: models must be tested against real-world evidence, and sometimes the most valuable data are hidden in plain sight, ring by ring, inside the trunks of trees.": "audio/2026-12-19/a3-p8.mp3",
+  "photosynthesis": "audio/2026-12-19/a3-w-photosynthesis.mp3",
+  "Without photosynthesis, there would be almost no oxygen in the air.": "audio/2026-12-19/a3-ex-photosynthesis.mp3",
+  "trade-off": "audio/2026-12-19/a3-w-trade-off.mp3",
+  "There is a trade-off between speed and accuracy when you take a test.": "audio/2026-12-19/a3-ex-trade-off.mp3",
+  "implication": "audio/2026-12-19/a3-w-implication.mp3",
+  "One implication of the new rule is that small shops may have to close.": "audio/2026-12-19/a3-ex-implication.mp3",
+  "isotope": "audio/2026-12-19/a3-w-isotope.mp3",
+  "Carbon-14 is an isotope that scientists use to date ancient bones.": "audio/2026-12-19/a3-ex-isotope.mp3",
+  "reconstruct": "audio/2026-12-19/a3-w-reconstruct.mp3",
+  "Police tried to reconstruct the events of that night from camera footage.": "audio/2026-12-19/a3-ex-reconstruct.mp3",
+  "underestimate": "audio/2026-12-19/a3-w-underestimate.mp3",
+  "Never underestimate how long a group project will take.": "audio/2026-12-19/a3-ex-underestimate.mp3",
+  "responsive": "audio/2026-12-19/a3-w-responsive.mp3",
+  "The new touchscreen is much more responsive than the old one.": "audio/2026-12-19/a3-ex-responsive.mp3",
+  "allocate": "audio/2026-12-19/a3-w-allocate.mp3",
+  "The school will allocate more money to science equipment next year.": "audio/2026-12-19/a3-ex-allocate.mp3",
+  "systematically": "audio/2026-12-19/a3-w-systematically.mp3",
+  "The old scales systematically showed every weight as slightly too high.": "audio/2026-12-19/a3-ex-systematically.mp3",
+  "ally": "audio/2026-12-19/a3-w-ally.mp3",
+  "Regular exercise is a powerful ally against stress.": "audio/2026-12-19/a3-ex-ally.mp3",
+  "By reading these diaries from forests around the world, researchers at Oregon State University have concluded that trees have responded to rising carbon dioxide far more strongly than many climate models assume.": "audio/2026-12-19/a3-ks1.mp3",
+  "Trees therefore face a constant trade-off between taking in carbon and losing water.": "audio/2026-12-19/a3-ks2.mp3",
+  "Both routes improve water-use efficiency, yet they have very different implications for the climate, because only the second means that forests are actually absorbing more carbon.": "audio/2026-12-19/a3-ks3.mp3",
+  "More than 60 per cent of the improvement in water-use efficiency came from increased photosynthesis rather than from reduced water loss.": "audio/2026-12-19/a3-ks4.mp3",
+  "If the tree rings are right, such models may systematically underestimate how responsive forests are, and therefore how much carbon the land can absorb.": "audio/2026-12-19/a3-ks5.mp3",
+  "Higher photosynthesis does not automatically mean faster growth or more carbon stored for the long term.": "audio/2026-12-19/a3-ks6.mp3"
+ }
+}
