@@ -1,0 +1,2038 @@
+{
+ "date": "2026-12-22",
+ "headline": "Secret squares, salty soup and a hamster on the radio",
+ "teaser": "What is hiding inside a QR code? Can nine friends cook their own dinner? And who is eating Omar's sandwich?",
+ "articles": [
+  {
+   "id": "k20261222-1",
+   "topic": "Technology",
+   "genre": "Article",
+   "title": "How Does a QR Code Work?",
+   "dek": "You see these little black and white squares every day. What is hiding inside them?",
+   "sources": [
+    {
+     "name": "DENSO WAVE: History of the QR Code",
+     "url": "https://www.qrcode.com/en/history/"
+    },
+    {
+     "name": "IEEE Spectrum: How a Board Game and Skyscrapers Inspired the Development of the QR Code",
+     "url": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code"
+    },
+    {
+     "name": "Wikipedia: QR code",
+     "url": "https://en.wikipedia.org/wiki/QR_code"
+    }
+   ],
+   "paras": [
+    "You see them in shops, on posters and on restaurant tables. They are small, square, and black and white. You hold up your phone, and a menu opens. It feels like magic! But what is a QR code, and how does it work?",
+    "Let's start with the name. What do the letters Q and R mean? They mean 'quick response'. A response is an answer, so a QR code gives you a quick answer. In fact, a QR code is a message. People can't read it, but a phone can.",
+    "Who invented it? It was a Japanese engineer called Masahiro Hara. He worked for a company that made car parts. The boxes of parts had barcodes on them, but a barcode can only hold about 20 letters or numbers. Many boxes needed several barcodes, and the work was slow. Hara wanted a better code.",
+    "Where did he get his idea? One idea came from the board game Go. Players put black and white stones on a board with lots of lines. Hara's code has small black and white squares. It came out in 1994, and it can hold about 7,000 numbers!",
+    "How does your phone read the code? First, the camera looks for three big squares in the corners. They tell the phone where the code is and which way up it is. Then the phone reads all the small squares and changes them into words, numbers or a web address.",
+    "What happens if a code gets dirty? Often, it still works. The code keeps extra information, so the phone can sometimes read it with 30 per cent of it missing. But be careful with the three big squares. Without them, the phone may not find the code.",
+    "Which codes are safe? You can't tell just by looking. A bad code can open a dangerous website. So ask yourself two questions before you scan. Who put this code here? Why do I need it? If you aren't sure, don't scan it. Ask an adult first."
+   ],
+   "words": [
+    {
+     "w": "square",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/skweə/",
+     "syl": [
+      "square"
+     ],
+     "def": "a shape with four sides of the same length",
+     "ex": "Draw a square and colour it blue."
+    },
+    {
+     "w": "menu",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈmen.juː/",
+     "syl": [
+      "men",
+      "u"
+     ],
+     "def": "a list of food in a restaurant",
+     "ex": "Can we see the menu, please?"
+    },
+    {
+     "w": "response",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/rɪˈspɒns/",
+     "syl": [
+      "re",
+      "sponse"
+     ],
+     "def": "an answer to something",
+     "ex": "I wrote to him, but I got no response."
+    },
+    {
+     "w": "invent",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ɪnˈvent/",
+     "syl": [
+      "in",
+      "vent"
+     ],
+     "def": "to make something new for the first time",
+     "ex": "I want to invent a robot that cleans my room."
+    },
+    {
+     "w": "engineer",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˌen.dʒɪˈnɪə/",
+     "syl": [
+      "en",
+      "gi",
+      "neer"
+     ],
+     "def": "a person who plans and makes machines",
+     "ex": "My aunt is an engineer and works on trains."
+    },
+    {
+     "w": "barcode",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈbɑː.kəʊd/",
+     "syl": [
+      "bar",
+      "code"
+     ],
+     "def": "black lines on a product that a machine reads",
+     "ex": "The shop assistant scanned the barcode on the milk."
+    },
+    {
+     "w": "hold",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/həʊld/",
+     "syl": [
+      "hold"
+     ],
+     "def": "to have space for something inside",
+     "ex": "This bottle can hold one litre of water."
+    },
+    {
+     "w": "corner",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkɔː.nə/",
+     "syl": [
+      "cor",
+      "ner"
+     ],
+     "def": "the place where two sides meet",
+     "ex": "Write your name in the corner of the page."
+    },
+    {
+     "w": "extra",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈek.strə/",
+     "syl": [
+      "ex",
+      "tra"
+     ],
+     "def": "more than usual or more than you need",
+     "ex": "Take an extra jumper because it is cold."
+    },
+    {
+     "w": "scan",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/skæn/",
+     "syl": [
+      "scan"
+     ],
+     "def": "to use a machine or phone to read something",
+     "ex": "Please scan your ticket at the gate."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "In fact, a QR code is a message.",
+     "kind": "Main idea",
+     "note": "The little squares have information inside them."
+    },
+    {
+     "para": 3,
+     "text": "Many boxes needed several barcodes, and the work was slow.",
+     "kind": "Cause → effect",
+     "note": "This problem is why Hara wanted a better code."
+    },
+    {
+     "para": 5,
+     "text": "First, the camera looks for three big squares in the corners.",
+     "kind": "Time order",
+     "note": "First … Then … shows the steps."
+    },
+    {
+     "para": 5,
+     "text": "How does your phone read the code?",
+     "kind": "Grammar to notice",
+     "note": "How asks about the way something happens."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Writer's purpose",
+     "para": 0,
+     "q": "Why did the writer write this article?",
+     "opts": [
+      "to sell a new kind of phone",
+      "to say that barcodes are better",
+      "to explain what QR codes are and how they work"
+     ],
+     "a": 2,
+     "why": "第1段提问 what is a QR code, and how does it work?，后面各段都在回答它。",
+     "evidence": "",
+     "optWhy": [
+      "文中的 phone 只是用来扫码的，作者没有推销手机，无中生有。",
+      "第3段说 a barcode can only hold about 20 letters or numbers，条形码装得更少，与原文相反。",
+      "正确。原文 what is a QR code, and how does it work? = 选项 what QR codes are and how they work。"
+     ],
+     "traps": [
+      "无中生有",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "第1段最后一句提出了全文的问题。"
+      },
+      {
+       "h": "看全文",
+       "t": "各段讲名字、发明人、原理和安全，都是在 explain。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 2,
+     "q": "In paragraph 2, what does 'response' mean?",
+     "opts": [
+      "an answer",
+      "a question",
+      "a picture"
+     ],
+     "a": 0,
+     "why": "第2段原文直接解释：A response is an answer。",
+     "evidence": "A response is an answer, so a QR code gives you a quick answer.",
+     "optWhy": [
+      "正确。原文 A response is an answer = 选项 an answer。",
+      "question 和 answer 意思正好相反，与原文相反。",
+      "QR code 看起来像图案，但 response 不是这个意思，望文生义。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "望文生义"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "在第2段找到 response。"
+      },
+      {
+       "h": "看后文",
+       "t": "后面就是解释：A response is an answer。"
+      }
+     ],
+     "marks": [
+      "quick response"
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "Why did Masahiro Hara want a better code?",
+     "opts": [
+      "His boss didn't like black and white.",
+      "Barcodes couldn't hold much information.",
+      "The boxes of car parts were too heavy."
+     ],
+     "a": 1,
+     "why": "第3段原文：a barcode can only hold about 20 letters or numbers，所以一个箱子要好几个条形码，工作很慢。",
+     "evidence": "a barcode can only hold about 20 letters or numbers",
+     "optWhy": [
+      "文中没提老板，也没说谁不喜欢黑白色，无中生有。",
+      "正确。原文 can only hold about 20 letters or numbers = 选项 couldn't hold much information。",
+      "原文说的是 the work was slow，没说箱子重，细节偷换。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "Hara wanted a better code 在第3段最后。"
+      },
+      {
+       "h": "往前找",
+       "t": "原因在前面：only hold about 20，the work was slow。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "Masahiro Hara was a very good Go player.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第4段只说 One idea came from the board game Go，没说他下得好不好。",
+     "evidence": "One idea came from the board game Go.",
+     "optWhy": [
+      "原文只说想法来自 Go，不能推出他是高手。",
+      "原文也没说他下得不好，所以不是 Wrong。",
+      "正确。原文只有 One idea came from the board game Go，没提他的水平 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "Go → 第4段 the board game Go。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "原文没有相反的信息，只是没提水平。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "In 'They tell the phone where the code is', who or what are They?",
+     "opts": [
+      "the small squares",
+      "the words and numbers",
+      "the three big squares"
+     ],
+     "a": 2,
+     "why": "第5段前一句是 the camera looks for three big squares in the corners，They 就指它们。",
+     "evidence": "First, the camera looks for three big squares in the corners.",
+     "optWhy": [
+      "small squares 在后一句 Then 之后才出现，指代错误。",
+      "words, numbers 是手机最后读出的结果，指代错误。",
+      "正确。前一句的 three big squares = 选项 the three big squares。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句的复数名词是 three big squares。"
+      },
+      {
+       "h": "代回验证",
+       "t": "The three big squares tell the phone …，意思通顺。"
+      }
+     ],
+     "marks": [
+      "They tell the phone where the code is"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "A QR code never works if part of it is dirty.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第6段原文：What happens if a code gets dirty? Often, it still works.，和 never works 相反。",
+     "evidence": "Often, it still works.",
+     "optWhy": [
+      "原文说 it still works，题干说 never works，与原文相反。",
+      "正确。原文 Often, it still works ≠ 题干 never works → Wrong。",
+      "原文明确讲了 dirty 的情况，不是没提到。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "dirty → 第6段 if a code gets dirty。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "never 太绝对，原文是 Often, it still works。"
+      }
+     ],
+     "marks": [
+      "if a code gets dirty"
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Question words: what, who, where, how",
+    "rule": "Question words come first in a question. Then we use do / does / did + subject + verb: Where did he go? When who or what is the subject, we don't need do, does or did: Who invented it?",
+    "table": [
+     [
+      "what (thing)",
+      "What do the letters mean?"
+     ],
+     [
+      "who (person)",
+      "Who invented it?"
+     ],
+     [
+      "where (place)",
+      "Where did he get his idea?"
+     ],
+     [
+      "why (reason)",
+      "Why do I need it?"
+     ],
+     [
+      "which (choice)",
+      "Which codes are safe?"
+     ],
+     [
+      "how (way)",
+      "How does your phone read it?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 3,
+      "text": "Who invented it?",
+      "mark": "Who"
+     },
+     {
+      "para": 4,
+      "text": "Where did he get his idea?",
+      "mark": "Where did"
+     },
+     {
+      "para": 5,
+      "text": "How does your phone read the code?",
+      "mark": "How does"
+     },
+     {
+      "para": 7,
+      "text": "Why do I need it?",
+      "mark": "Why do"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "___ did you buy your new phone? – At the shop near the station.",
+      "opts": [
+       "When",
+       "Where",
+       "Who"
+      ],
+      "a": 1,
+      "why": "The answer is a place, so we ask where."
+     },
+     {
+      "type": "mc",
+      "q": "Who ___ the first computer game?",
+      "opts": [
+       "did make",
+       "make",
+       "made"
+      ],
+      "a": 2,
+      "why": "Who is the subject, so we don't use did: Who made …?"
+     },
+     {
+      "type": "fill",
+      "q": "___ laptop is yours, the black one or the silver one?",
+      "hint": "(choice)",
+      "a": "Which",
+      "why": "There are two to choose from, so we use which."
+     },
+     {
+      "type": "fill",
+      "q": "___ do you use your tablet? – About twice a week.",
+      "hint": "(how many times: two words)",
+      "a": "How often",
+      "why": "How often asks about how many times."
+     },
+     {
+      "type": "fill",
+      "q": "What ___ this button do? – It turns on the light.",
+      "hint": "(do)",
+      "a": "does",
+      "why": "This button = it, so we use does."
+     },
+     {
+      "type": "fill",
+      "q": "Where ___ you leave your phone yesterday?",
+      "hint": "(do)",
+      "a": "did",
+      "why": "Yesterday is past time: do → did."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261222-1-k1",
+     "tag": "Name",
+     "fact": "QR means 'quick response'.",
+     "q": "What do the letters Q and R mean?",
+     "opts": [
+      "quick response",
+      "quiet room",
+      "question reader"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261222-1-k2",
+     "tag": "Inventor",
+     "fact": "Masahiro Hara, a Japanese engineer, invented the QR code. It came out in 1994.",
+     "q": "Who invented the QR code?",
+     "opts": [
+      "a Go teacher",
+      "a Japanese engineer",
+      "a restaurant owner"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261222-1-k3",
+     "tag": "Big squares",
+     "fact": "Three big squares help the phone find the code.",
+     "q": "What do the three big squares do?",
+     "opts": [
+      "They make the code pretty.",
+      "They keep the code clean.",
+      "They help the phone find the code."
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261222-1-k4",
+     "tag": "Safety",
+     "fact": "A bad QR code can open a dangerous website.",
+     "q": "What should you do if you aren't sure about a code?",
+     "opts": [
+      "Scan it quickly.",
+      "Don't scan it, and ask an adult.",
+      "Send it to a friend."
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "QR code",
+    "question": "How does a QR code work?",
+    "branches": [
+     {
+      "title": "What",
+      "paras": "1–2",
+      "blanks": [
+       "quick response",
+       "a phone reads it"
+      ],
+      "kps": [
+       "k20261222-1-k1"
+      ]
+     },
+     {
+      "title": "Who",
+      "paras": "3–4",
+      "blanks": [
+       "Masahiro Hara",
+       "black and white stones"
+      ],
+      "kps": [
+       "k20261222-1-k2"
+      ]
+     },
+     {
+      "title": "How",
+      "paras": "5–6",
+      "blanks": [
+       "three big squares",
+       "extra information"
+      ],
+      "kps": [
+       "k20261222-1-k3"
+      ]
+     },
+     {
+      "title": "Be safe",
+      "paras": "7",
+      "blanks": [
+       "ask an adult"
+      ],
+      "kps": [
+       "k20261222-1-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "only 20 numbers",
+     "a talking code"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the article.",
+    "model": "A QR code is a message that a phone can read quickly. It is very useful, but some codes are dangerous, so be careful.",
+    "options": [
+     {
+      "t": "A Japanese engineer invented the QR code because barcodes held too little.",
+      "ok": true,
+      "why": "This tells us who made it and why.",
+      "type": "main",
+      "para": 3,
+      "evidence": "Hara wanted a better code."
+     },
+     {
+      "t": "You can see QR codes on restaurant tables.",
+      "ok": false,
+      "why": "True, but it is only one small example.",
+      "type": "detail",
+      "para": 1,
+      "evidence": "You see them in shops, on posters and on restaurant tables."
+     },
+     {
+      "t": "The phone finds three big squares and then reads the small ones.",
+      "ok": true,
+      "why": "This is how the code works.",
+      "type": "main",
+      "para": 5,
+      "evidence": "First, the camera looks for three big squares in the corners."
+     },
+     {
+      "t": "You can always see which codes are safe.",
+      "ok": false,
+      "why": "Wrong: you can't tell just by looking.",
+      "type": "contra",
+      "para": 7,
+      "evidence": "You can't tell just by looking."
+     },
+     {
+      "t": "QR codes will soon be in many colours.",
+      "ok": false,
+      "why": "The article never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Think before you scan, because some codes are not safe.",
+      "ok": true,
+      "why": "This is the writer's advice at the end.",
+      "type": "main",
+      "para": 7,
+      "evidence": "A bad code can open a dangerous website."
+     }
+    ]
+   },
+   "speak": {
+    "p": "When do you or your family use QR codes? Do you think they are useful? Why?",
+    "hint": "We often use them when … / I think they are useful because …",
+    "sec": 35
+   },
+   "write": {
+    "p": "Your grandfather wants to use a QR code in a restaurant. Write him a message. Write 25 words or more.",
+    "steps": [
+     "Say what a QR code is.",
+     "Tell him how to scan it.",
+     "Tell him how to be safe."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · female"
+  },
+  {
+   "id": "k20261222-2",
+   "topic": "Travel & holidays",
+   "genre": "Blog post",
+   "title": "Three Days Without Our Parents",
+   "dek": "Nine friends, one snowy hostel and nobody to cook dinner. What can go wrong?",
+   "sources": [],
+   "paras": [
+    "Hi everyone! It's Nina here. I'm back from my first trip without Mum and Dad. Our youth club went to a hostel in the mountains for three days. There were nine of us and our leader, Marek. Marek had one rule: 'I'm here to keep you safe, but you must look after yourselves.'",
+    "On the first day, we arrived at four o'clock. It was snowing, and the hostel was freezing! Marek showed us the fireplace and gave us some wood. We made the fire ourselves, and we were very proud. Then we made our beds. My friend Tariq put his sheet on the wrong way three times!",
+    "Dinner was our first real problem. Lucy and I were the cooks. I told myself, 'It's only soup. It's easy.' But I put in salt, and then Lucy put in salt too. We didn't tell each other! Everybody tried it and then drank lots of water. Nobody was angry with us, but we ate bread and cheese that night.",
+    "The next morning, we walked to a frozen lake. Marek told us to stay off the ice, so we had a snowball fight next to it. Tariq fell over and laughed so much that he couldn't get up. He didn't hurt himself, but there was snow in his boots, his hat and even his ears!",
+    "In the evening, Lucy and I wanted to try again. This time, we talked to each other. She cut the vegetables, and I read the recipe to her. We made a big pot of tomato pasta. Marek had three plates! 'You taught yourselves to cook,' he said. I felt so happy.",
+    "On the last day, we cleaned the kitchen and packed our bags. When Mum met me at the station, she took my bag. 'It's OK, Mum,' I said. 'I can carry it myself.' She looked at me and smiled. That evening, I cooked for my family. And yes, I only put the salt in once!"
+   ],
+   "words": [
+    {
+     "w": "hostel",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈhɒs.təl/",
+     "syl": [
+      "hos",
+      "tel"
+     ],
+     "def": "a cheap place where travellers can stay",
+     "ex": "We stayed in a hostel near the beach."
+    },
+    {
+     "w": "leader",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈliː.də/",
+     "syl": [
+      "lead",
+      "er"
+     ],
+     "def": "a person who tells a group what to do",
+     "ex": "The leader of our walking group is very kind."
+    },
+    {
+     "w": "freezing",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈfriː.zɪŋ/",
+     "syl": [
+      "freez",
+      "ing"
+     ],
+     "def": "very, very cold",
+     "ex": "Close the window! It's freezing in here."
+    },
+    {
+     "w": "fireplace",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈfaɪə.pleɪs/",
+     "syl": [
+      "fire",
+      "place"
+     ],
+     "def": "the place in a room where you make a fire",
+     "ex": "The cat is sleeping in front of the fireplace."
+    },
+    {
+     "w": "proud",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/praʊd/",
+     "syl": [
+      "proud"
+     ],
+     "def": "happy about something good that you did",
+     "ex": "I was proud of my test result."
+    },
+    {
+     "w": "sheet",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ʃiːt/",
+     "syl": [
+      "sheet"
+     ],
+     "def": "a large, thin piece of cloth for a bed",
+     "ex": "Can you put a clean sheet on the bed?"
+    },
+    {
+     "w": "frozen",
+     "level": "Topic word",
+     "pos": "adjective",
+     "ipa": "/ˈfrəʊ.zən/",
+     "syl": [
+      "fro",
+      "zen"
+     ],
+     "def": "so cold that it is hard, like ice",
+     "ex": "The river is frozen in January."
+    },
+    {
+     "w": "recipe",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈres.ɪ.pi/",
+     "syl": [
+      "rec",
+      "i",
+      "pe"
+     ],
+     "def": "a list of steps for cooking something",
+     "ex": "This recipe for apple cake is very easy."
+    },
+    {
+     "w": "pack",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/pæk/",
+     "syl": [
+      "pack"
+     ],
+     "def": "to put your things in a bag",
+     "ex": "Don't forget to pack your toothbrush."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "I'm here to keep you safe, but you must look after yourselves.",
+     "kind": "Main idea",
+     "note": "The friends have to do things without help."
+    },
+    {
+     "para": 3,
+     "text": "But I put in salt, and then Lucy put in salt too.",
+     "kind": "Cause → effect",
+     "note": "This is why the soup was so bad."
+    },
+    {
+     "para": 5,
+     "text": "This time, we talked to each other.",
+     "kind": "Key details",
+     "note": "They learned from their mistake."
+    },
+    {
+     "para": 6,
+     "text": "I can carry it myself.",
+     "kind": "Grammar to notice",
+     "note": "Myself here means without help."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "What did Marek want the group to do?",
+     "opts": [
+      "do things for themselves",
+      "call their parents every day",
+      "stay inside the hostel"
+     ],
+     "a": 0,
+     "why": "第1段原文：you must look after yourselves。",
+     "evidence": "I'm here to keep you safe, but you must look after yourselves.",
+     "optWhy": [
+      "正确。原文 you must look after yourselves = 选项 do things for themselves。",
+      "文中没说要给父母打电话，无中生有。",
+      "第4段他们 walked to a frozen lake，并没有一直待在室内，与原文相反。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "Marek had one rule → 第1段最后。"
+      },
+      {
+       "h": "看转折",
+       "t": "but 后面是要求：look after yourselves。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 3,
+     "q": "What was wrong with the soup?",
+     "opts": [
+      "It was cold.",
+      "There was too much salt in it.",
+      "There wasn't enough for everybody."
+     ],
+     "a": 1,
+     "why": "第3段原文：I put in salt, and then Lucy put in salt too，盐放了两次。",
+     "evidence": "But I put in salt, and then Lucy put in salt too.",
+     "optWhy": [
+      "freezing 说的是第2段的 hostel，不是汤，细节偷换。",
+      "正确。原文 I put in salt … Lucy put in salt too = 选项 too much salt。",
+      "原文说 Everybody tried it，没说汤不够，无中生有。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "soup → 第3段。"
+      },
+      {
+       "h": "找线索",
+       "t": "放了两次盐，大家还 drank lots of water，说明太咸。"
+      }
+     ],
+     "marks": [
+      "drank lots of water"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "The friends walked on the frozen lake.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第4段原文：Marek told us to stay off the ice, so we had a snowball fight next to it。",
+     "evidence": "Marek told us to stay off the ice, so we had a snowball fight next to it.",
+     "optWhy": [
+      "他们走到湖边，但没有上冰，与原文相反。",
+      "正确。原文 stay off the ice … next to it ≠ 题干 walked on the frozen lake → Wrong。",
+      "原文写清楚了他们在 next to it，不是没提到。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "frozen lake → 第4段。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "walked to（走到）不是 walked on（在上面走）。"
+      }
+     ],
+     "marks": [
+      "walked to a frozen lake"
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 5,
+     "q": "In 'I read the recipe to her', who is her?",
+     "opts": [
+      "Lucy",
+      "Nina's mum",
+      "Nina"
+     ],
+     "a": 0,
+     "why": "第5段前面说 Lucy and I wanted to try again，She cut the vegetables 的 She 和 her 都是 Lucy。",
+     "evidence": "She cut the vegetables, and I read the recipe to her.",
+     "optWhy": [
+      "正确。原文 Lucy and I … She cut the vegetables … to her，her = Lucy。",
+      "妈妈到第6段才出现，指代错误。",
+      "Nina 是写博客的 I，不是 her，指代错误。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "本段的女生是 Lucy 和 I。"
+      },
+      {
+       "h": "代回验证",
+       "t": "I read the recipe to Lucy，意思通顺。"
+      }
+     ],
+     "marks": [
+      "Lucy and I wanted to try again"
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 5,
+     "q": "How did Nina feel after the second dinner?",
+     "opts": [
+      "worried",
+      "angry",
+      "pleased"
+     ],
+     "a": 2,
+     "why": "第5段最后原文：I felt so happy。",
+     "evidence": "I felt so happy.",
+     "optWhy": [
+      "Marek 吃了三盘，还表扬了她们，没有担心的事，与原文相反。",
+      "angry 出现在第3段 Nobody was angry with us，不是这里的心情，细节偷换。",
+      "正确。原文 I felt so happy = 选项 pleased。"
+     ],
+     "traps": [
+      "与原文相反",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "第二次晚饭在第5段 In the evening。"
+      },
+      {
+       "h": "找同义词",
+       "t": "happy = pleased。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What did Nina learn on the trip?",
+     "opts": [
+      "Snow is dangerous for young people.",
+      "She can do more things without help.",
+      "Hostels are better than hotels."
+     ],
+     "a": 1,
+     "why": "Nina 学会了做饭，第6段还说 I can carry it myself，说明她更独立了。",
+     "evidence": "",
+     "optWhy": [
+      "大家在雪里玩得很开心，Tariq 也 didn't hurt himself，与原文相反。",
+      "正确。原文 You taught yourselves to cook 和 I can carry it myself = 选项 do more things without help。",
+      "文中从没提到 hotels，无中生有。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看结尾",
+       "t": "I can carry it myself 和 I cooked for my family。"
+      },
+      {
+       "h": "看全文",
+       "t": "生火、铺床、做饭都是自己完成的。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Object and reflexive pronouns",
+    "rule": "Use me, you, him, her, it, us, them after a verb or a preposition. Use myself, himself, ourselves… when the subject and the object are the same person. I did it myself means I did it without help.",
+    "table": [
+     [
+      "I",
+      "me / myself"
+     ],
+     [
+      "he",
+      "him / himself"
+     ],
+     [
+      "she",
+      "her / herself"
+     ],
+     [
+      "we",
+      "us / ourselves"
+     ],
+     [
+      "you (two or more)",
+      "you / yourselves"
+     ],
+     [
+      "they",
+      "them / themselves"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "We made the fire ourselves, and we were very proud.",
+      "mark": "ourselves"
+     },
+     {
+      "para": 4,
+      "text": "He didn't hurt himself, but there was snow in his boots, his hat and even his ears!",
+      "mark": "himself"
+     },
+     {
+      "para": 5,
+      "text": "She cut the vegetables, and I read the recipe to her.",
+      "mark": "her"
+     },
+     {
+      "para": 6,
+      "text": "I can carry it myself.",
+      "mark": "myself"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Children, please help ___ to some fruit.",
+      "opts": [
+       "yourself",
+       "yourselves",
+       "you"
+      ],
+      "a": 1,
+      "why": "Children is more than one person, so we use yourselves."
+     },
+     {
+      "type": "mc",
+      "q": "Lucy forgot her gloves, so I gave ___ mine.",
+      "opts": [
+       "her",
+       "herself",
+       "she"
+      ],
+      "a": 0,
+      "why": "I and Lucy are different people, so we use the object pronoun her."
+     },
+     {
+      "type": "fill",
+      "q": "My brother cut ___ when he was making a sandwich.",
+      "hint": "(he)",
+      "a": "himself",
+      "why": "He cut his own finger: himself."
+     },
+     {
+      "type": "fill",
+      "q": "Our teacher told ___ a funny story on the bus.",
+      "hint": "(we)",
+      "a": "us",
+      "why": "After the verb told, we use the object pronoun us."
+     },
+     {
+      "type": "fill",
+      "q": "I didn't buy this scarf. I made it ___.",
+      "hint": "(I)",
+      "a": "myself",
+      "why": "Myself means without help."
+     },
+     {
+      "type": "fill",
+      "q": "Tariq and Lucy were lost, so Marek went to find ___.",
+      "hint": "(they)",
+      "a": "them",
+      "why": "Marek is a different person, so we use them, not themselves."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261222-2-k1",
+     "tag": "Trip",
+     "fact": "Nina went to a mountain hostel for three days with her youth club.",
+     "q": "Who did Nina travel with?",
+     "opts": [
+      "her parents",
+      "her youth club",
+      "her school class"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261222-2-k2",
+     "tag": "Soup",
+     "fact": "The soup was bad because two people put salt in it.",
+     "q": "Why was the soup bad?",
+     "opts": [
+      "Two people put salt in it.",
+      "Tariq dropped it.",
+      "It had no vegetables."
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261222-2-k3",
+     "tag": "Second try",
+     "fact": "Nina and Lucy talked to each other and made good pasta.",
+     "q": "What did they do differently the second time?",
+     "opts": [
+      "They asked Marek to cook.",
+      "They bought a pizza.",
+      "They talked to each other."
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261222-2-k4",
+     "tag": "At home",
+     "fact": "Nina carried her own bag and cooked for her family.",
+     "q": "What did Nina do on the evening she came home?",
+     "opts": [
+      "She went to bed early.",
+      "She cooked for her family.",
+      "She washed her clothes."
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Hostel trip",
+    "question": "What did Nina learn on her trip?",
+    "branches": [
+     {
+      "title": "Where",
+      "paras": "1–2",
+      "blanks": [
+       "in the mountains",
+       "a freezing hostel"
+      ],
+      "kps": [
+       "k20261222-2-k1"
+      ]
+     },
+     {
+      "title": "Problem",
+      "paras": "3",
+      "blanks": [
+       "salt in twice"
+      ],
+      "kps": [
+       "k20261222-2-k2"
+      ]
+     },
+     {
+      "title": "Day two",
+      "paras": "4–5",
+      "blanks": [
+       "a snowball fight",
+       "tomato pasta"
+      ],
+      "kps": [
+       "k20261222-2-k3"
+      ]
+     },
+     {
+      "title": "Home",
+      "paras": "6",
+      "blanks": [
+       "carry it myself"
+      ],
+      "kps": [
+       "k20261222-2-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "a broken leg",
+     "Mum cooked dinner"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the blog post.",
+    "model": "Nina's first dinner at the hostel was terrible because she and Lucy didn't talk. They tried again, so they learned to cook.",
+    "options": [
+     {
+      "t": "Marek cooked all the meals for the group.",
+      "ok": false,
+      "why": "Wrong: Nina and Lucy made the pasta.",
+      "type": "contra",
+      "para": 5,
+      "evidence": "We made a big pot of tomato pasta."
+     },
+     {
+      "t": "Nina's group had to look after themselves at a mountain hostel.",
+      "ok": true,
+      "why": "This tells us who, where and what.",
+      "type": "main",
+      "para": 1,
+      "evidence": "Our youth club went to a hostel in the mountains for three days."
+     },
+     {
+      "t": "Their first dinner went wrong, but the second one was great.",
+      "ok": true,
+      "why": "This is the problem and how they solved it.",
+      "type": "main",
+      "para": 5,
+      "evidence": "This time, we talked to each other."
+     },
+     {
+      "t": "Tariq had snow in his ears.",
+      "ok": false,
+      "why": "True, but it is only a funny detail.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "there was snow in his boots, his hat and even his ears!"
+     },
+     {
+      "t": "Nina came home and could do more by herself.",
+      "ok": true,
+      "why": "This shows how Nina changed.",
+      "type": "main",
+      "para": 6,
+      "evidence": "I can carry it myself."
+     },
+     {
+      "t": "The group will go to the sea next summer.",
+      "ok": false,
+      "why": "The blog never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     }
+    ]
+   },
+   "speak": {
+    "p": "What can you do by yourself at home? What do you need help with?",
+    "hint": "I can … by myself. / I still need help with …",
+    "sec": 35
+   },
+   "write": {
+    "p": "You are on a trip with your friends and without your parents. Write an email to your family. Write 25 words or more.",
+    "steps": [
+     "Say where you are staying.",
+     "Tell them about one problem.",
+     "Say what you did by yourself."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · male"
+  },
+  {
+   "id": "k20261222-3",
+   "topic": "Entertainment & media",
+   "genre": "Story",
+   "title": "Omar Goes on Air",
+   "dek": "Omar has five minutes on the school radio. Then he opens his bag, and his notes are not there.",
+   "sources": [],
+   "paras": [
+    "Every Friday, two students read the news on Hill School Radio. This week, it was Omar's turn, with his friend Freya. Omar practised at home on Thursday night. His sister Salma listened to him carefully. 'It's good,' she said, 'but you speak too fast. Breathe, and speak slowly.'",
+    "On Friday, Omar walked nervously into the radio room. It was very small, with two chairs and two microphones. Mr Costa, the music teacher, was sitting at the computer. 'Five minutes!' he said. Omar opened his bag. His books were there, and his lunch was there. But his notes weren't there!",
+    "'They're on my desk at home,' he said quietly. His face went red. Freya thought quickly. 'You don't need them,' she said. 'You wrote the news yourself. What do you remember?' Omar closed his eyes. 'The basketball team won. There's a cake sale on Monday. And there's a lost hamster in the science room.'",
+    "The red light came on. 'Good morning, Hill School!' said Freya brightly. Then she looked at Omar. He remembered Salma's words. He breathed in and spoke slowly. 'Our basketball team played really well yesterday. They won by two points!' It was going fine. He even smiled.",
+    "Then something small and brown ran across the desk. It sat down next to Omar's microphone. 'Freya,' he said, 'I have some breaking news. The lost hamster is not in the science room. It's here, and it's eating my sandwich!' Freya laughed loudly. Behind the computer, Mr Costa was laughing too.",
+    "Omar picked the hamster up gently and held it near the microphone. 'Say hello to everyone, Biscuit,' he said. The whole school heard a tiny squeak. In every classroom, students were laughing happily.",
+    "After the show, Mr Costa shook Omar's hand. 'You did that very well,' he said. 'No notes! Can you do it again next Friday?' Omar smiled at Freya. 'Yes,' he said, 'but next time, I'll leave my sandwich at home.'"
+   ],
+   "words": [
+    {
+     "w": "turn",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/tɜːn/",
+     "syl": [
+      "turn"
+     ],
+     "def": "the time when you can or must do something",
+     "ex": "It's your turn to wash the dishes."
+    },
+    {
+     "w": "breathe",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/briːð/",
+     "syl": [
+      "breathe"
+     ],
+     "def": "to take air in and out of your body",
+     "ex": "Sit down and breathe slowly."
+    },
+    {
+     "w": "nervously",
+     "level": "Topic word",
+     "pos": "adverb",
+     "ipa": "/ˈnɜː.vəs.li/",
+     "syl": [
+      "ner",
+      "vous",
+      "ly"
+     ],
+     "def": "in a worried or afraid way",
+     "ex": "She waited nervously outside the exam room."
+    },
+    {
+     "w": "microphone",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈmaɪ.krə.fəʊn/",
+     "syl": [
+      "mi",
+      "cro",
+      "phone"
+     ],
+     "def": "a thing you speak into to make sound louder",
+     "ex": "The singer dropped her microphone."
+    },
+    {
+     "w": "notes",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/nəʊts/",
+     "syl": [
+      "notes"
+     ],
+     "def": "words you write to help you remember",
+     "ex": "I read my notes before the test."
+    },
+    {
+     "w": "sale",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/seɪl/",
+     "syl": [
+      "sale"
+     ],
+     "def": "a time when people sell things",
+     "ex": "We sold old toys at the school sale."
+    },
+    {
+     "w": "hamster",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈhæm.stə/",
+     "syl": [
+      "ham",
+      "ster"
+     ],
+     "def": "a small animal like a mouse, often a pet",
+     "ex": "My hamster sleeps all day."
+    },
+    {
+     "w": "gently",
+     "level": "A2 word",
+     "pos": "adverb",
+     "ipa": "/ˈdʒent.li/",
+     "syl": [
+      "gent",
+      "ly"
+     ],
+     "def": "in a soft and careful way",
+     "ex": "Hold the baby bird gently."
+    },
+    {
+     "w": "squeak",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/skwiːk/",
+     "syl": [
+      "squeak"
+     ],
+     "def": "a short, high sound, like a mouse makes",
+     "ex": "I heard a squeak under the bed."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "But his notes weren't there!",
+     "kind": "Key details",
+     "note": "This is the problem in the story."
+    },
+    {
+     "para": 3,
+     "text": "You don't need them",
+     "kind": "Opinion",
+     "note": "Freya believes that Omar can do it."
+    },
+    {
+     "para": 4,
+     "text": "He breathed in and spoke slowly.",
+     "kind": "Grammar to notice",
+     "note": "Slowly tells us how he spoke."
+    },
+    {
+     "para": 5,
+     "text": "Then something small and brown ran across the desk.",
+     "kind": "Time order",
+     "note": "Then brings the big surprise."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "What did Salma tell Omar to do?",
+     "opts": [
+      "write more news",
+      "find a new friend",
+      "speak more slowly"
+     ],
+     "a": 2,
+     "why": "第1段原文：you speak too fast. Breathe, and speak slowly。",
+     "evidence": "Breathe, and speak slowly.",
+     "optWhy": [
+      "Salma 说 It's good，没有让他多写新闻，无中生有。",
+      "第1段的 friend 是搭档 Freya，Salma 没说要找新朋友，细节偷换。",
+      "正确。原文 speak slowly = 选项 speak more slowly。"
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "Salma → 第1段后半。"
+      },
+      {
+       "h": "看转折",
+       "t": "but you speak too fast 后面就是建议。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 3,
+     "q": "How did Omar feel when he couldn't find his notes?",
+     "opts": [
+      "worried",
+      "bored",
+      "proud"
+     ],
+     "a": 0,
+     "why": "第3段原文：he said quietly. His face went red.，说明他很紧张、着急。",
+     "evidence": "His face went red.",
+     "optWhy": [
+      "正确。原文 said quietly 和 His face went red = 选项 worried。",
+      "文中没有任何无聊的描写，无中生有。",
+      "他这时遇到了麻烦，不可能感到骄傲，与原文相反。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "发现没带稿子后 → 第3段开头。"
+      },
+      {
+       "h": "找线索",
+       "t": "说话小声、脸红，都是着急的样子。"
+      }
+     ],
+     "marks": [
+      "he said quietly"
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "In 'You don't need them', what does them mean?",
+     "opts": [
+      "his books",
+      "his notes",
+      "the microphones"
+     ],
+     "a": 1,
+     "why": "them 指前面 They're on my desk at home 的 They，也就是第2段最后的 his notes。",
+     "evidence": "They're on my desk at home",
+     "optWhy": [
+      "第2段说 His books were there，书没有丢，指代错误。",
+      "正确。They're on my desk = 忘在家里的 notes = 选项 his notes。",
+      "麦克风就在广播室里，不在家里，指代错误。"
+     ],
+     "traps": [
+      "指代错误",
+      null,
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "them = They（on my desk at home）。"
+      },
+      {
+       "h": "再往前找",
+       "t": "第2段最后：his notes weren't there。"
+      }
+     ],
+     "marks": [
+      "You don't need them"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "Freya spoke first on the radio show.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "why": "第4段原文：'Good morning, Hill School!' said Freya brightly. Then she looked at Omar。",
+     "evidence": "'Good morning, Hill School!' said Freya brightly.",
+     "optWhy": [
+      "正确。红灯亮后 said Freya brightly，Then 才轮到 Omar = 题干 spoke first → Right。",
+      "顺序是先 Freya 后 Omar，和题干一致，不是 Wrong。",
+      "原文写了说话顺序，不是没提到。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "节目开始 → 第4段 The red light came on。"
+      },
+      {
+       "h": "看顺序",
+       "t": "Freya 先说，Then she looked at Omar。"
+      }
+     ],
+     "marks": [
+      "Then she looked at Omar"
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 5,
+     "q": "In paragraph 5, what is 'breaking news'?",
+     "opts": [
+      "news about something broken",
+      "very old news",
+      "news that is happening now"
+     ],
+     "a": 2,
+     "why": "第5段 Omar 说完 breaking news，马上讲眼前的事：It's here, and it's eating my sandwich!",
+     "evidence": "It's here, and it's eating my sandwich!",
+     "optWhy": [
+      "break 有“打破”的意思，但这里没有东西坏了，望文生义。",
+      "仓鼠刚刚才出现，不是旧消息，与原文相反。",
+      "正确。原文 It's here, and it's eating my sandwich! = 选项 news that is happening now。"
+     ],
+     "traps": [
+      "望文生义",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 I have some breaking news。"
+      },
+      {
+       "h": "看后文",
+       "t": "后面说的是此刻正在发生的事。"
+      }
+     ],
+     "marks": [
+      "breaking news"
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 7,
+     "q": "What does Mr Costa want Omar to do?",
+     "opts": [
+      "read the news again",
+      "write better notes",
+      "clean the radio room"
+     ],
+     "a": 0,
+     "why": "第7段原文：Can you do it again next Friday?，it 指播报新闻。",
+     "evidence": "Can you do it again next Friday?",
+     "optWhy": [
+      "正确。原文 do it again next Friday = 选项 read the news again。",
+      "他说 No notes! 是在表扬 Omar，没有要求写稿，细节偷换。",
+      "文中没说要打扫，无中生有。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "Mr Costa 对 Omar 说话 → 第7段。"
+      },
+      {
+       "h": "看问句",
+       "t": "Can you …? 就是他的请求。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Adverbs of manner: slowly, well",
+    "rule": "Adverbs of manner tell us how someone does something. Most are adjective + -ly: slow → slowly, happy → happily. Be careful: good → well, and fast and hard don't change. After be, feel and look, use an adjective: He is nervous.",
+    "table": [
+     [
+      "quick",
+      "quickly"
+     ],
+     [
+      "loud",
+      "loudly"
+     ],
+     [
+      "happy",
+      "happily"
+     ],
+     [
+      "gentle",
+      "gently"
+     ],
+     [
+      "good",
+      "well"
+     ],
+     [
+      "fast / hard",
+      "fast / hard"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "On Friday, Omar walked nervously into the radio room.",
+      "mark": "nervously"
+     },
+     {
+      "para": 4,
+      "text": "He breathed in and spoke slowly.",
+      "mark": "slowly"
+     },
+     {
+      "para": 6,
+      "text": "Omar picked the hamster up gently and held it near the microphone.",
+      "mark": "gently"
+     },
+     {
+      "para": 7,
+      "text": "You did that very well",
+      "mark": "well"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Freya reads the news very ___.",
+      "opts": [
+       "clear",
+       "clearly",
+       "clearer"
+      ],
+      "a": 1,
+      "why": "It tells us how she reads, so we need the adverb clearly."
+     },
+     {
+      "type": "mc",
+      "q": "Omar looked ___ before the show.",
+      "opts": [
+       "nervously",
+       "nerve",
+       "nervous"
+      ],
+      "a": 2,
+      "why": "After look (= seem), we use an adjective: nervous."
+     },
+     {
+      "type": "fill",
+      "q": "The radio team worked ___ all week.",
+      "hint": "(hard)",
+      "a": "hard",
+      "why": "Hard does not change: work hard."
+     },
+     {
+      "type": "fill",
+      "q": "Salma plays the guitar ___. Everybody loves her music.",
+      "hint": "(good)",
+      "a": "well",
+      "why": "The adverb of good is well."
+     },
+     {
+      "type": "fill",
+      "q": "The students answered all the questions ___.",
+      "hint": "(easy)",
+      "a": "easily",
+      "why": "easy → change y to i and add -ly: easily."
+     },
+     {
+      "type": "fill",
+      "q": "Please be ___ with that microphone. It's new.",
+      "hint": "(careful / carefully)",
+      "a": "careful",
+      "why": "After be, we use an adjective: careful."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261222-3-k1",
+     "tag": "Radio",
+     "fact": "Omar and Freya read the news on the school radio on Friday.",
+     "q": "What did Omar and Freya do on Friday?",
+     "opts": [
+      "They read the news on the radio.",
+      "They played basketball.",
+      "They sold cakes."
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261222-3-k2",
+     "tag": "Problem",
+     "fact": "Omar left his notes on his desk at home.",
+     "q": "Where were Omar's notes?",
+     "opts": [
+      "in his bag",
+      "in the science room",
+      "on his desk at home"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261222-3-k3",
+     "tag": "Surprise",
+     "fact": "The lost hamster ran across the desk and ate Omar's sandwich.",
+     "q": "What was the breaking news?",
+     "opts": [
+      "The team lost.",
+      "The lost hamster was in the radio room.",
+      "The cake sale was over."
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261222-3-k4",
+     "tag": "Ending",
+     "fact": "Mr Costa asked Omar to read the news again.",
+     "q": "What did Mr Costa think of the show?",
+     "opts": [
+      "It was too long.",
+      "It was too loud.",
+      "It was very good."
+     ],
+     "a": 2
+    }
+   ],
+   "mindmap": {
+    "center": "Omar's show",
+    "question": "How did Omar do the show without notes?",
+    "branches": [
+     {
+      "title": "Before",
+      "paras": "1–2",
+      "blanks": [
+       "speak slowly",
+       "practised at home"
+      ],
+      "kps": [
+       "k20261222-3-k1"
+      ]
+     },
+     {
+      "title": "Problem",
+      "paras": "2–3",
+      "blanks": [
+       "no notes"
+      ],
+      "kps": [
+       "k20261222-3-k2"
+      ]
+     },
+     {
+      "title": "On air",
+      "paras": "4–6",
+      "blanks": [
+       "a lost hamster",
+       "eating a sandwich"
+      ],
+      "kps": [
+       "k20261222-3-k3"
+      ]
+     },
+     {
+      "title": "After",
+      "paras": "7",
+      "blanks": [
+       "again next Friday"
+      ],
+      "kps": [
+       "k20261222-3-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "a broken microphone",
+     "Freya was angry"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the story.",
+    "model": "Omar forgot his notes, but he remembered the news and spoke slowly. Then a hamster appeared, so the show was very funny.",
+    "options": [
+     {
+      "t": "Omar was on the school radio, but he forgot his notes.",
+      "ok": true,
+      "why": "This is the problem in the story.",
+      "type": "main",
+      "para": 2,
+      "evidence": "But his notes weren't there!"
+     },
+     {
+      "t": "Omar wants to be a famous actor.",
+      "ok": false,
+      "why": "The story never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "He listened to good advice and read the news without notes.",
+      "ok": true,
+      "why": "This is how he solved the problem.",
+      "type": "main",
+      "para": 4,
+      "evidence": "He remembered Salma's words."
+     },
+     {
+      "t": "The hamster stayed in the science room all day.",
+      "ok": false,
+      "why": "Wrong: it was in the radio room.",
+      "type": "contra",
+      "para": 5,
+      "evidence": "The lost hamster is not in the science room."
+     },
+     {
+      "t": "A lost hamster appeared and made the show a success.",
+      "ok": true,
+      "why": "This is the big surprise in the story.",
+      "type": "main",
+      "para": 5,
+      "evidence": "It's here, and it's eating my sandwich!"
+     },
+     {
+      "t": "The radio room had two chairs.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 2,
+      "evidence": "It was very small, with two chairs and two microphones."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Would you like to read the news on your school radio? Why or why not?",
+    "hint": "I'd like to … because … / I feel nervous when …",
+    "sec": 35
+   },
+   "write": {
+    "p": "Look at the ideas and write a story about a school show that went wrong. Write 35 words or more.",
+    "steps": [
+     "Say who was in the show and where it was.",
+     "Say what went wrong.",
+     "Say how the show ended."
+    ],
+    "minWords": 35
+   },
+   "voice": "American English · female"
+  }
+ ],
+ "audio": {
+  "You see them in shops, on posters and on restaurant tables. They are small, square, and black and white. You hold up your phone, and a menu opens. It feels like magic! But what is a QR code, and how does it work?": "audio/2026-12-22/a1-p1.mp3",
+  "Let's start with the name. What do the letters Q and R mean? They mean 'quick response'. A response is an answer, so a QR code gives you a quick answer. In fact, a QR code is a message. People can't read it, but a phone can.": "audio/2026-12-22/a1-p2.mp3",
+  "Who invented it? It was a Japanese engineer called Masahiro Hara. He worked for a company that made car parts. The boxes of parts had barcodes on them, but a barcode can only hold about 20 letters or numbers. Many boxes needed several barcodes, and the work was slow. Hara wanted a better code.": "audio/2026-12-22/a1-p3.mp3",
+  "Where did he get his idea? One idea came from the board game Go. Players put black and white stones on a board with lots of lines. Hara's code has small black and white squares. It came out in 1994, and it can hold about 7,000 numbers!": "audio/2026-12-22/a1-p4.mp3",
+  "How does your phone read the code? First, the camera looks for three big squares in the corners. They tell the phone where the code is and which way up it is. Then the phone reads all the small squares and changes them into words, numbers or a web address.": "audio/2026-12-22/a1-p5.mp3",
+  "What happens if a code gets dirty? Often, it still works. The code keeps extra information, so the phone can sometimes read it with 30 per cent of it missing. But be careful with the three big squares. Without them, the phone may not find the code.": "audio/2026-12-22/a1-p6.mp3",
+  "Which codes are safe? You can't tell just by looking. A bad code can open a dangerous website. So ask yourself two questions before you scan. Who put this code here? Why do I need it? If you aren't sure, don't scan it. Ask an adult first.": "audio/2026-12-22/a1-p7.mp3",
+  "square": "audio/2026-12-22/a1-w-square.mp3",
+  "Draw a square and colour it blue.": "audio/2026-12-22/a1-ex-square.mp3",
+  "menu": "audio/2026-12-22/a1-w-menu.mp3",
+  "Can we see the menu, please?": "audio/2026-12-22/a1-ex-menu.mp3",
+  "response": "audio/2026-12-22/a1-w-response.mp3",
+  "I wrote to him, but I got no response.": "audio/2026-12-22/a1-ex-response.mp3",
+  "invent": "audio/2026-12-22/a1-w-invent.mp3",
+  "I want to invent a robot that cleans my room.": "audio/2026-12-22/a1-ex-invent.mp3",
+  "engineer": "audio/2026-12-22/a1-w-engineer.mp3",
+  "My aunt is an engineer and works on trains.": "audio/2026-12-22/a1-ex-engineer.mp3",
+  "barcode": "audio/2026-12-22/a1-w-barcode.mp3",
+  "The shop assistant scanned the barcode on the milk.": "audio/2026-12-22/a1-ex-barcode.mp3",
+  "hold": "audio/2026-12-22/a1-w-hold.mp3",
+  "This bottle can hold one litre of water.": "audio/2026-12-22/a1-ex-hold.mp3",
+  "corner": "audio/2026-12-22/a1-w-corner.mp3",
+  "Write your name in the corner of the page.": "audio/2026-12-22/a1-ex-corner.mp3",
+  "extra": "audio/2026-12-22/a1-w-extra.mp3",
+  "Take an extra jumper because it is cold.": "audio/2026-12-22/a1-ex-extra.mp3",
+  "scan": "audio/2026-12-22/a1-w-scan.mp3",
+  "Please scan your ticket at the gate.": "audio/2026-12-22/a1-ex-scan.mp3",
+  "In fact, a QR code is a message.": "audio/2026-12-22/a1-ks1.mp3",
+  "Many boxes needed several barcodes, and the work was slow.": "audio/2026-12-22/a1-ks2.mp3",
+  "First, the camera looks for three big squares in the corners.": "audio/2026-12-22/a1-ks3.mp3",
+  "How does your phone read the code?": "audio/2026-12-22/a1-ks4.mp3",
+  "Who invented it?": "audio/2026-12-22/a1-g1.mp3",
+  "Where did he get his idea?": "audio/2026-12-22/a1-g2.mp3",
+  "Why do I need it?": "audio/2026-12-22/a1-g4.mp3",
+  "Hi everyone! It's Nina here. I'm back from my first trip without Mum and Dad. Our youth club went to a hostel in the mountains for three days. There were nine of us and our leader, Marek. Marek had one rule: 'I'm here to keep you safe, but you must look after yourselves.'": "audio/2026-12-22/a2-p1.mp3",
+  "On the first day, we arrived at four o'clock. It was snowing, and the hostel was freezing! Marek showed us the fireplace and gave us some wood. We made the fire ourselves, and we were very proud. Then we made our beds. My friend Tariq put his sheet on the wrong way three times!": "audio/2026-12-22/a2-p2.mp3",
+  "Dinner was our first real problem. Lucy and I were the cooks. I told myself, 'It's only soup. It's easy.' But I put in salt, and then Lucy put in salt too. We didn't tell each other! Everybody tried it and then drank lots of water. Nobody was angry with us, but we ate bread and cheese that night.": "audio/2026-12-22/a2-p3.mp3",
+  "The next morning, we walked to a frozen lake. Marek told us to stay off the ice, so we had a snowball fight next to it. Tariq fell over and laughed so much that he couldn't get up. He didn't hurt himself, but there was snow in his boots, his hat and even his ears!": "audio/2026-12-22/a2-p4.mp3",
+  "In the evening, Lucy and I wanted to try again. This time, we talked to each other. She cut the vegetables, and I read the recipe to her. We made a big pot of tomato pasta. Marek had three plates! 'You taught yourselves to cook,' he said. I felt so happy.": "audio/2026-12-22/a2-p5.mp3",
+  "On the last day, we cleaned the kitchen and packed our bags. When Mum met me at the station, she took my bag. 'It's OK, Mum,' I said. 'I can carry it myself.' She looked at me and smiled. That evening, I cooked for my family. And yes, I only put the salt in once!": "audio/2026-12-22/a2-p6.mp3",
+  "hostel": "audio/2026-12-22/a2-w-hostel.mp3",
+  "We stayed in a hostel near the beach.": "audio/2026-12-22/a2-ex-hostel.mp3",
+  "leader": "audio/2026-12-22/a2-w-leader.mp3",
+  "The leader of our walking group is very kind.": "audio/2026-12-22/a2-ex-leader.mp3",
+  "freezing": "audio/2026-12-22/a2-w-freezing.mp3",
+  "Close the window! It's freezing in here.": "audio/2026-12-22/a2-ex-freezing.mp3",
+  "fireplace": "audio/2026-12-22/a2-w-fireplace.mp3",
+  "The cat is sleeping in front of the fireplace.": "audio/2026-12-22/a2-ex-fireplace.mp3",
+  "proud": "audio/2026-12-22/a2-w-proud.mp3",
+  "I was proud of my test result.": "audio/2026-12-22/a2-ex-proud.mp3",
+  "sheet": "audio/2026-12-22/a2-w-sheet.mp3",
+  "Can you put a clean sheet on the bed?": "audio/2026-12-22/a2-ex-sheet.mp3",
+  "frozen": "audio/2026-12-22/a2-w-frozen.mp3",
+  "The river is frozen in January.": "audio/2026-12-22/a2-ex-frozen.mp3",
+  "recipe": "audio/2026-12-22/a2-w-recipe.mp3",
+  "This recipe for apple cake is very easy.": "audio/2026-12-22/a2-ex-recipe.mp3",
+  "pack": "audio/2026-12-22/a2-w-pack.mp3",
+  "Don't forget to pack your toothbrush.": "audio/2026-12-22/a2-ex-pack.mp3",
+  "I'm here to keep you safe, but you must look after yourselves.": "audio/2026-12-22/a2-ks1.mp3",
+  "But I put in salt, and then Lucy put in salt too.": "audio/2026-12-22/a2-ks2.mp3",
+  "This time, we talked to each other.": "audio/2026-12-22/a2-ks3.mp3",
+  "I can carry it myself.": "audio/2026-12-22/a2-ks4.mp3",
+  "We made the fire ourselves, and we were very proud.": "audio/2026-12-22/a2-g1.mp3",
+  "He didn't hurt himself, but there was snow in his boots, his hat and even his ears!": "audio/2026-12-22/a2-g2.mp3",
+  "She cut the vegetables, and I read the recipe to her.": "audio/2026-12-22/a2-g3.mp3",
+  "Every Friday, two students read the news on Hill School Radio. This week, it was Omar's turn, with his friend Freya. Omar practised at home on Thursday night. His sister Salma listened to him carefully. 'It's good,' she said, 'but you speak too fast. Breathe, and speak slowly.'": "audio/2026-12-22/a3-p1.mp3",
+  "On Friday, Omar walked nervously into the radio room. It was very small, with two chairs and two microphones. Mr Costa, the music teacher, was sitting at the computer. 'Five minutes!' he said. Omar opened his bag. His books were there, and his lunch was there. But his notes weren't there!": "audio/2026-12-22/a3-p2.mp3",
+  "'They're on my desk at home,' he said quietly. His face went red. Freya thought quickly. 'You don't need them,' she said. 'You wrote the news yourself. What do you remember?' Omar closed his eyes. 'The basketball team won. There's a cake sale on Monday. And there's a lost hamster in the science room.'": "audio/2026-12-22/a3-p3.mp3",
+  "The red light came on. 'Good morning, Hill School!' said Freya brightly. Then she looked at Omar. He remembered Salma's words. He breathed in and spoke slowly. 'Our basketball team played really well yesterday. They won by two points!' It was going fine. He even smiled.": "audio/2026-12-22/a3-p4.mp3",
+  "Then something small and brown ran across the desk. It sat down next to Omar's microphone. 'Freya,' he said, 'I have some breaking news. The lost hamster is not in the science room. It's here, and it's eating my sandwich!' Freya laughed loudly. Behind the computer, Mr Costa was laughing too.": "audio/2026-12-22/a3-p5.mp3",
+  "Omar picked the hamster up gently and held it near the microphone. 'Say hello to everyone, Biscuit,' he said. The whole school heard a tiny squeak. In every classroom, students were laughing happily.": "audio/2026-12-22/a3-p6.mp3",
+  "After the show, Mr Costa shook Omar's hand. 'You did that very well,' he said. 'No notes! Can you do it again next Friday?' Omar smiled at Freya. 'Yes,' he said, 'but next time, I'll leave my sandwich at home.'": "audio/2026-12-22/a3-p7.mp3",
+  "turn": "audio/2026-12-22/a3-w-turn.mp3",
+  "It's your turn to wash the dishes.": "audio/2026-12-22/a3-ex-turn.mp3",
+  "breathe": "audio/2026-12-22/a3-w-breathe.mp3",
+  "Sit down and breathe slowly.": "audio/2026-12-22/a3-ex-breathe.mp3",
+  "nervously": "audio/2026-12-22/a3-w-nervously.mp3",
+  "She waited nervously outside the exam room.": "audio/2026-12-22/a3-ex-nervously.mp3",
+  "microphone": "audio/2026-12-22/a3-w-microphone.mp3",
+  "The singer dropped her microphone.": "audio/2026-12-22/a3-ex-microphone.mp3",
+  "notes": "audio/2026-12-22/a3-w-notes.mp3",
+  "I read my notes before the test.": "audio/2026-12-22/a3-ex-notes.mp3",
+  "sale": "audio/2026-12-22/a3-w-sale.mp3",
+  "We sold old toys at the school sale.": "audio/2026-12-22/a3-ex-sale.mp3",
+  "hamster": "audio/2026-12-22/a3-w-hamster.mp3",
+  "My hamster sleeps all day.": "audio/2026-12-22/a3-ex-hamster.mp3",
+  "gently": "audio/2026-12-22/a3-w-gently.mp3",
+  "Hold the baby bird gently.": "audio/2026-12-22/a3-ex-gently.mp3",
+  "squeak": "audio/2026-12-22/a3-w-squeak.mp3",
+  "I heard a squeak under the bed.": "audio/2026-12-22/a3-ex-squeak.mp3",
+  "But his notes weren't there!": "audio/2026-12-22/a3-ks1.mp3",
+  "You don't need them": "audio/2026-12-22/a3-ks2.mp3",
+  "He breathed in and spoke slowly.": "audio/2026-12-22/a3-ks3.mp3",
+  "Then something small and brown ran across the desk.": "audio/2026-12-22/a3-ks4.mp3",
+  "On Friday, Omar walked nervously into the radio room.": "audio/2026-12-22/a3-g1.mp3",
+  "Omar picked the hamster up gently and held it near the microphone.": "audio/2026-12-22/a3-g3.mp3",
+  "You did that very well": "audio/2026-12-22/a3-g4.mp3"
+ }
+}
