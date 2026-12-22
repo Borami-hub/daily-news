@@ -1,0 +1,2595 @@
+{
+ "date": "2026-12-22",
+ "headline": "Chips, Thumbs and Heatwaves: Who Gets to Decide What Technology Is For?",
+ "teaser": "Can a law stop tiny chips from crossing borders? Would you wear a robotic third thumb? And if we knew next summer would break heat records, would we act in time?",
+ "articles": [
+  {
+   "id": "n20261222-1",
+   "topic": "Economy",
+   "title": "Congress Votes to Limit AI Chip Sales to China",
+   "dek": "A rare unanimous vote aims to keep America's best AI chips out of China, but will controls protect a lead or speed up a rival?",
+   "sources": [
+    {
+     "name": "ABC News, 21 December 2026",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "name": "Yahoo Finance, 21 December 2026",
+     "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+    },
+    {
+     "name": "Yahoo Finance, 2 December 2026",
+     "url": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html"
+    }
+   ],
+   "paras": [
+    "On 21 December 2026, the US House of Representatives voted 331 to 0 to pass the Export Controls Modernization Act, a day after the Senate had approved it unanimously. Such agreement is rare in a deeply divided Congress, where Republicans and Democrats seldom vote the same way on anything important. The bill now goes to President Donald Trump, who is widely expected to sign it. Its aim is simple to state but difficult to achieve: to stop the most powerful artificial intelligence (AI) chips made by American companies from reaching China.",
+    "To understand why lawmakers care so much, it helps to know what these chips do. Modern AI systems learn from enormous amounts of data, and this training is carried out by thousands of specialised processors working together in vast data centres. The best of these processors are designed by American firms, above all Nvidia, whose chips run many of the world's leading AI models. Many politicians in Washington regard such chips as a strategic resource, comparable to oil in the twentieth century, because whoever controls the most advanced computing power may also lead in science, business and military technology.",
+    "The United States has restricted chip sales to China for several years, but the new law goes further in three ways. First, it sorts chips into two tiers based on performance standards set by Congress: a \"restricted\" tier, which includes Nvidia's advanced Blackwell chips, and a \"covered\" tier, which includes older models such as the H200. Second, it requires advanced chips sold abroad to contain safeguards that can detect whether they have been illegally diverted. Third, it pressures foreign companies that make chip-manufacturing machines to limit their own sales to China, or face American controls themselves. Crucially, the law also gives Congress, rather than the president alone, a greater say over which chips may be sold.",
+    "The vote followed weeks of uncomfortable hearings. In early December, Nvidia's chief executive, Jensen Huang, told lawmakers that he had \"seen reports that chip smuggling had occurred\", appearing to step back from his earlier claim that there was no evidence of chips being diverted. Authorities in Singapore and Taiwan had already arrested or charged people in cases involving Nvidia chips allegedly sent to China. Commerce Secretary Howard Lutnick also admitted that smuggling happens, noting that only about 290 staff work on enforcement. Nvidia has maintained that it complies with all US export laws.",
+    "Supporters argue that the law closes dangerous loopholes. Representative Brian Mast, who led the effort in the House, called it the most comprehensive export-control package in the history of Congress and said it would help America keep its lead over China. In their view, if cutting-edge chips can simply be bought through middlemen, earlier restrictions are almost meaningless. Senator Elizabeth Warren, a Democrat who rarely agrees with Mast's party, also praised the bill for keeping American technology from being used against the country.",
+    "Critics, however, raise serious doubts. Chipmakers have long argued that strict controls cost them billions of dollars in sales, money they would otherwise spend on research, and that Chinese customers will simply buy from local rivals instead. Some economists add that restrictions may backfire by encouraging China to invest even more heavily in building its own chips, so that in the long run America loses both a market and its influence. China's government, for its part, condemned the vote, accusing the United States of \"abusing export controls\" to hold back its development.",
+    "Ultimately, the debate is about how a country should balance national security against open trade. Export controls can slow a rival, but they rarely stop one completely, and enforcing them depends on tracking millions of tiny components as they move around the world. Whether this law protects America's lead or speeds up the rise of its competitors may not be clear for years. What is certain is that computer chips, once a topic mainly for engineers, have become one of the central issues in relations between the world's two largest economies."
+   ],
+   "words": [
+    {
+     "w": "unanimous",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/juˈnænɪməs/",
+     "syl": [
+      "u",
+      "nan",
+      "i",
+      "mous"
+     ],
+     "def": "agreed on by every person involved",
+     "ex": "The jury reached a unanimous decision after two days.",
+     "forms": [
+      {
+       "w": "unanimously",
+       "pos": "adverb",
+       "ex": "The club voted unanimously to change its name."
+      },
+      {
+       "w": "unanimity",
+       "pos": "noun",
+       "ex": "There was rare unanimity among the judges."
+      }
+     ]
+    },
+    {
+     "w": "strategic",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/strəˈtiːdʒɪk/",
+     "syl": [
+      "stra",
+      "te",
+      "gic"
+     ],
+     "def": "important for achieving a long-term plan or advantage",
+     "ex": "The port has strategic value because most trade passes through it.",
+     "forms": [
+      {
+       "w": "strategy",
+       "pos": "noun",
+       "ex": "Our team needs a better strategy for the second half."
+      },
+      {
+       "w": "strategically",
+       "pos": "adverb",
+       "ex": "The shop is strategically placed near the station."
+      }
+     ]
+    },
+    {
+     "w": "restrict",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈstrɪkt/",
+     "syl": [
+      "re",
+      "strict"
+     ],
+     "def": "to limit the amount, size or range of something",
+     "ex": "The school decided to restrict phone use during lessons.",
+     "forms": [
+      {
+       "w": "restriction",
+       "pos": "noun",
+       "ex": "A restriction on water use began in July."
+      },
+      {
+       "w": "restrictive",
+       "pos": "adjective",
+       "ex": "Some parents find the rules too restrictive."
+      }
+     ]
+    },
+    {
+     "w": "tier",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/tɪə(r)/",
+     "syl": [
+      "tier"
+     ],
+     "def": "one of several levels in a system or organisation",
+     "ex": "The cheapest tier of tickets sold out in an hour.",
+     "forms": []
+    },
+    {
+     "w": "divert",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/daɪˈvɜːt/",
+     "syl": [
+      "di",
+      "vert"
+     ],
+     "def": "to send something to a different place or use from the one intended",
+     "ex": "Police had to divert traffic around the flooded road.",
+     "forms": [
+      {
+       "w": "diversion",
+       "pos": "noun",
+       "ex": "The diversion added twenty minutes to our journey."
+      }
+     ]
+    },
+    {
+     "w": "comply",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kəmˈplaɪ/",
+     "syl": [
+      "com",
+      "ply"
+     ],
+     "def": "to act according to a rule, law or request",
+     "ex": "All new buildings must comply with fire safety rules.",
+     "forms": [
+      {
+       "w": "compliance",
+       "pos": "noun",
+       "ex": "Inspectors check the factory's compliance with the law."
+      },
+      {
+       "w": "compliant",
+       "pos": "adjective",
+       "ex": "The new phone is compliant with European standards."
+      }
+     ]
+    },
+    {
+     "w": "loophole",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈluːphəʊl/",
+     "syl": [
+      "loop",
+      "hole"
+     ],
+     "def": "a small mistake in a law or rule that lets people avoid obeying it",
+     "ex": "The company used a loophole to avoid paying the tax.",
+     "forms": []
+    },
+    {
+     "w": "comprehensive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌkɒmprɪˈhensɪv/",
+     "syl": [
+      "com",
+      "pre",
+      "hen",
+      "sive"
+     ],
+     "def": "including all or almost all the details or parts",
+     "ex": "The guidebook gives a comprehensive list of museums.",
+     "forms": [
+      {
+       "w": "comprehensively",
+       "pos": "adverb",
+       "ex": "The topic was comprehensively covered in the lecture."
+      }
+     ]
+    },
+    {
+     "w": "backfire",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˌbækˈfaɪə(r)/",
+     "syl": [
+      "back",
+      "fire"
+     ],
+     "def": "to have the opposite result to the one that was intended",
+     "ex": "His joke began to backfire when nobody laughed.",
+     "forms": []
+    },
+    {
+     "w": "enforce",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪnˈfɔːs/",
+     "syl": [
+      "en",
+      "force"
+     ],
+     "def": "to make sure that people obey a law or rule",
+     "ex": "It is hard to enforce speed limits on quiet country roads.",
+     "forms": [
+      {
+       "w": "enforcement",
+       "pos": "noun",
+       "ex": "Stronger enforcement has reduced illegal fishing."
+      },
+      {
+       "w": "enforceable",
+       "pos": "adjective",
+       "ex": "A promise made only in a text message may not be legally enforceable."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Its aim is simple to state but difficult to achieve: to stop the most powerful artificial intelligence (AI) chips made by American companies from reaching China.",
+     "kind": "Main idea",
+     "note": "This sentence states the purpose of the law. \"Simple to state but difficult to achieve\" hints at the doubts discussed later."
+    },
+    {
+     "para": 2,
+     "text": "Many politicians in Washington regard such chips as a strategic resource, comparable to oil in the twentieth century, because whoever controls the most advanced computing power may also lead in science, business and military technology.",
+     "kind": "Cause → effect",
+     "note": "It explains why chips matter. TOEFL often asks why an author uses a comparison such as oil."
+    },
+    {
+     "para": 3,
+     "text": "Crucially, the law also gives Congress, rather than the president alone, a greater say over which chips may be sold.",
+     "kind": "Key details",
+     "note": "\"Crucially\" signals the most important change. Note the contrast \"rather than the president alone\"."
+    },
+    {
+     "para": 5,
+     "text": "Supporters argue that the law closes dangerous loopholes.",
+     "kind": "Topic sentence",
+     "note": "The first sentence of a paragraph often announces its viewpoint: here, the supporters' side."
+    },
+    {
+     "para": 6,
+     "text": "Some economists add that restrictions may backfire by encouraging China to invest even more heavily in building its own chips, so that in the long run America loses both a market and its influence.",
+     "kind": "Critical thinking",
+     "note": "The main argument against the law. \"May\" is hedging: it is a possibility, not a fact."
+    },
+    {
+     "para": 7,
+     "text": "Export controls can slow a rival, but they rarely stop one completely, and enforcing them depends on tracking millions of tiny components as they move around the world.",
+     "kind": "Author's view",
+     "note": "The author's balanced judgement: controls have some effect but clear limits."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"maintained\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "kept in good working order",
+      "continued to insist",
+      "paid the costs of",
+      "kept at the same level"
+     ],
+     "a": 1,
+     "why": "Nvidia is stating a position about its own behaviour: it keeps saying that it obeys the law.",
+     "evidence": "Nvidia has maintained that it complies with all US export laws",
+     "optWhy": [
+      "Wrong (another meaning of the word). You maintain a machine by keeping it working, but here the object is a claim (\"that it complies\"), not a machine.",
+      "Correct. \"has maintained that it complies\" = has continued to insist that it obeys the law, despite the smuggling reports.",
+      "Wrong (another meaning of the word). Parents may maintain a child financially, but Nvidia is not paying for anything in this sentence.",
+      "Wrong (another meaning of the word). Maintaining a speed means keeping it level, but \"maintained that…\" introduces a statement, so it means claimed."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Nvidia has maintained that it complies with all US export laws.",
+       "hl": "has maintained that it complies"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"maintained\" is in the last sentence of paragraph 4."
+      },
+      {
+       "t": "Look at what follows",
+       "x": "It is followed by a that-clause, so it introduces a claim or statement."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Repairing, paying for and keeping a level are real meanings, but none can take a that-clause about obeying laws."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what is one way in which the new law differs from earlier restrictions?",
+     "opts": [
+      "It bans every type of chip sale to China.",
+      "It lets the president alone decide which chips are sold.",
+      "It requires Chinese firms to install tracking safeguards.",
+      "It gives lawmakers more influence over chip exports."
+     ],
+     "a": 3,
+     "why": "The paragraph says the law gives Congress, not only the president, a greater say over which chips may be sold.",
+     "evidence": "gives Congress, rather than the president alone, a greater say over which chips may be sold",
+     "optWhy": [
+      "Wrong (too extreme). The law sorts chips into tiers and limits the most advanced ones; it does not ban \"every type\" of sale.",
+      "Wrong (reversed). The text says the opposite: Congress gets a say \"rather than the president alone\".",
+      "Wrong (detail swapped). Safeguards must be inside \"advanced chips sold abroad\"; nothing says Chinese firms must install them.",
+      "Correct. \"gives Congress … a greater say over which chips may be sold\" = gives lawmakers more influence over chip exports."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Crucially, the law also gives Congress, rather than the president alone, a greater say over which chips may be sold.",
+       "hl": "gives Congress, rather than the president alone, a greater say"
+      },
+      {
+       "para": 3,
+       "text": "Second, it requires advanced chips sold abroad to contain safeguards that can detect whether they have been illegally diverted.",
+       "hl": "advanced chips sold abroad"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 3 lists the law's new features: first, second, third, and \"crucially\"."
+      },
+      {
+       "t": "Match the key words",
+       "x": "\"Lawmakers\" in option D is a paraphrase of \"Congress\"."
+      },
+      {
+       "t": "Check the traps",
+       "x": "Compare who does what: the president is not alone, and safeguards go inside chips, not Chinese firms."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following are mentioned as signs that chips reached China improperly EXCEPT",
+     "opts": [
+      "Nvidia admitted selling chips directly to the Chinese army.",
+      "Huang said he had seen reports of chip smuggling.",
+      "People in Singapore and Taiwan were arrested or charged.",
+      "A senior official accepted that smuggling takes place."
+     ],
+     "a": 0,
+     "why": "Three options appear in paragraph 4; nothing is said about Nvidia selling chips to the Chinese army.",
+     "evidence": "Nvidia has maintained that it complies with all US export laws",
+     "optWhy": [
+      "Correct. This is never mentioned; in fact the paragraph says Nvidia \"has maintained that it complies with all US export laws\".",
+      "Wrong (mentioned). Huang said he had \"seen reports that chip smuggling had occurred\".",
+      "Wrong (mentioned). \"Authorities in Singapore and Taiwan had already arrested or charged people\".",
+      "Wrong (mentioned). Commerce Secretary Howard Lutnick \"admitted that smuggling happens\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Authorities in Singapore and Taiwan had already arrested or charged people in cases involving Nvidia chips allegedly sent to China.",
+       "hl": "arrested or charged people"
+      },
+      {
+       "para": 4,
+       "text": "Commerce Secretary Howard Lutnick also admitted that smuggling happens, noting that only about 290 staff work on enforcement.",
+       "hl": "admitted that smuggling happens"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Spot EXCEPT",
+       "x": "Three options are in the paragraph; you are looking for the one that is not."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "Find Huang's words, the arrests and Lutnick's admission in paragraph 4."
+      },
+      {
+       "t": "Choose the missing one",
+       "x": "Nothing mentions the army, and Nvidia insists it obeys the law."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 5,
+     "q": "What can be inferred from paragraph 5 about Senator Elizabeth Warren's support for the bill?",
+     "opts": [
+      "It shows that she has recently left her party.",
+      "It suggests that she wants chips sold through middlemen.",
+      "It highlights how unusually broad the bill's backing was.",
+      "It proves that the bill will be enforced effectively."
+     ],
+     "a": 2,
+     "why": "Warren is described as someone who \"rarely agrees with Mast's party\", so her praise shows support from both sides.",
+     "evidence": "a Democrat who rarely agrees with Mast's party, also praised the bill",
+     "optWhy": [
+      "Wrong (not supported). She is still called \"a Democrat\"; nothing suggests she changed parties.",
+      "Wrong (reversed). Supporters worry that chips \"can simply be bought through middlemen\"; Warren supports closing this loophole.",
+      "Correct. Support from someone \"who rarely agrees with Mast's party\" implies the backing crossed party lines, as the 331-0 vote also shows.",
+      "Wrong (too extreme). Praise from one senator cannot \"prove\" effective enforcement; paragraph 7 says enforcement is difficult."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Senator Elizabeth Warren, a Democrat who rarely agrees with Mast's party, also praised the bill for keeping American technology from being used against the country.",
+       "hl": "a Democrat who rarely agrees with Mast's party"
+      },
+      {
+       "para": 1,
+       "text": "Such agreement is rare in a deeply divided Congress, where Republicans and Democrats seldom vote the same way on anything important.",
+       "hl": "Such agreement is rare"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find Warren",
+       "x": "She appears in the last sentence of paragraph 5."
+      },
+      {
+       "t": "Notice the describing clause",
+       "x": "\"Who rarely agrees with Mast's party\" tells you why her support is surprising."
+      },
+      {
+       "t": "Avoid going too far",
+       "x": "An inference must follow from the text; \"proves\" and \"left her party\" go beyond it."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 2,
+     "q": "Why does the author compare AI chips to \"oil in the twentieth century\" in paragraph 2?",
+     "opts": [
+      "To show why politicians see the chips as worth controlling",
+      "To suggest that the supply of chips will soon run out",
+      "To explain how the chips are physically manufactured",
+      "To argue that oil companies now produce most AI chips"
+     ],
+     "a": 0,
+     "why": "The comparison supports the idea that chips are a \"strategic resource\" whose control brings power.",
+     "evidence": "comparable to oil in the twentieth century",
+     "optWhy": [
+      "Correct. The comparison explains why chips are seen as \"a strategic resource\": \"whoever controls the most advanced computing power may also lead\".",
+      "Wrong (wrong feature of the comparison). Oil can run out, but the text compares importance and control, not limited supply.",
+      "Wrong (not the purpose). The paragraph explains what chips do, not how they are made.",
+      "Wrong (not mentioned). The text names Nvidia and other American firms; oil companies are not involved."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Many politicians in Washington regard such chips as a strategic resource, comparable to oil in the twentieth century, because whoever controls the most advanced computing power may also lead in science, business and military technology.",
+       "hl": "a strategic resource, comparable to oil in the twentieth century"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the comparison",
+       "x": "It is in the last sentence of paragraph 2."
+      },
+      {
+       "t": "Ask what it supports",
+       "x": "It describes chips as \"a strategic resource\", and \"because\" gives the reason: control brings leadership."
+      },
+      {
+       "t": "Reject other features",
+       "x": "Do not choose a feature of oil, such as running out, that the text does not use."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "Some economists add that restrictions may backfire by encouraging China to invest even more heavily in building its own chips, so that in the long run America loses both a market and its influence.",
+     "opts": [
+      "Some economists believe that China will stop investing in chips once America closes its market.",
+      "Some economists warn that limits could push China to make its own chips, costing America sales and influence.",
+      "Some economists think America will gain influence because China must keep buying American chips.",
+      "Some economists say that China's chip investment has already cost America its entire market."
+     ],
+     "a": 1,
+     "why": "The sentence says controls might encourage China to build its own chips, so America could lose a market and influence over time.",
+     "evidence": "restrictions may backfire by encouraging China to invest even more heavily in building its own chips",
+     "optWhy": [
+      "Wrong (reversed). The sentence says China would invest \"even more heavily\", not stop investing.",
+      "Correct. \"may backfire by encouraging China to invest … in building its own chips\" = could push China to make its own chips; \"loses both a market and its influence\" = costing America sales and influence.",
+      "Wrong (contradiction). The sentence predicts America \"loses\" influence; it does not gain it.",
+      "Wrong (tense and degree changed). The original says \"may\" and \"in the long run\", not \"has already\" and not \"entire\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Some economists add that restrictions may backfire by encouraging China to invest even more heavily in building its own chips, so that in the long run America loses both a market and its influence.",
+       "hl": "may backfire by encouraging China to invest even more heavily"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Break the sentence up",
+       "x": "Find the main claim (restrictions may backfire), the cause (China invests more in its own chips) and the result (America loses a market and influence)."
+      },
+      {
+       "t": "Keep the hedging",
+       "x": "\"May\" and \"in the long run\" mean this is a possible future result."
+      },
+      {
+       "t": "Check each option",
+       "x": "Reject options that reverse the cause, flip the result or turn a possibility into a fact."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261222-1-k1",
+     "tag": "The vote",
+     "fact": "The House passed the Export Controls Modernization Act 331 to 0, after the Senate approved it unanimously.",
+     "q": "How did the House vote on the bill?",
+     "opts": [
+      "331 to 0",
+      "231 to 100",
+      "Unanimously against"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261222-1-k2",
+     "tag": "Two tiers",
+     "fact": "The law sorts AI chips into a \"restricted\" tier (such as Blackwell) and a \"covered\" tier (such as the older H200).",
+     "q": "Which chip is in the \"restricted\" tier?",
+     "opts": [
+      "The H200",
+      "Blackwell",
+      "All chips made before 2020"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-1-k3",
+     "tag": "Smuggling",
+     "fact": "Nvidia's CEO said he had seen reports of chip smuggling, and arrests were made in Singapore and Taiwan.",
+     "q": "What did Jensen Huang tell lawmakers?",
+     "opts": [
+      "He had seen reports of chip smuggling",
+      "Nvidia sells chips to the Chinese army",
+      "Smuggling is impossible"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261222-1-k4",
+     "tag": "Congress's power",
+     "fact": "The law gives Congress, not only the president, a greater say over which chips may be sold.",
+     "q": "Who gains more say over chip sales under the new law?",
+     "opts": [
+      "Chip companies",
+      "Congress",
+      "Foreign governments"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-1-k5",
+     "tag": "Backfire risk",
+     "fact": "Critics warn that controls may push China to invest more in its own chips, costing America a market and influence.",
+     "q": "Why might export controls backfire?",
+     "opts": [
+      "They make chips cheaper",
+      "They encourage China to build its own chips",
+      "They stop all smuggling"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Chips and security",
+    "question": "Should the US limit AI chip sales to China?",
+    "branches": [
+     {
+      "title": "The new law",
+      "paras": "1, 3",
+      "blanks": [
+       "passed 331 to 0",
+       "two tiers of chips"
+      ],
+      "kps": [
+       "n20261222-1-k1",
+       "n20261222-1-k2",
+       "n20261222-1-k4"
+      ]
+     },
+     {
+      "title": "Why chips matter",
+      "paras": "2",
+      "blanks": [
+       "a strategic resource like oil"
+      ],
+      "kps": []
+     },
+     {
+      "title": "Smuggling worries",
+      "paras": "4–5",
+      "blanks": [
+       "reports of chip smuggling",
+       "closes dangerous loopholes"
+      ],
+      "kps": [
+       "n20261222-1-k3"
+      ]
+     },
+     {
+      "title": "Doubts",
+      "paras": "6–7",
+      "blanks": [
+       "lost sales for research",
+       "China builds its own chips"
+      ],
+      "kps": [
+       "n20261222-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "the president vetoed the bill",
+     "China welcomed the new rules"
+    ]
+   },
+   "summary": {
+    "intro": "The United States Congress has passed a law to keep advanced AI chips out of China.",
+    "model": "Congress passed a law that tightens controls on AI chip exports to China because smuggling had weakened earlier rules. However, critics warn that it may cost American firms sales and push China to build its own chips.",
+    "options": [
+     {
+      "t": "Lawmakers from both parties passed a law that sorts AI chips into tiers and limits which ones can be sold to China.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1 and 3 describe the law and its rare cross-party support.",
+      "para": 3,
+      "evidence": "it sorts chips into two tiers based on performance standards set by Congress"
+     },
+     {
+      "t": "Evidence of chip smuggling and the importance of chips as a strategic resource persuaded supporters that stronger rules were needed.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 2, 4 and 5 explain why lawmakers acted.",
+      "para": 5,
+      "evidence": "Supporters argue that the law closes dangerous loopholes."
+     },
+     {
+      "t": "Critics warn that controls may cost American firms sales and encourage China to develop its own chips.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 6 presents the opposing view.",
+      "para": 6,
+      "evidence": "restrictions may backfire by encouraging China to invest even more heavily in building its own chips"
+     },
+     {
+      "t": "About 290 staff work on enforcing export rules.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: the number only supports the point about smuggling.",
+      "para": 4,
+      "evidence": "only about 290 staff work on enforcement"
+     },
+     {
+      "t": "The law will force Nvidia to move its factories from Asia to the United States.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the passage says nothing about moving factories.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Senator Warren opposed the bill because she rarely agrees with Republicans.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: Warren \"also praised the bill\".",
+      "para": 5,
+      "evidence": "also praised the bill"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think a country should share its best technology with the world because science grows faster that way. Others believe a country should protect its most important technology for safety reasons. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Pick one side, give one clear reason (safety or progress), and add a short example such as medicine, phones or AI chips.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we read about a new US law that limits sales of advanced AI chips to China. Supporters say that protecting key technology is necessary for national security. Critics say that such controls hurt companies and may simply encourage other countries to build their own technology. In your opinion, do export controls on important technology do more good than harm? Why?\nLily: I think they do more good. Some technology, like advanced chips, can be used for military purposes. A country has a duty to protect its people first, even if its companies lose some money.\nKevin: I disagree. History shows that when you block a country from buying something, it learns to make it itself. Controls might work for a few years, but in the long run they create a stronger competitor.",
+    "steps": [
+     "Decide your position in one clear sentence.",
+     "Respond to Lily or Kevin by name, agreeing or disagreeing with one specific point.",
+     "Add a new reason or example of your own, such as smuggling or research funding.",
+     "Admit one weakness of your view and finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261222-2",
+   "topic": "Technology",
+   "title": "A Robotic \"Third Thumb\" Becomes Part of the Brain's Body Map",
+   "dek": "After a week with an extra robotic thumb, volunteers' brains treated it like a real finger. Should we welcome bodies that can be upgraded?",
+   "sources": [
+    {
+     "name": "University of Cambridge news release via BrightSurf, 21 December 2026",
+     "url": "https://www.brightsurf.com/news/L7VE37Z8/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds.html"
+    },
+    {
+     "name": "UCL News (earlier Third Thumb study), May 2021",
+     "url": "https://www.ucl.ac.uk/news/2021/may/robotic-third-thumb-use-can-alter-brain-representation-hand"
+    }
+   ],
+   "paras": [
+    "Imagine having an extra thumb. You could hold a cup and stir your drink with the same hand, or carry several bags while still opening a door. For more than 100 volunteers at the University of Cambridge, this was not imagination but part of a scientific experiment. They wore the \"Third Thumb\", a 3D-printed robotic digit attached to the side of the hand, and a study published on 21 December 2026 in the journal Nature Communications suggests that their brains began to treat it like a real finger within about a week.",
+    "The device was designed by Dani Clode, and it is controlled by pressure sensors placed under the wearer's big toes, so that small movements of the feet make the thumb bend and stretch. What makes the new findings surprising is that the Third Thumb has no touch sensors of its own. It cannot feel anything. Nevertheless, volunteers were able to tell what the thumb was touching, apparently because tiny forces travelled from the device through the skin of the hand, where the brain could pick them up.",
+    "To investigate this, the researchers, led by Dr Lucy Dowdall and Professor Tamar Makin of the university's MRC Cognition and Brain Sciences Unit, gave the participants a range of tasks. Some, while blindfolded, used the thumb to judge different materials and textures. Others compared the timing of vibrations delivered to the robotic thumb and to their real fingers. A third group spent seven days practising everyday actions, such as picking up and moving objects with the extra thumb working alongside their own fingers. A control group spent the same week learning to play the piano, so that the team could check whether any brain changes were simply the result of using the hands intensively.",
+    "Before and after training, participants answered questionnaires about how much the device felt like part of their body, and cameras tracked their hand movements. Most importantly, the volunteers were scanned with functional magnetic resonance imaging (fMRI), a technique that shows which areas of the brain are active. The scans revealed that after a week of practice, the brain represented the Third Thumb more like a biological finger. Rather than building a completely new map for the device, the brain appeared to strengthen the existing link between signals from the robotic thumb and those from the real fingers.",
+    "These results matter because the brain contains detailed maps of the body, in which each finger has its own region. Scientists have long debated whether such maps are fixed in adulthood or whether they can be updated. The new study supports the second view, suggesting that the adult brain is remarkably flexible. This could have practical value: people who use artificial limbs often say that their prosthetic devices feel like foreign tools rather than parts of themselves, and understanding how the brain adopts an extra thumb could help engineers design devices that feel more natural. The same knowledge may also guide the development of brain-computer interfaces.",
+    "Not everyone, however, sees extra body parts in purely positive terms. An earlier study using the same device found that long periods of wearing it could slightly change how the brain represented the wearer's own biological hand, which raises the question of whether adapting to technology has hidden costs. Critics of human augmentation, the use of technology to give healthy people abilities beyond the normal human range, also worry about fairness. If such devices one day improve performance at work or in sport, those who cannot afford them could be left behind, and the line between repairing the body and upgrading it may become blurred.",
+    "For now, the researchers are focusing on a scientific puzzle: exactly how the brain builds its sense of an artificial body part. Their experiment does not show that people should start wearing extra thumbs, but it does show that the boundary between body and machine is less fixed than many people assumed. As wearable technology becomes more common, societies will need to decide not only what such devices can do, but also what they should be used for."
+   ],
+   "words": [
+    {
+     "w": "digit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈdɪdʒɪt/",
+     "syl": [
+      "dig",
+      "it"
+     ],
+     "def": "a finger, thumb or toe",
+     "ex": "He hurt one digit on his left hand while playing volleyball.",
+     "forms": []
+    },
+    {
+     "w": "nevertheless",
+     "level": "Academic",
+     "pos": "adverb",
+     "ipa": "/ˌnevəðəˈles/",
+     "syl": [
+      "nev",
+      "er",
+      "the",
+      "less"
+     ],
+     "def": "despite what has just been said; however",
+     "ex": "The test was difficult; nevertheless, most students passed.",
+     "forms": []
+    },
+    {
+     "w": "investigate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪnˈvestɪɡeɪt/",
+     "syl": [
+      "in",
+      "ves",
+      "ti",
+      "gate"
+     ],
+     "def": "to examine something carefully in order to discover the truth about it",
+     "ex": "Engineers will investigate why the bridge started to shake.",
+     "forms": [
+      {
+       "w": "investigation",
+       "pos": "noun",
+       "ex": "The investigation into the accident took six months."
+      },
+      {
+       "w": "investigator",
+       "pos": "noun",
+       "ex": "An investigator interviewed every witness."
+      }
+     ]
+    },
+    {
+     "w": "intensive",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɪnˈtensɪv/",
+     "syl": [
+      "in",
+      "ten",
+      "sive"
+     ],
+     "def": "involving a lot of effort or activity in a short time",
+     "ex": "She took an intensive English course over the summer.",
+     "forms": [
+      {
+       "w": "intensity",
+       "pos": "noun",
+       "ex": "The intensity of the storm surprised the forecasters."
+      },
+      {
+       "w": "intensify",
+       "pos": "verb",
+       "ex": "The heat will intensify later in the week."
+      }
+     ]
+    },
+    {
+     "w": "represent",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌreprɪˈzent/",
+     "syl": [
+      "rep",
+      "re",
+      "sent"
+     ],
+     "def": "to show, store or stand for something in a particular form",
+     "ex": "On the map, blue lines represent rivers.",
+     "forms": [
+      {
+       "w": "representation",
+       "pos": "noun",
+       "ex": "The painting is a realistic representation of village life."
+      },
+      {
+       "w": "representative",
+       "pos": "adjective",
+       "ex": "The survey used a representative sample of students."
+      }
+     ]
+    },
+    {
+     "w": "prosthetic",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/prɒsˈθetɪk/",
+     "syl": [
+      "pros",
+      "thet",
+      "ic"
+     ],
+     "def": "artificial and used to replace a missing part of the body",
+     "ex": "The runner won the race on a prosthetic leg.",
+     "forms": [
+      {
+       "w": "prosthesis",
+       "pos": "noun",
+       "ex": "Modern prosthesis design uses light carbon materials."
+      }
+     ]
+    },
+    {
+     "w": "augmentation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌɔːɡmenˈteɪʃn/",
+     "syl": [
+      "aug",
+      "men",
+      "ta",
+      "tion"
+     ],
+     "def": "the process of making something larger, stronger or more effective",
+     "ex": "Some athletes are worried about the augmentation of human performance with technology.",
+     "forms": [
+      {
+       "w": "augment",
+       "pos": "verb",
+       "ex": "He took a weekend job to augment his income."
+      }
+     ]
+    },
+    {
+     "w": "flexible",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈfleksəbl/",
+     "syl": [
+      "flex",
+      "i",
+      "ble"
+     ],
+     "def": "able to change or adapt easily",
+     "ex": "Our teacher is flexible about homework deadlines.",
+     "forms": [
+      {
+       "w": "flexibility",
+       "pos": "noun",
+       "ex": "Working from home gives parents more flexibility."
+      },
+      {
+       "w": "inflexible",
+       "pos": "adjective",
+       "ex": "The rules were so inflexible that nobody could change them."
+      }
+     ]
+    },
+    {
+     "w": "adopt",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈdɒpt/",
+     "syl": [
+      "a",
+      "dopt"
+     ],
+     "def": "to accept something and start to use it as your own",
+     "ex": "Many schools have decided to adopt the new timetable.",
+     "forms": [
+      {
+       "w": "adoption",
+       "pos": "noun",
+       "ex": "The adoption of electric buses has cut air pollution."
+      }
+     ]
+    },
+    {
+     "w": "blur",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/blɜː(r)/",
+     "syl": [
+      "blur"
+     ],
+     "def": "to make the difference between two things less clear",
+     "ex": "Online games can blur the line between play and spending money.",
+     "forms": [
+      {
+       "w": "blurry",
+       "pos": "adjective",
+       "ex": "The photo was too blurry to read the sign."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "They wore the \"Third Thumb\", a 3D-printed robotic digit attached to the side of the hand, and a study published on 21 December 2026 in the journal Nature Communications suggests that their brains began to treat it like a real finger within about a week.",
+     "kind": "Main idea",
+     "note": "The central finding of the passage. \"Suggests\" shows careful, hedged scientific language."
+    },
+    {
+     "para": 2,
+     "text": "What makes the new findings surprising is that the Third Thumb has no touch sensors of its own.",
+     "kind": "Topic sentence",
+     "note": "The paragraph's key point: the brain got touch information without sensors."
+    },
+    {
+     "para": 3,
+     "text": "A control group spent the same week learning to play the piano, so that the team could check whether any brain changes were simply the result of using the hands intensively.",
+     "kind": "Cause → effect",
+     "note": "\"So that\" gives the purpose of the control group. TOEFL inference questions often ask why researchers did something."
+    },
+    {
+     "para": 4,
+     "text": "The scans revealed that after a week of practice, the brain represented the Third Thumb more like a biological finger.",
+     "kind": "Key details",
+     "note": "The main result of the fMRI scans."
+    },
+    {
+     "para": 5,
+     "text": "The new study supports the second view, suggesting that the adult brain is remarkably flexible.",
+     "kind": "Interpretation",
+     "note": "\"The second view\" refers back to the idea that body maps can be updated; you must track the reference."
+    },
+    {
+     "para": 6,
+     "text": "Not everyone, however, sees extra body parts in purely positive terms.",
+     "kind": "Critical thinking",
+     "note": "\"However\" turns the passage towards risks and ethical concerns."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"represented\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "acted officially on behalf of",
+      "was a typical example of",
+      "stored and processed information about",
+      "described in words to others"
+     ],
+     "a": 2,
+     "why": "The sentence is about how the brain treats the thumb in its internal map, so it means stored and processed information about it.",
+     "evidence": "the brain represented the Third Thumb more like a biological finger",
+     "optWhy": [
+      "Wrong (another meaning of the word). A lawyer represents a client, but the brain is not acting on the thumb's behalf.",
+      "Wrong (another meaning of the word). Something can represent a typical case, but the brain is not an example of a thumb.",
+      "Correct. The next sentence talks about building a \"map\" and linking \"signals\", so \"represented\" = stored and processed information about.",
+      "Wrong (another meaning of the word). Writers represent ideas in words, but the scans show brain activity, not speech."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "The scans revealed that after a week of practice, the brain represented the Third Thumb more like a biological finger.",
+       "hl": "the brain represented the Third Thumb"
+      },
+      {
+       "para": 4,
+       "text": "Rather than building a completely new map for the device, the brain appeared to strengthen the existing link between signals from the robotic thumb and those from the real fingers.",
+       "hl": "building a completely new map"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"represented\" is in the fourth sentence of paragraph 4."
+      },
+      {
+       "t": "Use the next sentence",
+       "x": "It mentions a \"map\" and \"signals\", which show the word is about how the brain stores information."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Acting for someone, being an example and describing in words are real meanings that do not fit a brain scan."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, how were volunteers able to tell what the Third Thumb was touching?",
+     "opts": [
+      "Small forces passed from the device through the skin of the hand.",
+      "Touch sensors inside the thumb sent messages to the brain.",
+      "Pressure sensors under the toes detected the objects directly.",
+      "They watched the thumb carefully as it moved and touched things."
+     ],
+     "a": 0,
+     "why": "The paragraph says tiny forces travelled from the device through the skin of the hand, where the brain could pick them up.",
+     "evidence": "tiny forces travelled from the device through the skin of the hand",
+     "optWhy": [
+      "Correct. \"tiny forces travelled from the device through the skin of the hand\" = small forces passed from the device through the skin.",
+      "Wrong (contradiction). The text says the thumb \"has no touch sensors of its own\".",
+      "Wrong (detail swapped). The toe sensors are for control (\"make the thumb bend and stretch\"), not for detecting objects.",
+      "Wrong (contradicts paragraph 3). Many tasks were done \"while blindfolded\", and paragraph 2 never mentions watching."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Nevertheless, volunteers were able to tell what the thumb was touching, apparently because tiny forces travelled from the device through the skin of the hand, where the brain could pick them up.",
+       "hl": "tiny forces travelled from the device through the skin of the hand"
+      },
+      {
+       "para": 2,
+       "text": "What makes the new findings surprising is that the Third Thumb has no touch sensors of its own.",
+       "hl": "has no touch sensors of its own"
+      },
+      {
+       "para": 3,
+       "text": "Some, while blindfolded, used the thumb to judge different materials and textures.",
+       "hl": "while blindfolded"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 2 explains how the thumb works and what it can and cannot do."
+      },
+      {
+       "t": "Look for the reason",
+       "x": "\"Because\" in the last sentence introduces how the volunteers could tell what it touched."
+      },
+      {
+       "t": "Check the traps",
+       "x": "The thumb has no touch sensors, and the toe sensors only control movement."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "In paragraph 3, all of the following are described as tasks given to participants EXCEPT",
+     "opts": [
+      "judging materials and textures while blindfolded",
+      "comparing the timing of vibrations on thumb and fingers",
+      "picking up and moving objects with the extra thumb",
+      "typing messages on a keyboard with the extra thumb"
+     ],
+     "a": 3,
+     "why": "Three tasks are listed in paragraph 3; typing on a keyboard is never mentioned.",
+     "evidence": "picking up and moving objects with the extra thumb working alongside their own fingers",
+     "optWhy": [
+      "Wrong (mentioned). \"while blindfolded, used the thumb to judge different materials and textures\".",
+      "Wrong (mentioned). \"compared the timing of vibrations delivered to the robotic thumb and to their real fingers\".",
+      "Wrong (mentioned). \"picking up and moving objects with the extra thumb\".",
+      "Correct. Typing is not mentioned. The only keyboard-like activity is the control group's piano practice, which did not use the extra thumb."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Others compared the timing of vibrations delivered to the robotic thumb and to their real fingers.",
+       "hl": "compared the timing of vibrations"
+      },
+      {
+       "para": 3,
+       "text": "A control group spent the same week learning to play the piano, so that the team could check whether any brain changes were simply the result of using the hands intensively.",
+       "hl": "learning to play the piano"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Spot EXCEPT",
+       "x": "Three options are in paragraph 3; find the one that is not."
+      },
+      {
+       "t": "Match each task",
+       "x": "Find \"Some\", \"Others\" and \"A third group\" in the paragraph; each introduces one task."
+      },
+      {
+       "t": "Beware of association",
+       "x": "The piano is a keyboard, but it belongs to the control group, not to the thumb tasks."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 3,
+     "q": "What can be inferred from paragraph 3 about the purpose of the piano group?",
+     "opts": [
+      "The researchers wanted to know whether music improves robotic skills.",
+      "Without it, the team could not tell whether the changes came from the thumb itself.",
+      "The piano players were expected to show the largest changes in their brains.",
+      "The researchers believed that piano practice could damage the brain's body map."
+     ],
+     "a": 1,
+     "why": "The piano group used their hands just as intensively, so it allowed the team to separate the effect of the thumb from general hand practice.",
+     "evidence": "so that the team could check whether any brain changes were simply the result of using the hands intensively",
+     "optWhy": [
+      "Wrong (not supported). The piano group never used the robotic thumb, so it cannot test robotic skills.",
+      "Correct. The group was there \"so that the team could check whether any brain changes were simply the result of using the hands intensively\"; without it, the thumb's effect could not be isolated.",
+      "Wrong (not supported). Nothing suggests the researchers expected bigger changes in piano players.",
+      "Wrong (not mentioned). Harm to the brain is never suggested; the group was a comparison."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "A control group spent the same week learning to play the piano, so that the team could check whether any brain changes were simply the result of using the hands intensively.",
+       "hl": "so that the team could check"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the piano group",
+       "x": "It is described in the last sentence of paragraph 3."
+      },
+      {
+       "t": "Read the purpose clause",
+       "x": "\"So that\" explains why the group existed: to rule out general hand practice."
+      },
+      {
+       "t": "Infer, do not invent",
+       "x": "Choose the option that follows logically; reject claims about harm or bigger changes."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention that prosthetic devices often \"feel like foreign tools\" in paragraph 5?",
+     "opts": [
+      "To criticise engineers who design artificial limbs",
+      "To show that adults cannot update their body maps",
+      "To give an example of a problem the research could help solve",
+      "To suggest that the Third Thumb should replace artificial limbs"
+     ],
+     "a": 2,
+     "why": "The author uses this to show the \"practical value\" of the study: understanding the brain could make devices feel more natural.",
+     "evidence": "This could have practical value",
+     "optWhy": [
+      "Wrong (not the purpose). Engineers are presented as people the research \"could help\", not as people to blame.",
+      "Wrong (contradiction). The paragraph says the adult brain is \"remarkably flexible\".",
+      "Correct. The sentence follows \"This could have practical value\": the problem is that prosthetics feel foreign, and the research \"could help engineers design devices that feel more natural\".",
+      "Wrong (not mentioned). The text never suggests replacing artificial limbs with an extra thumb."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "This could have practical value: people who use artificial limbs often say that their prosthetic devices feel like foreign tools rather than parts of themselves, and understanding how the brain adopts an extra thumb could help engineers design devices that feel more natural.",
+       "hl": "This could have practical value"
+      },
+      {
+       "para": 5,
+       "text": "The new study supports the second view, suggesting that the adult brain is remarkably flexible.",
+       "hl": "remarkably flexible"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "\"feel like foreign tools\" is in paragraph 5, after a colon."
+      },
+      {
+       "t": "Read what comes before",
+       "x": "\"This could have practical value:\" tells you the example shows a real-world use."
+      },
+      {
+       "t": "Rule out the rest",
+       "x": "The author does not blame engineers, deny flexibility or propose replacing limbs."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "If such devices one day improve performance at work or in sport, those who cannot afford them could be left behind, and the line between repairing the body and upgrading it may become blurred.",
+     "opts": [
+      "If the devices help at work or in sport, poorer people may fall behind, and fixing and improving the body may become hard to separate.",
+      "Such devices already make work and sport unfair, so they should only be used to repair injured or missing body parts.",
+      "People who cannot pay for the devices will soon be banned from taking part in competitive sport and many jobs.",
+      "Because repairing and upgrading the body are exactly the same thing, everyone will one day be able to afford the devices."
+     ],
+     "a": 0,
+     "why": "The sentence gives a condition (if devices improve performance) and two possible results: unfairness and a blurred line between repair and upgrade.",
+     "evidence": "those who cannot afford them could be left behind",
+     "optWhy": [
+      "Correct. \"those who cannot afford them could be left behind\" = poorer people may fall behind; \"the line … may become blurred\" = may become hard to separate.",
+      "Wrong (tense changed and opinion added). The original says \"one day\" and \"could\", and gives no rule about how devices should be used.",
+      "Wrong (too extreme). \"Left behind\" means disadvantaged, not \"banned\".",
+      "Wrong (contradiction). The sentence says the difference may become unclear, not that the two are the same; nothing says everyone can afford them."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "If such devices one day improve performance at work or in sport, those who cannot afford them could be left behind, and the line between repairing the body and upgrading it may become blurred.",
+       "hl": "could be left behind"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Break the sentence up",
+       "x": "Find the condition (if devices improve performance) and the two results (unfairness, blurred line)."
+      },
+      {
+       "t": "Keep the hedging",
+       "x": "\"One day\", \"could\" and \"may\" show these are future possibilities."
+      },
+      {
+       "t": "Check each option",
+       "x": "Reject options that add rules, exaggerate \"left behind\" or reverse \"blurred\"."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261222-2-k1",
+     "tag": "The study",
+     "fact": "More than 100 volunteers wore a 3D-printed robotic Third Thumb for about a week.",
+     "q": "How many volunteers took part?",
+     "opts": [
+      "About 10",
+      "More than 100",
+      "More than 1,000"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-2-k2",
+     "tag": "No sensors",
+     "fact": "The Third Thumb has no touch sensors, yet wearers could tell what it touched through forces felt in the hand.",
+     "q": "How did wearers sense what the thumb touched?",
+     "opts": [
+      "Through touch sensors in the thumb",
+      "Through forces felt in the skin of the hand",
+      "Through a camera"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-2-k3",
+     "tag": "Control group",
+     "fact": "A piano-learning control group showed whether brain changes came simply from intensive hand use.",
+     "q": "What did the control group do?",
+     "opts": [
+      "Learned the piano",
+      "Wore two extra thumbs",
+      "Did no activity"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261222-2-k4",
+     "tag": "Brain map",
+     "fact": "fMRI scans showed the brain represented the thumb more like a real finger by strengthening existing links.",
+     "q": "What did the brain scans show?",
+     "opts": [
+      "The brain ignored the thumb",
+      "The brain treated the thumb more like a real finger",
+      "The brain built a second hand map"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-2-k5",
+     "tag": "Concerns",
+     "fact": "Critics of human augmentation worry about fairness and hidden costs for the wearer's own hand.",
+     "q": "Which concern is raised about augmentation?",
+     "opts": [
+      "It is too slow",
+      "People who cannot afford it may fall behind",
+      "It only works on children"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "An extra thumb",
+    "question": "How does the brain accept a robotic body part?",
+    "branches": [
+     {
+      "title": "The device",
+      "paras": "1–2",
+      "blanks": [
+       "controlled by sensors under toes",
+       "no touch sensors of its own"
+      ],
+      "kps": [
+       "n20261222-2-k1",
+       "n20261222-2-k2"
+      ]
+     },
+     {
+      "title": "The experiment",
+      "paras": "3",
+      "blanks": [
+       "tasks while blindfolded",
+       "piano group for comparison"
+      ],
+      "kps": [
+       "n20261222-2-k3"
+      ]
+     },
+     {
+      "title": "The results",
+      "paras": "4–5",
+      "blanks": [
+       "treated like a real finger",
+       "the adult brain is flexible"
+      ],
+      "kps": [
+       "n20261222-2-k4"
+      ]
+     },
+     {
+      "title": "Concerns",
+      "paras": "6–7",
+      "blanks": [
+       "changes to the real hand",
+       "people left behind"
+      ],
+      "kps": [
+       "n20261222-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "the thumb feels heat and cold",
+     "the brain built a new map"
+    ]
+   },
+   "summary": {
+    "intro": "A Cambridge study tested how the brain responds to a robotic extra thumb.",
+    "model": "After a week of training, volunteers' brains treated a robotic Third Thumb more like a real finger, which suggests that adult body maps are flexible. However, critics warn that augmentation may have hidden costs and could be unfair.",
+    "options": [
+     {
+      "t": "Although the robotic thumb has no touch sensors, wearers could sense what it touched through forces felt in the hand.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 2 explains the surprising sensory finding.",
+      "para": 2,
+      "evidence": "the Third Thumb has no touch sensors of its own"
+     },
+     {
+      "t": "Brain scans showed that after a week of training the brain represented the thumb more like a biological finger, suggesting the adult brain is flexible.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 4–5 give the main result and its meaning.",
+      "para": 4,
+      "evidence": "the brain represented the Third Thumb more like a biological finger"
+     },
+     {
+      "t": "Some people worry that augmentation could have hidden costs and leave those who cannot afford it behind.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 6 presents the concerns.",
+      "para": 6,
+      "evidence": "those who cannot afford them could be left behind"
+     },
+     {
+      "t": "The thumb is controlled by pressure sensors placed under the big toes.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: it describes how the device works but is not a main idea.",
+      "para": 2,
+      "evidence": "pressure sensors placed under the wearer's big toes"
+     },
+     {
+      "t": "The researchers plan to sell the Third Thumb in shops next year.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: nothing is said about selling the device.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The brain built a completely new map for the robotic thumb.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: the brain strengthened an existing link \"rather than building a completely new map\".",
+      "para": 4,
+      "evidence": "Rather than building a completely new map for the device"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Imagine that a company offers students a device that makes them faster at writing or drawing. Some people say students should be allowed to use it at school. Others say it would be unfair. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Choose one side, give a reason about fairness or progress, and add an example such as calculators or the Third Thumb.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: We read about a study in which people's brains quickly accepted a robotic extra thumb. In the future, devices like this might help healthy people work faster or perform better in sport. Some people think we should welcome such human augmentation. Others think it should be limited to helping people with injuries or disabilities. What is your view, and why?\nAnna: I think we should welcome it. Humans have always used tools to improve themselves, from glasses to smartphones. An extra thumb is just the next step, and it could make many jobs easier and safer.\nMarcus: I'm worried about fairness. If only rich people can buy these devices, they will get better jobs and win more competitions. We should use this technology to repair bodies, not to upgrade them.",
+    "steps": [
+     "Decide your position in one clear sentence.",
+     "Respond to Anna or Marcus by name, agreeing or disagreeing with one specific point.",
+     "Add a new reason or example of your own, such as sport rules or hidden costs to the body.",
+     "Admit one weakness of your view and finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261222-3",
+   "topic": "Environment",
+   "title": "Can We Forecast Record Heat a Year Ahead?",
+   "dek": "Climate models that start from today's real oceans can warn of some heat records a year early, but a warning is useful only if people can act on it.",
+   "sources": [
+    {
+     "name": "Barcelona Supercomputing Center news release via BrightSurf, 21 December 2026",
+     "url": "https://www.brightsurf.com/news/LMJYOERL/record-breaking-heat-events-can-be-predicted-up-to-a-year-in-advance-new-bsc-study-shows.html"
+    },
+    {
+     "name": "World Meteorological Organization, 3 December 2026",
+     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+    }
+   ],
+   "paras": [
+    "Weather forecasts usually look only a week or two ahead, because the atmosphere is chaotic: tiny changes today can grow into very different weather tomorrow. It might therefore seem impossible to know, a whole year in advance, whether a region will suffer record-breaking heat. Yet a study published on 21 December 2026 in the journal Nature Communications suggests that, in some parts of the world, this is exactly what scientists can do. The research was led by Dr Paolo De Luca of the Barcelona Supercomputing Center, working with the European Commission's Joint Research Centre and ETH Zurich in Switzerland.",
+    "The key to the puzzle is the difference between weather and climate. While individual storms are hard to predict, some large patterns in the climate system change slowly and follow recognisable cycles. The most important of these is El Niño, a periodic warming of the surface waters of the central and eastern Pacific Ocean. During an El Niño, extra heat released from the ocean disturbs winds and rainfall across much of the planet, and it typically pushes temperatures up in many tropical regions. Because an El Niño builds up over several months, it gives forecasters an early signal.",
+    "To test whether this signal could predict heat records, the team compared two kinds of computer simulation. Both included the long-term effects of greenhouse gases, which make extreme heat more frequent everywhere. However, only the first kind started from the actual, observed state of the oceans and atmosphere, so it effectively knew whether an El Niño was developing. The second kind captured the general warming trend but had no information about the current state of the climate, and therefore could not say which particular years would be the hottest.",
+    "The results were striking. The simulations that began from real observations could anticipate some record-breaking heat events up to a year ahead, while the others could not. This success was concentrated in the tropics, especially northern South America, western Africa and mainland Southeast Asia, where most temperature records have occurred during El Niño years. In other words, records do not arrive randomly; they tend to cluster in certain years, and El Niño helps to determine when and where they fall.",
+    "The timing of the study gives it particular importance. According to the World Meteorological Organization (WMO), the current El Niño is the strongest since modern records began in 1950, with sea surface temperatures in the central and eastern Pacific forecast to average about 3.6°C above normal from December 2026 to February 2027. Based on such conditions, the authors suggest that many parts of the globe should expect record temperatures in 2027. The WMO has also estimated, in a preliminary assessment, that this El Niño could push 49 million more people into acute food insecurity, meaning that they cannot reliably get enough to eat, by the end of 2027.",
+    "Supporters of such forecasts argue that a year's warning could save both lives and money. Governments could prepare hospitals and cooling centres for elderly people, farmers could choose crops that tolerate heat, and energy companies could plan for a rise in demand for air conditioning. The researchers themselves describe their work as a step towards early-warning systems that help to protect vulnerable groups, including people who depend on agriculture.",
+    "There are, however, important limits. The method works best in the tropics, so places such as Europe or northern China may benefit far less. A forecast also gives only a probability, not a guarantee, and if a predicted record fails to appear, people may begin to doubt future warnings. Moreover, poorer countries, which are often the most exposed to extreme heat, may lack the resources to act on even an accurate warning. Ultimately, a forecast is valuable only if people are able and willing to use it, which makes this as much a social challenge as a scientific one."
+   ],
+   "words": [
+    {
+     "w": "chaotic",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/keɪˈɒtɪk/",
+     "syl": [
+      "cha",
+      "ot",
+      "ic"
+     ],
+     "def": "in a state of complete disorder, so that small changes can have large, unpredictable effects",
+     "ex": "The first day of the sale was chaotic, with crowds everywhere.",
+     "forms": [
+      {
+       "w": "chaos",
+       "pos": "noun",
+       "ex": "The power cut caused chaos on the trains."
+      },
+      {
+       "w": "chaotically",
+       "pos": "adverb",
+       "ex": "Papers were spread chaotically across his desk."
+      }
+     ]
+    },
+    {
+     "w": "periodic",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌpɪəriˈɒdɪk/",
+     "syl": [
+      "pe",
+      "ri",
+      "od",
+      "ic"
+     ],
+     "def": "happening again and again at regular or irregular intervals",
+     "ex": "The bridge needs periodic checks to make sure it is safe.",
+     "forms": [
+      {
+       "w": "periodically",
+       "pos": "adverb",
+       "ex": "The app periodically reminds you to drink water."
+      }
+     ]
+    },
+    {
+     "w": "simulation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌsɪmjuˈleɪʃn/",
+     "syl": [
+      "sim",
+      "u",
+      "la",
+      "tion"
+     ],
+     "def": "a computer model that copies how a real system behaves",
+     "ex": "Pilots train in a flight simulation before flying a real plane.",
+     "forms": [
+      {
+       "w": "simulate",
+       "pos": "verb",
+       "ex": "The machine can simulate an earthquake for testing buildings."
+      }
+     ]
+    },
+    {
+     "w": "anticipate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ænˈtɪsɪpeɪt/",
+     "syl": [
+      "an",
+      "tic",
+      "i",
+      "pate"
+     ],
+     "def": "to expect something and prepare for it before it happens",
+     "ex": "Shops anticipate higher demand before the holidays.",
+     "forms": [
+      {
+       "w": "anticipation",
+       "pos": "noun",
+       "ex": "The fans waited in eager anticipation."
+      }
+     ]
+    },
+    {
+     "w": "concentrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkɒnsntreɪt/",
+     "syl": [
+      "con",
+      "cen",
+      "trate"
+     ],
+     "def": "to gather or be found mainly in one place",
+     "ex": "Most of the country's factories concentrate near the coast.",
+     "forms": [
+      {
+       "w": "concentration",
+       "pos": "noun",
+       "ex": "There is a high concentration of cafes in this street."
+      }
+     ]
+    },
+    {
+     "w": "cluster",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈklʌstə(r)/",
+     "syl": [
+      "clus",
+      "ter"
+     ],
+     "def": "to happen or gather closely together in a group",
+     "ex": "Students tend to cluster around the heater in winter.",
+     "forms": []
+    },
+    {
+     "w": "preliminary",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prɪˈlɪmɪnəri/",
+     "syl": [
+      "pre",
+      "lim",
+      "i",
+      "nar",
+      "y"
+     ],
+     "def": "coming before the main or final version; early and not yet complete",
+     "ex": "The preliminary results look promising, but more tests are needed.",
+     "forms": []
+    },
+    {
+     "w": "tolerate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈtɒləreɪt/",
+     "syl": [
+      "tol",
+      "er",
+      "ate"
+     ],
+     "def": "to be able to experience something difficult without being harmed",
+     "ex": "Cactuses can tolerate long periods without rain.",
+     "forms": [
+      {
+       "w": "tolerance",
+       "pos": "noun",
+       "ex": "Some people have a low tolerance for spicy food."
+      },
+      {
+       "w": "intolerable",
+       "pos": "adjective",
+       "ex": "The noise from the building site was intolerable."
+      }
+     ]
+    },
+    {
+     "w": "vulnerable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈvʌlnərəbl/",
+     "syl": [
+      "vul",
+      "ner",
+      "a",
+      "ble"
+     ],
+     "def": "easily harmed physically or emotionally",
+     "ex": "Young children are especially vulnerable to the cold.",
+     "forms": [
+      {
+       "w": "vulnerability",
+       "pos": "noun",
+       "ex": "The flood exposed the vulnerability of the old town."
+      }
+     ]
+    },
+    {
+     "w": "forecast",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈfɔːkɑːst/",
+     "syl": [
+      "fore",
+      "cast"
+     ],
+     "def": "a statement about what is likely to happen, especially with the weather",
+     "ex": "The forecast says it will snow on Friday.",
+     "forms": [
+      {
+       "w": "forecaster",
+       "pos": "noun",
+       "ex": "The forecaster warned drivers about ice."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Yet a study published on 21 December 2026 in the journal Nature Communications suggests that, in some parts of the world, this is exactly what scientists can do.",
+     "kind": "Main idea",
+     "note": "\"Yet\" turns from what seems impossible to the surprising finding. \"In some parts of the world\" limits the claim."
+    },
+    {
+     "para": 2,
+     "text": "Because an El Niño builds up over several months, it gives forecasters an early signal.",
+     "kind": "Cause → effect",
+     "note": "This explains why year-ahead forecasts are possible at all."
+    },
+    {
+     "para": 3,
+     "text": "However, only the first kind started from the actual, observed state of the oceans and atmosphere, so it effectively knew whether an El Niño was developing.",
+     "kind": "Key details",
+     "note": "The key difference between the two simulations. Contrast words like \"however\" and \"only\" are often tested."
+    },
+    {
+     "para": 4,
+     "text": "In other words, records do not arrive randomly; they tend to cluster in certain years, and El Niño helps to determine when and where they fall.",
+     "kind": "Interpretation",
+     "note": "\"In other words\" restates the result in simpler terms: a good sentence for summaries."
+    },
+    {
+     "para": 6,
+     "text": "Supporters of such forecasts argue that a year's warning could save both lives and money.",
+     "kind": "Topic sentence",
+     "note": "It introduces the benefits; the following sentence gives examples."
+    },
+    {
+     "para": 7,
+     "text": "Ultimately, a forecast is valuable only if people are able and willing to use it, which makes this as much a social challenge as a scientific one.",
+     "kind": "Author's view",
+     "note": "The author's final judgement: science alone is not enough."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"fall\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "drop to the ground",
+      "become lower in amount",
+      "be defeated in battle",
+      "take place; occur"
+     ],
+     "a": 3,
+     "why": "Records \"fall\" means they are broken or happen at a certain time and place, so it means occur.",
+     "evidence": "El Niño helps to determine when and where they fall",
+     "optWhy": [
+      "Wrong (another meaning of the word). Leaves fall to the ground, but records are not physical objects.",
+      "Wrong (another meaning of the word). Prices can fall, but here temperatures are rising to record levels.",
+      "Wrong (another meaning of the word). A city can fall in a war, but there is no battle here.",
+      "Correct. \"when and where they fall\" refers to the time and place records happen, so fall = take place, occur."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "In other words, records do not arrive randomly; they tend to cluster in certain years, and El Niño helps to determine when and where they fall.",
+       "hl": "when and where they fall"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"fall\" is the last word of paragraph 4."
+      },
+      {
+       "t": "Use the context",
+       "x": "\"When and where\" asks about time and place, and \"they\" refers to records."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Dropping, decreasing and being defeated are real meanings that do not fit heat records."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why does El Niño give forecasters an early signal?",
+     "opts": [
+      "It produces storms that are easy to predict.",
+      "It develops gradually over a period of months.",
+      "It happens only in tropical parts of the world.",
+      "It cools the surface waters of the Pacific Ocean."
+     ],
+     "a": 1,
+     "why": "The paragraph says an El Niño \"builds up over several months\".",
+     "evidence": "Because an El Niño builds up over several months, it gives forecasters an early signal.",
+     "optWhy": [
+      "Wrong (contradiction). The paragraph says \"individual storms are hard to predict\".",
+      "Correct. \"builds up over several months\" = develops gradually over a period of months.",
+      "Wrong (detail swapped). El Niño happens in the Pacific and affects \"much of the planet\"; it is its effect on temperature that is strongest in the tropics.",
+      "Wrong (reversed). El Niño is \"a periodic warming\", not cooling."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Because an El Niño builds up over several months, it gives forecasters an early signal.",
+       "hl": "builds up over several months"
+      },
+      {
+       "para": 2,
+       "text": "The most important of these is El Niño, a periodic warming of the surface waters of the central and eastern Pacific Ocean.",
+       "hl": "a periodic warming"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key words",
+       "x": "\"early signal\" appears in the last sentence of paragraph 2."
+      },
+      {
+       "t": "Read the reason",
+       "x": "\"Because\" gives the answer: it builds up over several months."
+      },
+      {
+       "t": "Check the traps",
+       "x": "Storms are hard to predict, and El Niño warms rather than cools."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, which of the following is NOT true of the second kind of simulation?",
+     "opts": [
+      "It started from the observed state of the oceans and atmosphere.",
+      "It included the long-term effects of greenhouse gases.",
+      "It reflected the general warming trend of the climate.",
+      "It could not identify which particular years would be hottest."
+     ],
+     "a": 0,
+     "why": "Only the first kind started from the observed state; the second had no information about the current climate.",
+     "evidence": "only the first kind started from the actual, observed state of the oceans and atmosphere",
+     "optWhy": [
+      "Correct. This is NOT true of the second kind: \"only the first kind started from the actual, observed state\".",
+      "Wrong (true). \"Both included the long-term effects of greenhouse gases\".",
+      "Wrong (true). \"The second kind captured the general warming trend\".",
+      "Wrong (true). It \"could not say which particular years would be the hottest\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "However, only the first kind started from the actual, observed state of the oceans and atmosphere, so it effectively knew whether an El Niño was developing.",
+       "hl": "only the first kind"
+      },
+      {
+       "para": 3,
+       "text": "Both included the long-term effects of greenhouse gases, which make extreme heat more frequent everywhere.",
+       "hl": "Both included"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Spot NOT",
+       "x": "Three options are true of the second simulation; find the one that is false."
+      },
+      {
+       "t": "Separate the two kinds",
+       "x": "Note which features belong to \"both\", to \"only the first\" and to \"the second\"."
+      },
+      {
+       "t": "Choose the swapped detail",
+       "x": "Starting from observations belongs only to the first kind."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about regions outside the tropics?",
+     "opts": [
+      "Heat records there never happen during El Niño years.",
+      "They were not included in the researchers' simulations.",
+      "Their heat records were harder to anticipate with this method.",
+      "They experienced more heat records than tropical regions."
+     ],
+     "a": 2,
+     "why": "The success was \"concentrated in the tropics\", which implies weaker results elsewhere.",
+     "evidence": "This success was concentrated in the tropics",
+     "optWhy": [
+      "Wrong (too extreme). The text says nothing about \"never\"; it only says tropical records mostly occur in El Niño years.",
+      "Wrong (not supported). The text does not say other regions were left out; it says the success was concentrated in the tropics.",
+      "Correct. If the success \"was concentrated in the tropics\", the method worked less well elsewhere; paragraph 7 confirms that Europe \"may benefit far less\".",
+      "Wrong (not mentioned). The passage does not compare the number of records in different regions."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "This success was concentrated in the tropics, especially northern South America, western Africa and mainland Southeast Asia, where most temperature records have occurred during El Niño years.",
+       "hl": "This success was concentrated in the tropics"
+      },
+      {
+       "para": 7,
+       "text": "The method works best in the tropics, so places such as Europe or northern China may benefit far less.",
+       "hl": "may benefit far less"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the key sentence",
+       "x": "The third sentence of paragraph 4 says where the method succeeded."
+      },
+      {
+       "t": "Think about the opposite",
+       "x": "If success was concentrated in the tropics, it was weaker outside them."
+      },
+      {
+       "t": "Avoid extremes",
+       "x": "Reject \"never\" and claims the passage does not make."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "q": "Why does the author mention that weather forecasts usually look only a week or two ahead in paragraph 1?",
+     "opts": [
+      "To argue that weather forecasts are unreliable and should be ignored",
+      "To explain how the Barcelona team built its powerful computers",
+      "To show that the atmosphere has become more chaotic in recent years",
+      "To emphasise how surprising a year-ahead heat forecast would be"
+     ],
+     "a": 3,
+     "why": "The short range of normal forecasts makes a year-ahead forecast seem \"impossible\", so the study's result is surprising.",
+     "evidence": "It might therefore seem impossible to know, a whole year in advance, whether a region will suffer record-breaking heat.",
+     "optWhy": [
+      "Wrong (too extreme). The author explains a limit of forecasts but never says they should be ignored.",
+      "Wrong (not mentioned). Computers are not described in paragraph 1.",
+      "Wrong (not supported). The atmosphere is described as chaotic by nature; nothing says it has become more chaotic.",
+      "Correct. The limit leads to \"It might therefore seem impossible…\", and then \"Yet\" introduces the surprising result."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "It might therefore seem impossible to know, a whole year in advance, whether a region will suffer record-breaking heat.",
+       "hl": "seem impossible"
+      },
+      {
+       "para": 1,
+       "text": "Yet a study published on 21 December 2026 in the journal Nature Communications suggests that, in some parts of the world, this is exactly what scientists can do.",
+       "hl": "Yet"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the detail",
+       "x": "The first sentence of paragraph 1 describes normal forecasts."
+      },
+      {
+       "t": "Follow the logic",
+       "x": "\"Therefore … seem impossible\" and then \"Yet\" set up a contrast."
+      },
+      {
+       "t": "Name the purpose",
+       "x": "The detail makes the new finding look surprising; it is not a criticism."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "highlight": "Ultimately, a forecast is valuable only if people are able and willing to use it, which makes this as much a social challenge as a scientific one.",
+     "opts": [
+      "Because scientists cannot make accurate forecasts, the problem is now mainly a social one.",
+      "A forecast helps only when people can and will act on it, so the issue is social as well as scientific.",
+      "People are usually unwilling to use forecasts, so scientists should stop producing them.",
+      "Social problems matter more than science, so forecasts are rarely of any value at all."
+     ],
+     "a": 1,
+     "why": "The sentence gives a condition for value (people able and willing to use it) and a conclusion (the challenge is both social and scientific).",
+     "evidence": "a forecast is valuable only if people are able and willing to use it",
+     "optWhy": [
+      "Wrong (cause changed). The sentence does not say forecasts are inaccurate, and \"as much … as\" means equal, not \"mainly\" social.",
+      "Correct. \"valuable only if people are able and willing to use it\" = helps only when people can and will act on it; \"as much a social challenge as a scientific one\" = social as well as scientific.",
+      "Wrong (too extreme). The original sets a condition; it does not say people are usually unwilling or that forecasts should stop.",
+      "Wrong (comparison distorted). \"As much … as\" means equally important, not that social problems matter more."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "Ultimately, a forecast is valuable only if people are able and willing to use it, which makes this as much a social challenge as a scientific one.",
+       "hl": "valuable only if people are able and willing to use it"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Break the sentence up",
+       "x": "Find the condition (only if people are able and willing) and the conclusion (social as well as scientific)."
+      },
+      {
+       "t": "Read the comparison",
+       "x": "\"As much X as Y\" means X and Y are equally important."
+      },
+      {
+       "t": "Check each option",
+       "x": "Reject options that add inaccuracy, exaggerate unwillingness or rank social above scientific."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261222-3-k1",
+     "tag": "The finding",
+     "fact": "Some record-breaking heat events can be predicted up to a year ahead, mainly in tropical regions.",
+     "q": "How far ahead can some heat records be predicted?",
+     "opts": [
+      "Up to a week",
+      "Up to a year",
+      "Up to ten years"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-3-k2",
+     "tag": "El Niño",
+     "fact": "El Niño is a periodic warming of the central and eastern Pacific that builds up over months.",
+     "q": "What is El Niño?",
+     "opts": [
+      "A periodic warming of the Pacific",
+      "A cold wind from the Arctic",
+      "A type of storm"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261222-3-k3",
+     "tag": "Two simulations",
+     "fact": "Only simulations that start from the observed state of the climate can predict which years will set records.",
+     "q": "Which simulations could predict record years?",
+     "opts": [
+      "Those with greenhouse gases only",
+      "Those that start from real observations",
+      "Neither kind"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-3-k4",
+     "tag": "2027 warning",
+     "fact": "With the strongest El Niño since 1950, the authors expect record temperatures in many places in 2027.",
+     "q": "When do the authors expect many new heat records?",
+     "opts": [
+      "2026",
+      "2027",
+      "2050"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261222-3-k5",
+     "tag": "Limits",
+     "fact": "The method works best in the tropics, and poorer countries may lack resources to act on warnings.",
+     "q": "Where does the method work best?",
+     "opts": [
+      "Europe",
+      "The tropics",
+      "The poles"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Forecasting record heat",
+    "question": "Can we know a year ahead where record heat will strike?",
+    "branches": [
+     {
+      "title": "Why it seems impossible",
+      "paras": "1",
+      "blanks": [
+       "the atmosphere is chaotic"
+      ],
+      "kps": [
+       "n20261222-3-k1"
+      ]
+     },
+     {
+      "title": "El Niño signal",
+      "paras": "2",
+      "blanks": [
+       "warming of the Pacific",
+       "builds up over months"
+      ],
+      "kps": [
+       "n20261222-3-k2"
+      ]
+     },
+     {
+      "title": "The test",
+      "paras": "3–5",
+      "blanks": [
+       "start from real observations",
+       "records cluster in certain years"
+      ],
+      "kps": [
+       "n20261222-3-k3",
+       "n20261222-3-k4"
+      ]
+     },
+     {
+      "title": "Uses and limits",
+      "paras": "6–7",
+      "blanks": [
+       "crops that tolerate heat",
+       "works best in the tropics"
+      ],
+      "kps": [
+       "n20261222-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "forecasts work best in Europe",
+     "El Niño cools the Pacific"
+    ]
+   },
+   "summary": {
+    "intro": "A new study shows that some record-breaking heat can be forecast a year in advance.",
+    "model": "Climate simulations that start from real observations can predict some heat records a year ahead because El Niño builds up slowly. However, the method works mainly in the tropics, and warnings help only if people can act on them.",
+    "options": [
+     {
+      "t": "Because El Niño develops slowly, it can give an early signal of record heat in many tropical regions.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 2 explains why year-ahead forecasts are possible.",
+      "para": 2,
+      "evidence": "it gives forecasters an early signal"
+     },
+     {
+      "t": "Only simulations that began from the real state of the climate could anticipate some records up to a year ahead.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 3–4 describe the test and its result.",
+      "para": 4,
+      "evidence": "The simulations that began from real observations could anticipate some record-breaking heat events up to a year ahead"
+     },
+     {
+      "t": "Such warnings could help people prepare, but they work mainly in the tropics and depend on whether people can act on them.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 6–7 weigh benefits and limits.",
+      "para": 7,
+      "evidence": "The method works best in the tropics"
+     },
+     {
+      "t": "The research team included scientists from ETH Zurich in Switzerland.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: who took part is not a main idea.",
+      "para": 1,
+      "evidence": "ETH Zurich in Switzerland"
+     },
+     {
+      "t": "The researchers built a new satellite to measure ocean temperatures.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: no satellite is described.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Simulations based only on greenhouse gases predicted the hottest years most accurately.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: those simulations \"could not say which particular years would be the hottest\".",
+      "para": 3,
+      "evidence": "could not say which particular years would be the hottest"
+     }
+    ]
+   },
+   "speak": {
+    "p": "If scientists could tell your city a year in advance that next summer would be extremely hot, what should your city do to prepare? Explain your ideas, using details and examples.",
+    "hint": "Give two practical actions, for example for schools, old people or farmers, and explain why each one matters.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: A new study suggests that some heat records can be predicted up to a year in advance. But forecasts are never certain, and preparing for a heatwave that does not happen can waste money. Should governments spend large amounts of money preparing for extreme heat based on long-range forecasts? Why or why not?\nSophie: Yes. Even if a forecast is only partly right, the cost of doing nothing is much higher. People can die in heatwaves, and preparations like cooling centres are useful for many years.\nJason: I'm not so sure. Governments have limited budgets, and money spent on a heatwave that never comes could have gone to schools or hospitals. They should wait until the forecast is more certain.",
+    "steps": [
+     "Decide your position in one clear sentence.",
+     "Respond to Sophie or Jason by name, agreeing or disagreeing with one specific point.",
+     "Add a new reason or example of your own, such as farmers or poorer countries.",
+     "Admit one weakness of your view and finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Practise grammar, collocations and word families with today's three stories.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "All three stories",
+    "task": "Read the text and choose the word (A, B, C or D) that best fits each gap.",
+    "text": "When the House voted 331 to 0, few observers could {1} the last time Congress had been so united. The new law {2} a clear line between chips that may be sold abroad and those that may not, and supporters say it will {3} down on smugglers who buy chips through middlemen. Critics, by {4}, fear that the rules will simply push China to develop its own technology. Meanwhile, in Cambridge, volunteers who wore a robotic thumb {5} used to it within a week, and their brains began to treat it as part of the hand. In Barcelona, scientists showed that some heat records can be {6} up to a year in advance, provided that El Niño is taken into {7}. Yet even the best warning is useful only if people are prepared to act {8} it.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "recall",
+       "remind",
+       "memorise",
+       "remark"
+      ],
+      "a": 0,
+      "focus": "Verb meaning",
+      "why": "You recall (= remember) the last time something happened. Remind needs a person as object (remind someone of), memorise means learn by heart, and remark needs on."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "takes",
+       "draws",
+       "puts",
+       "holds"
+      ],
+      "a": 1,
+      "focus": "Collocation",
+      "why": "The fixed phrase is draw a line between two things, meaning separate them clearly. Take, put and hold do not collocate with a line in this sense."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "break",
+       "shut",
+       "crack",
+       "turn"
+      ],
+      "a": 2,
+      "focus": "Phrasal verb",
+      "why": "Crack down on means start dealing with a problem more strictly. Break down, shut down and turn down cannot be followed by on smugglers."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "reverse",
+       "opposite",
+       "difference",
+       "contrast"
+      ],
+      "a": 3,
+      "focus": "Fixed phrase · linking",
+      "why": "By contrast introduces an opposing view. By reverse, by opposite and by difference are not English phrases."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "got",
+       "made",
+       "took",
+       "had"
+      ],
+      "a": 0,
+      "focus": "Get used to",
+      "why": "Get used to something means become familiar with it over time. Made, took and had cannot be followed by used to in this meaning."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "warned",
+       "forecast",
+       "notified",
+       "alerted"
+      ],
+      "a": 1,
+      "focus": "Verb meaning",
+      "why": "Records can be forecast (= predicted). Warn, notify and alert are done to people, so heat records cannot be their object."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "mind",
+       "view",
+       "account",
+       "thought"
+      ],
+      "a": 2,
+      "focus": "Fixed phrase",
+      "why": "Take something into account means consider it. Into mind, into view and into thought do not follow take in this way."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "in",
+       "at",
+       "by",
+       "on"
+      ],
+      "a": 3,
+      "focus": "Dependent preposition",
+      "why": "Act on a warning or advice means do something because of it. Act in, act at and act by do not have this meaning."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "In December, the US Senate {9} approved a law to limit AI chip sales to China. Nvidia says it has always acted in full {10} with US export rules, but some critics argue that new {11} may simply push China to build its own chips. In Cambridge, volunteers wore a robotic Third Thumb, and brain scans revealed the remarkable {12} of the adult brain: its {13} of the device became more like that of a real finger. Some people, however, question whether human {14} is fair. Meanwhile, forecasting the weather far ahead seems impossible because the atmosphere is so {15}. Yet El Niño gives an early signal, so governments may be able to prepare before summer heat becomes {16} for elderly people, and reduce the {17} of poorer communities.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "UNANIMOUS",
+      "ans": [
+       "unanimously"
+      ],
+      "focus": "Adjective → adverb",
+      "family": "unanimous (adj) · unanimously (adv) · unanimity (n)",
+      "why": "Word family: unanimous (adj) · unanimously (adv) · unanimity (n). An adverb is needed to describe the verb approved."
+     },
+     {
+      "n": 10,
+      "stem": "COMPLY",
+      "ans": [
+       "compliance"
+      ],
+      "focus": "Verb → noun",
+      "family": "comply (v) · compliance (n) · compliant (adj) · non-compliance (n)",
+      "why": "Word family: comply (v) · compliance (n) · compliant (adj) · non-compliance (n). After full we need a noun: in full compliance with."
+     },
+     {
+      "n": 11,
+      "stem": "RESTRICT",
+      "ans": [
+       "restrictions"
+      ],
+      "focus": "Verb → plural noun",
+      "family": "restrict (v) · restriction (n) · restrictive (adj) · unrestricted (adj)",
+      "why": "Word family: restrict (v) · restriction (n) · restrictive (adj) · unrestricted (adj). After new and before the verb may we need a noun; plural because no article is used."
+     },
+     {
+      "n": 12,
+      "stem": "FLEXIBLE",
+      "ans": [
+       "flexibility"
+      ],
+      "focus": "Adjective → noun",
+      "family": "flexible (adj) · flexibility (n) · flexibly (adv) · inflexible (adj)",
+      "why": "Word family: flexible (adj) · flexibility (n) · flexibly (adv) · inflexible (adj). After the remarkable we need a noun."
+     },
+     {
+      "n": 13,
+      "stem": "REPRESENT",
+      "ans": [
+       "representation"
+      ],
+      "focus": "Verb → noun",
+      "family": "represent (v) · representation (n) · representative (adj/n)",
+      "why": "Word family: represent (v) · representation (n) · representative (adj/n). After the possessive its we need a noun meaning the way something is shown or stored."
+     },
+     {
+      "n": 14,
+      "stem": "AUGMENT",
+      "ans": [
+       "augmentation"
+      ],
+      "focus": "Verb → noun",
+      "family": "augment (v) · augmentation (n) · augmented (adj)",
+      "why": "Word family: augment (v) · augmentation (n) · augmented (adj). Human is an adjective here, so a noun must follow as the subject of is."
+     },
+     {
+      "n": 15,
+      "stem": "CHAOS",
+      "ans": [
+       "chaotic"
+      ],
+      "focus": "Noun → adjective",
+      "family": "chaos (n) · chaotic (adj) · chaotically (adv)",
+      "why": "Word family: chaos (n) · chaotic (adj) · chaotically (adv). After is so we need an adjective."
+     },
+     {
+      "n": 16,
+      "stem": "TOLERATE",
+      "ans": [
+       "intolerable",
+       "unbearable"
+      ],
+      "focus": "Prefix trap: negative adjective",
+      "family": "tolerate (v) · tolerable (adj) · intolerable (adj) · tolerance (n) · tolerant (adj)",
+      "why": "Word family: tolerate (v) · tolerable (adj) · intolerable (adj) · tolerance (n) · tolerant (adj). The governments want to prepare before the heat becomes too hard to bear, so the negative form intolerable is needed, not tolerable."
+     },
+     {
+      "n": 17,
+      "stem": "VULNERABLE",
+      "ans": [
+       "vulnerability"
+      ],
+      "focus": "Adjective → noun",
+      "family": "vulnerable (adj) · vulnerability (n) · invulnerable (adj)",
+      "why": "Word family: vulnerable (adj) · vulnerability (n) · invulnerable (adj). After reduce the we need a noun."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "Fill in the missing letters to complete the words in the paragraph.",
+    "text": "Three stories today show how science and policy meet. A new US law aims to li{18} the sale of advanced chips, but cri{19} fear it could backfire. In a separate study, the bra{20} of volunteers quickly accepted a robotic thumb as part of the bo{21}, which suggests that adult minds are surprisingly flex{22}. Finally, climate scientists showed that El Niño can help them fore{23} record heat, especially in tropical reg{24}. Such warnings may protect vulne{25} people, but only if communities have the reso{26} to act.",
+    "items": [
+     {
+      "n": 18,
+      "word": "limit",
+      "ans": [
+       "mit",
+       "limit"
+      ],
+      "focus": "Verb · spelling in context",
+      "why": "After aims to we need a base verb meaning restrict: limit."
+     },
+     {
+      "n": 19,
+      "word": "critics",
+      "ans": [
+       "tics",
+       "critics"
+      ],
+      "focus": "Plural noun · spelling in context",
+      "why": "People who disagree with the law are its critics; the verb fear shows a plural subject."
+     },
+     {
+      "n": 20,
+      "word": "brains",
+      "ans": [
+       "ins",
+       "brains"
+      ],
+      "focus": "Plural noun · spelling in context",
+      "why": "The volunteers' brains accepted the thumb; plural because there were many volunteers."
+     },
+     {
+      "n": 21,
+      "word": "body",
+      "ans": [
+       "dy",
+       "body"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "The thumb became part of the body, as the brain's body map showed."
+     },
+     {
+      "n": 22,
+      "word": "flexible",
+      "ans": [
+       "ible",
+       "flexible"
+      ],
+      "focus": "Adjective · spelling in context",
+      "why": "After are surprisingly we need an adjective; flexible means able to change."
+     },
+     {
+      "n": 23,
+      "word": "forecast",
+      "ans": [
+       "cast",
+       "forecast"
+      ],
+      "focus": "Verb · spelling in context",
+      "why": "After help them we need a base verb; forecast means predict."
+     },
+     {
+      "n": 24,
+      "word": "regions",
+      "ans": [
+       "ions",
+       "regions"
+      ],
+      "focus": "Plural noun · spelling in context",
+      "why": "Tropical regions such as western Africa; plural because several areas are meant."
+     },
+     {
+      "n": 25,
+      "word": "vulnerable",
+      "ans": [
+       "rable",
+       "vulnerable"
+      ],
+      "focus": "Adjective · spelling in context",
+      "why": "Vulnerable people are easily harmed, for example the elderly."
+     },
+     {
+      "n": 26,
+      "word": "resources",
+      "ans": [
+       "urces",
+       "resources"
+      ],
+      "focus": "Plural noun · spelling in context",
+      "why": "Have the resources to act means have the money and tools needed."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "On 21 December 2026, the US House of Representatives voted 331 to 0 to pass the Export Controls Modernization Act, a day after the Senate had approved it unanimously. Such agreement is rare in a deeply divided Congress, where Republicans and Democrats seldom vote the same way on anything important. The bill now goes to President Donald Trump, who is widely expected to sign it. Its aim is simple to state but difficult to achieve: to stop the most powerful artificial intelligence (AI) chips made by American companies from reaching China.": "audio/2026-12-22/a1-p1.mp3",
+  "To understand why lawmakers care so much, it helps to know what these chips do. Modern AI systems learn from enormous amounts of data, and this training is carried out by thousands of specialised processors working together in vast data centres. The best of these processors are designed by American firms, above all Nvidia, whose chips run many of the world's leading AI models. Many politicians in Washington regard such chips as a strategic resource, comparable to oil in the twentieth century, because whoever controls the most advanced computing power may also lead in science, business and military technology.": "audio/2026-12-22/a1-p2.mp3",
+  "The United States has restricted chip sales to China for several years, but the new law goes further in three ways. First, it sorts chips into two tiers based on performance standards set by Congress: a \"restricted\" tier, which includes Nvidia's advanced Blackwell chips, and a \"covered\" tier, which includes older models such as the H200. Second, it requires advanced chips sold abroad to contain safeguards that can detect whether they have been illegally diverted. Third, it pressures foreign companies that make chip-manufacturing machines to limit their own sales to China, or face American controls themselves. Crucially, the law also gives Congress, rather than the president alone, a greater say over which chips may be sold.": "audio/2026-12-22/a1-p3.mp3",
+  "The vote followed weeks of uncomfortable hearings. In early December, Nvidia's chief executive, Jensen Huang, told lawmakers that he had \"seen reports that chip smuggling had occurred\", appearing to step back from his earlier claim that there was no evidence of chips being diverted. Authorities in Singapore and Taiwan had already arrested or charged people in cases involving Nvidia chips allegedly sent to China. Commerce Secretary Howard Lutnick also admitted that smuggling happens, noting that only about 290 staff work on enforcement. Nvidia has maintained that it complies with all US export laws.": "audio/2026-12-22/a1-p4.mp3",
+  "Supporters argue that the law closes dangerous loopholes. Representative Brian Mast, who led the effort in the House, called it the most comprehensive export-control package in the history of Congress and said it would help America keep its lead over China. In their view, if cutting-edge chips can simply be bought through middlemen, earlier restrictions are almost meaningless. Senator Elizabeth Warren, a Democrat who rarely agrees with Mast's party, also praised the bill for keeping American technology from being used against the country.": "audio/2026-12-22/a1-p5.mp3",
+  "Critics, however, raise serious doubts. Chipmakers have long argued that strict controls cost them billions of dollars in sales, money they would otherwise spend on research, and that Chinese customers will simply buy from local rivals instead. Some economists add that restrictions may backfire by encouraging China to invest even more heavily in building its own chips, so that in the long run America loses both a market and its influence. China's government, for its part, condemned the vote, accusing the United States of \"abusing export controls\" to hold back its development.": "audio/2026-12-22/a1-p6.mp3",
+  "Ultimately, the debate is about how a country should balance national security against open trade. Export controls can slow a rival, but they rarely stop one completely, and enforcing them depends on tracking millions of tiny components as they move around the world. Whether this law protects America's lead or speeds up the rise of its competitors may not be clear for years. What is certain is that computer chips, once a topic mainly for engineers, have become one of the central issues in relations between the world's two largest economies.": "audio/2026-12-22/a1-p7.mp3",
+  "unanimous": "audio/2026-12-22/a1-w-unanimous.mp3",
+  "The jury reached a unanimous decision after two days.": "audio/2026-12-22/a1-ex-unanimous.mp3",
+  "strategic": "audio/2026-12-22/a1-w-strategic.mp3",
+  "The port has strategic value because most trade passes through it.": "audio/2026-12-22/a1-ex-strategic.mp3",
+  "restrict": "audio/2026-12-22/a1-w-restrict.mp3",
+  "The school decided to restrict phone use during lessons.": "audio/2026-12-22/a1-ex-restrict.mp3",
+  "tier": "audio/2026-12-22/a1-w-tier.mp3",
+  "The cheapest tier of tickets sold out in an hour.": "audio/2026-12-22/a1-ex-tier.mp3",
+  "divert": "audio/2026-12-22/a1-w-divert.mp3",
+  "Police had to divert traffic around the flooded road.": "audio/2026-12-22/a1-ex-divert.mp3",
+  "comply": "audio/2026-12-22/a1-w-comply.mp3",
+  "All new buildings must comply with fire safety rules.": "audio/2026-12-22/a1-ex-comply.mp3",
+  "loophole": "audio/2026-12-22/a1-w-loophole.mp3",
+  "The company used a loophole to avoid paying the tax.": "audio/2026-12-22/a1-ex-loophole.mp3",
+  "comprehensive": "audio/2026-12-22/a1-w-comprehensive.mp3",
+  "The guidebook gives a comprehensive list of museums.": "audio/2026-12-22/a1-ex-comprehensive.mp3",
+  "backfire": "audio/2026-12-22/a1-w-backfire.mp3",
+  "His joke began to backfire when nobody laughed.": "audio/2026-12-22/a1-ex-backfire.mp3",
+  "enforce": "audio/2026-12-22/a1-w-enforce.mp3",
+  "It is hard to enforce speed limits on quiet country roads.": "audio/2026-12-22/a1-ex-enforce.mp3",
+  "Its aim is simple to state but difficult to achieve: to stop the most powerful artificial intelligence (AI) chips made by American companies from reaching China.": "audio/2026-12-22/a1-ks1.mp3",
+  "Many politicians in Washington regard such chips as a strategic resource, comparable to oil in the twentieth century, because whoever controls the most advanced computing power may also lead in science, business and military technology.": "audio/2026-12-22/a1-ks2.mp3",
+  "Crucially, the law also gives Congress, rather than the president alone, a greater say over which chips may be sold.": "audio/2026-12-22/a1-ks3.mp3",
+  "Supporters argue that the law closes dangerous loopholes.": "audio/2026-12-22/a1-ks4.mp3",
+  "Some economists add that restrictions may backfire by encouraging China to invest even more heavily in building its own chips, so that in the long run America loses both a market and its influence.": "audio/2026-12-22/a1-ks5.mp3",
+  "Export controls can slow a rival, but they rarely stop one completely, and enforcing them depends on tracking millions of tiny components as they move around the world.": "audio/2026-12-22/a1-ks6.mp3",
+  "Imagine having an extra thumb. You could hold a cup and stir your drink with the same hand, or carry several bags while still opening a door. For more than 100 volunteers at the University of Cambridge, this was not imagination but part of a scientific experiment. They wore the \"Third Thumb\", a 3D-printed robotic digit attached to the side of the hand, and a study published on 21 December 2026 in the journal Nature Communications suggests that their brains began to treat it like a real finger within about a week.": "audio/2026-12-22/a2-p1.mp3",
+  "The device was designed by Dani Clode, and it is controlled by pressure sensors placed under the wearer's big toes, so that small movements of the feet make the thumb bend and stretch. What makes the new findings surprising is that the Third Thumb has no touch sensors of its own. It cannot feel anything. Nevertheless, volunteers were able to tell what the thumb was touching, apparently because tiny forces travelled from the device through the skin of the hand, where the brain could pick them up.": "audio/2026-12-22/a2-p2.mp3",
+  "To investigate this, the researchers, led by Dr Lucy Dowdall and Professor Tamar Makin of the university's MRC Cognition and Brain Sciences Unit, gave the participants a range of tasks. Some, while blindfolded, used the thumb to judge different materials and textures. Others compared the timing of vibrations delivered to the robotic thumb and to their real fingers. A third group spent seven days practising everyday actions, such as picking up and moving objects with the extra thumb working alongside their own fingers. A control group spent the same week learning to play the piano, so that the team could check whether any brain changes were simply the result of using the hands intensively.": "audio/2026-12-22/a2-p3.mp3",
+  "Before and after training, participants answered questionnaires about how much the device felt like part of their body, and cameras tracked their hand movements. Most importantly, the volunteers were scanned with functional magnetic resonance imaging (fMRI), a technique that shows which areas of the brain are active. The scans revealed that after a week of practice, the brain represented the Third Thumb more like a biological finger. Rather than building a completely new map for the device, the brain appeared to strengthen the existing link between signals from the robotic thumb and those from the real fingers.": "audio/2026-12-22/a2-p4.mp3",
+  "These results matter because the brain contains detailed maps of the body, in which each finger has its own region. Scientists have long debated whether such maps are fixed in adulthood or whether they can be updated. The new study supports the second view, suggesting that the adult brain is remarkably flexible. This could have practical value: people who use artificial limbs often say that their prosthetic devices feel like foreign tools rather than parts of themselves, and understanding how the brain adopts an extra thumb could help engineers design devices that feel more natural. The same knowledge may also guide the development of brain-computer interfaces.": "audio/2026-12-22/a2-p5.mp3",
+  "Not everyone, however, sees extra body parts in purely positive terms. An earlier study using the same device found that long periods of wearing it could slightly change how the brain represented the wearer's own biological hand, which raises the question of whether adapting to technology has hidden costs. Critics of human augmentation, the use of technology to give healthy people abilities beyond the normal human range, also worry about fairness. If such devices one day improve performance at work or in sport, those who cannot afford them could be left behind, and the line between repairing the body and upgrading it may become blurred.": "audio/2026-12-22/a2-p6.mp3",
+  "For now, the researchers are focusing on a scientific puzzle: exactly how the brain builds its sense of an artificial body part. Their experiment does not show that people should start wearing extra thumbs, but it does show that the boundary between body and machine is less fixed than many people assumed. As wearable technology becomes more common, societies will need to decide not only what such devices can do, but also what they should be used for.": "audio/2026-12-22/a2-p7.mp3",
+  "digit": "audio/2026-12-22/a2-w-digit.mp3",
+  "He hurt one digit on his left hand while playing volleyball.": "audio/2026-12-22/a2-ex-digit.mp3",
+  "nevertheless": "audio/2026-12-22/a2-w-nevertheless.mp3",
+  "The test was difficult; nevertheless, most students passed.": "audio/2026-12-22/a2-ex-nevertheless.mp3",
+  "investigate": "audio/2026-12-22/a2-w-investigate.mp3",
+  "Engineers will investigate why the bridge started to shake.": "audio/2026-12-22/a2-ex-investigate.mp3",
+  "intensive": "audio/2026-12-22/a2-w-intensive.mp3",
+  "She took an intensive English course over the summer.": "audio/2026-12-22/a2-ex-intensive.mp3",
+  "represent": "audio/2026-12-22/a2-w-represent.mp3",
+  "On the map, blue lines represent rivers.": "audio/2026-12-22/a2-ex-represent.mp3",
+  "prosthetic": "audio/2026-12-22/a2-w-prosthetic.mp3",
+  "The runner won the race on a prosthetic leg.": "audio/2026-12-22/a2-ex-prosthetic.mp3",
+  "augmentation": "audio/2026-12-22/a2-w-augmentation.mp3",
+  "Some athletes are worried about the augmentation of human performance with technology.": "audio/2026-12-22/a2-ex-augmentation.mp3",
+  "flexible": "audio/2026-12-22/a2-w-flexible.mp3",
+  "Our teacher is flexible about homework deadlines.": "audio/2026-12-22/a2-ex-flexible.mp3",
+  "adopt": "audio/2026-12-22/a2-w-adopt.mp3",
+  "Many schools have decided to adopt the new timetable.": "audio/2026-12-22/a2-ex-adopt.mp3",
+  "blur": "audio/2026-12-22/a2-w-blur.mp3",
+  "Online games can blur the line between play and spending money.": "audio/2026-12-22/a2-ex-blur.mp3",
+  "They wore the \"Third Thumb\", a 3D-printed robotic digit attached to the side of the hand, and a study published on 21 December 2026 in the journal Nature Communications suggests that their brains began to treat it like a real finger within about a week.": "audio/2026-12-22/a2-ks1.mp3",
+  "What makes the new findings surprising is that the Third Thumb has no touch sensors of its own.": "audio/2026-12-22/a2-ks2.mp3",
+  "A control group spent the same week learning to play the piano, so that the team could check whether any brain changes were simply the result of using the hands intensively.": "audio/2026-12-22/a2-ks3.mp3",
+  "The scans revealed that after a week of practice, the brain represented the Third Thumb more like a biological finger.": "audio/2026-12-22/a2-ks4.mp3",
+  "The new study supports the second view, suggesting that the adult brain is remarkably flexible.": "audio/2026-12-22/a2-ks5.mp3",
+  "Not everyone, however, sees extra body parts in purely positive terms.": "audio/2026-12-22/a2-ks6.mp3",
+  "Weather forecasts usually look only a week or two ahead, because the atmosphere is chaotic: tiny changes today can grow into very different weather tomorrow. It might therefore seem impossible to know, a whole year in advance, whether a region will suffer record-breaking heat. Yet a study published on 21 December 2026 in the journal Nature Communications suggests that, in some parts of the world, this is exactly what scientists can do. The research was led by Dr Paolo De Luca of the Barcelona Supercomputing Center, working with the European Commission's Joint Research Centre and ETH Zurich in Switzerland.": "audio/2026-12-22/a3-p1.mp3",
+  "The key to the puzzle is the difference between weather and climate. While individual storms are hard to predict, some large patterns in the climate system change slowly and follow recognisable cycles. The most important of these is El Niño, a periodic warming of the surface waters of the central and eastern Pacific Ocean. During an El Niño, extra heat released from the ocean disturbs winds and rainfall across much of the planet, and it typically pushes temperatures up in many tropical regions. Because an El Niño builds up over several months, it gives forecasters an early signal.": "audio/2026-12-22/a3-p2.mp3",
+  "To test whether this signal could predict heat records, the team compared two kinds of computer simulation. Both included the long-term effects of greenhouse gases, which make extreme heat more frequent everywhere. However, only the first kind started from the actual, observed state of the oceans and atmosphere, so it effectively knew whether an El Niño was developing. The second kind captured the general warming trend but had no information about the current state of the climate, and therefore could not say which particular years would be the hottest.": "audio/2026-12-22/a3-p3.mp3",
+  "The results were striking. The simulations that began from real observations could anticipate some record-breaking heat events up to a year ahead, while the others could not. This success was concentrated in the tropics, especially northern South America, western Africa and mainland Southeast Asia, where most temperature records have occurred during El Niño years. In other words, records do not arrive randomly; they tend to cluster in certain years, and El Niño helps to determine when and where they fall.": "audio/2026-12-22/a3-p4.mp3",
+  "The timing of the study gives it particular importance. According to the World Meteorological Organization (WMO), the current El Niño is the strongest since modern records began in 1950, with sea surface temperatures in the central and eastern Pacific forecast to average about 3.6°C above normal from December 2026 to February 2027. Based on such conditions, the authors suggest that many parts of the globe should expect record temperatures in 2027. The WMO has also estimated, in a preliminary assessment, that this El Niño could push 49 million more people into acute food insecurity, meaning that they cannot reliably get enough to eat, by the end of 2027.": "audio/2026-12-22/a3-p5.mp3",
+  "Supporters of such forecasts argue that a year's warning could save both lives and money. Governments could prepare hospitals and cooling centres for elderly people, farmers could choose crops that tolerate heat, and energy companies could plan for a rise in demand for air conditioning. The researchers themselves describe their work as a step towards early-warning systems that help to protect vulnerable groups, including people who depend on agriculture.": "audio/2026-12-22/a3-p6.mp3",
+  "There are, however, important limits. The method works best in the tropics, so places such as Europe or northern China may benefit far less. A forecast also gives only a probability, not a guarantee, and if a predicted record fails to appear, people may begin to doubt future warnings. Moreover, poorer countries, which are often the most exposed to extreme heat, may lack the resources to act on even an accurate warning. Ultimately, a forecast is valuable only if people are able and willing to use it, which makes this as much a social challenge as a scientific one.": "audio/2026-12-22/a3-p7.mp3",
+  "chaotic": "audio/2026-12-22/a3-w-chaotic.mp3",
+  "The first day of the sale was chaotic, with crowds everywhere.": "audio/2026-12-22/a3-ex-chaotic.mp3",
+  "periodic": "audio/2026-12-22/a3-w-periodic.mp3",
+  "The bridge needs periodic checks to make sure it is safe.": "audio/2026-12-22/a3-ex-periodic.mp3",
+  "simulation": "audio/2026-12-22/a3-w-simulation.mp3",
+  "Pilots train in a flight simulation before flying a real plane.": "audio/2026-12-22/a3-ex-simulation.mp3",
+  "anticipate": "audio/2026-12-22/a3-w-anticipate.mp3",
+  "Shops anticipate higher demand before the holidays.": "audio/2026-12-22/a3-ex-anticipate.mp3",
+  "concentrate": "audio/2026-12-22/a3-w-concentrate.mp3",
+  "Most of the country's factories concentrate near the coast.": "audio/2026-12-22/a3-ex-concentrate.mp3",
+  "cluster": "audio/2026-12-22/a3-w-cluster.mp3",
+  "Students tend to cluster around the heater in winter.": "audio/2026-12-22/a3-ex-cluster.mp3",
+  "preliminary": "audio/2026-12-22/a3-w-preliminary.mp3",
+  "The preliminary results look promising, but more tests are needed.": "audio/2026-12-22/a3-ex-preliminary.mp3",
+  "tolerate": "audio/2026-12-22/a3-w-tolerate.mp3",
+  "Cactuses can tolerate long periods without rain.": "audio/2026-12-22/a3-ex-tolerate.mp3",
+  "vulnerable": "audio/2026-12-22/a3-w-vulnerable.mp3",
+  "Young children are especially vulnerable to the cold.": "audio/2026-12-22/a3-ex-vulnerable.mp3",
+  "forecast": "audio/2026-12-22/a3-w-forecast.mp3",
+  "The forecast says it will snow on Friday.": "audio/2026-12-22/a3-ex-forecast.mp3",
+  "Yet a study published on 21 December 2026 in the journal Nature Communications suggests that, in some parts of the world, this is exactly what scientists can do.": "audio/2026-12-22/a3-ks1.mp3",
+  "Because an El Niño builds up over several months, it gives forecasters an early signal.": "audio/2026-12-22/a3-ks2.mp3",
+  "However, only the first kind started from the actual, observed state of the oceans and atmosphere, so it effectively knew whether an El Niño was developing.": "audio/2026-12-22/a3-ks3.mp3",
+  "In other words, records do not arrive randomly; they tend to cluster in certain years, and El Niño helps to determine when and where they fall.": "audio/2026-12-22/a3-ks4.mp3",
+  "Supporters of such forecasts argue that a year's warning could save both lives and money.": "audio/2026-12-22/a3-ks5.mp3",
+  "Ultimately, a forecast is valuable only if people are able and willing to use it, which makes this as much a social challenge as a scientific one.": "audio/2026-12-22/a3-ks6.mp3"
+ }
+}
