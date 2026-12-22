@@ -1,0 +1,2054 @@
+{
+ "date": "2026-12-23",
+ "headline": "Green needles, a secret present and a boat to school",
+ "teaser": "Why don't pine trees lose their green coat? What is in Ella's bag? And who goes to school with the seals?",
+ "articles": [
+  {
+   "id": "k20261223-1",
+   "topic": "The natural world",
+   "genre": "Article",
+   "title": "Why Do Pine Trees Stay Green in Winter?",
+   "dek": "Most trees in the park look dead in December. So what is the pine tree's secret?",
+   "sources": [
+    {
+     "name": "MPR News: How evergreen trees stay green",
+     "url": "https://www.mprnews.org/story/2015/06/01/how-evergreen-trees-stay-green"
+    },
+    {
+     "name": "Purdue University: Evergreen Needles Don't Last Forever",
+     "url": "https://www.purdue.edu/hla/sites/yardandgarden/evergreen-needles-dont-last-forever-4/"
+    },
+    {
+     "name": "Penn State: The Distinctive Features of Conifers",
+     "url": "https://ecosystems.psu.edu/research/centers/private-forests/news/the-distinctive-features-of-conifers"
+    },
+    {
+     "name": "Woodland Trust: Larch",
+     "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/larch"
+    }
+   ],
+   "paras": [
+    "Go for a walk in a park this week and look up. Many trees have no leaves at all. But some trees are still green, even in the snow. Trees that stay green all year are called evergreens. Pine trees are evergreens. How do they do it?",
+    "First, think about water. Trees lose water through their leaves. In summer, that's not a problem because the roots can drink more. But in very cold places, the ground freezes in winter. Roots can't get much water from ground that is as hard as stone. So a tree which has big, thin leaves can get too dry.",
+    "Many trees have a simple answer: they drop their leaves in autumn. Then they rest until spring. Pine trees have a different answer. They have leaves too, but their leaves are long and thin. We call them needles.",
+    "A needle is very small, so it doesn't lose much water. It also has a coat of wax on the outside. This wax works like a raincoat, but it does the opposite job. A raincoat keeps water out, and the wax keeps water in!",
+    "Pine trees have another trick. In winter, they rest and use very little energy. But their green needles are ready for spring. When the warm days come back, the tree can use the sunlight to make food. It doesn't have to wait for new leaves.",
+    "Do pine needles live for ever? No! Most of them live for two or more years, and then they fall. But they don't all fall together. New needles grow every year, so the tree always looks green. People who walk in pine forests often see old brown needles on the ground.",
+    "There is one surprise. The larch is a tree that has needles too, but it isn't an evergreen. Its needles turn yellow in autumn and fall off. So if you see a larch in winter, don't worry. It isn't dead. It's only resting!"
+   ],
+   "words": [
+    {
+     "w": "pine",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/paɪn/",
+     "syl": [
+      "pine"
+     ],
+     "def": "a tall tree with thin, green needles",
+     "ex": "There is a tall pine behind our school."
+    },
+    {
+     "w": "evergreen",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈev.ə.ɡriːn/",
+     "syl": [
+      "ev",
+      "er",
+      "green"
+     ],
+     "def": "a tree that is green all year",
+     "ex": "An evergreen looks beautiful in the snow."
+    },
+    {
+     "w": "root",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ruːt/",
+     "syl": [
+      "root"
+     ],
+     "def": "the part of a plant that is under the ground",
+     "ex": "This plant has a very long root."
+    },
+    {
+     "w": "freeze",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/friːz/",
+     "syl": [
+      "freeze"
+     ],
+     "def": "to become hard and very cold, like ice",
+     "ex": "Does the lake freeze in January?"
+    },
+    {
+     "w": "needle",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈniː.dəl/",
+     "syl": [
+      "nee",
+      "dle"
+     ],
+     "def": "a very thin leaf on a pine tree",
+     "ex": "I found a green needle in my hair."
+    },
+    {
+     "w": "wax",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/wæks/",
+     "syl": [
+      "wax"
+     ],
+     "def": "the soft material that candles are made of",
+     "ex": "The wax on the candle is hot."
+    },
+    {
+     "w": "opposite",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/ˈɒp.ə.zɪt/",
+     "syl": [
+      "op",
+      "po",
+      "site"
+     ],
+     "def": "completely different",
+     "ex": "My sister and I have opposite ideas about music."
+    },
+    {
+     "w": "energy",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈen.ə.dʒi/",
+     "syl": [
+      "en",
+      "er",
+      "gy"
+     ],
+     "def": "the power that helps living things work and move",
+     "ex": "I have no energy after football practice."
+    },
+    {
+     "w": "surprise",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/səˈpraɪz/",
+     "syl": [
+      "sur",
+      "prise"
+     ],
+     "def": "something that you did not expect",
+     "ex": "The cake was a lovely surprise."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Trees that stay green all year are called evergreens.",
+     "kind": "Main idea",
+     "note": "This tells us the name for these trees."
+    },
+    {
+     "para": 4,
+     "text": "A needle is very small, so it doesn't lose much water.",
+     "kind": "Cause → effect",
+     "note": "Small leaves help the tree in winter."
+    },
+    {
+     "para": 6,
+     "text": "New needles grow every year, so the tree always looks green.",
+     "kind": "Cause → effect",
+     "note": "Old needles go, but new ones come."
+    },
+    {
+     "para": 7,
+     "text": "The larch is a tree that has needles too, but it isn't an evergreen.",
+     "kind": "Grammar to notice",
+     "note": "That has needles tells us about the tree."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Why is winter difficult for trees in very cold places?",
+     "opts": [
+      "There is too much rain.",
+      "There is too much sunlight.",
+      "They can't get much water."
+     ],
+     "a": 2,
+     "why": "第2段原文：Roots can't get much water from ground that is as hard as stone。",
+     "evidence": "Roots can't get much water from ground that is as hard as stone.",
+     "optWhy": [
+      "第2段说的是缺水，文中没提 rain 太多，无中生有。",
+      "sunlight 在第5段，说的是春天用阳光制造养分，细节偷换。",
+      "正确。原文 can't get much water = 选项 can't get much water。"
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "winter、very cold places → 第2段。"
+      },
+      {
+       "h": "看因果",
+       "t": "the ground freezes → 树根喝不到多少水。"
+      }
+     ],
+     "marks": [
+      "the ground freezes in winter"
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "In 'We call them needles', what does 'them' mean?",
+     "opts": [
+      "the leaves of pine trees",
+      "the roots of pine trees",
+      "trees without leaves"
+     ],
+     "a": 0,
+     "why": "第3段前一句说 their leaves are long and thin，them 就是这些叶子。",
+     "evidence": "They have leaves too, but their leaves are long and thin.",
+     "optWhy": [
+      "正确。前一句的 their leaves（松树的叶子）= 选项 the leaves of pine trees。",
+      "roots 在第2段，这一段没有说树根，指代错误。",
+      "落叶的树在本段开头，和 needles 无关，指代错误。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句的复数名词是 their leaves。"
+      },
+      {
+       "h": "代回验证",
+       "t": "We call the leaves needles，意思通顺。"
+      }
+     ],
+     "marks": [
+      "We call them needles"
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 4,
+     "q": "In paragraph 4, what does the 'coat of wax' do?",
+     "opts": [
+      "It makes the needle warm.",
+      "It stops water leaving the needle.",
+      "It helps the needle to drink rain."
+     ],
+     "a": 1,
+     "why": "第4段原文：the wax keeps water in，也就是不让水跑掉。",
+     "evidence": "A raincoat keeps water out, and the wax keeps water in!",
+     "optWhy": [
+      "看到 coat 就想到保暖是望文生义，原文说的是水，不是温度。",
+      "正确。原文 keeps water in = 选项 stops water leaving the needle。",
+      "原文说蜡把水留在里面，没说帮它喝雨水，无中生有。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "在第4段找到 a coat of wax。"
+      },
+      {
+       "h": "看对比",
+       "t": "raincoat 把水挡在外面，wax 把水留在里面。"
+      }
+     ],
+     "marks": [
+      "a coat of wax"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "Pine trees lose all their old needles on the same day.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第6段原文：But they don't all fall together，和题干相反。",
+     "evidence": "But they don't all fall together.",
+     "optWhy": [
+      "松针会掉，但不是一起掉，与原文相反。",
+      "正确。原文 don't all fall together ≠ 题干 on the same day → Wrong。",
+      "原文明确说了 don't all fall together，不是没提到。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "old needles、fall → 第6段。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "针叶会掉是真的，但 all … on the same day 不对。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 7,
+     "q": "Larch trees are taller than pine trees.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第7段只说了 larch 的针叶会变黄、掉落，没有比较两种树的高度。",
+     "evidence": "The larch is a tree that has needles too, but it isn't an evergreen.",
+     "optWhy": [
+      "文中没有说哪种树更高，不能选 Right。",
+      "文中也没有说 larch 更矮，没有相反的信息，所以不是 Wrong。",
+      "正确。原文只讲 needles 和 evergreen，没提高度 → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "larch → 第7段。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "整段没有 tall 这类词，没提就是 Doesn't say。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article about?",
+     "opts": [
+      "how pine trees live through the winter",
+      "how to grow a pine tree at home",
+      "why people like walking in forests"
+     ],
+     "a": 0,
+     "why": "第1段提问 How do they do it?，后面各段解释松树怎样过冬并保持绿色。",
+     "evidence": "",
+     "optWhy": [
+      "正确。原文 How do they do it? 和针叶、蜡、休息的解释 = 选项 how pine trees live through the winter。",
+      "文中没有教人种树，无中生有。",
+      "第6段只顺便提到在松林里散步的人，以偏概全。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "以偏概全"
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "第1段最后的问题就是全文的主题。"
+      },
+      {
+       "h": "看全文",
+       "t": "各段都在讲松树过冬的办法。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Relative clauses: who / which / that",
+    "rule": "A relative clause tells us which person or thing we mean. Use who for people and which for things. That is OK for both. Don't add he, she, it or they after who, which or that.",
+    "table": [
+     [
+      "who (people)",
+      "people who walk in pine forests"
+     ],
+     [
+      "which (things)",
+      "a tree which has big, thin leaves"
+     ],
+     [
+      "that (things)",
+      "trees that stay green all year"
+     ],
+     [
+      "that (people)",
+      "the girl that lives next door"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Trees that stay green all year are called evergreens.",
+      "mark": "that stay green all year"
+     },
+     {
+      "para": 2,
+      "text": "So a tree which has big, thin leaves can get too dry.",
+      "mark": "which has big, thin leaves"
+     },
+     {
+      "para": 6,
+      "text": "People who walk in pine forests often see old brown needles on the ground.",
+      "mark": "who walk in pine forests"
+     },
+     {
+      "para": 7,
+      "text": "The larch is a tree that has needles too, but it isn't an evergreen.",
+      "mark": "that has needles too"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "A gardener is a person ___ looks after plants.",
+      "opts": [
+       "which",
+       "who",
+       "who he"
+      ],
+      "a": 1,
+      "why": "A gardener is a person, so we use who. Don't add he."
+     },
+     {
+      "type": "mc",
+      "q": "We saw a bird ___ long red legs.",
+      "opts": [
+       "which it has",
+       "who has",
+       "which has"
+      ],
+      "a": 2,
+      "why": "A bird is an animal, so we use which. Don't add it."
+     },
+     {
+      "type": "fill",
+      "q": "The boy ___ sits next to me knows the names of all the trees.",
+      "hint": "(person)",
+      "a": "who / that",
+      "why": "For a person, use who or that."
+     },
+     {
+      "type": "fill",
+      "q": "I want to visit the park ___ has the oldest tree in our city.",
+      "hint": "(thing)",
+      "a": "which / that",
+      "why": "For a thing, use which or that."
+     },
+     {
+      "type": "fill",
+      "q": "The students who ___ in the garden club meet on Fridays.",
+      "hint": "(be)",
+      "a": "are",
+      "why": "Students is plural, so the verb after who is are."
+     },
+     {
+      "type": "fill",
+      "q": "She's got a plant that ___ water only once a month.",
+      "hint": "(need)",
+      "a": "needs",
+      "why": "A plant = it, so the verb after that needs -s."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261223-1-k1",
+     "tag": "Name",
+     "fact": "Trees that stay green all year are called evergreens.",
+     "q": "What is an evergreen?",
+     "opts": [
+      "a tree that is green all year",
+      "a tree that has no roots",
+      "a tree that grows only in parks"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261223-1-k2",
+     "tag": "Winter problem",
+     "fact": "When the ground freezes, roots can't get much water.",
+     "q": "Why can't roots get much water in a very cold winter?",
+     "opts": [
+      "The tree is asleep.",
+      "The ground is frozen.",
+      "The needles are in the way."
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261223-1-k3",
+     "tag": "Needles",
+     "fact": "Pine needles are small and have wax, so they lose little water.",
+     "q": "What helps a pine needle to keep its water?",
+     "opts": [
+      "its yellow colour",
+      "its big size",
+      "its coat of wax"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261223-1-k4",
+     "tag": "New needles",
+     "fact": "Old needles fall, but new ones grow every year.",
+     "q": "Why does a pine tree always look green?",
+     "opts": [
+      "Its needles live for ever.",
+      "New needles grow every year.",
+      "People paint it."
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261223-1-k5",
+     "tag": "Larch",
+     "fact": "The larch has needles, but it loses them in autumn.",
+     "q": "What happens to a larch in autumn?",
+     "opts": [
+      "Its needles fall off.",
+      "It grows new needles.",
+      "It dies."
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Pine trees",
+    "question": "How do pine trees stay green in winter?",
+    "branches": [
+     {
+      "title": "Problem",
+      "paras": "1–2",
+      "blanks": [
+       "the ground freezes",
+       "not much water"
+      ],
+      "kps": [
+       "k20261223-1-k1",
+       "k20261223-1-k2"
+      ]
+     },
+     {
+      "title": "Needles",
+      "paras": "3–4",
+      "blanks": [
+       "long and thin",
+       "a coat of wax"
+      ],
+      "kps": [
+       "k20261223-1-k3"
+      ]
+     },
+     {
+      "title": "All year",
+      "paras": "5–6",
+      "blanks": [
+       "rest in winter",
+       "new needles every year"
+      ],
+      "kps": [
+       "k20261223-1-k4"
+      ]
+     },
+     {
+      "title": "Surprise",
+      "paras": "7",
+      "blanks": [
+       "larch needles fall"
+      ],
+      "kps": [
+       "k20261223-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "big, thin needles",
+     "birds eat the wax"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the article.",
+    "model": "Winter is hard for trees because they can't get much water. Pine trees have small needles with wax, so they lose little water and stay green.",
+    "options": [
+     {
+      "t": "In cold winters, trees can't get much water from the ground.",
+      "ok": true,
+      "why": "This is the problem that trees have.",
+      "type": "main",
+      "para": 2,
+      "evidence": "Roots can't get much water from ground that is as hard as stone."
+     },
+     {
+      "t": "Pine needles live for ever.",
+      "ok": false,
+      "why": "Wrong: they fall after two or more years.",
+      "type": "contra",
+      "para": 6,
+      "evidence": "Most of them live for two or more years, and then they fall."
+     },
+     {
+      "t": "Small needles with wax help pine trees to keep their water.",
+      "ok": true,
+      "why": "This is the pine tree's answer to the problem.",
+      "type": "main",
+      "para": 4,
+      "evidence": "A needle is very small, so it doesn't lose much water."
+     },
+     {
+      "t": "Animals sleep under pine trees in winter.",
+      "ok": false,
+      "why": "The article never says this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "You can see brown needles on the forest floor.",
+      "ok": false,
+      "why": "True, but it is only a small example.",
+      "type": "detail",
+      "para": 6,
+      "evidence": "People who walk in pine forests often see old brown needles on the ground."
+     },
+     {
+      "t": "Pine trees always look green because new needles grow every year.",
+      "ok": true,
+      "why": "This explains why we never see an empty pine tree.",
+      "type": "main",
+      "para": 6,
+      "evidence": "New needles grow every year, so the tree always looks green."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Do you like going to parks or forests in winter? What can you see there?",
+    "hint": "I like … because … / In winter, I can see …",
+    "sec": 35
+   },
+   "write": {
+    "p": "You saw a beautiful tree today. Write a message to your friend about it. Write 25 words or more.",
+    "steps": [
+     "Say where the tree is.",
+     "Describe the tree.",
+     "Say why you like it."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · male"
+  },
+  {
+   "id": "k20261223-2",
+   "topic": "Shopping",
+   "genre": "Notices & messages",
+   "title": "The Last Shopping Day",
+   "dek": "Ella has two hours, twenty pounds and four people to buy for. Can she do it?",
+   "sources": [],
+   "paras": [
+    "It's the last Saturday before the winter holiday. Ella Novak (13) is at Hillside Shopping Centre with her brother Max and her friend Priya. Everyone is looking for presents, and everything is very busy. Here are some of the notices and messages from their afternoon.",
+    "PAGE ONE BOOKSHOP. Today only! If you buy two books, you will get a third book free. The free book will be the cheapest one. We close at 6 pm. Sorry, you can't use this offer online.",
+    "Hi Ella! I'm in the bookshop with Max. I've found a great cookbook for your dad, and Max wants a comic. If you come now, we'll choose the free book together. But hurry! There's a long queue. Priya",
+    "SUNNY'S GIFTS. If you aren't happy with your present, we will change it for you. Please bring it back before 10 January. Don't forget your receipt! If you don't have a receipt, we won't be able to help.",
+    "Ella, it's Mum. I'll meet you at the main entrance at 5.30. If it's still snowing, I'll wait in the car park under the building. Please check your phone before you leave. And don't let Max buy any more sweets!",
+    "CAR PARK NOTICE. The first two hours are free. If you stay longer, you will pay £2 for every hour. Pay at the machine before you go back to your car. The car park closes at 9 pm.",
+    "Mum, we're on the second floor. We've got a book for Dad, a scarf for Grandma and a mug for Uncle Pete. I've still got £3! Look outside: it's snowing hard, so we'll see you downstairs. There's one more present in my bag, but it's a secret. If you ask Max, he won't tell you. I gave him some sweets! Love, Ella"
+   ],
+   "words": [
+    {
+     "w": "offer",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈɒf.ə/",
+     "syl": [
+      "of",
+      "fer"
+     ],
+     "def": "a special low price for a short time",
+     "ex": "The shop has a good offer on trainers."
+    },
+    {
+     "w": "cookbook",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkʊk.bʊk/",
+     "syl": [
+      "cook",
+      "book"
+     ],
+     "def": "a book that tells you how to make food",
+     "ex": "I found this soup in an old cookbook."
+    },
+    {
+     "w": "hurry",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈhʌr.i/",
+     "syl": [
+      "hur",
+      "ry"
+     ],
+     "def": "to do something quickly",
+     "ex": "We must hurry, or we'll miss the bus."
+    },
+    {
+     "w": "queue",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/kjuː/",
+     "syl": [
+      "queue"
+     ],
+     "def": "a line of people who are waiting",
+     "ex": "There was a long queue for ice cream."
+    },
+    {
+     "w": "gift",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ɡɪft/",
+     "syl": [
+      "gift"
+     ],
+     "def": "a present",
+     "ex": "This watch was a gift from my aunt."
+    },
+    {
+     "w": "receipt",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/rɪˈsiːt/",
+     "syl": [
+      "re",
+      "ceipt"
+     ],
+     "def": "a piece of paper that shows what you paid",
+     "ex": "Keep the receipt in your wallet."
+    },
+    {
+     "w": "entrance",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈen.trəns/",
+     "syl": [
+      "en",
+      "trance"
+     ],
+     "def": "the door or gate where you go in",
+     "ex": "Let's meet at the entrance of the zoo."
+    },
+    {
+     "w": "machine",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/məˈʃiːn/",
+     "syl": [
+      "ma",
+      "chine"
+     ],
+     "def": "a thing with parts that does a job",
+     "ex": "The drinks machine is next to the lift."
+    },
+    {
+     "w": "mug",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/mʌɡ/",
+     "syl": [
+      "mug"
+     ],
+     "def": "a big cup for hot drinks",
+     "ex": "He drinks tea from a blue mug."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Everyone is looking for presents, and everything is very busy.",
+     "kind": "Main idea",
+     "note": "This tells us what the messages are about."
+    },
+    {
+     "para": 2,
+     "text": "If you buy two books, you will get a third book free.",
+     "kind": "Grammar to notice",
+     "note": "If + present, then will: the result."
+    },
+    {
+     "para": 4,
+     "text": "If you don't have a receipt, we won't be able to help.",
+     "kind": "Cause → effect",
+     "note": "No receipt means no help from the shop."
+    },
+    {
+     "para": 7,
+     "text": "If you ask Max, he won't tell you.",
+     "kind": "Key details",
+     "note": "Max is keeping Ella's secret."
+    }
+   ],
+   "questions": [
+    {
+     "type": "What does the message say?",
+     "para": 2,
+     "q": "What does the bookshop notice say?",
+     "opts": [
+      "You can choose any book for free.",
+      "You can use the offer only today.",
+      "You can get the offer on the website."
+     ],
+     "a": 1,
+     "why": "第2段原文：Today only!，说明优惠只有今天有。",
+     "evidence": "Today only!",
+     "optWhy": [
+      "原文说 The free book will be the cheapest one，不能随便选，与原文相反。",
+      "正确。原文 Today only! = 选项 only today。",
+      "原文说 you can't use this offer online，与原文相反。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "看标题",
+       "t": "BOOKSHOP 通知，开头就是 Today only!"
+      },
+      {
+       "h": "排除",
+       "t": "cheapest one 排除 A，can't … online 排除 C。"
+      }
+     ],
+     "marks": [
+      "you can't use this offer online"
+     ]
+    },
+    {
+     "type": "What does the message say?",
+     "para": 3,
+     "q": "Why does Priya write to Ella?",
+     "opts": [
+      "to ask her to come to the bookshop",
+      "to ask her for some money",
+      "to tell her the shop is closed"
+     ],
+     "a": 0,
+     "why": "第3段原文：If you come now, we'll choose the free book together，Priya 想让 Ella 快来书店。",
+     "evidence": "If you come now, we'll choose the free book together.",
+     "optWhy": [
+      "正确。原文 I'm in the bookshop … If you come now = 选项 ask her to come to the bookshop。",
+      "文中没有提到要钱，无中生有。",
+      "书店里还有 a long queue，6 点才关门，与原文相反。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "找地点",
+       "t": "I'm in the bookshop with Max。"
+      },
+      {
+       "h": "找目的",
+       "t": "If you come now 和 But hurry! 都在催她过来。"
+      }
+     ],
+     "marks": [
+      "I'm in the bookshop with Max."
+     ]
+    },
+    {
+     "type": "What does the message say?",
+     "para": 4,
+     "q": "What must you have if you want to change a present at Sunny's Gifts?",
+     "opts": [
+      "a new present",
+      "a bag from the shop",
+      "the receipt"
+     ],
+     "a": 2,
+     "why": "第4段原文：If you don't have a receipt, we won't be able to help，没有小票就不能换。",
+     "evidence": "If you don't have a receipt, we won't be able to help.",
+     "optWhy": [
+      "店里会给你换新的，不用自己带新礼物，细节偷换。",
+      "原文没有提到店里的袋子，无中生有。",
+      "正确。原文 Don't forget your receipt! = 选项 the receipt。"
+     ],
+     "traps": [
+      "细节偷换",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "change a present → we will change it for you。"
+      },
+      {
+       "h": "看条件",
+       "t": "If you don't have a receipt … 就是必须带的东西。"
+      }
+     ],
+     "marks": [
+      "Don't forget your receipt!"
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 7,
+     "q": "In 'we'll see you downstairs', where will they meet Mum?",
+     "opts": [
+      "at the main entrance",
+      "in the car park",
+      "in the bookshop"
+     ],
+     "a": 1,
+     "why": "第5段妈妈说 If it's still snowing 就在楼下停车场等，第7段说 it's snowing hard，所以在停车场见。",
+     "evidence": "Look outside: it's snowing hard, so we'll see you downstairs.",
+     "optWhy": [
+      "妈妈说正门是不下雪时的地点，现在正下大雪，细节偷换。",
+      "正确。原文 it's snowing hard + 第5段 car park under the building = 选项 in the car park。",
+      "bookshop 是第3段 Priya 和 Max 待的地方，指代错误。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "找条件",
+       "t": "第5段：If it's still snowing → car park。"
+      },
+      {
+       "h": "看天气",
+       "t": "第7段：it's snowing hard，条件成立。"
+      },
+      {
+       "h": "代回验证",
+       "t": "car park under the building = downstairs。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "If you stay in the car park for one hour, you will pay £2.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第6段原文：The first two hours are free，停一小时不用付钱。",
+     "evidence": "The first two hours are free.",
+     "optWhy": [
+      "£2 是两小时以后每小时的价格，停一小时免费，与原文相反。",
+      "正确。原文 The first two hours are free ≠ 题干 one hour … pay £2 → Wrong。",
+      "原文明确写了前两小时的价格，不是没提到。"
+     ],
+     "traps": [
+      "数字偷换",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "car park、£2 → 第6段。"
+      },
+      {
+       "h": "小心干扰",
+       "t": "£2 前面有条件：If you stay longer。"
+      }
+     ],
+     "marks": [
+      "If you stay longer, you will pay £2 for every hour."
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 7,
+     "q": "Why won't Max tell Mum about the secret present?",
+     "opts": [
+      "He hasn't seen it.",
+      "He has forgotten about it.",
+      "Ella gave him some sweets."
+     ],
+     "a": 2,
+     "why": "第7段原文：he won't tell you. I gave him some sweets!，Ella 用糖果让他保密。",
+     "evidence": "I gave him some sweets!",
+     "optWhy": [
+      "he won't tell you 说明他知道，只是不说，与原文相反。",
+      "原文没说他忘记了，无中生有。",
+      "正确。原文 I gave him some sweets! = 选项 Ella gave him some sweets。"
+     ],
+     "traps": [
+      "与原文相反",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "secret、Max → 第7段最后。"
+      },
+      {
+       "h": "往后找",
+       "t": "he won't tell you 后面一句就是原因。"
+      }
+     ],
+     "marks": [
+      "he won't tell you"
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "First conditional: if + present, will",
+    "rule": "Use if + present simple for something that can happen. Use will or won't + verb for the result. Don't use will in the if part. The if part can come first or second.",
+    "table": [
+     [
+      "if + present",
+      "If you come now, …"
+     ],
+     [
+      "will + verb",
+      "… we'll choose the free book."
+     ],
+     [
+      "if + negative",
+      "If you don't have a receipt, …"
+     ],
+     [
+      "won't + verb",
+      "… we won't be able to help."
+     ],
+     [
+      "result first",
+      "You will pay £2 if you stay longer."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "If you buy two books, you will get a third book free.",
+      "mark": "If you buy"
+     },
+     {
+      "para": 3,
+      "text": "If you come now, we'll choose the free book together.",
+      "mark": "we'll choose"
+     },
+     {
+      "para": 4,
+      "text": "If you don't have a receipt, we won't be able to help.",
+      "mark": "won't be able to"
+     },
+     {
+      "para": 5,
+      "text": "If it's still snowing, I'll wait in the car park under the building.",
+      "mark": "If it's still snowing"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "If the shoes ___ too small, I'll take them back to the shop.",
+      "opts": [
+       "are",
+       "will be",
+       "were"
+      ],
+      "a": 0,
+      "why": "After if we use the present simple, not will."
+     },
+     {
+      "type": "mc",
+      "q": "You ___ find a seat in the café if you go at one o'clock.",
+      "opts": [
+       "don't",
+       "didn't",
+       "won't"
+      ],
+      "a": 2,
+      "why": "The result part needs will or won't."
+     },
+     {
+      "type": "fill",
+      "q": "If Ben ___ all his money today, he won't have any for the cinema.",
+      "hint": "(spend)",
+      "a": "spends",
+      "why": "If + present simple: Ben spends."
+     },
+     {
+      "type": "fill",
+      "q": "If you buy that jacket online, it ___ only £15.",
+      "hint": "(cost)",
+      "a": "will cost / 'll cost",
+      "why": "The result part needs will + verb."
+     },
+     {
+      "type": "fill",
+      "q": "If the shop ___ my size, I'll try the one next door.",
+      "hint": "(not have)",
+      "a": "doesn't have / does not have",
+      "why": "Negative present simple with it: doesn't have."
+     },
+     {
+      "type": "fill",
+      "q": "Mum will be angry if we ___ late again.",
+      "hint": "(be)",
+      "a": "are / 're",
+      "why": "The if part is second, but it is still present simple."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261223-2-k1",
+     "tag": "Books",
+     "fact": "If you buy two books, the third one is free.",
+     "q": "How can you get a free book?",
+     "opts": [
+      "Buy two books.",
+      "Buy a comic online.",
+      "Come after 6 pm."
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261223-2-k2",
+     "tag": "Receipt",
+     "fact": "The gift shop changes presents only if you have a receipt.",
+     "q": "What do you need to change a present?",
+     "opts": [
+      "a phone",
+      "a photo",
+      "a receipt"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261223-2-k3",
+     "tag": "Mum's plan",
+     "fact": "If it is snowing, Mum will wait in the car park.",
+     "q": "Where will Mum wait if it is snowing?",
+     "opts": [
+      "at the main entrance",
+      "in the car park",
+      "on the second floor"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261223-2-k4",
+     "tag": "Parking",
+     "fact": "The car park is free for the first two hours.",
+     "q": "How long is the car park free?",
+     "opts": [
+      "one hour",
+      "two hours",
+      "all day"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261223-2-k5",
+     "tag": "Secret",
+     "fact": "Ella has a secret present in her bag, and Max won't tell Mum.",
+     "q": "Who knows about the secret present?",
+     "opts": [
+      "Max",
+      "Grandma",
+      "Uncle Pete"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Shopping day",
+    "question": "What happens on Ella's shopping day?",
+    "branches": [
+     {
+      "title": "Bookshop",
+      "paras": "2–3",
+      "blanks": [
+       "third book free",
+       "a long queue"
+      ],
+      "kps": [
+       "k20261223-2-k1"
+      ]
+     },
+     {
+      "title": "Gift shop",
+      "paras": "4",
+      "blanks": [
+       "bring your receipt"
+      ],
+      "kps": [
+       "k20261223-2-k2"
+      ]
+     },
+     {
+      "title": "Going home",
+      "paras": "5–6",
+      "blanks": [
+       "the main entrance",
+       "two hours free"
+      ],
+      "kps": [
+       "k20261223-2-k3",
+       "k20261223-2-k4"
+      ]
+     },
+     {
+      "title": "Presents",
+      "paras": "7",
+      "blanks": [
+       "a scarf for Grandma",
+       "a secret present"
+      ],
+      "kps": [
+       "k20261223-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "a free scarf",
+     "lost her phone"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the notices and messages.",
+    "model": "Ella and Max are buying presents because the holiday is near. It is snowing, so they will meet Mum in the car park.",
+    "options": [
+     {
+      "t": "Ella is shopping for presents with her brother and her friend.",
+      "ok": true,
+      "why": "This tells us who, where and why.",
+      "type": "main",
+      "para": 1,
+      "evidence": "Ella Novak (13) is at Hillside Shopping Centre with her brother Max and her friend Priya."
+     },
+     {
+      "t": "The shops have special offers and rules that shoppers need to read.",
+      "ok": true,
+      "why": "The notices tell people what they can and can't do.",
+      "type": "main",
+      "para": 2,
+      "evidence": "If you buy two books, you will get a third book free."
+     },
+     {
+      "t": "The car park closes at 9 pm.",
+      "ok": false,
+      "why": "True, but it is only one small fact.",
+      "type": "detail",
+      "para": 6,
+      "evidence": "The car park closes at 9 pm."
+     },
+     {
+      "t": "Ella has no money left after shopping.",
+      "ok": false,
+      "why": "Wrong: she still has £3.",
+      "type": "contra",
+      "para": 7,
+      "evidence": "I've still got £3!"
+     },
+     {
+      "t": "Ella gets the presents and will meet Mum downstairs.",
+      "ok": true,
+      "why": "This is how the afternoon ends.",
+      "type": "main",
+      "para": 7,
+      "evidence": "Look outside: it's snowing hard, so we'll see you downstairs."
+     },
+     {
+      "t": "Priya buys a dress for a party.",
+      "ok": false,
+      "why": "The messages never say this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     }
+    ]
+   },
+   "speak": {
+    "p": "Do you like shopping for presents? Who is the most difficult person to buy for? Why?",
+    "hint": "I like / don't like … because … / It's difficult to buy for … because …",
+    "sec": 40
+   },
+   "write": {
+    "p": "You are at a shopping centre. Write a message to your friend and ask them to come. Write 25 words or more.",
+    "steps": [
+     "Say where you are.",
+     "Tell your friend about a special offer.",
+     "Say what you will do if your friend comes."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · female"
+  },
+  {
+   "id": "k20261223-3",
+   "topic": "Transport",
+   "genre": "Three people",
+   "title": "How We Travel to School",
+   "dek": "A boat, a bike and a very early bus: three teenagers tell us about their mornings.",
+   "sources": [],
+   "paras": [
+    "Is your journey to school long or short, boring or fun? We asked three teenagers from different places. One of them starts the day on the water!",
+    "LARS (14). I live on a small island, and there's no school here. Every morning, I take a boat across the water. It takes twenty-five minutes. I love watching the birds, and sometimes I see seals! My friends and I enjoy playing cards on the way.",
+    "But the sea isn't always friendly. When the wind is too strong, the boat can't leave. Then I have to study at home on my computer. People think I'm lucky, but I hate missing school. One day, I'd like to be the captain of a big ship.",
+    "MEI (13). I started cycling to school in September. Before that, my dad drove me, but we were always in traffic. Now my journey takes only ten minutes! I don't mind cycling in the cold because I wear thick gloves. I always wear a helmet, and I've got lights on my bike too.",
+    "The worst thing is rain. Last week, I forgot to bring my raincoat, and I sat in wet socks all morning! I want to save some money and buy better boots. My little brother hopes to cycle with me next year. He needs to practise first!",
+    "DIEGO (15). My village is a long way from town, so I get up at half past five. The school bus comes at 6.15, and it's still dark. The journey takes an hour and ten minutes. At first, I hated sitting there for so long.",
+    "Then I decided to use the time. Now I listen to English podcasts. My English is much better, and my teacher is very pleased! On the way home, I just want to sleep. My friend Rosa promised to wake me at my stop. Last month, she fell asleep too, and we had to phone my mum!"
+   ],
+   "words": [
+    {
+     "w": "journey",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈdʒɜː.ni/",
+     "syl": [
+      "jour",
+      "ney"
+     ],
+     "def": "when you travel from one place to another",
+     "ex": "The journey to my aunt's house takes three hours."
+    },
+    {
+     "w": "island",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈaɪ.lənd/",
+     "syl": [
+      "is",
+      "land"
+     ],
+     "def": "land with water all around it",
+     "ex": "We went to a sunny island last summer."
+    },
+    {
+     "w": "seal",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/siːl/",
+     "syl": [
+      "seal"
+     ],
+     "def": "a sea animal that eats fish and swims well",
+     "ex": "A seal is sleeping on the rocks."
+    },
+    {
+     "w": "captain",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkæp.tɪn/",
+     "syl": [
+      "cap",
+      "tain"
+     ],
+     "def": "the person who is the boss of a ship",
+     "ex": "The captain told us about the storm."
+    },
+    {
+     "w": "traffic",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈtræf.ɪk/",
+     "syl": [
+      "traf",
+      "fic"
+     ],
+     "def": "all the cars and buses on the road",
+     "ex": "There is a lot of traffic at eight o'clock."
+    },
+    {
+     "w": "helmet",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈhel.mət/",
+     "syl": [
+      "hel",
+      "met"
+     ],
+     "def": "a hard hat that keeps your head safe",
+     "ex": "Put on your helmet before you ride."
+    },
+    {
+     "w": "raincoat",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈreɪŋ.kəʊt/",
+     "syl": [
+      "rain",
+      "coat"
+     ],
+     "def": "a coat that keeps you dry in the rain",
+     "ex": "My yellow raincoat is in the car."
+    },
+    {
+     "w": "podcast",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpɒd.kɑːst/",
+     "syl": [
+      "pod",
+      "cast"
+     ],
+     "def": "a radio show that you can listen to online",
+     "ex": "This podcast is about space."
+    },
+    {
+     "w": "promise",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈprɒm.ɪs/",
+     "syl": [
+      "prom",
+      "ise"
+     ],
+     "def": "to say that you will really do something",
+     "ex": "I promise to call you tonight."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 3,
+     "text": "When the wind is too strong, the boat can't leave.",
+     "kind": "Cause → effect",
+     "note": "Strong wind means no boat and no school."
+    },
+    {
+     "para": 4,
+     "text": "Now my journey takes only ten minutes!",
+     "kind": "Key details",
+     "note": "The bike is quicker than the car."
+    },
+    {
+     "para": 5,
+     "text": "I want to save some money and buy better boots.",
+     "kind": "Grammar to notice",
+     "note": "Want is followed by to + verb."
+    },
+    {
+     "para": 7,
+     "text": "Then I decided to use the time.",
+     "kind": "Main idea",
+     "note": "Diego changed a boring journey into a useful one."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Feelings",
+     "para": 3,
+     "q": "How does Lars feel when he can't go to school?",
+     "opts": [
+      "lucky",
+      "unhappy",
+      "excited"
+     ],
+     "a": 1,
+     "why": "第3段原文：I hate missing school，他不喜欢缺课。",
+     "evidence": "People think I'm lucky, but I hate missing school.",
+     "optWhy": [
+      "lucky 是别人的看法 People think I'm lucky，不是他的感受，细节偷换。",
+      "正确。原文 I hate missing school = 选项 unhappy。",
+      "原文说他 hate，没有兴奋，与原文相反。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "can't go to school → 第3段 missing school。"
+      },
+      {
+       "h": "看转折",
+       "t": "but 后面才是 Lars 自己的感受。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "Why is Mei's journey better now?",
+     "opts": [
+      "It is much quicker.",
+      "Her dad drives her.",
+      "She has a new car."
+     ],
+     "a": 0,
+     "why": "第4段原文：以前 always in traffic，现在 only ten minutes，快多了。",
+     "evidence": "Now my journey takes only ten minutes!",
+     "optWhy": [
+      "正确。原文 always in traffic → only ten minutes = 选项 much quicker。",
+      "爸爸开车是以前的事 Before that, my dad drove me，细节偷换。",
+      "她现在骑车上学，文中没提新车，无中生有。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "Now 后面说的是现在的情况。"
+      },
+      {
+       "h": "前后对比",
+       "t": "以前堵车，现在只要10分钟。"
+      }
+     ],
+     "marks": [
+      "we were always in traffic"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Mei's brother cycles to school with her now.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "why": "第5段原文：My little brother hopes to cycle with me next year，说的是明年，不是现在。",
+     "evidence": "My little brother hopes to cycle with me next year.",
+     "optWhy": [
+      "hopes to … next year 是希望明年，现在还没有，与原文相反。",
+      "正确。原文 hopes to cycle with me next year ≠ 题干 now → Wrong。",
+      "原文说清楚了时间是 next year，不是没提到。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "brother → 第5段。"
+      },
+      {
+       "h": "看时间",
+       "t": "next year 不等于 now。"
+      }
+     ],
+     "marks": [
+      "He needs to practise first!"
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 6,
+     "q": "Diego's school bus is always full.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "why": "第6段只说了校车的时间和路程，没说车上人多不多。",
+     "evidence": "The school bus comes at 6.15, and it's still dark.",
+     "optWhy": [
+      "文中没说车上坐满了人，不能选 Right。",
+      "文中也没说车上很空，没有相反的信息，所以不是 Wrong。",
+      "正确。原文只有 comes at 6.15 和 an hour and ten minutes，没提 full → Doesn't say。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "school bus → 第6段。"
+      },
+      {
+       "h": "分清 Wrong 和 Doesn't say",
+       "t": "只讲时间，没讲人数，就是 Doesn't say。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 7,
+     "q": "In 'she fell asleep too', who is 'she'?",
+     "opts": [
+      "Diego's mum",
+      "Diego's teacher",
+      "Rosa"
+     ],
+     "a": 2,
+     "why": "第7段前一句说 My friend Rosa promised to wake me，she 就是 Rosa。",
+     "evidence": "My friend Rosa promised to wake me at my stop.",
+     "optWhy": [
+      "mum 在这句话的后面才出现，是接电话的人，指代错误。",
+      "teacher 在讲英语进步时出现，不在回家的车上，指代错误。",
+      "正确。前一句的 My friend Rosa = 选项 Rosa。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句的女生是 My friend Rosa。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Rosa fell asleep too，所以没人叫醒 Diego。"
+      }
+     ],
+     "marks": [
+      "she fell asleep too"
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "Which sentence is true about all three teenagers?",
+     "opts": [
+      "Their journeys have good and bad sides.",
+      "They travel to school with their parents.",
+      "They want to move closer to school."
+     ],
+     "a": 0,
+     "why": "Lars 怕大风，Mei 怕下雨，Diego 路太远，但每个人也都说了路上的好处。",
+     "evidence": "",
+     "optWhy": [
+      "正确。Lars 的 love watching the birds 和 hate missing school、Mei 的 only ten minutes 和 The worst thing is rain，都是有好有坏。",
+      "他们坐船、骑车、坐校车，都不是和父母一起，与原文相反。",
+      "文中没人说想搬家，无中生有。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看关键词",
+       "t": "题目问 all three，每个人都要符合。"
+      },
+      {
+       "h": "逐个核对",
+       "t": "三个人都讲了优点，也讲了麻烦。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Verb + -ing or to + verb",
+    "rule": "After enjoy, love, hate and don't mind, we often use verb + -ing. After want, would like, hope, need, decide and promise, we use to + verb. Learn each verb with its pattern.",
+    "table": [
+     [
+      "enjoy / love + -ing",
+      "I love watching the birds."
+     ],
+     [
+      "hate / don't mind + -ing",
+      "I don't mind cycling in the cold."
+     ],
+     [
+      "want / would like + to",
+      "I'd like to be a captain."
+     ],
+     [
+      "hope / need + to",
+      "He needs to practise."
+     ],
+     [
+      "decide / promise + to",
+      "I decided to use the time."
+     ],
+     [
+      "forget + to",
+      "I forgot to bring my raincoat."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "My friends and I enjoy playing cards on the way.",
+      "mark": "enjoy playing"
+     },
+     {
+      "para": 4,
+      "text": "I don't mind cycling in the cold because I wear thick gloves.",
+      "mark": "don't mind cycling"
+     },
+     {
+      "para": 5,
+      "text": "My little brother hopes to cycle with me next year.",
+      "mark": "hopes to cycle"
+     },
+     {
+      "para": 7,
+      "text": "Then I decided to use the time.",
+      "mark": "decided to use"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "My grandparents enjoy ___ by train.",
+      "opts": [
+       "travel",
+       "travelling",
+       "to travel"
+      ],
+      "a": 1,
+      "why": "Enjoy + -ing: enjoy travelling."
+     },
+     {
+      "type": "mc",
+      "q": "We decided ___ to the museum because the bus was full.",
+      "opts": [
+       "to walk",
+       "walking",
+       "walk"
+      ],
+      "a": 0,
+      "why": "Decide + to + verb: decided to walk."
+     },
+     {
+      "type": "fill",
+      "q": "Do you mind ___ next to the window?",
+      "hint": "(sit)",
+      "a": "sitting",
+      "why": "Mind + -ing: mind sitting."
+     },
+     {
+      "type": "fill",
+      "q": "Anna promised ___ me a photo of the boat.",
+      "hint": "(send)",
+      "a": "to send",
+      "why": "Promise + to + verb: promised to send."
+     },
+     {
+      "type": "fill",
+      "q": "If the bus is late, I'll need ___ my teacher.",
+      "hint": "(call)",
+      "a": "to call",
+      "why": "Need + to + verb. This is also a first conditional sentence."
+     },
+     {
+      "type": "fill",
+      "q": "I have a friend who hates ___ for the bus.",
+      "hint": "(wait)",
+      "a": "waiting",
+      "why": "We often use -ing after hate: hates waiting."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261223-3-k1",
+     "tag": "Lars",
+     "fact": "Lars goes to school by boat, but it can't leave in strong wind.",
+     "q": "What stops Lars's boat?",
+     "opts": [
+      "strong wind",
+      "the birds",
+      "traffic"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261223-3-k2",
+     "tag": "Mei",
+     "fact": "Mei started cycling in September, and her journey takes ten minutes.",
+     "q": "How does Mei go to school now?",
+     "opts": [
+      "by car",
+      "by bike",
+      "by boat"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261223-3-k3",
+     "tag": "Rain",
+     "fact": "Mei sat in wet socks because she forgot her raincoat.",
+     "q": "What did Mei forget last week?",
+     "opts": [
+      "her lights",
+      "her helmet",
+      "her raincoat"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261223-3-k4",
+     "tag": "Diego",
+     "fact": "Diego listens to English podcasts on his long bus journey.",
+     "q": "How does Diego use his time on the bus?",
+     "opts": [
+      "He plays cards.",
+      "He listens to podcasts.",
+      "He does his maths homework."
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "To school",
+    "question": "How do three teenagers travel to school?",
+    "branches": [
+     {
+      "title": "Lars",
+      "paras": "2–3",
+      "blanks": [
+       "a boat trip",
+       "birds and seals"
+      ],
+      "kps": [
+       "k20261223-3-k1"
+      ]
+     },
+     {
+      "title": "Mei",
+      "paras": "4–5",
+      "blanks": [
+       "cycles ten minutes",
+       "wet socks"
+      ],
+      "kps": [
+       "k20261223-3-k2",
+       "k20261223-3-k3"
+      ]
+     },
+     {
+      "title": "Diego: morning",
+      "paras": "6",
+      "blanks": [
+       "an early bus"
+      ],
+      "kps": [
+       "k20261223-3-k4"
+      ]
+     },
+     {
+      "title": "Diego: change",
+      "paras": "7",
+      "blanks": [
+       "English podcasts",
+       "asleep on the bus"
+      ],
+      "kps": [
+       "k20261223-3-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "a train ticket",
+     "walks to school"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the three sentences that tell the main ideas of the three texts.",
+    "model": "Lars takes a boat, Mei cycles and Diego takes a bus. Their journeys are sometimes hard, but they all find something good in them.",
+    "options": [
+     {
+      "t": "Mei wears thick gloves on her bike.",
+      "ok": false,
+      "why": "True, but it is only a small detail.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "I don't mind cycling in the cold because I wear thick gloves."
+     },
+     {
+      "t": "Lars likes his boat trip, but strong wind sometimes stops it.",
+      "ok": true,
+      "why": "This tells us the good and bad sides for Lars.",
+      "type": "main",
+      "para": 3,
+      "evidence": "When the wind is too strong, the boat can't leave."
+     },
+     {
+      "t": "Diego's bus journey takes only ten minutes.",
+      "ok": false,
+      "why": "Wrong: it takes an hour and ten minutes.",
+      "type": "contra",
+      "para": 6,
+      "evidence": "The journey takes an hour and ten minutes."
+     },
+     {
+      "t": "Mei's bike is quicker than the car, but rain is a problem.",
+      "ok": true,
+      "why": "This tells us the good and bad sides for Mei.",
+      "type": "main",
+      "para": 4,
+      "evidence": "Now my journey takes only ten minutes!"
+     },
+     {
+      "t": "The three teenagers met on a school trip.",
+      "ok": false,
+      "why": "The texts never say this.",
+      "type": "not",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Diego has a long journey, so he uses the time to learn English.",
+      "ok": true,
+      "why": "This is how Diego solved his problem.",
+      "type": "main",
+      "para": 7,
+      "evidence": "Now I listen to English podcasts."
+     }
+    ]
+   },
+   "speak": {
+    "p": "How do you go to school? What do you like and not like about your journey?",
+    "hint": "I go to school by … / I enjoy … but I don't like …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Your new classmate wants to know about your journey to school. Write an email. Write 25 words or more.",
+    "steps": [
+     "Say how you go to school.",
+     "Say how long it takes.",
+     "Say what you enjoy doing on the way."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · male"
+  }
+ ],
+ "audio": {
+  "Go for a walk in a park this week and look up. Many trees have no leaves at all. But some trees are still green, even in the snow. Trees that stay green all year are called evergreens. Pine trees are evergreens. How do they do it?": "audio/2026-12-23/a1-p1.mp3",
+  "First, think about water. Trees lose water through their leaves. In summer, that's not a problem because the roots can drink more. But in very cold places, the ground freezes in winter. Roots can't get much water from ground that is as hard as stone. So a tree which has big, thin leaves can get too dry.": "audio/2026-12-23/a1-p2.mp3",
+  "Many trees have a simple answer: they drop their leaves in autumn. Then they rest until spring. Pine trees have a different answer. They have leaves too, but their leaves are long and thin. We call them needles.": "audio/2026-12-23/a1-p3.mp3",
+  "A needle is very small, so it doesn't lose much water. It also has a coat of wax on the outside. This wax works like a raincoat, but it does the opposite job. A raincoat keeps water out, and the wax keeps water in!": "audio/2026-12-23/a1-p4.mp3",
+  "Pine trees have another trick. In winter, they rest and use very little energy. But their green needles are ready for spring. When the warm days come back, the tree can use the sunlight to make food. It doesn't have to wait for new leaves.": "audio/2026-12-23/a1-p5.mp3",
+  "Do pine needles live for ever? No! Most of them live for two or more years, and then they fall. But they don't all fall together. New needles grow every year, so the tree always looks green. People who walk in pine forests often see old brown needles on the ground.": "audio/2026-12-23/a1-p6.mp3",
+  "There is one surprise. The larch is a tree that has needles too, but it isn't an evergreen. Its needles turn yellow in autumn and fall off. So if you see a larch in winter, don't worry. It isn't dead. It's only resting!": "audio/2026-12-23/a1-p7.mp3",
+  "pine": "audio/2026-12-23/a1-w-pine.mp3",
+  "There is a tall pine behind our school.": "audio/2026-12-23/a1-ex-pine.mp3",
+  "evergreen": "audio/2026-12-23/a1-w-evergreen.mp3",
+  "An evergreen looks beautiful in the snow.": "audio/2026-12-23/a1-ex-evergreen.mp3",
+  "root": "audio/2026-12-23/a1-w-root.mp3",
+  "This plant has a very long root.": "audio/2026-12-23/a1-ex-root.mp3",
+  "freeze": "audio/2026-12-23/a1-w-freeze.mp3",
+  "Does the lake freeze in January?": "audio/2026-12-23/a1-ex-freeze.mp3",
+  "needle": "audio/2026-12-23/a1-w-needle.mp3",
+  "I found a green needle in my hair.": "audio/2026-12-23/a1-ex-needle.mp3",
+  "wax": "audio/2026-12-23/a1-w-wax.mp3",
+  "The wax on the candle is hot.": "audio/2026-12-23/a1-ex-wax.mp3",
+  "opposite": "audio/2026-12-23/a1-w-opposite.mp3",
+  "My sister and I have opposite ideas about music.": "audio/2026-12-23/a1-ex-opposite.mp3",
+  "energy": "audio/2026-12-23/a1-w-energy.mp3",
+  "I have no energy after football practice.": "audio/2026-12-23/a1-ex-energy.mp3",
+  "surprise": "audio/2026-12-23/a1-w-surprise.mp3",
+  "The cake was a lovely surprise.": "audio/2026-12-23/a1-ex-surprise.mp3",
+  "Trees that stay green all year are called evergreens.": "audio/2026-12-23/a1-ks1.mp3",
+  "A needle is very small, so it doesn't lose much water.": "audio/2026-12-23/a1-ks2.mp3",
+  "New needles grow every year, so the tree always looks green.": "audio/2026-12-23/a1-ks3.mp3",
+  "The larch is a tree that has needles too, but it isn't an evergreen.": "audio/2026-12-23/a1-ks4.mp3",
+  "So a tree which has big, thin leaves can get too dry.": "audio/2026-12-23/a1-g2.mp3",
+  "People who walk in pine forests often see old brown needles on the ground.": "audio/2026-12-23/a1-g3.mp3",
+  "It's the last Saturday before the winter holiday. Ella Novak (13) is at Hillside Shopping Centre with her brother Max and her friend Priya. Everyone is looking for presents, and everything is very busy. Here are some of the notices and messages from their afternoon.": "audio/2026-12-23/a2-p1.mp3",
+  "PAGE ONE BOOKSHOP. Today only! If you buy two books, you will get a third book free. The free book will be the cheapest one. We close at 6 pm. Sorry, you can't use this offer online.": "audio/2026-12-23/a2-p2.mp3",
+  "Hi Ella! I'm in the bookshop with Max. I've found a great cookbook for your dad, and Max wants a comic. If you come now, we'll choose the free book together. But hurry! There's a long queue. Priya": "audio/2026-12-23/a2-p3.mp3",
+  "SUNNY'S GIFTS. If you aren't happy with your present, we will change it for you. Please bring it back before 10 January. Don't forget your receipt! If you don't have a receipt, we won't be able to help.": "audio/2026-12-23/a2-p4.mp3",
+  "Ella, it's Mum. I'll meet you at the main entrance at 5.30. If it's still snowing, I'll wait in the car park under the building. Please check your phone before you leave. And don't let Max buy any more sweets!": "audio/2026-12-23/a2-p5.mp3",
+  "CAR PARK NOTICE. The first two hours are free. If you stay longer, you will pay £2 for every hour. Pay at the machine before you go back to your car. The car park closes at 9 pm.": "audio/2026-12-23/a2-p6.mp3",
+  "Mum, we're on the second floor. We've got a book for Dad, a scarf for Grandma and a mug for Uncle Pete. I've still got £3! Look outside: it's snowing hard, so we'll see you downstairs. There's one more present in my bag, but it's a secret. If you ask Max, he won't tell you. I gave him some sweets! Love, Ella": "audio/2026-12-23/a2-p7.mp3",
+  "offer": "audio/2026-12-23/a2-w-offer.mp3",
+  "The shop has a good offer on trainers.": "audio/2026-12-23/a2-ex-offer.mp3",
+  "cookbook": "audio/2026-12-23/a2-w-cookbook.mp3",
+  "I found this soup in an old cookbook.": "audio/2026-12-23/a2-ex-cookbook.mp3",
+  "hurry": "audio/2026-12-23/a2-w-hurry.mp3",
+  "We must hurry, or we'll miss the bus.": "audio/2026-12-23/a2-ex-hurry.mp3",
+  "queue": "audio/2026-12-23/a2-w-queue.mp3",
+  "There was a long queue for ice cream.": "audio/2026-12-23/a2-ex-queue.mp3",
+  "gift": "audio/2026-12-23/a2-w-gift.mp3",
+  "This watch was a gift from my aunt.": "audio/2026-12-23/a2-ex-gift.mp3",
+  "receipt": "audio/2026-12-23/a2-w-receipt.mp3",
+  "Keep the receipt in your wallet.": "audio/2026-12-23/a2-ex-receipt.mp3",
+  "entrance": "audio/2026-12-23/a2-w-entrance.mp3",
+  "Let's meet at the entrance of the zoo.": "audio/2026-12-23/a2-ex-entrance.mp3",
+  "machine": "audio/2026-12-23/a2-w-machine.mp3",
+  "The drinks machine is next to the lift.": "audio/2026-12-23/a2-ex-machine.mp3",
+  "mug": "audio/2026-12-23/a2-w-mug.mp3",
+  "He drinks tea from a blue mug.": "audio/2026-12-23/a2-ex-mug.mp3",
+  "Everyone is looking for presents, and everything is very busy.": "audio/2026-12-23/a2-ks1.mp3",
+  "If you buy two books, you will get a third book free.": "audio/2026-12-23/a2-ks2.mp3",
+  "If you don't have a receipt, we won't be able to help.": "audio/2026-12-23/a2-ks3.mp3",
+  "If you ask Max, he won't tell you.": "audio/2026-12-23/a2-ks4.mp3",
+  "If you come now, we'll choose the free book together.": "audio/2026-12-23/a2-g2.mp3",
+  "If it's still snowing, I'll wait in the car park under the building.": "audio/2026-12-23/a2-g4.mp3",
+  "Is your journey to school long or short, boring or fun? We asked three teenagers from different places. One of them starts the day on the water!": "audio/2026-12-23/a3-p1.mp3",
+  "LARS (14). I live on a small island, and there's no school here. Every morning, I take a boat across the water. It takes twenty-five minutes. I love watching the birds, and sometimes I see seals! My friends and I enjoy playing cards on the way.": "audio/2026-12-23/a3-p2.mp3",
+  "But the sea isn't always friendly. When the wind is too strong, the boat can't leave. Then I have to study at home on my computer. People think I'm lucky, but I hate missing school. One day, I'd like to be the captain of a big ship.": "audio/2026-12-23/a3-p3.mp3",
+  "MEI (13). I started cycling to school in September. Before that, my dad drove me, but we were always in traffic. Now my journey takes only ten minutes! I don't mind cycling in the cold because I wear thick gloves. I always wear a helmet, and I've got lights on my bike too.": "audio/2026-12-23/a3-p4.mp3",
+  "The worst thing is rain. Last week, I forgot to bring my raincoat, and I sat in wet socks all morning! I want to save some money and buy better boots. My little brother hopes to cycle with me next year. He needs to practise first!": "audio/2026-12-23/a3-p5.mp3",
+  "DIEGO (15). My village is a long way from town, so I get up at half past five. The school bus comes at 6.15, and it's still dark. The journey takes an hour and ten minutes. At first, I hated sitting there for so long.": "audio/2026-12-23/a3-p6.mp3",
+  "Then I decided to use the time. Now I listen to English podcasts. My English is much better, and my teacher is very pleased! On the way home, I just want to sleep. My friend Rosa promised to wake me at my stop. Last month, she fell asleep too, and we had to phone my mum!": "audio/2026-12-23/a3-p7.mp3",
+  "journey": "audio/2026-12-23/a3-w-journey.mp3",
+  "The journey to my aunt's house takes three hours.": "audio/2026-12-23/a3-ex-journey.mp3",
+  "island": "audio/2026-12-23/a3-w-island.mp3",
+  "We went to a sunny island last summer.": "audio/2026-12-23/a3-ex-island.mp3",
+  "seal": "audio/2026-12-23/a3-w-seal.mp3",
+  "A seal is sleeping on the rocks.": "audio/2026-12-23/a3-ex-seal.mp3",
+  "captain": "audio/2026-12-23/a3-w-captain.mp3",
+  "The captain told us about the storm.": "audio/2026-12-23/a3-ex-captain.mp3",
+  "traffic": "audio/2026-12-23/a3-w-traffic.mp3",
+  "There is a lot of traffic at eight o'clock.": "audio/2026-12-23/a3-ex-traffic.mp3",
+  "helmet": "audio/2026-12-23/a3-w-helmet.mp3",
+  "Put on your helmet before you ride.": "audio/2026-12-23/a3-ex-helmet.mp3",
+  "raincoat": "audio/2026-12-23/a3-w-raincoat.mp3",
+  "My yellow raincoat is in the car.": "audio/2026-12-23/a3-ex-raincoat.mp3",
+  "podcast": "audio/2026-12-23/a3-w-podcast.mp3",
+  "This podcast is about space.": "audio/2026-12-23/a3-ex-podcast.mp3",
+  "promise": "audio/2026-12-23/a3-w-promise.mp3",
+  "I promise to call you tonight.": "audio/2026-12-23/a3-ex-promise.mp3",
+  "When the wind is too strong, the boat can't leave.": "audio/2026-12-23/a3-ks1.mp3",
+  "Now my journey takes only ten minutes!": "audio/2026-12-23/a3-ks2.mp3",
+  "I want to save some money and buy better boots.": "audio/2026-12-23/a3-ks3.mp3",
+  "Then I decided to use the time.": "audio/2026-12-23/a3-ks4.mp3",
+  "My friends and I enjoy playing cards on the way.": "audio/2026-12-23/a3-g1.mp3",
+  "I don't mind cycling in the cold because I wear thick gloves.": "audio/2026-12-23/a3-g2.mp3",
+  "My little brother hopes to cycle with me next year.": "audio/2026-12-23/a3-g3.mp3"
+ }
+}
