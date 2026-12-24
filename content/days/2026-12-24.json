@@ -1,0 +1,2616 @@
+{
+ "date": "2026-12-24",
+ "headline": "A Trade Pause, a Super Microscope and Darker Nights: Is the Quick Fix Enough?",
+ "teaser": "Does a six-month truce really solve anything? Is a giant X-ray machine worth its huge cost? And can a new colour of light truly protect bats?",
+ "articles": [
+  {
+   "id": "n20261224-1",
+   "topic": "Economy",
+   "title": "The US and China Extend Their Trade Truce to July",
+   "dek": "A six-month pause keeps tariffs from rising again, but does buying time solve anything?",
+   "sources": [
+    {
+     "name": "Reuters via Yahoo Finance, 23 Dec 2026",
+     "url": "https://ca.finance.yahoo.com/news/us-china-agree-6-month-211850006.html"
+    },
+    {
+     "name": "Reuters via GMA News, 24 Dec 2026",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013574/us-china-agree-on-6-month-extension-of-busan-trade-pact/story/"
+    },
+    {
+     "name": "BigGo Finance, 24 Dec 2026",
+     "url": "https://finance.biggo.com/news/52cc20f3-a388-414c-bf34-4dc864647d0c"
+    }
+   ],
+   "paras": [
+    "On 23 December, just over two weeks before an important deadline, the United States and China agreed to keep the peace in their trade dispute for a little longer. US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced in a joint statement that the \"Busan agreement\", a truce between the world's two largest economies, would be extended by six months, from 10 January to 10 July 2027. The extension, they said, \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.\" It is the second time the deal has been stretched, after a shorter, two-month extension in September.",
+    "To understand why a deadline matters so much, it helps to remember how the truce began. During 2025, the two countries became locked in a cycle of retaliation: each side raised tariffs, which are taxes on imported goods, and imposed restrictions on the other's companies. When President Donald Trump met China's President Xi Jinping in Busan, South Korea, in October 2025, they agreed to step back. The United States eased some of its trade restrictions, while Beijing loosened its controls on exports of rare earths and pledged to buy more American farm products. Neither side solved the deeper disagreements, but both gained time.",
+    "Rare earths sit at the centre of the story. They are a group of seventeen metals used to make the powerful magnets inside electric cars, wind turbines, smartphones and military equipment. China mines many of them and, more importantly, processes most of the world's supply, which gives it considerable leverage. Under the Busan agreement, exports were supposed to flow more freely, yet Bessent, Greer and other officials have repeatedly complained that American companies still struggle to obtain enough. Several firms are reportedly still waiting for licences to import rare earth magnets, some of which expired in November.",
+    "Supporters of the extension argue that a fragile truce is far better than none. Businesses need predictability: a toy maker or a car company plans its production months in advance and cannot easily absorb a sudden jump in costs. If the truce had collapsed in January, tariffs could have risen again, and supply chains, the networks of factories and shippers that move parts around the world, might have been disrupted. Investors seemed to agree, as American share prices rose on the day of the announcement. From this point of view, six more months of calm give both governments room to negotiate a broader and more durable deal.",
+    "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them. Each new deadline creates fresh uncertainty, and businesses find it hard to make long-term investments when the rules might change twice a year. Some American officials also worry that the arrangement leaves the United States dependent on a rival for materials it considers essential to national security. That concern explains the second half of Bessent's sentence: the goal is not only to avoid disruption but also to \"restore critical industries\", bringing the production of rare earths and other strategic goods back home.",
+    "The timing is delicate because another dispute is brewing at the same time. Congress has just passed the Export Controls Modernization Act, which would tighten limits on sales of advanced artificial-intelligence chips to China; the House of Representatives approved it by 331 votes to none. China's Commerce Ministry warned that the bill would disrupt global chip supply chains, and Beijing is reportedly considering tighter controls on rare earths in response. Interestingly, Trump himself told The Wall Street Journal that the bill could trigger a large-scale trade war, which suggests that the president and Congress do not fully agree on how hard to push.",
+    "What, then, does the extension really mean? It is perhaps best understood as a pause button rather than a peace treaty. It prevents an immediate crisis, but it does not settle the central questions: how much the two economies should depend on each other, and whether trade can be separated from competition over technology and security. The next six months will show whether the extra time is used to build a lasting agreement or simply to prepare for the next confrontation. For ordinary consumers, the answer may help decide the price of their next phone or bicycle."
+   ],
+   "words": [
+    {
+     "w": "truce",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/truːs/",
+     "syl": [
+      "truce"
+     ],
+     "def": "an agreement between enemies or rivals to stop fighting or arguing for a period of time",
+     "ex": "The two brothers called a truce so they could enjoy the holiday together.",
+     "forms": []
+    },
+    {
+     "w": "tariff",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈtærɪf/",
+     "syl": [
+      "tar",
+      "iff"
+     ],
+     "def": "a tax that a government charges on goods coming into or leaving a country",
+     "ex": "The government placed a high tariff on imported steel.",
+     "forms": []
+    },
+    {
+     "w": "retaliation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/rɪˌtæliˈeɪʃən/",
+     "syl": [
+      "re",
+      "tal",
+      "i",
+      "a",
+      "tion"
+     ],
+     "def": "action taken to harm someone because they have harmed you",
+     "ex": "The country raised its own taxes in retaliation for the new trade rules.",
+     "forms": [
+      {
+       "w": "retaliate",
+       "pos": "verb",
+       "ex": "When one team was fined, its fans threatened to retaliate."
+      },
+      {
+       "w": "retaliatory",
+       "pos": "adjective",
+       "ex": "Both sides took retaliatory measures after the talks failed."
+      }
+     ]
+    },
+    {
+     "w": "leverage",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈlevərɪdʒ/",
+     "syl": [
+      "lev",
+      "er",
+      "age"
+     ],
+     "def": "power to influence what other people or groups do",
+     "ex": "Owning the only bridge gave the town real leverage in the negotiations.",
+     "forms": [
+      {
+       "w": "lever",
+       "pos": "noun",
+       "ex": "She pulled the lever and the machine started."
+      }
+     ]
+    },
+    {
+     "w": "obtain",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əbˈteɪn/",
+     "syl": [
+      "ob",
+      "tain"
+     ],
+     "def": "to get something, especially with effort",
+     "ex": "Students must obtain permission before they leave the school grounds.",
+     "forms": [
+      {
+       "w": "obtainable",
+       "pos": "adjective",
+       "ex": "Fresh fruit is easily obtainable in the summer markets."
+      },
+      {
+       "w": "unobtainable",
+       "pos": "adjective",
+       "ex": "Tickets for the final were almost unobtainable."
+      }
+     ]
+    },
+    {
+     "w": "predictability",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/prɪˌdɪktəˈbɪləti/",
+     "syl": [
+      "pre",
+      "dict",
+      "a",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "def": "the quality of being known or expected in advance",
+     "ex": "Young children often feel safer when their days have some predictability.",
+     "forms": [
+      {
+       "w": "predictable",
+       "pos": "adjective",
+       "ex": "The ending of the film was completely predictable."
+      },
+      {
+       "w": "unpredictable",
+       "pos": "adjective",
+       "ex": "Mountain weather can be dangerously unpredictable."
+      },
+      {
+       "w": "predict",
+       "pos": "verb",
+       "ex": "Nobody can predict exactly when the next earthquake will happen."
+      }
+     ]
+    },
+    {
+     "w": "absorb",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əbˈzɔːrb/",
+     "syl": [
+      "ab",
+      "sorb"
+     ],
+     "def": "to deal with a cost or a problem without being badly affected by it",
+     "ex": "Small shops cannot absorb large increases in rent.",
+     "forms": [
+      {
+       "w": "absorption",
+       "pos": "noun",
+       "ex": "The absorption of water by the soil was very slow."
+      }
+     ]
+    },
+    {
+     "w": "durable",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈdʊrəbəl/",
+     "syl": [
+      "du",
+      "ra",
+      "ble"
+     ],
+     "def": "able to last for a long time without breaking or failing",
+     "ex": "The leaders hoped to reach a durable peace after years of conflict.",
+     "forms": [
+      {
+       "w": "durability",
+       "pos": "noun",
+       "ex": "Engineers tested the durability of the new phone screen."
+      }
+     ]
+    },
+    {
+     "w": "postpone",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/poʊstˈpoʊn/",
+     "syl": [
+      "post",
+      "pone"
+     ],
+     "def": "to move an event or action to a later time",
+     "ex": "The match was postponed because of heavy rain, so we will postpone our trip too.",
+     "forms": [
+      {
+       "w": "postponement",
+       "pos": "noun",
+       "ex": "The postponement of the exam gave us an extra week to study."
+      }
+     ]
+    },
+    {
+     "w": "confrontation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌkɑːnfrənˈteɪʃən/",
+     "syl": [
+      "con",
+      "fron",
+      "ta",
+      "tion"
+     ],
+     "def": "a situation in which people or groups argue or fight openly",
+     "ex": "The teacher stepped in to prevent a confrontation between the two groups.",
+     "forms": [
+      {
+       "w": "confront",
+       "pos": "verb",
+       "ex": "She decided to confront her fears and sing on stage."
+      },
+      {
+       "w": "confrontational",
+       "pos": "adjective",
+       "ex": "His confrontational style made the meeting tense."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced in a joint statement that the \"Busan agreement\", a truce between the world's two largest economies, would be extended by six months, from 10 January to 10 July 2027.",
+     "kind": "Main idea",
+     "note": "This states the news itself: who, what and the new deadline. Most detail questions start from this sentence."
+    },
+    {
+     "para": 2,
+     "text": "Neither side solved the deeper disagreements, but both gained time.",
+     "kind": "Interpretation",
+     "note": "A short sentence that sums up the whole history; \"but\" signals the trade-off that the rest of the article debates."
+    },
+    {
+     "para": 3,
+     "text": "China mines many of them and, more importantly, processes most of the world's supply, which gives it considerable leverage.",
+     "kind": "Cause → effect",
+     "note": "\"which gives it\" links a cause (control of processing) with an effect (leverage). TOEFL often asks about such links."
+    },
+    {
+     "para": 4,
+     "text": "Supporters of the extension argue that a fragile truce is far better than none.",
+     "kind": "Topic sentence",
+     "note": "The first view in the debate. The rest of the paragraph gives the supporters' reasons."
+    },
+    {
+     "para": 5,
+     "text": "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them.",
+     "kind": "Topic sentence",
+     "note": "\"however\" introduces the opposing view, and \"rather than\" sets up the key contrast."
+    },
+    {
+     "para": 7,
+     "text": "It is perhaps best understood as a pause button rather than a peace treaty.",
+     "kind": "Author's view",
+     "note": "\"perhaps\" hedges the author's judgement; the metaphor summarises the whole article."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word \"leverage\" in paragraph 3 is closest in meaning to",
+     "opts": [
+      "a heavy bar used for lifting",
+      "power to influence others",
+      "money borrowed to invest",
+      "a legal right to trade"
+     ],
+     "a": 1,
+     "why": "Because China processes most of the world's rare earths, it has power to influence other countries that need them.",
+     "evidence": "which gives it considerable leverage",
+     "optWhy": [
+      "Wrong (another meaning of the word). A lever is a bar for lifting, but nothing physical is lifted here; the sentence is about control of a supply.",
+      "Correct. \"considerable leverage\" = a lot of power to influence others: controlling \"most of the world's supply\" lets China put pressure on buyers such as the US.",
+      "Wrong (another meaning of the word). In finance, leverage can mean borrowed money, but the paragraph says nothing about loans or investment.",
+      "Wrong (not supported). The paragraph is about influence that comes from supply, not about any legal permission to trade."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "China mines many of them and, more importantly, processes most of the world's supply, which gives it considerable leverage.",
+       "hl": "considerable leverage"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"leverage\" ends the third sentence of paragraph 3, right after the fact that China processes most rare earths."
+      },
+      {
+       "t": "Use the context",
+       "x": "Controlling most of a supply that others need gives a country power over them, so leverage means influence."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "The physical (lifting bar) and financial (borrowing) meanings are real, but neither fits a sentence about supply and pressure."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, what did China agree to do under the Busan agreement?",
+     "opts": [
+      "Cut its tariffs on all American goods by half",
+      "Stop selling processed rare earths to rivals",
+      "Lift every restriction on American companies",
+      "Ease rare earth export limits and buy US farm goods"
+     ],
+     "a": 3,
+     "why": "Paragraph 2 lists two Chinese commitments: looser rare earth export controls and more purchases of American farm products.",
+     "evidence": "Beijing loosened its controls on exports of rare earths and pledged to buy more American farm products",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph mentions tariffs only as part of the 2025 cycle of retaliation; no tariff cut \"by half\" is described.",
+      "Wrong (contradiction). China agreed to loosen export controls, the opposite of stopping sales.",
+      "Wrong (too extreme). It was the United States that \"eased some of its trade restrictions\"; nobody lifted \"every\" restriction.",
+      "Correct. \"loosened its controls on exports of rare earths\" = eased rare earth export limits; \"pledged to buy more American farm products\" = buy US farm goods."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The United States eased some of its trade restrictions, while Beijing loosened its controls on exports of rare earths and pledged to buy more American farm products.",
+       "hl": "Beijing loosened its controls on exports of rare earths and pledged to buy more American farm products"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 2 describes the October 2025 meeting in Busan and what each side agreed."
+      },
+      {
+       "t": "Separate the two sides",
+       "x": "The sentence starting \"The United States eased\" gives the US promise first and then, after \"while\", China's promises."
+      },
+      {
+       "t": "Check each option",
+       "x": "Only the option with looser rare earth controls and farm purchases matches; the others exaggerate or swap who did what."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 4,
+     "q": "According to paragraph 4, all of the following are reasons for supporting the extension EXCEPT:",
+     "opts": [
+      "It guarantees that tariffs will fall over the next six months.",
+      "Companies plan their production months ahead and need stable costs.",
+      "A collapse of the truce might have disrupted supply chains.",
+      "It gives both governments time to work on a broader deal."
+     ],
+     "a": 0,
+     "why": "Paragraph 4 says the extension prevents tariffs from rising again; it never says tariffs will fall.",
+     "evidence": "six more months of calm give both governments room to negotiate a broader and more durable deal",
+     "optWhy": [
+      "Correct. The paragraph only says that without the truce \"tariffs could have risen again\"; preventing a rise is not the same as guaranteeing a fall, so this reason is not given.",
+      "Wrong (stated). \"plans its production months in advance and cannot easily absorb a sudden jump in costs\" = companies plan ahead and need stable costs.",
+      "Wrong (stated). \"supply chains ... might have been disrupted\" if the truce had collapsed.",
+      "Wrong (stated). \"room to negotiate a broader and more durable deal\" = time to work on a broader deal."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "If the truce had collapsed in January, tariffs could have risen again, and supply chains, the networks of factories and shippers that move parts around the world, might have been disrupted.",
+       "hl": "tariffs could have risen again"
+      },
+      {
+       "para": 4,
+       "text": "Businesses need predictability: a toy maker or a car company plans its production months in advance and cannot easily absorb a sudden jump in costs.",
+       "hl": "plans its production months in advance"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the reasons",
+       "x": "Paragraph 4 gives three reasons: predictability for business, avoiding disrupted supply chains, and time to negotiate."
+      },
+      {
+       "t": "Match three options",
+       "x": "Options B, C and D each paraphrase one of these reasons."
+      },
+      {
+       "t": "Spot the extra claim",
+       "x": "Nothing promises that tariffs will fall; the text only says they might have risen without the truce."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 6,
+     "q": "What can be inferred from paragraph 6 about President Trump and the Export Controls Modernization Act?",
+     "opts": [
+      "He wrote the bill together with leaders in Congress.",
+      "He thinks China will simply ignore the new limits.",
+      "He may be less eager than Congress to restrict chip sales.",
+      "He has already signed the bill into law."
+     ],
+     "a": 2,
+     "why": "Trump warned the bill could trigger a trade war, and the author says this shows he and Congress disagree about how hard to push China.",
+     "evidence": "which suggests that the president and Congress do not fully agree on how hard to push",
+     "optWhy": [
+      "Wrong (contradiction). If he had helped write it, he would hardly warn that it could trigger a trade war; the text says they \"do not fully agree\".",
+      "Wrong (not supported). The text says China warned and may respond with rare earth controls, the opposite of ignoring the bill; nothing says Trump expects China to ignore it.",
+      "Correct. Warning that the bill \"could trigger a large-scale trade war\" and \"do not fully agree on how hard to push\" imply he is less eager to restrict chip sales than Congress.",
+      "Wrong (not supported). The paragraph says only that Congress \"has just passed\" the bill; nothing says it has been signed."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Interestingly, Trump himself told The Wall Street Journal that the bill could trigger a large-scale trade war, which suggests that the president and Congress do not fully agree on how hard to push.",
+       "hl": "do not fully agree on how hard to push"
+      },
+      {
+       "para": 6,
+       "text": "Congress has just passed the Export Controls Modernization Act, which would tighten limits on sales of advanced artificial-intelligence chips to China; the House of Representatives approved it by 331 votes to none.",
+       "hl": "Congress has just passed"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find what Trump said",
+       "x": "The last sentence of paragraph 6 reports Trump's warning about a trade war."
+      },
+      {
+       "t": "Read the author's comment",
+       "x": "\"which suggests ... do not fully agree\" tells you the president is more cautious than Congress."
+      },
+      {
+       "t": "Rule out unsupported claims",
+       "x": "Nothing says he wrote or signed the bill, or what he expects China to do."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 4,
+     "q": "Why does the author mention \"a toy maker or a car company\" in paragraph 4?",
+     "opts": [
+      "To illustrate why businesses value predictable costs",
+      "To show which industries suffered most from tariffs",
+      "To predict that toy and car prices will rise soon",
+      "To contrast small firms with very large companies"
+     ],
+     "a": 0,
+     "why": "The two companies are examples that explain the general claim that businesses need predictability.",
+     "evidence": "Businesses need predictability: a toy maker or a car company plans its production months in advance",
+     "optWhy": [
+      "Correct. The examples come straight after \"Businesses need predictability\" and show why: they plan production \"months in advance\" and cannot absorb sudden cost jumps.",
+      "Wrong (not mentioned). The author never ranks industries or says these two suffered most.",
+      "Wrong (not supported). The paragraph supports the extension because it prevents rises; it does not predict that prices will rise.",
+      "Wrong (detail invented). Both examples make the same point; no size comparison is made."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Businesses need predictability: a toy maker or a car company plans its production months in advance and cannot easily absorb a sudden jump in costs.",
+       "hl": "Businesses need predictability"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "The phrase is in the second sentence of paragraph 4, after a colon."
+      },
+      {
+       "t": "Look at the claim before it",
+       "x": "The colon follows \"Businesses need predictability\", so the companies are examples of that claim."
+      },
+      {
+       "t": "Check the purpose",
+       "x": "Choose the option that says the examples illustrate the need for predictable costs; the others add ideas not in the text."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Critics believe the short extensions have finally solved the problems the truce addressed.",
+      "Critics argue that the truce should be replaced at once by much longer extensions.",
+      "According to critics, the problems began because each extension was far too short.",
+      "In critics' view, extending the truce again and again only delays problems instead of fixing them."
+     ],
+     "a": 3,
+     "why": "The sentence says critics think the repeated extensions delay problems rather than solve them.",
+     "evidence": "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them.",
+     "optWhy": [
+      "Wrong (contradiction). The sentence says the truce is \"postponing problems rather than solving them\", the opposite of solving them.",
+      "Wrong (not mentioned). Critics complain about the extensions but suggest no replacement.",
+      "Wrong (cause reversed). The extensions are a sign of unsolved problems; they did not cause the problems to begin.",
+      "Correct. \"repeated short extensions\" = extending again and again; \"postponing problems rather than solving them\" = delays problems instead of fixing them."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them.",
+       "hl": "postponing problems rather than solving them"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the core",
+       "x": "Subject: critics; idea: repeated short extensions = postponing, not solving, problems."
+      },
+      {
+       "t": "Keep both parts",
+       "x": "The right answer must keep \"again and again\" and the contrast between delaying and fixing."
+      },
+      {
+       "t": "Rule out changes",
+       "x": "Reject options that reverse the meaning, add a proposal, or turn the sign into a cause."
+      }
+     ],
+     "highlight": "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261224-1-k1",
+     "tag": "New deadline",
+     "fact": "The US and China extended the Busan trade truce by six months, from 10 January to 10 July 2027.",
+     "q": "What is the new end date of the truce?",
+     "opts": [
+      "10 January 2027",
+      "10 July 2027",
+      "23 December 2027"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261224-1-k2",
+     "tag": "Origins",
+     "fact": "The truce began when Trump and Xi met in Busan, South Korea, in October 2025, after a year of tariff retaliation.",
+     "q": "Where did the truce begin?",
+     "opts": [
+      "Beijing",
+      "Washington",
+      "Busan"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261224-1-k3",
+     "tag": "Rare earths",
+     "fact": "China processes most of the world's rare earths, metals used in magnets for electric cars, wind turbines and phones.",
+     "q": "Why do rare earths give China leverage?",
+     "opts": [
+      "China processes most of the world's supply",
+      "China is the only country that uses them",
+      "They are cheap to transport"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261224-1-k4",
+     "tag": "For and against",
+     "fact": "Supporters say the truce gives businesses predictability; critics say repeated short extensions only postpone problems.",
+     "q": "What is the critics' main complaint?",
+     "opts": [
+      "The truce is too long",
+      "Short extensions postpone problems",
+      "Tariffs have fallen too fast"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261224-1-k5",
+     "tag": "Chip bill",
+     "fact": "Congress passed a bill limiting AI chip sales to China (331–0 in the House), and Trump warned it could trigger a trade war.",
+     "q": "How did the House vote on the chip bill?",
+     "opts": [
+      "331 votes to none",
+      "A narrow majority",
+      "It rejected the bill"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "US–China trade truce",
+    "question": "Is a short truce a smart pause or a way of avoiding hard choices?",
+    "branches": [
+     {
+      "title": "The news",
+      "paras": "1",
+      "blanks": [
+       "extended by six months",
+       "10 July 2027"
+      ],
+      "kps": [
+       "n20261224-1-k1"
+      ]
+     },
+     {
+      "title": "How it began",
+      "paras": "2–3",
+      "blanks": [
+       "a cycle of retaliation",
+       "processes most of the world's supply"
+      ],
+      "kps": [
+       "n20261224-1-k2",
+       "n20261224-1-k3"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "4–5",
+      "blanks": [
+       "businesses need predictability",
+       "postponing problems"
+      ],
+      "kps": [
+       "n20261224-1-k4"
+      ]
+     },
+     {
+      "title": "Bigger picture",
+      "paras": "6–7",
+      "blanks": [
+       "AI chip export bill",
+       "a pause button"
+      ],
+      "kps": [
+       "n20261224-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "tariffs cut to zero",
+     "China stopped rare earth exports"
+    ]
+   },
+   "summary": {
+    "intro": "The United States and China have extended their Busan trade truce by six months, but disagreements remain.",
+    "model": "Because a new deadline was approaching, the US and China extended their trade truce to July 2027. While supporters say it protects businesses from sudden costs, critics argue that short extensions only postpone deeper problems such as rare earth supplies.",
+    "options": [
+     {
+      "t": "The two countries extended a truce that began in 2025, when they agreed to step back from tit-for-tat tariffs.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1–2 give the news and its background.",
+      "para": 2,
+      "evidence": "they agreed to step back"
+     },
+     {
+      "t": "Supporters believe the extension gives businesses stability and time for a broader deal.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 4 gives the case for the extension.",
+      "para": 4,
+      "evidence": "Supporters of the extension argue that a fragile truce is far better than none."
+     },
+     {
+      "t": "Critics, worried about rare earths and security, think short extensions delay real solutions.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 5 gives the opposing view, linked to rare earths in paragraph 3.",
+      "para": 5,
+      "evidence": "the truce is postponing problems rather than solving them"
+     },
+     {
+      "t": "The House approved the chip bill by 331 votes to none.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: true, but it only supports the point about a second dispute.",
+      "para": 6,
+      "evidence": "the House of Representatives approved it by 331 votes to none"
+     },
+     {
+      "t": "Both countries have agreed to remove all tariffs by July 2027.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the article never says tariffs will be removed.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "American companies now receive all the rare earths they need from China.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: officials complain that companies still struggle to obtain enough.",
+      "para": 3,
+      "evidence": "American companies still struggle to obtain enough"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think it is better to make a short agreement that avoids conflict now, even if the main problem is not solved. Others think it is better to face the problem directly and solve it once and for all. Which approach do you prefer, and why? Use details and examples to support your answer.",
+    "hint": "Pick one side, give one clear reason (stability or honesty), and add an example from school, sport, family or the US–China truce.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we read that the United States and China extended their trade truce for six more months. Some economists say short truces are sensible because they protect businesses and consumers from sudden price rises. Others say repeated short deadlines create uncertainty and only delay difficult decisions. In your opinion, is it wise for countries to keep extending short trade truces? Why or why not?\nLily: I think it is wise. A truce keeps prices stable for ordinary people. If tariffs jumped suddenly, families would pay more for phones, toys and clothes. Six months of calm is better than a trade war.\nKevin: I disagree. Companies cannot plan big investments if the rules may change twice a year. Countries should either sign a real long-term agreement or accept that they need to produce key materials themselves.",
+    "steps": [
+     "State your position in one clear sentence.",
+     "Respond to Lily or Kevin by name, agreeing or disagreeing with one point.",
+     "Add a new reason or example, such as rare earths or supply chains.",
+     "Admit one weakness of your view and end with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  },
+  {
+   "id": "n20261224-2",
+   "topic": "Technology",
+   "title": "China's Giant \"X-Ray Microscope\" Is Fully Switched On",
+   "dek": "A machine that makes light a trillion times brighter than the Sun is open for science, but are mega-projects the best use of research money?",
+   "sources": [
+    {
+     "name": "Chinese Academy of Sciences via BrightSurf, 23 Dec 2026",
+     "url": "https://www.brightsurf.com/news/80E0J3Y8/chinas-high-energy-photon-source-enters-full-operation-after-national-acceptance.html"
+    },
+    {
+     "name": "Interesting Engineering, 23 Dec 2026",
+     "url": "https://interestingengineering.com/science/chinas-super-microscope-goes-live"
+    },
+    {
+     "name": "Physics World (background)",
+     "url": "https://physicsworld.com/a/chinas-high-energy-photon-source-prepares-to-light-up-the-world/"
+    }
+   ],
+   "paras": [
+    "On 23 December, a machine that produces X-rays about one trillion times brighter than sunlight passed its final national acceptance review in Beijing and entered full operation. The High Energy Photon Source, or HEPS, stands in Huairou Science City on the northern edge of the capital and was built by the Institute of High Energy Physics of the Chinese Academy of Sciences. It is China's first high-energy synchrotron light source and the first \"fourth-generation\" photon source in Asia. Journalists often call it a \"super microscope\", and the nickname is useful: its purpose is to let scientists see the inside of materials, cells and machines in extraordinary detail.",
+    "The principle behind it is surprisingly simple, even if the engineering is not. Electrons are accelerated to an energy of 6 giga-electronvolts, moving at almost the speed of light, and are then steered around a huge ring by powerful magnets. Whenever their path bends, they give off intense light, including X-rays. This light is channelled down \"beamlines\" to experimental stations, where researchers place their samples. A fourth-generation machine squeezes the electron beam into a much narrower stream, so the X-rays it produces are far more concentrated, rather like the difference between a torch and a laser pointer.",
+    "Such brilliance allows measurements that ordinary laboratories cannot make. HEPS can resolve structures at the nanoscale, measured in billionths of a metre, and record changes that happen in picoseconds, or trillionths of a second. During its pilot phase, which began in December 2025, scientists used it to study how battery materials change as they charge, why some solar cells wear out, and how cracks spread in jet-engine turbine blades. Others imaged brain tissue in fine detail or examined the structure of proteins, information that can help pharmaceutical companies design new medicines.",
+    "The numbers from the trial period suggest strong demand. By 12 December, more than 3,500 researchers from 225 institutions had carried out over 900 experiments on 15 beamlines, using more than 25,000 hours of beam time and producing 2.38 petabytes of data. Eventually the facility is expected to host about 90 experimental stations. Its leaders present it as a national achievement: project director Pan Weimin said the team \"overcame a series of critical technological hurdles\", while executive deputy director Dong Yuhui described the source as \"a critical engine for national innovation\".",
+    "Supporters argue that facilities like HEPS repay their cost many times over. Synchrotrons rarely make headlines themselves, but they quietly contribute to discoveries in physics, chemistry, biology and engineering, and several Nobel Prize-winning studies of proteins relied on synchrotron X-rays. Because one machine serves thousands of users from universities and companies, it can be more efficient than equipping hundreds of separate laboratories. A world-class facility also attracts talented scientists and encourages international cooperation, since visiting teams can apply for beam time.",
+    "Sceptics, however, raise reasonable questions. Large science projects require enormous budgets and many years of construction; HEPS took more than five years from groundbreaking in June 2019 to its first X-rays in October 2024. Some researchers argue that the same money could fund many smaller projects whose results might be just as valuable. Others point out that the benefits are not automatic: a facility only matters if scientists have the training, the funding and the time to use it well. There is also a competitive dimension, as countries increasingly treat scientific infrastructure as a symbol of national strength.",
+    "HEPS joins a small group of fourth-generation sources around the world, including the upgraded European Synchrotron Radiation Facility in France, MAX IV in Sweden and SIRIUS in Brazil. Whether it becomes a shared resource for global science or mainly a tool of national competition will depend on how openly it is run. For now, the machine's real test is not its brightness but what scientists manage to see with it: better batteries, longer-lasting solar panels and new medicines would be a far more convincing measure of success than any record."
+   ],
+   "words": [
+    {
+     "w": "synchrotron",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsɪŋkrətrɑːn/",
+     "syl": [
+      "syn",
+      "chro",
+      "tron"
+     ],
+     "def": "a large circular machine that speeds up particles and produces very bright light, including X-rays",
+     "ex": "Scientists used a synchrotron to study the structure of the virus.",
+     "forms": []
+    },
+    {
+     "w": "accelerate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əkˈseləreɪt/",
+     "syl": [
+      "ac",
+      "cel",
+      "er",
+      "ate"
+     ],
+     "def": "to make something move or happen faster",
+     "ex": "The new rules will accelerate the building of cheaper homes.",
+     "forms": [
+      {
+       "w": "acceleration",
+       "pos": "noun",
+       "ex": "The car has impressive acceleration for its size."
+      },
+      {
+       "w": "accelerator",
+       "pos": "noun",
+       "ex": "Physicists built a particle accelerator under the city."
+      }
+     ]
+    },
+    {
+     "w": "channel",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈtʃænəl/",
+     "syl": [
+      "chan",
+      "nel"
+     ],
+     "def": "to direct something, such as water, light or money, along a particular path or towards a particular purpose",
+     "ex": "The charity will channel the donations into new schools.",
+     "forms": []
+    },
+    {
+     "w": "concentrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkɑːnsəntreɪt/",
+     "syl": [
+      "con",
+      "cen",
+      "trate"
+     ],
+     "def": "to bring something together in one small area or into a stronger form",
+     "ex": "A magnifying glass can concentrate sunlight onto a single spot.",
+     "forms": [
+      {
+       "w": "concentration",
+       "pos": "noun",
+       "ex": "The concentration of salt in the Dead Sea is very high."
+      },
+      {
+       "w": "concentrated",
+       "pos": "adjective",
+       "ex": "Add water to the concentrated juice before you drink it."
+      }
+     ]
+    },
+    {
+     "w": "resolve",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈzɑːlv/",
+     "syl": [
+      "re",
+      "solve"
+     ],
+     "def": "(of a microscope or instrument) to show two very close details as separate; also, to solve a problem",
+     "ex": "This telescope can resolve two stars that look like one to the naked eye.",
+     "forms": [
+      {
+       "w": "resolution",
+       "pos": "noun",
+       "ex": "The new camera has a much higher resolution."
+      }
+     ]
+    },
+    {
+     "w": "brilliance",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈbrɪljəns/",
+     "syl": [
+      "bril",
+      "liance"
+     ],
+     "def": "very great brightness; also, great skill or intelligence",
+     "ex": "The brilliance of the fireworks lit up the whole harbour.",
+     "forms": [
+      {
+       "w": "brilliant",
+       "pos": "adjective",
+       "ex": "The sky was a brilliant blue after the storm."
+      },
+      {
+       "w": "brilliantly",
+       "pos": "adverb",
+       "ex": "The team played brilliantly in the second half."
+      }
+     ]
+    },
+    {
+     "w": "pharmaceutical",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˌfɑːrməˈsuːtɪkəl/",
+     "syl": [
+      "phar",
+      "ma",
+      "ceu",
+      "ti",
+      "cal"
+     ],
+     "def": "connected with the making and selling of medicines",
+     "ex": "She works as a chemist for a large pharmaceutical company.",
+     "forms": [
+      {
+       "w": "pharmacy",
+       "pos": "noun",
+       "ex": "You can buy cough medicine at the pharmacy."
+      }
+     ]
+    },
+    {
+     "w": "efficient",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɪˈfɪʃənt/",
+     "syl": [
+      "ef",
+      "fi",
+      "cient"
+     ],
+     "def": "working well without wasting time, money or energy",
+     "ex": "LED bulbs are more efficient than old light bulbs.",
+     "forms": [
+      {
+       "w": "efficiency",
+       "pos": "noun",
+       "ex": "The factory improved its efficiency by using robots."
+      },
+      {
+       "w": "inefficient",
+       "pos": "adjective",
+       "ex": "Heating an empty building is very inefficient."
+      }
+     ]
+    },
+    {
+     "w": "sceptic",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈskeptɪk/",
+     "syl": [
+      "scep",
+      "tic"
+     ],
+     "def": "a person who doubts that a claim or plan is true or useful",
+     "ex": "Even the sceptic in our group admitted the plan had worked.",
+     "forms": [
+      {
+       "w": "sceptical",
+       "pos": "adjective",
+       "ex": "Many teachers were sceptical about the new timetable."
+      },
+      {
+       "w": "scepticism",
+       "pos": "noun",
+       "ex": "The announcement was met with scepticism."
+      }
+     ]
+    },
+    {
+     "w": "infrastructure",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈɪnfrəstrʌktʃər/",
+     "syl": [
+      "in",
+      "fra",
+      "struc",
+      "ture"
+     ],
+     "def": "the basic systems and buildings, such as roads, power or research facilities, that a society or activity needs",
+     "ex": "The city spent billions on transport infrastructure.",
+     "forms": []
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "It is China's first high-energy synchrotron light source and the first \"fourth-generation\" photon source in Asia.",
+     "kind": "Key details",
+     "note": "Two \"firsts\" explain why the news matters. Facts like these are common targets of factual questions."
+    },
+    {
+     "para": 2,
+     "text": "Whenever their path bends, they give off intense light, including X-rays.",
+     "kind": "Cause → effect",
+     "note": "The core of the scientific explanation: bending the electrons' path causes the light."
+    },
+    {
+     "para": 3,
+     "text": "Such brilliance allows measurements that ordinary laboratories cannot make.",
+     "kind": "Topic sentence",
+     "note": "\"Such\" refers back to paragraph 2 and introduces the uses listed in this paragraph."
+    },
+    {
+     "para": 5,
+     "text": "Supporters argue that facilities like HEPS repay their cost many times over.",
+     "kind": "Topic sentence",
+     "note": "The first side of the debate. The rest of the paragraph gives supporting reasons."
+    },
+    {
+     "para": 6,
+     "text": "Sceptics, however, raise reasonable questions.",
+     "kind": "Topic sentence",
+     "note": "\"however\" signals the opposing view; \"reasonable\" shows the author takes it seriously."
+    },
+    {
+     "para": 7,
+     "text": "For now, the machine's real test is not its brightness but what scientists manage to see with it: better batteries, longer-lasting solar panels and new medicines would be a far more convincing measure of success than any record.",
+     "kind": "Author's view",
+     "note": "The author's conclusion: judge the facility by results, not records. \"not ... but\" sets up the contrast."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word \"resolve\" in paragraph 3 is closest in meaning to",
+     "opts": [
+      "settle a disagreement",
+      "decide firmly to do",
+      "make out as separate details",
+      "dissolve into a liquid"
+     ],
+     "a": 2,
+     "why": "Like a microscope, HEPS can show extremely small structures clearly, so \"resolve\" means to make out separate details.",
+     "evidence": "HEPS can resolve structures at the nanoscale",
+     "optWhy": [
+      "Wrong (another meaning of the word). People resolve disagreements, but a machine looking at \"structures\" is not settling an argument.",
+      "Wrong (another meaning of the word). \"Resolve to do something\" means to decide firmly; a machine does not make decisions.",
+      "Correct. \"resolve structures at the nanoscale\" = make out tiny structures as separate, clear details, the job of a \"super microscope\".",
+      "Wrong (sounds similar). \"Dissolve\" looks like \"resolve\" but means to mix into a liquid, which has nothing to do with imaging."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "HEPS can resolve structures at the nanoscale, measured in billionths of a metre, and record changes that happen in picoseconds, or trillionths of a second.",
+       "hl": "resolve structures at the nanoscale"
+      },
+      {
+       "para": 1,
+       "text": "Journalists often call it a \"super microscope\", and the nickname is useful: its purpose is to let scientists see the inside of materials, cells and machines in extraordinary detail.",
+       "hl": "see the inside of materials, cells and machines in extraordinary detail"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"resolve\" is in the second sentence of paragraph 3, followed by \"structures at the nanoscale\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "Paragraph 1 calls HEPS a \"super microscope\" that shows \"extraordinary detail\", so resolve means showing tiny details clearly."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Settling arguments and deciding firmly are real meanings but do not fit a machine; \"dissolve\" is a look-alike word."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, when do the electrons in HEPS give off X-rays?",
+     "opts": [
+      "Whenever magnets bend their path",
+      "When they crash into the samples",
+      "Only after they slow down and stop",
+      "When they leave the ring along beamlines"
+     ],
+     "a": 0,
+     "why": "The paragraph says electrons give off light, including X-rays, whenever their path bends; magnets do the steering.",
+     "evidence": "Whenever their path bends, they give off intense light, including X-rays.",
+     "optWhy": [
+      "Correct. \"steered around a huge ring by powerful magnets\" + \"Whenever their path bends, they give off intense light, including X-rays\" = whenever magnets bend their path.",
+      "Wrong (detail swapped). The samples sit at the experimental stations and receive the light; the electrons do not crash into them.",
+      "Wrong (contradiction). The electrons move \"at almost the speed of light\" when they give off light; they do not stop.",
+      "Wrong (detail swapped). It is the light, not the electrons, that is \"channelled down beamlines\"."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Whenever their path bends, they give off intense light, including X-rays.",
+       "hl": "Whenever their path bends"
+      },
+      {
+       "para": 2,
+       "text": "Electrons are accelerated to an energy of 6 giga-electronvolts, moving at almost the speed of light, and are then steered around a huge ring by powerful magnets.",
+       "hl": "steered around a huge ring by powerful magnets"
+      },
+      {
+       "para": 2,
+       "text": "This light is channelled down \"beamlines\" to experimental stations, where researchers place their samples.",
+       "hl": "This light is channelled down"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the paragraph",
+       "x": "Paragraph 2 explains the principle of a synchrotron step by step."
+      },
+      {
+       "t": "Find the key sentence",
+       "x": "\"Whenever their path bends\" gives the exact moment X-rays are produced; the sentence before says magnets steer the electrons."
+      },
+      {
+       "t": "Check who does what",
+       "x": "Light, not electrons, travels down beamlines to samples, so options about samples and beamlines swap the details."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, scientists used HEPS during its pilot phase to study all of the following EXCEPT:",
+     "opts": [
+      "how battery materials change while charging",
+      "why some solar cells wear out over time",
+      "how cracks spread in turbine blades",
+      "how earthquakes begin deep underground"
+     ],
+     "a": 3,
+     "why": "Batteries, solar cells and turbine blades are all listed; earthquakes are never mentioned.",
+     "evidence": "how cracks spread in jet-engine turbine blades",
+     "optWhy": [
+      "Wrong (stated). \"how battery materials change as they charge\".",
+      "Wrong (stated). \"why some solar cells wear out\".",
+      "Wrong (stated). \"how cracks spread in jet-engine turbine blades\".",
+      "Correct. The paragraph mentions cracks in turbine blades, but nothing about earthquakes or the inside of the Earth, so this is not mentioned."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "During its pilot phase, which began in December 2025, scientists used it to study how battery materials change as they charge, why some solar cells wear out, and how cracks spread in jet-engine turbine blades.",
+       "hl": "how battery materials change as they charge, why some solar cells wear out, and how cracks spread in jet-engine turbine blades"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "The third sentence of paragraph 3 lists the pilot-phase studies."
+      },
+      {
+       "t": "Tick off each option",
+       "x": "Batteries, solar cells and turbine blades each appear in that list."
+      },
+      {
+       "t": "Beware borrowed words",
+       "x": "\"Cracks\" appears in the text, but only in turbine blades, so the earthquake option is the one not mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about HEPS?",
+     "opts": [
+      "It has already reached its full planned size.",
+      "It has room to grow well beyond its trial setup.",
+      "Most of its trial users came from outside China.",
+      "It produced less data than its leaders expected."
+     ],
+     "a": 1,
+     "why": "The trial used 15 beamlines, but about 90 experimental stations are planned, so the facility can expand a lot.",
+     "evidence": "Eventually the facility is expected to host about 90 experimental stations.",
+     "optWhy": [
+      "Wrong (contradiction). The word \"Eventually\" and the plan for about 90 stations show it is not yet at full size.",
+      "Correct. The trial ran \"on 15 beamlines\", but \"Eventually the facility is expected to host about 90 experimental stations\", so it has plenty of room to grow.",
+      "Wrong (not supported). The paragraph gives the number of researchers and institutions but not where they came from.",
+      "Wrong (not supported). The numbers are used to \"suggest strong demand\"; nothing says the amount of data disappointed anyone."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "By 12 December, more than 3,500 researchers from 225 institutions had carried out over 900 experiments on 15 beamlines, using more than 25,000 hours of beam time and producing 2.38 petabytes of data.",
+       "hl": "on 15 beamlines"
+      },
+      {
+       "para": 4,
+       "text": "Eventually the facility is expected to host about 90 experimental stations.",
+       "hl": "about 90 experimental stations"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Collect the numbers",
+       "x": "Paragraph 4 gives trial figures (15 beamlines) and a future plan (about 90 stations)."
+      },
+      {
+       "t": "Compare them",
+       "x": "The gap between 15 now and about 90 later implies a lot of room to expand."
+      },
+      {
+       "t": "Rule out guesses",
+       "x": "The text says nothing about users' countries or disappointing data, and \"Eventually\" rules out full size."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 2,
+     "q": "Why does the author mention \"a torch and a laser pointer\" in paragraph 2?",
+     "opts": [
+      "To warn readers that X-rays can be as dangerous as lasers",
+      "To explain how the facility got its popular nickname",
+      "To help readers picture how a narrower beam makes light more concentrated",
+      "To compare the cost of older machines with newer ones"
+     ],
+     "a": 2,
+     "why": "The comparison makes a technical idea easy to imagine: a narrower beam gives more concentrated light.",
+     "evidence": "rather like the difference between a torch and a laser pointer",
+     "optWhy": [
+      "Wrong (not mentioned). The paragraph says nothing about danger or safety.",
+      "Wrong (detail from another paragraph). The nickname \"super microscope\" is explained in paragraph 1 and has nothing to do with torches.",
+      "Correct. The comparison follows \"squeezes the electron beam into a much narrower stream, so the X-rays ... are far more concentrated\": a laser pointer is a narrow, concentrated beam, a torch a wide one.",
+      "Wrong (not mentioned). The paragraph does not discuss the cost of any machine."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "A fourth-generation machine squeezes the electron beam into a much narrower stream, so the X-rays it produces are far more concentrated, rather like the difference between a torch and a laser pointer.",
+       "hl": "rather like the difference between a torch and a laser pointer"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the phrase",
+       "x": "It ends the last sentence of paragraph 2."
+      },
+      {
+       "t": "Read what it compares",
+       "x": "The sentence contrasts an older wide beam with a \"much narrower stream\" that is \"far more concentrated\"."
+      },
+      {
+       "t": "Name the purpose",
+       "x": "Everyday objects are used to make a technical idea easy to picture; no danger, nickname or cost is discussed."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 5,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 5? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Universities and companies would rather equip their own laboratories than share one machine.",
+      "A single machine shared by thousands of users may be more efficient than equipping many separate labs.",
+      "Hundreds of laboratories are needed because one machine cannot serve thousands of users.",
+      "Equipping separate laboratories is efficient only when universities and companies work together."
+     ],
+     "a": 1,
+     "why": "The sentence says sharing one machine among thousands of users can be more efficient than equipping many labs.",
+     "evidence": "Because one machine serves thousands of users from universities and companies, it can be more efficient than equipping hundreds of separate laboratories.",
+     "optWhy": [
+      "Wrong (not mentioned). The sentence says nothing about what universities or companies prefer.",
+      "Correct. \"one machine serves thousands of users\" = a single machine shared by thousands; \"can be more efficient than equipping hundreds of separate laboratories\" = may be more efficient than equipping many labs.",
+      "Wrong (contradiction). The sentence says one machine does serve thousands of users.",
+      "Wrong (meaning changed). The sentence does not make the efficiency of separate labs depend on cooperation."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Because one machine serves thousands of users from universities and companies, it can be more efficient than equipping hundreds of separate laboratories.",
+       "hl": "more efficient than equipping hundreds of separate laboratories"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the cause and effect",
+       "x": "Cause: one machine serves thousands of users. Effect: it can be more efficient than many separate labs."
+      },
+      {
+       "t": "Keep both parts",
+       "x": "The correct answer keeps the sharing idea, the comparison and the cautious \"can be\"."
+      },
+      {
+       "t": "Rule out changes",
+       "x": "Reject options that add preferences, reverse the claim or add a condition."
+      }
+     ],
+     "highlight": "Because one machine serves thousands of users from universities and companies, it can be more efficient than equipping hundreds of separate laboratories."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261224-2-k1",
+     "tag": "The news",
+     "fact": "HEPS in Beijing passed its final national review on 23 December 2026 and entered full operation.",
+     "q": "Where is HEPS?",
+     "opts": [
+      "Shanghai",
+      "Huairou Science City, Beijing",
+      "Shenzhen"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261224-2-k2",
+     "tag": "How it works",
+     "fact": "Magnets bend the path of fast electrons in a ring, and the bending makes them give off X-rays.",
+     "q": "What makes the electrons give off X-rays?",
+     "opts": [
+      "Their path bending",
+      "Hitting a metal wall",
+      "Cooling down"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261224-2-k3",
+     "tag": "Brightness",
+     "fact": "HEPS produces X-rays about one trillion times brighter than sunlight.",
+     "q": "How much brighter than sunlight are HEPS X-rays?",
+     "opts": [
+      "About a thousand times",
+      "About a million times",
+      "About a trillion times"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261224-2-k4",
+     "tag": "Uses",
+     "fact": "Scientists used it to study batteries, solar cells, turbine blades, brain tissue and proteins.",
+     "q": "Which of these was studied with HEPS?",
+     "opts": [
+      "Battery materials",
+      "Earthquakes",
+      "Weather patterns"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261224-2-k5",
+     "tag": "The debate",
+     "fact": "Supporters say shared mega-facilities are efficient; sceptics say the money could fund many smaller projects.",
+     "q": "What do sceptics suggest?",
+     "opts": [
+      "Build two more machines",
+      "Fund many smaller projects instead",
+      "Close all synchrotrons"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "HEPS super microscope",
+    "question": "Are giant science machines worth their cost?",
+    "branches": [
+     {
+      "title": "What it is",
+      "paras": "1",
+      "blanks": [
+       "a trillion times brighter",
+       "first fourth-generation source in Asia"
+      ],
+      "kps": [
+       "n20261224-2-k1",
+       "n20261224-2-k3"
+      ]
+     },
+     {
+      "title": "How it works",
+      "paras": "2",
+      "blanks": [
+       "magnets bend the electrons",
+       "a narrower beam"
+      ],
+      "kps": [
+       "n20261224-2-k2"
+      ]
+     },
+     {
+      "title": "What it studies",
+      "paras": "3–4",
+      "blanks": [
+       "batteries and solar cells",
+       "3,500 researchers"
+      ],
+      "kps": [
+       "n20261224-2-k4"
+      ]
+     },
+     {
+      "title": "Worth the cost?",
+      "paras": "5–7",
+      "blanks": [
+       "one machine, thousands of users",
+       "many smaller projects"
+      ],
+      "kps": [
+       "n20261224-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "powered by solar panels",
+     "closed to visiting scientists"
+    ]
+   },
+   "summary": {
+    "intro": "China's High Energy Photon Source, an extremely bright X-ray facility, has entered full operation in Beijing.",
+    "model": "Because it bends fast electrons to produce extremely bright X-rays, HEPS lets scientists study materials and cells in fine detail. However, while supporters call such facilities efficient, sceptics question their cost, so its success will depend on its results.",
+    "options": [
+     {
+      "t": "HEPS produces very bright X-rays by steering fast electrons around a ring with magnets.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1–2 describe the facility and how it works.",
+      "para": 2,
+      "evidence": "Whenever their path bends, they give off intense light, including X-rays."
+     },
+     {
+      "t": "Its X-rays let scientists study things such as batteries, solar cells and proteins in fine detail.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 3 explains what the facility is used for.",
+      "para": 3,
+      "evidence": "Such brilliance allows measurements that ordinary laboratories cannot make."
+     },
+     {
+      "t": "People disagree about whether such costly facilities are the best use of research money.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 5–6 present both views.",
+      "para": 6,
+      "evidence": "Some researchers argue that the same money could fund many smaller projects"
+     },
+     {
+      "t": "The trial produced 2.38 petabytes of data.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: true, but only one of several numbers showing demand.",
+      "para": 4,
+      "evidence": "producing 2.38 petabytes of data"
+     },
+     {
+      "t": "HEPS will be used mainly to design new military weapons.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: no military use appears in the article.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "HEPS was built in less than two years.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: it took more than five years from groundbreaking to first X-rays.",
+      "para": 6,
+      "evidence": "HEPS took more than five years from groundbreaking in June 2019 to its first X-rays in October 2024"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think governments should spend science money on a few very large projects, such as giant telescopes or X-ray machines. Others think it is better to fund many small research projects. Which do you prefer, and why? Use details and examples to support your answer.",
+    "hint": "Choose one side, give one clear reason (sharing and efficiency, or more chances of discovery), and add an example such as HEPS or a school science club.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we read about HEPS, a giant X-ray facility in Beijing that thousands of scientists can share. Large facilities like this are very expensive and take years to build, but they make experiments possible that no ordinary laboratory can do. Some people say governments should concentrate their science budgets on such flagship projects. Others say the money would do more good if it were spread across many smaller research teams. Which approach do you think is better, and why?\nAmy: I support big facilities. One machine can serve thousands of researchers, so it is actually efficient. And some discoveries, like the structures of proteins, are impossible without very bright X-rays.\nJason: I prefer many small projects. Big machines are often built for national pride, and the money is locked up for years. If you fund hundreds of teams, there are more chances that one of them makes an unexpected breakthrough.",
+    "steps": [
+     "State your position in one clear sentence.",
+     "Respond to Amy or Jason by name, agreeing or disagreeing with one point.",
+     "Add a new reason or example, such as medicines, batteries or training scientists.",
+     "Admit one weakness of your view and end with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_michael"
+  },
+  {
+   "id": "n20261224-3",
+   "topic": "Animals",
+   "title": "\"Bat-Friendly\" Lights May Not Be So Friendly After All",
+   "dek": "Swapping white lamps for amber ones barely helped a rare bat. Should we change the colour of our lights, or simply use less light?",
+   "sources": [
+    {
+     "name": "University of Bath, 23 Dec 2026",
+     "url": "https://www.bath.ac.uk/announcements/new-study-finds-bat-friendly-amber-lighting-may-not-be-so-bat-friendly-after-all/"
+    },
+    {
+     "name": "BrightSurf (University of Bath release), 23 Dec 2026",
+     "url": "https://www.brightsurf.com/news/1ZZPMDY1/new-study-finds-bat-friendly-amber-lighting-may-not-be-so-bat-friendly-after-all.html"
+    }
+   ],
+   "paras": [
+    "For years, councils and builders in Britain have been told that one simple change could make outdoor lighting safer for wildlife: replace bright white lamps with warm amber ones. Many street lights and security lamps near bat habitats are now sold as \"bat friendly\" for exactly this reason. A study published on 23 December in the journal Biological Conservation, however, suggests that the label may promise more than it delivers. Researchers from the universities of Bath and Exeter found that amber light disturbed one of Europe's rarer bats almost as much as white light did.",
+    "The idea behind amber lighting is reasonable. Light is made of different wavelengths, and many animals, including bats and the insects they hunt, are especially sensitive to the short, bluish wavelengths found in white LEDs. Amber lights, which contain far less blue, were therefore expected to cause less disturbance. The problem is that this expectation had rarely been tested in carefully controlled conditions, where scientists could compare different types of light at the same site.",
+    "To test it, the team worked at eight maternity roosts of the lesser horseshoe bat in South West England. A maternity roost is a place where female bats gather to give birth and raise their young. On different nights, the researchers left the roost entrance dark or lit it with either white LEDs or amber LEDs of the type marketed as bat friendly, and then recorded when the bats came out and how many left. In darkness, the animals emerged at their usual time after sunset. Under white light, they came out an average of 16 minutes later. Under amber light, the delay was only slightly smaller: about 15 minutes.",
+    "A quarter of an hour may not sound like much, but for a small bat it can matter a great deal. Insects are most plentiful shortly after dusk, so bats that leave late lose some of their best feeding time. During weaning, when young bats are learning to feed themselves, mothers need as much energy as possible. White light also had a stronger effect in one respect: it significantly affected whether some bats left the roost at all, whereas amber light tended to delay them rather than keep them inside. According to the authors, the study provides the first robust evidence that \"bat-friendly\" amber lights disrupt emergence at maternity roosts.",
+    "A companion study by the same group reached a similar conclusion in a different setting. In disused railway tunnels, the researchers recorded more than 13,000 bat passes from eight species under white, amber and red lighting. The species responded in different ways; some were less active under certain colours, while others seemed unaffected. Even the soprano pipistrelle, a species often considered tolerant of light, was negatively affected by red and amber light. \"There is no one magic bullet, no one light type that is safe for all wildlife,\" said Dr Emma Stone of the University of Bath.",
+    "Not everyone will conclude that amber lighting should be abandoned. Lights make streets, car parks and cycle paths safer for people, and amber lamps may still be less harmful than white ones in some situations or for some species. Councils with limited budgets may also argue that changing the colour of a lamp is cheaper and easier than redesigning a whole lighting scheme. From this point of view, amber lights remain a step in the right direction, even if they are not a complete solution.",
+    "The researchers, however, argue that the real answer is less light, not different light. They recommend reducing artificial light at night overall and keeping dark areas around maternity roosts, which in the UK are legally protected whether or not bats are present. \"Simply changing the light wavelength is not enough to address the negative effects of artificial lighting,\" said Dr Orly Razgour of the University of Exeter. With more than 1,500 species, bats make up about a fifth of all mammals; they pollinate plants, spread seeds and eat huge numbers of insect pests. Protecting them may require us to accept a little more darkness."
+   ],
+   "words": [
+    {
+     "w": "habitat",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈhæbɪtæt/",
+     "syl": [
+      "hab",
+      "i",
+      "tat"
+     ],
+     "def": "the natural place where an animal or plant usually lives",
+     "ex": "Cutting down the forest destroyed the habitat of many birds.",
+     "forms": [
+      {
+       "w": "inhabit",
+       "pos": "verb",
+       "ex": "Penguins inhabit the coldest parts of the world."
+      },
+      {
+       "w": "habitable",
+       "pos": "adjective",
+       "ex": "Scientists are searching for habitable planets."
+      }
+     ]
+    },
+    {
+     "w": "wavelength",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈweɪvleŋθ/",
+     "syl": [
+      "wave",
+      "length"
+     ],
+     "def": "the distance between two waves of light or sound, which decides, for example, the colour of light",
+     "ex": "Red light has a longer wavelength than blue light.",
+     "forms": []
+    },
+    {
+     "w": "roost",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ruːst/",
+     "syl": [
+      "roost"
+     ],
+     "def": "a place where bats or birds rest or sleep",
+     "ex": "Hundreds of bats left the roost as the sun went down.",
+     "forms": []
+    },
+    {
+     "w": "emerge",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪˈmɜːrdʒ/",
+     "syl": [
+      "e",
+      "merge"
+     ],
+     "def": "to come out from a place where you could not be seen",
+     "ex": "The sun began to emerge from behind the clouds.",
+     "forms": [
+      {
+       "w": "emergence",
+       "pos": "noun",
+       "ex": "The emergence of butterflies from their cocoons is amazing to watch."
+      }
+     ]
+    },
+    {
+     "w": "plentiful",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈplentɪfəl/",
+     "syl": [
+      "plen",
+      "ti",
+      "ful"
+     ],
+     "def": "available in large amounts",
+     "ex": "Apples are plentiful and cheap in the autumn.",
+     "forms": [
+      {
+       "w": "plenty",
+       "pos": "noun",
+       "ex": "There is plenty of food for everyone."
+      }
+     ]
+    },
+    {
+     "w": "wean",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/wiːn/",
+     "syl": [
+      "wean"
+     ],
+     "def": "to gradually stop feeding a young animal or baby with its mother's milk and give it other food",
+     "ex": "Farmers usually wean lambs when they are a few months old.",
+     "forms": []
+    },
+    {
+     "w": "robust",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/roʊˈbʌst/",
+     "syl": [
+      "ro",
+      "bust"
+     ],
+     "def": "(of evidence or a system) strong and reliable; also, physically strong",
+     "ex": "The scientists needed robust data before they could publish their results.",
+     "forms": [
+      {
+       "w": "robustly",
+       "pos": "adverb",
+       "ex": "The bridge was robustly built to survive earthquakes."
+      },
+      {
+       "w": "robustness",
+       "pos": "noun",
+       "ex": "Engineers tested the robustness of the software."
+      }
+     ]
+    },
+    {
+     "w": "disrupt",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/dɪsˈrʌpt/",
+     "syl": [
+      "dis",
+      "rupt"
+     ],
+     "def": "to stop something from continuing in its normal way",
+     "ex": "Heavy snow can disrupt train services across the country.",
+     "forms": [
+      {
+       "w": "disruption",
+       "pos": "noun",
+       "ex": "The strike caused major disruption at the airport."
+      },
+      {
+       "w": "disruptive",
+       "pos": "adjective",
+       "ex": "Using phones in class can be disruptive."
+      }
+     ]
+    },
+    {
+     "w": "tolerant",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈtɑːlərənt/",
+     "syl": [
+      "tol",
+      "er",
+      "ant"
+     ],
+     "def": "able to bear difficult conditions without being harmed; also, accepting of other people's views",
+     "ex": "This plant is tolerant of dry weather.",
+     "forms": [
+      {
+       "w": "tolerate",
+       "pos": "verb",
+       "ex": "Some fish can tolerate very cold water."
+      },
+      {
+       "w": "tolerance",
+       "pos": "noun",
+       "ex": "Camels have a high tolerance for heat."
+      },
+      {
+       "w": "intolerant",
+       "pos": "adjective",
+       "ex": "Some people are intolerant of milk."
+      }
+     ]
+    },
+    {
+     "w": "pollinate",
+     "level": "Topic term",
+     "pos": "verb",
+     "ipa": "/ˈpɑːləneɪt/",
+     "syl": [
+      "pol",
+      "li",
+      "nate"
+     ],
+     "def": "to carry pollen from one flower to another so that plants can produce seeds",
+     "ex": "Bees pollinate many of the crops that we eat.",
+     "forms": [
+      {
+       "w": "pollination",
+       "pos": "noun",
+       "ex": "Without pollination, fruit trees cannot produce fruit."
+      },
+      {
+       "w": "pollen",
+       "pos": "noun",
+       "ex": "Yellow pollen covered the car after the windy day."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "A study published on 23 December in the journal Biological Conservation, however, suggests that the label may promise more than it delivers.",
+     "kind": "Main idea",
+     "note": "\"however\" turns the common belief into the article's main claim; \"may\" hedges it carefully."
+    },
+    {
+     "para": 2,
+     "text": "Amber lights, which contain far less blue, were therefore expected to cause less disturbance.",
+     "kind": "Cause → effect",
+     "note": "\"therefore\" links the science of wavelengths to the expectation that the study tests."
+    },
+    {
+     "para": 3,
+     "text": "Under amber light, the delay was only slightly smaller: about 15 minutes.",
+     "kind": "Key details",
+     "note": "The key result: amber light delayed bats almost as much as white light (16 minutes)."
+    },
+    {
+     "para": 4,
+     "text": "A quarter of an hour may not sound like much, but for a small bat it can matter a great deal.",
+     "kind": "Topic sentence",
+     "note": "The writer predicts a reader's objection and answers it; the rest of the paragraph explains why."
+    },
+    {
+     "para": 6,
+     "text": "Not everyone will conclude that amber lighting should be abandoned.",
+     "kind": "Critical thinking",
+     "note": "The author introduces the other side, a common move in balanced TOEFL passages."
+    },
+    {
+     "para": 7,
+     "text": "The researchers, however, argue that the real answer is less light, not different light.",
+     "kind": "Author's view",
+     "note": "The researchers' final recommendation; \"not ... \" sets up the central contrast of the article."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 4,
+     "q": "The word \"robust\" in paragraph 4 is closest in meaning to",
+     "opts": [
+      "physically strong and healthy",
+      "rich and full in flavour",
+      "tough and hard to break",
+      "strong and reliable"
+     ],
+     "a": 3,
+     "why": "\"Robust evidence\" is evidence that is strong and reliable enough to trust, here because it came from controlled experiments.",
+     "evidence": "the study provides the first robust evidence",
+     "optWhy": [
+      "Wrong (another meaning of the word). A person can be robust (healthy and strong), but the word here describes evidence, not a body.",
+      "Wrong (another meaning of the word). Coffee or wine can have a robust flavour, which has nothing to do with evidence.",
+      "Wrong (another meaning of the word). Objects such as cases can be robust, meaning hard to break, but evidence is not a physical object.",
+      "Correct. \"the first robust evidence\" = the first strong and reliable evidence; paragraph 2 explains that earlier claims had \"rarely been tested in carefully controlled conditions\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "According to the authors, the study provides the first robust evidence that \"bat-friendly\" amber lights disrupt emergence at maternity roosts.",
+       "hl": "the first robust evidence"
+      },
+      {
+       "para": 2,
+       "text": "The problem is that this expectation had rarely been tested in carefully controlled conditions, where scientists could compare different types of light at the same site.",
+       "hl": "rarely been tested in carefully controlled conditions"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"robust\" is in the last sentence of paragraph 4, describing \"evidence\"."
+      },
+      {
+       "t": "Use the context",
+       "x": "Paragraph 2 says the idea had rarely been tested carefully, so this study gives the first strong, reliable evidence."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Robust can describe a healthy body, a strong flavour or a tough object, but none of these fits \"evidence\"."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 3,
+     "q": "According to paragraph 3, what did the researchers do at the maternity roosts?",
+     "opts": [
+      "They caught bats and tested their eyesight in a laboratory.",
+      "They lit the entrances differently on different nights and recorded emergence.",
+      "They replaced every street light near the roosts with amber lamps.",
+      "They compared roosts in towns with roosts in the countryside."
+     ],
+     "a": 1,
+     "why": "The team changed the lighting at the roost entrance from night to night and recorded when and how many bats came out.",
+     "evidence": "On different nights, the researchers left the roost entrance dark or lit it with either white LEDs or amber LEDs",
+     "optWhy": [
+      "Wrong (not mentioned). The study took place at the roosts; no bats were caught or tested in a laboratory.",
+      "Correct. \"On different nights ... left the roost entrance dark or lit it with either white LEDs or amber LEDs ... and then recorded when the bats came out\" = lit the entrances differently and recorded emergence.",
+      "Wrong (too extreme / detail swapped). Only the roost entrances were lit; street lights are mentioned in paragraph 1 in another context.",
+      "Wrong (not mentioned). All eight roosts were in South West England; no town–country comparison is made."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "On different nights, the researchers left the roost entrance dark or lit it with either white LEDs or amber LEDs of the type marketed as bat friendly, and then recorded when the bats came out and how many left.",
+       "hl": "On different nights, the researchers left the roost entrance dark or lit it with either white LEDs or amber LEDs"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the method",
+       "x": "Paragraph 3 describes the experiment at eight maternity roosts."
+      },
+      {
+       "t": "Paraphrase it",
+       "x": "Dark, white or amber light at the entrance on different nights, then counting and timing the bats."
+      },
+      {
+       "t": "Rule out additions",
+       "x": "Labs, all street lights and a town–country comparison are never mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 6,
+     "q": "According to paragraph 6, all of the following are reasons why some people may want to keep amber lighting EXCEPT:",
+     "opts": [
+      "Lights make streets and paths safer for people.",
+      "Amber may be less harmful than white for some species.",
+      "Amber lamps attract more insects for bats to eat.",
+      "Changing a lamp's colour is cheaper than redesigning a scheme."
+     ],
+     "a": 2,
+     "why": "Safety, lower harm for some species and lower cost are all given; attracting insects is not.",
+     "evidence": "changing the colour of a lamp is cheaper and easier than redesigning a whole lighting scheme",
+     "optWhy": [
+      "Wrong (stated). \"Lights make streets, car parks and cycle paths safer for people\".",
+      "Wrong (stated). \"amber lamps may still be less harmful than white ones in some situations or for some species\".",
+      "Correct. Paragraph 6 never says amber lamps attract insects; the article only mentions insects as bat food in paragraphs 2 and 4, so this reason is not given.",
+      "Wrong (stated). \"changing the colour of a lamp is cheaper and easier than redesigning a whole lighting scheme\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Lights make streets, car parks and cycle paths safer for people, and amber lamps may still be less harmful than white ones in some situations or for some species.",
+       "hl": "less harmful than white ones in some situations or for some species"
+      },
+      {
+       "para": 6,
+       "text": "Councils with limited budgets may also argue that changing the colour of a lamp is cheaper and easier than redesigning a whole lighting scheme.",
+       "hl": "cheaper and easier than redesigning a whole lighting scheme"
+      },
+      {
+       "para": 4,
+       "text": "Insects are most plentiful shortly after dusk, so bats that leave late lose some of their best feeding time.",
+       "hl": "Insects are most plentiful shortly after dusk"
+      }
+     ],
+     "steps": [
+      {
+       "t": "List the reasons",
+       "x": "Paragraph 6 gives three reasons: safety for people, possibly less harm, and lower cost."
+      },
+      {
+       "t": "Match three options",
+       "x": "Options A, B and D each paraphrase one reason."
+      },
+      {
+       "t": "Spot the borrowed idea",
+       "x": "Insects appear elsewhere in the article, but never as a reason to keep amber lights."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about mother bats that leave the roost late during weaning?",
+     "opts": [
+      "They may struggle to get the energy they need while raising young.",
+      "They catch more insects because their prey is tired by then.",
+      "They usually move to a different roost the following night.",
+      "They are mostly young bats that have not yet learned to fly."
+     ],
+     "a": 0,
+     "why": "Leaving late means losing the best feeding time, and mothers need as much energy as possible during weaning, so late emergence may leave them short of energy.",
+     "evidence": "During weaning, when young bats are learning to feed themselves, mothers need as much energy as possible.",
+     "optWhy": [
+      "Correct. Bats that leave late \"lose some of their best feeding time\", and \"mothers need as much energy as possible\", so late mothers may struggle to get enough energy.",
+      "Wrong (contradiction). Insects are \"most plentiful shortly after dusk\", so leaving late means fewer, not more, insects.",
+      "Wrong (not mentioned). Nothing is said about bats changing roosts.",
+      "Wrong (detail swapped). The question is about mothers; the young bats are \"learning to feed themselves\", and flying is not discussed."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Insects are most plentiful shortly after dusk, so bats that leave late lose some of their best feeding time.",
+       "hl": "bats that leave late lose some of their best feeding time"
+      },
+      {
+       "para": 4,
+       "text": "During weaning, when young bats are learning to feed themselves, mothers need as much energy as possible.",
+       "hl": "mothers need as much energy as possible"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the two facts",
+       "x": "Paragraph 4: late bats lose feeding time; weaning mothers need lots of energy."
+      },
+      {
+       "t": "Combine them",
+       "x": "Less feeding time at a moment when energy matters most suggests an energy shortage."
+      },
+      {
+       "t": "Rule out the rest",
+       "x": "The text contradicts \"more insects\" and never mentions new roosts or flying lessons."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention the soprano pipistrelle in paragraph 5?",
+     "opts": [
+      "To show that it is the rarest bat species in Britain",
+      "To show that even a species thought to cope with light was affected",
+      "To explain why the companion study used railway tunnels",
+      "To prove that red light is safer for bats than amber light"
+     ],
+     "a": 1,
+     "why": "The word \"Even\" signals a surprising example: a light-tolerant species was still harmed, which supports the idea that no colour is safe.",
+     "evidence": "Even the soprano pipistrelle, a species often considered tolerant of light, was negatively affected by red and amber light.",
+     "optWhy": [
+      "Wrong (detail swapped). The \"rarer\" bat in the article is the lesser horseshoe bat in paragraph 1; the pipistrelle is described as tolerant of light, not rare.",
+      "Correct. \"Even\" + \"a species often considered tolerant of light, was negatively affected\" = even a species thought to cope with light was affected, which strengthens the point that no light is safe for all wildlife.",
+      "Wrong (not mentioned). The paragraph does not explain why tunnels were chosen.",
+      "Wrong (contradiction). The pipistrelle was harmed by red and amber light, so the example does not show red light is safer."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Even the soprano pipistrelle, a species often considered tolerant of light, was negatively affected by red and amber light.",
+       "hl": "Even the soprano pipistrelle"
+      },
+      {
+       "para": 5,
+       "text": "\"There is no one magic bullet, no one light type that is safe for all wildlife,\" said Dr Emma Stone of the University of Bath.",
+       "hl": "no one light type that is safe for all wildlife"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the example",
+       "x": "The pipistrelle appears in the fourth sentence of paragraph 5."
+      },
+      {
+       "t": "Notice the signal word",
+       "x": "\"Even\" shows the example is surprising: a light-tolerant bat was still harmed."
+      },
+      {
+       "t": "Link it to the point",
+       "x": "It supports the next sentence: no light type is safe for all wildlife."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 7,
+     "q": "Which of the following best expresses the essential information in the highlighted sentence in paragraph 7? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "The researchers believe that reducing the amount of light matters more than changing its type.",
+      "The researchers argue that new types of light should be tested before any light is reduced.",
+      "According to the researchers, there is no real answer to the problem of artificial light.",
+      "The researchers think that switching to a different kind of light is the real answer."
+     ],
+     "a": 0,
+     "why": "The sentence contrasts two solutions and chooses less light over a different type of light.",
+     "evidence": "The researchers, however, argue that the real answer is less light, not different light.",
+     "optWhy": [
+      "Correct. \"the real answer is less light, not different light\" = reducing the amount of light matters more than changing its type.",
+      "Wrong (not mentioned). The sentence proposes no order of testing and reducing.",
+      "Wrong (contradiction). The researchers say there is a \"real answer\": less light.",
+      "Wrong (meaning reversed). \"not different light\" rejects switching to a different kind of light."
+     ],
+     "ctx": [
+      {
+       "para": 7,
+       "text": "The researchers, however, argue that the real answer is less light, not different light.",
+       "hl": "less light, not different light"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the contrast",
+       "x": "The sentence compares \"less light\" with \"different light\"."
+      },
+      {
+       "t": "See which side wins",
+       "x": "\"not different light\" rejects changing the colour, so the answer is reducing light."
+      },
+      {
+       "t": "Rule out changes",
+       "x": "Reject options that add a testing order, deny any answer or reverse the choice."
+      }
+     ],
+     "highlight": "The researchers, however, argue that the real answer is less light, not different light."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261224-3-k1",
+     "tag": "The finding",
+     "fact": "Amber \"bat-friendly\" LEDs delayed lesser horseshoe bats by about 15 minutes, almost as much as white light (16 minutes).",
+     "q": "How much did amber light delay the bats?",
+     "opts": [
+      "About 15 minutes",
+      "About 2 minutes",
+      "About an hour"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261224-3-k2",
+     "tag": "Why amber?",
+     "fact": "Amber lights contain less blue, and many animals are especially sensitive to short, bluish wavelengths.",
+     "q": "Why were amber lights expected to be better?",
+     "opts": [
+      "They are brighter",
+      "They contain less blue light",
+      "They are cheaper"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261224-3-k3",
+     "tag": "Why it matters",
+     "fact": "Bats that leave late lose their best feeding time, when insects are most plentiful after dusk.",
+     "q": "When are insects most plentiful?",
+     "opts": [
+      "At midnight",
+      "Just before sunrise",
+      "Shortly after dusk"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261224-3-k4",
+     "tag": "Companion study",
+     "fact": "In railway tunnels, more than 13,000 bat passes from eight species showed no light colour was safe for all bats.",
+     "q": "What did the tunnel study conclude?",
+     "opts": [
+      "Red light is always safe",
+      "No single colour is safe for all bats",
+      "Bats prefer amber light"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261224-3-k5",
+     "tag": "Recommendation",
+     "fact": "The researchers recommend less artificial light at night and dark areas around maternity roosts.",
+     "q": "What do the researchers recommend?",
+     "opts": [
+      "Less light overall",
+      "More amber lights",
+      "Brighter white lights"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Bat-friendly lights?",
+    "question": "Should we change our lights, or use less light?",
+    "branches": [
+     {
+      "title": "The idea",
+      "paras": "1–2",
+      "blanks": [
+       "less blue light",
+       "sold as bat friendly"
+      ],
+      "kps": [
+       "n20261224-3-k2"
+      ]
+     },
+     {
+      "title": "The experiment",
+      "paras": "3–4",
+      "blanks": [
+       "eight maternity roosts",
+       "about 15 minutes later"
+      ],
+      "kps": [
+       "n20261224-3-k1",
+       "n20261224-3-k3"
+      ]
+     },
+     {
+      "title": "Tunnel study",
+      "paras": "5",
+      "blanks": [
+       "13,000 bat passes",
+       "no magic bullet"
+      ],
+      "kps": [
+       "n20261224-3-k4"
+      ]
+     },
+     {
+      "title": "What to do",
+      "paras": "6–7",
+      "blanks": [
+       "safer streets for people",
+       "less light, not different light"
+      ],
+      "kps": [
+       "n20261224-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "bats were tested in a laboratory",
+     "amber light kept all bats inside"
+    ]
+   },
+   "summary": {
+    "intro": "A new study shows that amber lights sold as \"bat friendly\" still disturb a rare British bat.",
+    "model": "Although amber lights contain less blue and were expected to protect bats, they delayed lesser horseshoe bats almost as much as white light. While some argue amber is still a step forward, the researchers say the real answer is less light.",
+    "options": [
+     {
+      "t": "Amber lights were expected to help bats because they contain less of the blue light animals are sensitive to.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 2 explains the reasoning behind \"bat-friendly\" lights.",
+      "para": 2,
+      "evidence": "Amber lights, which contain far less blue, were therefore expected to cause less disturbance."
+     },
+     {
+      "t": "Experiments showed amber light delayed bats almost as much as white light, and no colour was safe for all species.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 3–5 report the findings of both studies.",
+      "para": 5,
+      "evidence": "no one light type that is safe for all wildlife"
+     },
+     {
+      "t": "Although amber may still help in some cases, the researchers argue the best solution is to reduce light.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 6–7 weigh the two views and give the recommendation.",
+      "para": 7,
+      "evidence": "the real answer is less light, not different light"
+     },
+     {
+      "t": "The tunnel study recorded more than 13,000 bat passes.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: true, but it only supports the companion study's conclusion.",
+      "para": 5,
+      "evidence": "more than 13,000 bat passes"
+     },
+     {
+      "t": "Bat numbers in the UK have doubled since amber lights were introduced.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the article gives no figures on UK bat numbers.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The researchers found that amber light had no effect on the bats.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: amber light delayed emergence by about 15 minutes.",
+      "para": 3,
+      "evidence": "Under amber light, the delay was only slightly smaller: about 15 minutes."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think towns should keep streets brightly lit all night for safety. Others think towns should turn off or dim many lights at night to protect wildlife and save energy. Which do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Choose one side, give one clear reason (safety, or wildlife and energy), and add an example such as a park, a school route or the bat study.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Professor: This week we read that amber street lights sold as \"bat friendly\" still delayed rare bats by about 15 minutes. The researchers say the real answer is less light, not different light. But lighting also helps people feel safe walking or cycling at night. Should towns turn off or dim more lights at night to protect wildlife, even if some people feel less safe? Why or why not?\nSophie: Yes. We already have far more light than we need. Towns could use motion sensors so that lights only switch on when someone walks past. That protects bats and saves electricity.\nTom: I am not so sure. People's safety has to come first, especially on dark paths and roads. Changing to amber lights is a reasonable compromise, even if it is not perfect.",
+    "steps": [
+     "State your position in one clear sentence.",
+     "Respond to Sophie or Tom by name, agreeing or disagreeing with one point.",
+     "Add a new reason or example, such as energy saving or a specific place.",
+     "Admit one weakness of your view and end with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks built on today's stories: word families, key word transformations and a TOEFL Complete the Words paragraph.",
+  "parts": [
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "This week's stories all ask how we cope with change. In trade, businesses complain that the rules have become dangerously {1}. The United States and China both fear {2} if they act first, so they agreed to the {3} of a key deadline until July. In Beijing, electrons in HEPS go through enormous {4} before magnets bend their path and produce a beam of highly {5} X-rays, which gives its images an extremely high {6}. Supporters say one shared machine is far more {7} than hundreds of small laboratories, but others remain {8} about the cost. Finally, in England, amber lamps sold as bat friendly still caused {9} at bat roosts, and even species that seem to {10} light were affected.",
+    "items": [
+     {
+      "n": 1,
+      "stem": "PREDICT",
+      "ans": [
+       "unpredictable"
+      ],
+      "focus": "Verb → negative adjective · prefix un- · CAE & TOEFL",
+      "family": "predict (v) · prediction (n) · predictable (adj) · unpredictable (adj) · predictability (n)",
+      "why": "Word family: predict (v) · prediction (n) · predictable (adj) · unpredictable (adj) · predictability (n). After \"become dangerously\" we need an adjective, and the complaint needs the negative form: unpredictable."
+     },
+     {
+      "n": 2,
+      "stem": "RETALIATE",
+      "ans": [
+       "retaliation"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "retaliate (v) · retaliation (n) · retaliatory (adj)",
+      "why": "Word family: retaliate (v) · retaliation (n) · retaliatory (adj). After \"fear\" we need a noun as the object: they fear retaliation."
+     },
+     {
+      "n": 3,
+      "stem": "POSTPONE",
+      "ans": [
+       "postponement"
+      ],
+      "focus": "Verb → noun (-ment) · CAE & TOEFL",
+      "family": "postpone (v) · postponement (n)",
+      "why": "Word family: postpone (v) · postponement (n). After \"the\" and before \"of\" we need a noun: the postponement of a deadline."
+     },
+     {
+      "n": 4,
+      "stem": "ACCELERATE",
+      "ans": [
+       "acceleration"
+      ],
+      "focus": "Verb → noun (-tion) · CAE & TOEFL",
+      "family": "accelerate (v) · acceleration (n) · accelerator (n)",
+      "why": "Word family: accelerate (v) · acceleration (n) · accelerator (n). After the adjective \"enormous\" we need a noun describing the process, not the machine: acceleration."
+     },
+     {
+      "n": 5,
+      "stem": "CONCENTRATE",
+      "ans": [
+       "concentrated"
+      ],
+      "focus": "Verb → adjective (-ed) · CAE & TOEFL",
+      "family": "concentrate (v) · concentrated (adj) · concentration (n)",
+      "why": "Word family: concentrate (v) · concentrated (adj) · concentration (n). After \"highly\" and before the noun \"X-rays\" we need an adjective: highly concentrated X-rays."
+     },
+     {
+      "n": 6,
+      "stem": "RESOLVE",
+      "ans": [
+       "resolution"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "resolve (v) · resolution (n) · resolved (adj) · unresolved (adj)",
+      "why": "Word family: resolve (v) · resolution (n) · resolved (adj) · unresolved (adj). After \"an extremely high\" we need a noun; for images, high resolution means very fine detail."
+     },
+     {
+      "n": 7,
+      "stem": "EFFICIENCY",
+      "ans": [
+       "efficient"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "efficient (adj) · efficiently (adv) · efficiency (n) · inefficient (adj)",
+      "why": "Word family: efficient (adj) · efficiently (adv) · efficiency (n) · inefficient (adj). After \"far more\" and the verb \"is\" we need an adjective in a positive sense: far more efficient."
+     },
+     {
+      "n": 8,
+      "stem": "SCEPTIC",
+      "ans": [
+       "sceptical",
+       "skeptical"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "sceptic (n) · sceptical (adj) · scepticism (n) · sceptically (adv)",
+      "why": "Word family: sceptic (n) · sceptical (adj) · scepticism (n) · sceptically (adv). After \"remain\" we need an adjective, followed by \"about\": sceptical about the cost."
+     },
+     {
+      "n": 9,
+      "stem": "DISRUPT",
+      "ans": [
+       "disruption"
+      ],
+      "focus": "Verb → noun (-tion) · CAE & TOEFL",
+      "family": "disrupt (v) · disruption (n) · disruptive (adj)",
+      "why": "Word family: disrupt (v) · disruption (n) · disruptive (adj). After \"caused\" we need a noun as the object: caused disruption."
+     },
+     {
+      "n": 10,
+      "stem": "TOLERANT",
+      "ans": [
+       "tolerate"
+      ],
+      "focus": "Adjective → verb · CAE & TOEFL",
+      "family": "tolerate (v) · tolerant (adj) · tolerance (n) · intolerant (adj)",
+      "why": "Word family: tolerate (v) · tolerant (adj) · tolerance (n) · intolerant (adj). After \"seem to\" we need the base form of a verb: seem to tolerate light."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. Use between two and six words, including the word given.",
+    "items": [
+     {
+      "n": 11,
+      "s1": "The truce will now last until July instead of ending in January.",
+      "key": "EXTENDED",
+      "pre": "The truce has been",
+      "post": "July instead of January.",
+      "ans": [
+       "extended until",
+       "extended to",
+       "extended till",
+       "extended up to",
+       "extended through to"
+      ],
+      "focus": "Passive · extend until/to",
+      "why": "The present perfect passive \"has been extended\" is followed by \"until\" or \"to\" + the new end date."
+     },
+     {
+      "n": 12,
+      "s1": "American companies still find it hard to get enough rare earths.",
+      "key": "DIFFICULTY",
+      "pre": "American companies still",
+      "post": "enough rare earths.",
+      "ans": [
+       "have difficulty getting",
+       "have difficulty in getting",
+       "have difficulty obtaining",
+       "have difficulty in obtaining",
+       "have some difficulty getting"
+      ],
+      "focus": "have difficulty (in) + -ing",
+      "why": "The fixed pattern is \"have difficulty (in) doing something\"; the verb after it takes -ing."
+     },
+     {
+      "n": 13,
+      "s1": "Scientists cannot make these measurements in ordinary laboratories.",
+      "key": "IMPOSSIBLE",
+      "pre": "These measurements are",
+      "post": "in ordinary laboratories.",
+      "ans": [
+       "impossible to make",
+       "impossible to carry out",
+       "impossible to do",
+       "impossible for scientists to make"
+      ],
+      "focus": "It is impossible + to-infinitive",
+      "why": "\"cannot make\" becomes \"are impossible to make\": adjective + to-infinitive with the object as the subject."
+     },
+     {
+      "n": 14,
+      "s1": "The facility only matters if scientists are trained to use it well.",
+      "key": "UNLESS",
+      "pre": "The facility does not matter",
+      "post": "trained to use it well.",
+      "ans": [
+       "unless scientists are",
+       "unless the scientists are",
+       "unless researchers are",
+       "unless its users are"
+      ],
+      "focus": "unless = if ... not",
+      "why": "\"only ... if\" becomes a negative main clause + \"unless\": it does not matter unless scientists are trained."
+     },
+     {
+      "n": 15,
+      "s1": "Amber light delayed the bats almost as much as white light did.",
+      "key": "NEARLY",
+      "pre": "Amber light delayed the bats",
+      "post": "white light did.",
+      "ans": [
+       "nearly as much as",
+       "by nearly as much as",
+       "nearly as long as",
+       "for nearly as long as"
+      ],
+      "focus": "Comparison · nearly as ... as",
+      "why": "\"almost\" and \"nearly\" are synonyms before \"as much as\" in comparisons."
+     },
+     {
+      "n": 16,
+      "s1": "Bats lose some of their best feeding time because they leave late.",
+      "key": "RESULT",
+      "pre": "Bats lose some of their best feeding time",
+      "post": "late.",
+      "ans": [
+       "as a result of leaving",
+       "as a result of emerging",
+       "as a result of going out",
+       "as a result of coming out"
+      ],
+      "focus": "as a result of + -ing",
+      "why": "\"because + clause\" becomes \"as a result of\" + -ing form: as a result of leaving late."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "Fill in the missing letters to complete the words in the paragraph.",
+    "text": "This week's three stories show how societies make difficult choices. The United States and China agreed to ext{17} their trade truce, although critics say it only del{18} problems such as access to rare earth met{19}. In Beijing, a giant mac{20} now produces X-rays a trillion times brig{21} than sunlight, and thousands of scien{22} can share it. Meanwhile, a British study found that amber lig{23} near a bat hab{24} still disturbed the animals, so the researchers argue that we should accept more dark{25} at night.",
+    "items": [
+     {
+      "n": 17,
+      "word": "extend",
+      "ans": [
+       "end",
+       "extend"
+      ],
+      "focus": "Verb · agree to + infinitive · TOEFL",
+      "why": "\"agreed to\" is followed by the base form of a verb: agreed to extend the truce."
+     },
+     {
+      "n": 18,
+      "word": "delays",
+      "ans": [
+       "ays",
+       "delays"
+      ],
+      "focus": "Verb · third person -s · TOEFL",
+      "why": "The subject \"it\" (the truce) needs a present-tense verb with -s: it only delays problems."
+     },
+     {
+      "n": 19,
+      "word": "metals",
+      "ans": [
+       "als",
+       "metals"
+      ],
+      "focus": "Noun · plural · TOEFL",
+      "why": "Rare earths are a group of seventeen metals, so the plural noun is needed."
+     },
+     {
+      "n": 20,
+      "word": "machine",
+      "ans": [
+       "hine",
+       "machine"
+      ],
+      "focus": "Noun · spelling in context · TOEFL",
+      "why": "After \"a giant\" we need a singular noun: HEPS is a giant machine."
+     },
+     {
+      "n": 21,
+      "word": "brighter",
+      "ans": [
+       "hter",
+       "brighter"
+      ],
+      "focus": "Adjective · comparative · TOEFL",
+      "why": "\"than\" signals a comparative adjective: brighter than sunlight."
+     },
+     {
+      "n": 22,
+      "word": "scientists",
+      "ans": [
+       "tists",
+       "scientists"
+      ],
+      "focus": "Noun · plural · TOEFL",
+      "why": "\"thousands of\" is followed by a plural noun: thousands of scientists."
+     },
+     {
+      "n": 23,
+      "word": "lights",
+      "ans": [
+       "hts",
+       "lights"
+      ],
+      "focus": "Noun · plural · TOEFL",
+      "why": "The verb \"disturbed\" has a plural subject in the story: amber lights near the roosts."
+     },
+     {
+      "n": 24,
+      "word": "habitat",
+      "ans": [
+       "itat",
+       "habitat"
+      ],
+      "focus": "Noun · topic word · TOEFL",
+      "why": "After \"a bat\" we need a singular noun for the place where bats live: habitat."
+     },
+     {
+      "n": 25,
+      "word": "darkness",
+      "ans": [
+       "ness",
+       "darkness"
+      ],
+      "focus": "Adjective → noun (-ness) · TOEFL",
+      "why": "\"more\" before the object of \"accept\" needs a noun: accept more darkness."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "On 23 December, just over two weeks before an important deadline, the United States and China agreed to keep the peace in their trade dispute for a little longer. US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced in a joint statement that the \"Busan agreement\", a truce between the world's two largest economies, would be extended by six months, from 10 January to 10 July 2027. The extension, they said, \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.\" It is the second time the deal has been stretched, after a shorter, two-month extension in September.": "audio/2026-12-24/a1-p1.mp3",
+  "To understand why a deadline matters so much, it helps to remember how the truce began. During 2025, the two countries became locked in a cycle of retaliation: each side raised tariffs, which are taxes on imported goods, and imposed restrictions on the other's companies. When President Donald Trump met China's President Xi Jinping in Busan, South Korea, in October 2025, they agreed to step back. The United States eased some of its trade restrictions, while Beijing loosened its controls on exports of rare earths and pledged to buy more American farm products. Neither side solved the deeper disagreements, but both gained time.": "audio/2026-12-24/a1-p2.mp3",
+  "Rare earths sit at the centre of the story. They are a group of seventeen metals used to make the powerful magnets inside electric cars, wind turbines, smartphones and military equipment. China mines many of them and, more importantly, processes most of the world's supply, which gives it considerable leverage. Under the Busan agreement, exports were supposed to flow more freely, yet Bessent, Greer and other officials have repeatedly complained that American companies still struggle to obtain enough. Several firms are reportedly still waiting for licences to import rare earth magnets, some of which expired in November.": "audio/2026-12-24/a1-p3.mp3",
+  "Supporters of the extension argue that a fragile truce is far better than none. Businesses need predictability: a toy maker or a car company plans its production months in advance and cannot easily absorb a sudden jump in costs. If the truce had collapsed in January, tariffs could have risen again, and supply chains, the networks of factories and shippers that move parts around the world, might have been disrupted. Investors seemed to agree, as American share prices rose on the day of the announcement. From this point of view, six more months of calm give both governments room to negotiate a broader and more durable deal.": "audio/2026-12-24/a1-p4.mp3",
+  "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them. Each new deadline creates fresh uncertainty, and businesses find it hard to make long-term investments when the rules might change twice a year. Some American officials also worry that the arrangement leaves the United States dependent on a rival for materials it considers essential to national security. That concern explains the second half of Bessent's sentence: the goal is not only to avoid disruption but also to \"restore critical industries\", bringing the production of rare earths and other strategic goods back home.": "audio/2026-12-24/a1-p5.mp3",
+  "The timing is delicate because another dispute is brewing at the same time. Congress has just passed the Export Controls Modernization Act, which would tighten limits on sales of advanced artificial-intelligence chips to China; the House of Representatives approved it by 331 votes to none. China's Commerce Ministry warned that the bill would disrupt global chip supply chains, and Beijing is reportedly considering tighter controls on rare earths in response. Interestingly, Trump himself told The Wall Street Journal that the bill could trigger a large-scale trade war, which suggests that the president and Congress do not fully agree on how hard to push.": "audio/2026-12-24/a1-p6.mp3",
+  "What, then, does the extension really mean? It is perhaps best understood as a pause button rather than a peace treaty. It prevents an immediate crisis, but it does not settle the central questions: how much the two economies should depend on each other, and whether trade can be separated from competition over technology and security. The next six months will show whether the extra time is used to build a lasting agreement or simply to prepare for the next confrontation. For ordinary consumers, the answer may help decide the price of their next phone or bicycle.": "audio/2026-12-24/a1-p7.mp3",
+  "truce": "audio/2026-12-24/a1-w-truce.mp3",
+  "The two brothers called a truce so they could enjoy the holiday together.": "audio/2026-12-24/a1-ex-truce.mp3",
+  "tariff": "audio/2026-12-24/a1-w-tariff.mp3",
+  "The government placed a high tariff on imported steel.": "audio/2026-12-24/a1-ex-tariff.mp3",
+  "retaliation": "audio/2026-12-24/a1-w-retaliation.mp3",
+  "The country raised its own taxes in retaliation for the new trade rules.": "audio/2026-12-24/a1-ex-retaliation.mp3",
+  "leverage": "audio/2026-12-24/a1-w-leverage.mp3",
+  "Owning the only bridge gave the town real leverage in the negotiations.": "audio/2026-12-24/a1-ex-leverage.mp3",
+  "obtain": "audio/2026-12-24/a1-w-obtain.mp3",
+  "Students must obtain permission before they leave the school grounds.": "audio/2026-12-24/a1-ex-obtain.mp3",
+  "predictability": "audio/2026-12-24/a1-w-predictability.mp3",
+  "Young children often feel safer when their days have some predictability.": "audio/2026-12-24/a1-ex-predictability.mp3",
+  "absorb": "audio/2026-12-24/a1-w-absorb.mp3",
+  "Small shops cannot absorb large increases in rent.": "audio/2026-12-24/a1-ex-absorb.mp3",
+  "durable": "audio/2026-12-24/a1-w-durable.mp3",
+  "The leaders hoped to reach a durable peace after years of conflict.": "audio/2026-12-24/a1-ex-durable.mp3",
+  "postpone": "audio/2026-12-24/a1-w-postpone.mp3",
+  "The match was postponed because of heavy rain, so we will postpone our trip too.": "audio/2026-12-24/a1-ex-postpone.mp3",
+  "confrontation": "audio/2026-12-24/a1-w-confrontation.mp3",
+  "The teacher stepped in to prevent a confrontation between the two groups.": "audio/2026-12-24/a1-ex-confrontation.mp3",
+  "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced in a joint statement that the \"Busan agreement\", a truce between the world's two largest economies, would be extended by six months, from 10 January to 10 July 2027.": "audio/2026-12-24/a1-ks1.mp3",
+  "Neither side solved the deeper disagreements, but both gained time.": "audio/2026-12-24/a1-ks2.mp3",
+  "China mines many of them and, more importantly, processes most of the world's supply, which gives it considerable leverage.": "audio/2026-12-24/a1-ks3.mp3",
+  "Supporters of the extension argue that a fragile truce is far better than none.": "audio/2026-12-24/a1-ks4.mp3",
+  "Critics, however, see the repeated short extensions as a sign that the truce is postponing problems rather than solving them.": "audio/2026-12-24/a1-ks5.mp3",
+  "It is perhaps best understood as a pause button rather than a peace treaty.": "audio/2026-12-24/a1-ks6.mp3",
+  "On 23 December, a machine that produces X-rays about one trillion times brighter than sunlight passed its final national acceptance review in Beijing and entered full operation. The High Energy Photon Source, or HEPS, stands in Huairou Science City on the northern edge of the capital and was built by the Institute of High Energy Physics of the Chinese Academy of Sciences. It is China's first high-energy synchrotron light source and the first \"fourth-generation\" photon source in Asia. Journalists often call it a \"super microscope\", and the nickname is useful: its purpose is to let scientists see the inside of materials, cells and machines in extraordinary detail.": "audio/2026-12-24/a2-p1.mp3",
+  "The principle behind it is surprisingly simple, even if the engineering is not. Electrons are accelerated to an energy of 6 giga-electronvolts, moving at almost the speed of light, and are then steered around a huge ring by powerful magnets. Whenever their path bends, they give off intense light, including X-rays. This light is channelled down \"beamlines\" to experimental stations, where researchers place their samples. A fourth-generation machine squeezes the electron beam into a much narrower stream, so the X-rays it produces are far more concentrated, rather like the difference between a torch and a laser pointer.": "audio/2026-12-24/a2-p2.mp3",
+  "Such brilliance allows measurements that ordinary laboratories cannot make. HEPS can resolve structures at the nanoscale, measured in billionths of a metre, and record changes that happen in picoseconds, or trillionths of a second. During its pilot phase, which began in December 2025, scientists used it to study how battery materials change as they charge, why some solar cells wear out, and how cracks spread in jet-engine turbine blades. Others imaged brain tissue in fine detail or examined the structure of proteins, information that can help pharmaceutical companies design new medicines.": "audio/2026-12-24/a2-p3.mp3",
+  "The numbers from the trial period suggest strong demand. By 12 December, more than 3,500 researchers from 225 institutions had carried out over 900 experiments on 15 beamlines, using more than 25,000 hours of beam time and producing 2.38 petabytes of data. Eventually the facility is expected to host about 90 experimental stations. Its leaders present it as a national achievement: project director Pan Weimin said the team \"overcame a series of critical technological hurdles\", while executive deputy director Dong Yuhui described the source as \"a critical engine for national innovation\".": "audio/2026-12-24/a2-p4.mp3",
+  "Supporters argue that facilities like HEPS repay their cost many times over. Synchrotrons rarely make headlines themselves, but they quietly contribute to discoveries in physics, chemistry, biology and engineering, and several Nobel Prize-winning studies of proteins relied on synchrotron X-rays. Because one machine serves thousands of users from universities and companies, it can be more efficient than equipping hundreds of separate laboratories. A world-class facility also attracts talented scientists and encourages international cooperation, since visiting teams can apply for beam time.": "audio/2026-12-24/a2-p5.mp3",
+  "Sceptics, however, raise reasonable questions. Large science projects require enormous budgets and many years of construction; HEPS took more than five years from groundbreaking in June 2019 to its first X-rays in October 2024. Some researchers argue that the same money could fund many smaller projects whose results might be just as valuable. Others point out that the benefits are not automatic: a facility only matters if scientists have the training, the funding and the time to use it well. There is also a competitive dimension, as countries increasingly treat scientific infrastructure as a symbol of national strength.": "audio/2026-12-24/a2-p6.mp3",
+  "HEPS joins a small group of fourth-generation sources around the world, including the upgraded European Synchrotron Radiation Facility in France, MAX IV in Sweden and SIRIUS in Brazil. Whether it becomes a shared resource for global science or mainly a tool of national competition will depend on how openly it is run. For now, the machine's real test is not its brightness but what scientists manage to see with it: better batteries, longer-lasting solar panels and new medicines would be a far more convincing measure of success than any record.": "audio/2026-12-24/a2-p7.mp3",
+  "synchrotron": "audio/2026-12-24/a2-w-synchrotron.mp3",
+  "Scientists used a synchrotron to study the structure of the virus.": "audio/2026-12-24/a2-ex-synchrotron.mp3",
+  "accelerate": "audio/2026-12-24/a2-w-accelerate.mp3",
+  "The new rules will accelerate the building of cheaper homes.": "audio/2026-12-24/a2-ex-accelerate.mp3",
+  "channel": "audio/2026-12-24/a2-w-channel.mp3",
+  "The charity will channel the donations into new schools.": "audio/2026-12-24/a2-ex-channel.mp3",
+  "concentrate": "audio/2026-12-24/a2-w-concentrate.mp3",
+  "A magnifying glass can concentrate sunlight onto a single spot.": "audio/2026-12-24/a2-ex-concentrate.mp3",
+  "resolve": "audio/2026-12-24/a2-w-resolve.mp3",
+  "This telescope can resolve two stars that look like one to the naked eye.": "audio/2026-12-24/a2-ex-resolve.mp3",
+  "brilliance": "audio/2026-12-24/a2-w-brilliance.mp3",
+  "The brilliance of the fireworks lit up the whole harbour.": "audio/2026-12-24/a2-ex-brilliance.mp3",
+  "pharmaceutical": "audio/2026-12-24/a2-w-pharmaceutical.mp3",
+  "She works as a chemist for a large pharmaceutical company.": "audio/2026-12-24/a2-ex-pharmaceutical.mp3",
+  "efficient": "audio/2026-12-24/a2-w-efficient.mp3",
+  "LED bulbs are more efficient than old light bulbs.": "audio/2026-12-24/a2-ex-efficient.mp3",
+  "sceptic": "audio/2026-12-24/a2-w-sceptic.mp3",
+  "Even the sceptic in our group admitted the plan had worked.": "audio/2026-12-24/a2-ex-sceptic.mp3",
+  "infrastructure": "audio/2026-12-24/a2-w-infrastructure.mp3",
+  "The city spent billions on transport infrastructure.": "audio/2026-12-24/a2-ex-infrastructure.mp3",
+  "It is China's first high-energy synchrotron light source and the first \"fourth-generation\" photon source in Asia.": "audio/2026-12-24/a2-ks1.mp3",
+  "Whenever their path bends, they give off intense light, including X-rays.": "audio/2026-12-24/a2-ks2.mp3",
+  "Such brilliance allows measurements that ordinary laboratories cannot make.": "audio/2026-12-24/a2-ks3.mp3",
+  "Supporters argue that facilities like HEPS repay their cost many times over.": "audio/2026-12-24/a2-ks4.mp3",
+  "Sceptics, however, raise reasonable questions.": "audio/2026-12-24/a2-ks5.mp3",
+  "For now, the machine's real test is not its brightness but what scientists manage to see with it: better batteries, longer-lasting solar panels and new medicines would be a far more convincing measure of success than any record.": "audio/2026-12-24/a2-ks6.mp3",
+  "For years, councils and builders in Britain have been told that one simple change could make outdoor lighting safer for wildlife: replace bright white lamps with warm amber ones. Many street lights and security lamps near bat habitats are now sold as \"bat friendly\" for exactly this reason. A study published on 23 December in the journal Biological Conservation, however, suggests that the label may promise more than it delivers. Researchers from the universities of Bath and Exeter found that amber light disturbed one of Europe's rarer bats almost as much as white light did.": "audio/2026-12-24/a3-p1.mp3",
+  "The idea behind amber lighting is reasonable. Light is made of different wavelengths, and many animals, including bats and the insects they hunt, are especially sensitive to the short, bluish wavelengths found in white LEDs. Amber lights, which contain far less blue, were therefore expected to cause less disturbance. The problem is that this expectation had rarely been tested in carefully controlled conditions, where scientists could compare different types of light at the same site.": "audio/2026-12-24/a3-p2.mp3",
+  "To test it, the team worked at eight maternity roosts of the lesser horseshoe bat in South West England. A maternity roost is a place where female bats gather to give birth and raise their young. On different nights, the researchers left the roost entrance dark or lit it with either white LEDs or amber LEDs of the type marketed as bat friendly, and then recorded when the bats came out and how many left. In darkness, the animals emerged at their usual time after sunset. Under white light, they came out an average of 16 minutes later. Under amber light, the delay was only slightly smaller: about 15 minutes.": "audio/2026-12-24/a3-p3.mp3",
+  "A quarter of an hour may not sound like much, but for a small bat it can matter a great deal. Insects are most plentiful shortly after dusk, so bats that leave late lose some of their best feeding time. During weaning, when young bats are learning to feed themselves, mothers need as much energy as possible. White light also had a stronger effect in one respect: it significantly affected whether some bats left the roost at all, whereas amber light tended to delay them rather than keep them inside. According to the authors, the study provides the first robust evidence that \"bat-friendly\" amber lights disrupt emergence at maternity roosts.": "audio/2026-12-24/a3-p4.mp3",
+  "A companion study by the same group reached a similar conclusion in a different setting. In disused railway tunnels, the researchers recorded more than 13,000 bat passes from eight species under white, amber and red lighting. The species responded in different ways; some were less active under certain colours, while others seemed unaffected. Even the soprano pipistrelle, a species often considered tolerant of light, was negatively affected by red and amber light. \"There is no one magic bullet, no one light type that is safe for all wildlife,\" said Dr Emma Stone of the University of Bath.": "audio/2026-12-24/a3-p5.mp3",
+  "Not everyone will conclude that amber lighting should be abandoned. Lights make streets, car parks and cycle paths safer for people, and amber lamps may still be less harmful than white ones in some situations or for some species. Councils with limited budgets may also argue that changing the colour of a lamp is cheaper and easier than redesigning a whole lighting scheme. From this point of view, amber lights remain a step in the right direction, even if they are not a complete solution.": "audio/2026-12-24/a3-p6.mp3",
+  "The researchers, however, argue that the real answer is less light, not different light. They recommend reducing artificial light at night overall and keeping dark areas around maternity roosts, which in the UK are legally protected whether or not bats are present. \"Simply changing the light wavelength is not enough to address the negative effects of artificial lighting,\" said Dr Orly Razgour of the University of Exeter. With more than 1,500 species, bats make up about a fifth of all mammals; they pollinate plants, spread seeds and eat huge numbers of insect pests. Protecting them may require us to accept a little more darkness.": "audio/2026-12-24/a3-p7.mp3",
+  "habitat": "audio/2026-12-24/a3-w-habitat.mp3",
+  "Cutting down the forest destroyed the habitat of many birds.": "audio/2026-12-24/a3-ex-habitat.mp3",
+  "wavelength": "audio/2026-12-24/a3-w-wavelength.mp3",
+  "Red light has a longer wavelength than blue light.": "audio/2026-12-24/a3-ex-wavelength.mp3",
+  "roost": "audio/2026-12-24/a3-w-roost.mp3",
+  "Hundreds of bats left the roost as the sun went down.": "audio/2026-12-24/a3-ex-roost.mp3",
+  "emerge": "audio/2026-12-24/a3-w-emerge.mp3",
+  "The sun began to emerge from behind the clouds.": "audio/2026-12-24/a3-ex-emerge.mp3",
+  "plentiful": "audio/2026-12-24/a3-w-plentiful.mp3",
+  "Apples are plentiful and cheap in the autumn.": "audio/2026-12-24/a3-ex-plentiful.mp3",
+  "wean": "audio/2026-12-24/a3-w-wean.mp3",
+  "Farmers usually wean lambs when they are a few months old.": "audio/2026-12-24/a3-ex-wean.mp3",
+  "robust": "audio/2026-12-24/a3-w-robust.mp3",
+  "The scientists needed robust data before they could publish their results.": "audio/2026-12-24/a3-ex-robust.mp3",
+  "disrupt": "audio/2026-12-24/a3-w-disrupt.mp3",
+  "Heavy snow can disrupt train services across the country.": "audio/2026-12-24/a3-ex-disrupt.mp3",
+  "tolerant": "audio/2026-12-24/a3-w-tolerant.mp3",
+  "This plant is tolerant of dry weather.": "audio/2026-12-24/a3-ex-tolerant.mp3",
+  "pollinate": "audio/2026-12-24/a3-w-pollinate.mp3",
+  "Bees pollinate many of the crops that we eat.": "audio/2026-12-24/a3-ex-pollinate.mp3",
+  "A study published on 23 December in the journal Biological Conservation, however, suggests that the label may promise more than it delivers.": "audio/2026-12-24/a3-ks1.mp3",
+  "Amber lights, which contain far less blue, were therefore expected to cause less disturbance.": "audio/2026-12-24/a3-ks2.mp3",
+  "Under amber light, the delay was only slightly smaller: about 15 minutes.": "audio/2026-12-24/a3-ks3.mp3",
+  "A quarter of an hour may not sound like much, but for a small bat it can matter a great deal.": "audio/2026-12-24/a3-ks4.mp3",
+  "Not everyone will conclude that amber lighting should be abandoned.": "audio/2026-12-24/a3-ks5.mp3",
+  "The researchers, however, argue that the real answer is less light, not different light.": "audio/2026-12-24/a3-ks6.mp3"
+ }
+}
