@@ -1,0 +1,2587 @@
+{
+ "date": "2026-12-25",
+ "headline": "A Stuck Clamp, a Super Moon and a Spring-Like Christmas: Clue or Coincidence?",
+ "teaser": "Is the ageing space station a warning or a success story? Is a supermoon really super? And does one warm Christmas tell us anything about climate change?",
+ "articles": [
+  {
+   "id": "n20261225-1",
+   "topic": "Space",
+   "title": "A Christmas Eve Spacewalk to Save the Space Station's Cooling System",
+   "dek": "A stuck clamp left the repair unfinished: is the ageing ISS a warning sign, or proof that good planning works?",
+   "sources": [
+    {
+     "name": "NASA Space Station blog, 24 Dec 2026",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+    },
+    {
+     "name": "Space.com, 24 Dec 2026",
+     "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+    },
+    {
+     "name": "The National News Desk (WSBT), 24 Dec 2026",
+     "url": "https://wsbt.com/news/nation-world/space-station-cooling-failure-sends-astronauts-outside-on-christmas-eve-spacewalk"
+    },
+    {
+     "name": "AFP via South China Morning Post, 25 Dec 2026",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump"
+    }
+   ],
+   "paras": [
+    "On the morning of December 24, while many people on Earth were wrapping presents, two astronauts were floating outside the International Space Station (ISS) with a very different job to do. NASA's Anil Menon and Joshua Kutryk of the Canadian Space Agency left the station's Quest airlock at 7:22 a.m. Eastern time and spent six hours and twenty minutes working on a broken pump. Their goal was to begin replacing a part that keeps the orbiting laboratory from overheating. They made real progress, but a single stubborn connector meant that the repair could not be finished in one day.",
+    "To understand why the pump matters, it helps to know that heat is one of the biggest problems in space. Computers, experiments and human bodies all produce heat, and in the vacuum of space there is no air to carry it away. The ISS solves this with two external cooling loops, known as Loop A and Loop B, which pump liquid ammonia through pipes to collect heat and carry it to large radiators that release it into space. On Monday, December 21, the pump on Loop B shut down unexpectedly. According to the news site Spaceflight Now, a circuit breaker upstream of the pump tripped, and attempts to restart it from the ground failed. Engineers therefore decided to swap the failed module for a spare that was already stored on the station.",
+    "The work was always expected to be difficult. The pump module weighs about 780 pounds (354 kilograms) on Earth, and it is attached to the station by five electrical connectors and four fluid lines filled with ammonia, a chemical that is dangerous if it leaks. During the spacewalk, the astronauts unplugged three of the five electrical connectors, removed two of the four fluid lines, and loosened bolts on both the old pump and the spare. However, a clamp on the third line refused to move. CBS News reported that the crew tried a release handle, a large socket wrench and even a crowbar. About four hours into the spacewalk, flight controllers decided to stop work on the connector so that engineers on the ground could study photos and design a new approach.",
+    "For now, NASA says the seven people on board are safe and the station is stable. Loop A is still working, and controllers have switched off nonessential equipment so that it can handle the load. Life support, critical electrical systems and freezers holding scientific samples continue to run. Yet the situation reveals a weakness. With only one loop operating, the station has no backup. If Loop A also failed, much of the American side of the station might have to shut down, and the crew could even be forced to return to Earth early. NASA has said that more spacewalks will be needed and that their dates are being re-evaluated.",
+    "Some observers see the incident as a sign that the ISS is showing its age. Parts of the station have been in orbit since 1998, and NASA plans to retire it around 2030. This is not the first time an ammonia pump has failed: astronauts needed three spacewalks to replace one in 2010 and two more in 2013. Critics argue that money spent repairing an ageing station could be better used on new commercial space stations or on missions to the Moon. In their view, every new breakdown increases both the risk to crews and the cost to taxpayers.",
+    "Others draw the opposite conclusion. They point out that the station was designed with two cooling loops precisely so that one could fail without endangering the crew, and that a spare pump was waiting on board. From this perspective, the incident demonstrates good planning rather than failure. Supporters also argue that the ISS still produces valuable research, from medicine to materials science, and that the skills learned during difficult repairs will be essential for future missions far from Earth, where no rescue ship could arrive quickly.",
+    "Both sides have a point. An ageing machine will inevitably need more repairs, and there must be a limit to how long it is worth fixing. Still, a backup that worked, a spare that was ready and a crew that remained safe suggest that the system did what it was built to do. The real test will come during the next spacewalk, when engineers find out whether careful preparation on the ground can release a clamp that brute force could not."
+   ],
+   "words": [
+    {
+     "w": "stubborn",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈstʌbərn/",
+     "syl": [
+      "stub",
+      "born"
+     ],
+     "ex": "The stubborn stain on my shirt would not come out, even after three washes.",
+     "forms": [
+      {
+       "w": "stubbornly",
+       "pos": "adverb",
+       "ex": "The old door stubbornly refused to open in the cold."
+      },
+      {
+       "w": "stubbornness",
+       "pos": "noun",
+       "ex": "Her stubbornness helped her finish the marathon despite the pain."
+      }
+     ],
+     "def": "difficult to move, change or deal with; (of a person) refusing to change an opinion"
+    },
+    {
+     "w": "vacuum",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈvækjuːm/",
+     "syl": [
+      "vac",
+      "u",
+      "um"
+     ],
+     "ex": "Sound cannot travel through a vacuum, so space is completely silent.",
+     "forms": [],
+     "def": "a space that contains no air or other gas"
+    },
+    {
+     "w": "external",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɪkˈstɜːrnl/",
+     "syl": [
+      "ex",
+      "ter",
+      "nal"
+     ],
+     "ex": "The phone has an external speaker, so you can hear music without headphones.",
+     "forms": [
+      {
+       "w": "externally",
+       "pos": "adverb",
+       "ex": "The medicine should only be used externally, on the skin."
+      },
+      {
+       "w": "internal",
+       "pos": "adjective",
+       "ex": "The company carried out an internal review of its safety rules."
+      }
+     ],
+     "def": "on, or coming from, the outside of something"
+    },
+    {
+     "w": "module",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈmɑːdʒuːl/",
+     "syl": [
+      "mod",
+      "ule"
+     ],
+     "ex": "The engineers tested each module before connecting it to the rest of the system.",
+     "forms": [
+      {
+       "w": "modular",
+       "pos": "adjective",
+       "ex": "The school built a modular classroom that can be moved to another site."
+      }
+     ],
+     "def": "one separate unit that can be joined with others to build a larger machine, building or course"
+    },
+    {
+     "w": "airlock",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈerlɑːk/",
+     "syl": [
+      "air",
+      "lock"
+     ],
+     "ex": "The diver waited in the airlock until the pressure was safe.",
+     "forms": [],
+     "def": "a small room with two doors that lets people move between areas with different air pressure, such as a spacecraft and space"
+    },
+    {
+     "w": "reveal",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈviːl/",
+     "syl": [
+      "re",
+      "veal"
+     ],
+     "ex": "The survey will reveal how much time students really spend online.",
+     "forms": [
+      {
+       "w": "revelation",
+       "pos": "noun",
+       "ex": "The diary was a revelation about how ordinary people lived during the war."
+      }
+     ],
+     "def": "to make something known or show something that was hidden"
+    },
+    {
+     "w": "endanger",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪnˈdeɪndʒər/",
+     "syl": [
+      "en",
+      "dan",
+      "ger"
+     ],
+     "ex": "Driving while using a phone can endanger everyone on the road.",
+     "forms": [
+      {
+       "w": "danger",
+       "pos": "noun",
+       "ex": "The sign warned climbers of the danger of falling rocks."
+      },
+      {
+       "w": "endangered",
+       "pos": "adjective",
+       "ex": "The snow leopard is an endangered animal."
+      }
+     ],
+     "def": "to put someone or something in a situation where they could be harmed"
+    },
+    {
+     "w": "demonstrate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈdemənstreɪt/",
+     "syl": [
+      "dem",
+      "on",
+      "strate"
+     ],
+     "ex": "The teacher used a balloon to demonstrate how air pressure works.",
+     "forms": [
+      {
+       "w": "demonstration",
+       "pos": "noun",
+       "ex": "The science fair included a demonstration of a homemade robot."
+      }
+     ],
+     "def": "to show clearly that something is true, or to show how something works"
+    },
+    {
+     "w": "inevitably",
+     "level": "Academic",
+     "pos": "adverb",
+     "ipa": "/ɪnˈevɪtəbli/",
+     "syl": [
+      "in",
+      "ev",
+      "i",
+      "ta",
+      "bly"
+     ],
+     "ex": "When a city grows quickly, traffic inevitably becomes a problem.",
+     "forms": [
+      {
+       "w": "inevitable",
+       "pos": "adjective",
+       "ex": "Some mistakes are inevitable when you learn a new language."
+      },
+      {
+       "w": "inevitability",
+       "pos": "noun",
+       "ex": "He accepted the inevitability of change with a smile."
+      }
+     ],
+     "def": "in a way that cannot be avoided or prevented"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Their goal was to begin replacing a part that keeps the orbiting laboratory from overheating.",
+     "kind": "Main idea",
+     "note": "States the purpose of the spacewalk; later paragraphs explain why this part matters."
+    },
+    {
+     "para": 2,
+     "text": "To understand why the pump matters, it helps to know that heat is one of the biggest problems in space.",
+     "kind": "Topic sentence",
+     "note": "Introduces the background paragraph; TOEFL often asks why a paragraph gives background."
+    },
+    {
+     "para": 3,
+     "text": "However, a clamp on the third line refused to move.",
+     "kind": "Key details",
+     "note": "\"However\" turns from what was achieved to what failed. Negative factual questions often hide here."
+    },
+    {
+     "para": 4,
+     "text": "With only one loop operating, the station has no backup.",
+     "kind": "Cause → effect",
+     "note": "A short cause-and-effect sentence that supports inferences about future risk."
+    },
+    {
+     "para": 5,
+     "text": "Some observers see the incident as a sign that the ISS is showing its age.",
+     "kind": "Topic sentence",
+     "note": "Opens the critics' view; the examples that follow support it."
+    },
+    {
+     "para": 7,
+     "text": "Both sides have a point.",
+     "kind": "Author's view",
+     "note": "A concession that signals the author's balanced final judgement."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 1,
+     "q": "The word \"stubborn\" in paragraph 1 is closest in meaning to",
+     "opts": [
+      "unwilling to change an opinion",
+      "hard to move or loosen",
+      "badly damaged",
+      "unusually small"
+     ],
+     "a": 1,
+     "why": "The connector would not come loose, which is why the repair could not be finished; here stubborn describes an object that is hard to move.",
+     "evidence": "a single stubborn connector meant that the repair could not be finished in one day",
+     "optWhy": [
+      "Wrong (another meaning of the word). Stubborn often describes a person who refuses to change their mind, but here it describes a connector, an object, so it cannot have an opinion.",
+      "Correct. \"a single stubborn connector\" = a connector that is hard to move or loosen; paragraph 3 confirms that \"a clamp on the third line refused to move.\"",
+      "Wrong (not mentioned). The text never says the connector was damaged; the problem was that it would not come off.",
+      "Wrong (not mentioned). Nothing in the passage refers to the connector's size; the word is about how difficult it was to remove."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "They made real progress, but a single stubborn connector meant that the repair could not be finished in one day.",
+       "hl": "a single stubborn connector"
+      },
+      {
+       "para": 3,
+       "text": "However, a clamp on the third line refused to move.",
+       "hl": "refused to move"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"stubborn\" is in the last sentence of paragraph 1 and describes a connector."
+      },
+      {
+       "t": "Use the context",
+       "x": "Because of this connector the repair \"could not be finished\", and paragraph 3 says a clamp \"refused to move\"."
+      },
+      {
+       "t": "Rule out the people meaning",
+       "x": "An object cannot hold an opinion, so the meaning is \"hard to move or loosen\"."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, why did engineers decide to use the spare pump?",
+     "opts": [
+      "Loop A was no longer able to carry heat to the radiators.",
+      "Ammonia had started leaking from the pipes of Loop B.",
+      "The vacuum of space had damaged the circuit breaker.",
+      "The failed pump could not be started again from Earth."
+     ],
+     "a": 3,
+     "why": "Paragraph 2 says attempts to restart the pump from the ground failed, and \"therefore\" engineers chose the spare.",
+     "evidence": "attempts to restart it from the ground failed",
+     "optWhy": [
+      "Wrong (detail swapped). It was the pump on Loop B that shut down; paragraph 4 says \"Loop A is still working.\"",
+      "Wrong (not mentioned). Paragraph 3 says ammonia is dangerous \"if it leaks\", but no leak is reported.",
+      "Wrong (words borrowed, cause invented). The vacuum is mentioned only to explain why heat is hard to remove; the text does not say what made the breaker trip.",
+      "Correct. \"attempts to restart it from the ground failed\" = it could not be started again from Earth, and \"therefore\" links this to the decision to swap it."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "According to the news site Spaceflight Now, a circuit breaker upstream of the pump tripped, and attempts to restart it from the ground failed.",
+       "hl": "attempts to restart it from the ground failed"
+      },
+      {
+       "para": 2,
+       "text": "Engineers therefore decided to swap the failed module for a spare that was already stored on the station.",
+       "hl": "therefore"
+      },
+      {
+       "para": 4,
+       "text": "Loop A is still working, and controllers have switched off nonessential equipment so that it can handle the load.",
+       "hl": "Loop A is still working"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the decision",
+       "x": "Look for \"spare\" near the end of paragraph 2."
+      },
+      {
+       "t": "Follow the signal word",
+       "x": "\"therefore\" points back to the sentence before: the restart attempts from the ground failed."
+      },
+      {
+       "t": "Check the other options",
+       "x": "Loop A still works, no leak is reported, and the vacuum is not given as a cause."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, the astronauts did all of the following during the spacewalk EXCEPT",
+     "opts": [
+      "free the clamp on the third fluid line",
+      "disconnect more than half of the electrical connectors",
+      "take off half of the fluid lines",
+      "loosen bolts on two pump modules"
+     ],
+     "a": 0,
+     "why": "The clamp on the third line \"refused to move\", so it was not freed; the other three tasks were completed.",
+     "evidence": "a clamp on the third line refused to move",
+     "optWhy": [
+      "Correct (this is the EXCEPT answer). The text says \"a clamp on the third line refused to move\", so this task was not done.",
+      "Wrong (it is in the text). \"unplugged three of the five electrical connectors\": three out of five is more than half.",
+      "Wrong (it is in the text). \"removed two of the four fluid lines\": two out of four is half.",
+      "Wrong (it is in the text). \"loosened bolts on both the old pump and the spare\" = bolts on two pump modules."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "During the spacewalk, the astronauts unplugged three of the five electrical connectors, removed two of the four fluid lines, and loosened bolts on both the old pump and the spare.",
+       "hl": "three of the five electrical connectors"
+      },
+      {
+       "para": 3,
+       "text": "However, a clamp on the third line refused to move.",
+       "hl": "refused to move"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the list",
+       "x": "Paragraph 3 lists what the astronauts did, then \"However\" introduces what failed."
+      },
+      {
+       "t": "Check the numbers",
+       "x": "Three of five connectors is more than half; two of four lines is exactly half."
+      },
+      {
+       "t": "Choose the missing task",
+       "x": "Only the clamp on the third line was not freed."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the station's current situation?",
+     "opts": [
+      "The crew is likely to return to Earth before the next spacewalk.",
+      "All scientific work on the station has been stopped.",
+      "A second cooling failure would be more serious than the first one.",
+      "NASA has already fixed the dates of the remaining spacewalks."
+     ],
+     "a": 2,
+     "why": "The station now has \"no backup\", and losing Loop A could shut down much of the American side, so a second failure would be worse than the first.",
+     "evidence": "With only one loop operating, the station has no backup.",
+     "optWhy": [
+      "Wrong (too extreme). An early return is only a possibility \"if Loop A also failed\"; the crew is described as \"safe\".",
+      "Wrong (contradicted). Only \"nonessential equipment\" was switched off, and freezers holding scientific samples \"continue to run\".",
+      "Correct. \"the station has no backup\" + \"If Loop A also failed, much of the American side ... might have to shut down\" = a second failure would have bigger consequences.",
+      "Wrong (contradicted). NASA says the dates \"are being re-evaluated\", so they are not fixed."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "With only one loop operating, the station has no backup.",
+       "hl": "no backup"
+      },
+      {
+       "para": 4,
+       "text": "If Loop A also failed, much of the American side of the station might have to shut down, and the crew could even be forced to return to Earth early.",
+       "hl": "If Loop A also failed"
+      },
+      {
+       "para": 4,
+       "text": "NASA has said that more spacewalks will be needed and that their dates are being re-evaluated.",
+       "hl": "re-evaluated"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the weakness",
+       "x": "\"Yet the situation reveals a weakness\" introduces the key idea of paragraph 4."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "No backup + the effects of losing Loop A show that a second failure would be worse."
+      },
+      {
+       "t": "Rule out the extremes",
+       "x": "The early return is only conditional, science still runs, and the dates are not fixed."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention the pump failures of 2010 and 2013 in paragraph 5?",
+     "opts": [
+      "To support the view that parts of the station are getting old and unreliable",
+      "To show that NASA can now repair a pump in a single spacewalk",
+      "To explain why NASA decided to retire the station around 2030",
+      "To compare the cost of earlier repairs with the cost of this one"
+     ],
+     "a": 0,
+     "why": "The paragraph presents the view that the ISS is \"showing its age\"; earlier pump failures are evidence for that view.",
+     "evidence": "Some observers see the incident as a sign that the ISS is showing its age.",
+     "optWhy": [
+      "Correct. The paragraph opens with \"a sign that the ISS is showing its age\"; repeated pump failures are examples that support this critics' view.",
+      "Wrong (contradicted). The earlier repairs needed \"three spacewalks\" and \"two more\", so they were not done in one.",
+      "Wrong (cause invented). The retirement date is mentioned, but the text never says the failures caused that decision.",
+      "Wrong (not mentioned). Costs are mentioned only in general (\"the cost to taxpayers\"); no repair costs are compared."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Some observers see the incident as a sign that the ISS is showing its age.",
+       "hl": "showing its age"
+      },
+      {
+       "para": 5,
+       "text": "This is not the first time an ammonia pump has failed: astronauts needed three spacewalks to replace one in 2010 and two more in 2013.",
+       "hl": "not the first time"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the main idea",
+       "x": "The first sentence of paragraph 5 says the ISS is \"showing its age\"."
+      },
+      {
+       "t": "Ask why the example is there",
+       "x": "Earlier failures show that this is a repeated problem, which supports that idea."
+      },
+      {
+       "t": "Rule out",
+       "x": "The repairs took several spacewalks, and no cost comparison or cause of retirement is given."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "They say the crew was in danger because only one of the two loops had a spare pump.",
+      "They note that the second loop was added to the station after the first one had failed.",
+      "They point out that because the station has two loops, the spare pump was not needed.",
+      "They note that two loops and a stored spare were planned so that one failure would not put the crew at risk."
+     ],
+     "a": 3,
+     "why": "The sentence says the design (two loops) and the spare were planned so that a single failure would not endanger the crew.",
+     "evidence": "designed with two cooling loops precisely so that one could fail without endangering the crew",
+     "optWhy": [
+      "Wrong (meaning reversed). The original says one loop could fail \"without endangering the crew\"; it does not say the crew was in danger.",
+      "Wrong (new information). The text says the station \"was designed with two cooling loops\"; nothing says a loop was added after a failure.",
+      "Wrong (meaning changed). The original lists the spare as part of the good planning; it never says the spare was not needed.",
+      "Correct. \"designed with two cooling loops\" + \"a spare pump was waiting on board\" = two loops and a stored spare were planned; \"without endangering the crew\" = would not put the crew at risk."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "They point out that the station was designed with two cooling loops precisely so that one could fail without endangering the crew, and that a spare pump was waiting on board.",
+       "hl": "precisely so that one could fail without endangering the crew"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "It has two points: two loops by design, and a spare on board."
+      },
+      {
+       "t": "Keep the purpose",
+       "x": "\"so that one could fail without endangering the crew\" is the essential reason."
+      },
+      {
+       "t": "Check each option",
+       "x": "Reject options that reverse the danger, add history or drop the spare's role."
+      }
+     ],
+     "highlight": "They point out that the station was designed with two cooling loops precisely so that one could fail without endangering the crew, and that a spare pump was waiting on board."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261225-1-k1",
+     "tag": "The spacewalk",
+     "fact": "On Christmas Eve, Anil Menon and Joshua Kutryk spent 6 hours 20 minutes outside the ISS working on a failed cooling pump.",
+     "q": "How long did the spacewalk last?",
+     "opts": [
+      "About 4 hours",
+      "6 hours 20 minutes",
+      "Two days"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-1-k2",
+     "tag": "Why cooling matters",
+     "fact": "In the vacuum of space there is no air to remove heat, so the ISS pumps ammonia through two external loops to radiators.",
+     "q": "What liquid carries heat in the ISS cooling loops?",
+     "opts": [
+      "Water",
+      "Ammonia",
+      "Oil"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-1-k3",
+     "tag": "The setback",
+     "fact": "The crew removed two of four fluid lines, but a clamp on the third line refused to move.",
+     "q": "What stopped the repair?",
+     "opts": [
+      "A stuck clamp",
+      "A crew injury",
+      "A power cut on Earth"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261225-1-k4",
+     "tag": "No backup",
+     "fact": "With Loop B down, the station runs on Loop A alone, so it has no backup if another failure happens.",
+     "q": "What is the main risk now?",
+     "opts": [
+      "The station has no backup loop",
+      "The crew has no food",
+      "The radiators are missing"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261225-1-k5",
+     "tag": "Two views",
+     "fact": "Critics say the ageing ISS costs too much to fix; supporters say the backup loop and spare pump show good planning.",
+     "q": "What do supporters point to?",
+     "opts": [
+      "New commercial stations",
+      "The backup loop and spare pump",
+      "The 2030 retirement date"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "ISS cooling repair",
+    "question": "Is the ISS failing with age, or proving that good planning works?",
+    "branches": [
+     {
+      "title": "The spacewalk",
+      "paras": "1",
+      "blanks": [
+       "six hours and twenty minutes",
+       "a single stubborn connector"
+      ],
+      "kps": [
+       "n20261225-1-k1"
+      ]
+     },
+     {
+      "title": "Why cooling matters",
+      "paras": "2–3",
+      "blanks": [
+       "no air to carry it away",
+       "refused to move"
+      ],
+      "kps": [
+       "n20261225-1-k2",
+       "n20261225-1-k3"
+      ]
+     },
+     {
+      "title": "Risk now",
+      "paras": "4",
+      "blanks": [
+       "the station has no backup"
+      ],
+      "kps": [
+       "n20261225-1-k4"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "5–7",
+      "blanks": [
+       "showing its age",
+       "good planning rather than failure"
+      ],
+      "kps": [
+       "n20261225-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "the crew returned to Earth early",
+     "the spare pump was missing"
+    ]
+   },
+   "summary": {
+    "intro": "Two astronauts spent Christmas Eve trying to replace a failed cooling pump on the International Space Station.",
+    "model": "Because a pump on one of the station's two cooling loops failed, astronauts began replacing it on Christmas Eve, but a stuck clamp stopped the job. While critics see an ageing station, supporters argue that the backup loop and spare show good planning.",
+    "options": [
+     {
+      "t": "After a pump on one cooling loop failed, two astronauts began replacing it with a spare during a long spacewalk.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1–2 describe the failure and the plan to use the spare.",
+      "para": 2,
+      "evidence": "Engineers therefore decided to swap the failed module for a spare that was already stored on the station."
+     },
+     {
+      "t": "A stuck clamp stopped the repair, leaving the station with only one working loop and no backup.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 3–4 explain the setback and the risk it creates.",
+      "para": 4,
+      "evidence": "With only one loop operating, the station has no backup."
+     },
+     {
+      "t": "Some see an ageing station that is costly to fix, while others see proof of careful planning.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 5–6 present the two opposing views.",
+      "para": 6,
+      "evidence": "the incident demonstrates good planning rather than failure"
+     },
+     {
+      "t": "The crew tried a release handle, a socket wrench and a crowbar.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: true, but it only illustrates the setback.",
+      "para": 3,
+      "evidence": "the crew tried a release handle, a large socket wrench and even a crowbar"
+     },
+     {
+      "t": "NASA plans to bring the failed pump back to Earth for study.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the passage never says what will happen to the old pump.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "Controllers switched off the freezers that hold scientific samples.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: the freezers continue to run.",
+      "para": 4,
+      "evidence": "freezers holding scientific samples continue to run"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think that old machines, buildings or devices should be repaired for as long as possible. Others think it is better to replace them with new ones. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Choose repair or replace, give one clear reason (cost, safety, waste or learning), and add an example such as a phone, a school building or the ISS.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Your professor writes: \"The International Space Station is more than 25 years old, and repairs are becoming more frequent. Should space agencies keep spending money to repair it until 2030, or move the money to new projects now?\" Write a post that gives your opinion and responds to your classmates.",
+    "steps": [
+     "Choose your position: keep repairing or move the money now.",
+     "Give one main reason (safety, research value, cost or learning skills).",
+     "Add one example or detail from the article, such as the backup loop or earlier pump failures.",
+     "Respond to one classmate's idea and finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261225-2",
+   "topic": "Science",
+   "title": "The Biggest Full Moon Since 2018 Lights Up Christmas",
+   "dek": "December's supermoon was real but modest: does a catchy name spark curiosity, or set people up for disappointment?",
+   "sources": [
+    {
+     "name": "National Geographic, 17 Dec 2026",
+     "url": "https://www.nationalgeographic.com/science/article/december-2026-supermoon"
+    },
+    {
+     "name": "The Watchers, 23 Dec 2026",
+     "url": "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/"
+    }
+   ],
+   "paras": [
+    "Anyone who looked east at sunset on December 23 may have noticed that the rising Moon seemed unusually bright. They were not imagining it. The full Moon of December 2026 was the closest to Earth since January 2018, a so-called supermoon that reached its fullest phase at 01:28 UTC on December 24, which was the evening of December 23 in North America. For many people, it was a beautiful start to the holiday season. For scientists, it was also a good chance to explain what a supermoon really is, and what it is not.",
+    "The explanation begins with the shape of the Moon's orbit. The Moon does not travel around Earth in a perfect circle but in a slightly stretched oval, so its distance from us changes by roughly 25,000 miles (about 40,000 kilometres) during each orbit. The closest point is called perigee, and the farthest is called apogee. A full Moon happens when the Moon is opposite the Sun in our sky, so its whole face is lit. Usually these two events occur at different times, but in December they almost coincided: perigee came only about seven hours after the full phase. At that moment the Moon was roughly 356,740 kilometres (221,668 miles) away, just 84 miles farther than in 2018. According to the science news site Watchers, no full Moon will come closer until February 2028.",
+    "Headlines often claim that a supermoon looks up to 14 per cent larger and 30 per cent brighter. These numbers are accurate, but they are frequently misunderstood. They compare the closest full Moon of the year with the farthest one, not with an average full Moon. Compared with a typical full Moon, the difference is much smaller, and NASA describes it as \"subtle.\" Alex Gianninas, an astronomy professor at Connecticut College, told National Geographic that \"most people notice the increase in brightness more readily than the increase in apparent size.\"",
+    "Many viewers also report that the Moon looks enormous when it first rises above the horizon. This, however, has nothing to do with its distance. It is known as the Moon illusion, a trick of human perception. When the Moon is low, the brain compares it with trees, buildings and hills, and judges it to be huge; when it is high in an empty sky, there is nothing nearby to compare it with. In fact, a Moon on the horizon is slightly farther from the observer than a Moon overhead, because as the Moon climbs, Earth's rotation carries the viewer up to about 6,400 kilometres closer to it. A simple way to test the illusion is to hold a small coin at arm's length next to the rising Moon and then repeat the test a few hours later.",
+    "Some scientists are uncomfortable with the word \"supermoon\" itself. It is not an official astronomical term; it was coined by an astrologer, Richard Nolle, in 1979, and there is no agreed rule about how close a full Moon must be to deserve the name. Critics argue that dramatic headlines raise expectations that the sky cannot meet. If people step outside expecting a giant Moon and see something that looks fairly ordinary, they may conclude that science news is generally exaggerated.",
+    "Supporters of the term see things differently. In their view, a catchy name is a small price to pay for persuading millions of people to look up. Few would go outside to observe \"a perigee full Moon,\" but many will go out to see a supermoon, and some of them may become curious about orbits, light and the solar system. Science communicators also note that the event offers a natural lesson in thinking critically about numbers: asking \"larger than what?\" is exactly the kind of question students should learn to ask.",
+    "Perhaps the best approach is to keep the name but improve the explanation. A supermoon is real, measurable and worth seeing, even if the change is modest. What matters most is that people understand what they are looking at. On a clear December night, a bright Moon rising over the horizon can still be impressive; the experience is simply richer when wonder and accurate information go together."
+   ],
+   "words": [
+    {
+     "w": "orbit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɔːrbɪt/",
+     "syl": [
+      "or",
+      "bit"
+     ],
+     "ex": "It takes Earth about 365 days to complete one orbit of the Sun.",
+     "forms": [
+      {
+       "w": "orbital",
+       "pos": "adjective",
+       "ex": "The satellite's orbital speed is about eight kilometres per second."
+      }
+     ],
+     "def": "the curved path of a planet, moon or spacecraft as it moves around another object in space"
+    },
+    {
+     "w": "perigee",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈperɪdʒiː/",
+     "syl": [
+      "per",
+      "i",
+      "gee"
+     ],
+     "ex": "The satellite moves fastest when it reaches perigee.",
+     "forms": [],
+     "def": "the point in an orbit around Earth where an object is closest to Earth"
+    },
+    {
+     "w": "coincide",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌkoʊɪnˈsaɪd/",
+     "syl": [
+      "co",
+      "in",
+      "cide"
+     ],
+     "ex": "This year my birthday will coincide with the Spring Festival.",
+     "forms": [
+      {
+       "w": "coincidence",
+       "pos": "noun",
+       "ex": "It was a coincidence that we wore the same jacket."
+      },
+      {
+       "w": "coincidental",
+       "pos": "adjective",
+       "ex": "The similarity between the two stories is purely coincidental."
+      }
+     ],
+     "def": "to happen at the same time as something else"
+    },
+    {
+     "w": "apparent",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/əˈpærənt/",
+     "syl": [
+      "ap",
+      "par",
+      "ent"
+     ],
+     "ex": "Despite his apparent calm, he was very nervous before the exam.",
+     "forms": [
+      {
+       "w": "apparently",
+       "pos": "adverb",
+       "ex": "Apparently, the concert has been moved to Saturday."
+      }
+     ],
+     "def": "seeming to be true or real, although it may not be; also, easy to see or understand"
+    },
+    {
+     "w": "perception",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/pərˈsepʃn/",
+     "syl": [
+      "per",
+      "cep",
+      "tion"
+     ],
+     "ex": "Bright colours can change our perception of how big a room is.",
+     "forms": [
+      {
+       "w": "perceive",
+       "pos": "verb",
+       "ex": "Dogs perceive sounds that humans cannot hear."
+      },
+      {
+       "w": "perceptive",
+       "pos": "adjective",
+       "ex": "She made a perceptive comment about the poem's ending."
+      }
+     ],
+     "def": "the way you notice or understand something using your senses or mind"
+    },
+    {
+     "w": "illusion",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪˈluːʒn/",
+     "syl": [
+      "il",
+      "lu",
+      "sion"
+     ],
+     "ex": "The painted road on the wall created the illusion of a long street.",
+     "forms": [
+      {
+       "w": "illusory",
+       "pos": "adjective",
+       "ex": "The safety of the old bridge turned out to be illusory."
+      }
+     ],
+     "def": "something that seems to be real or true but is not, especially something that tricks the eyes"
+    },
+    {
+     "w": "coin",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/kɔɪn/",
+     "syl": [
+      "coin"
+     ],
+     "ex": "Scientists often coin new words to describe their discoveries.",
+     "forms": [
+      {
+       "w": "coinage",
+       "pos": "noun",
+       "ex": "The word 'selfie' is a fairly recent coinage."
+      }
+     ],
+     "def": "to invent a new word or phrase that other people then begin to use"
+    },
+    {
+     "w": "exaggerate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ɪɡˈzædʒəreɪt/",
+     "syl": [
+      "ex",
+      "ag",
+      "ger",
+      "ate"
+     ],
+     "ex": "Don't exaggerate: the test was hard, but it wasn't impossible.",
+     "forms": [
+      {
+       "w": "exaggeration",
+       "pos": "noun",
+       "ex": "It is no exaggeration to say that the book changed my life."
+      }
+     ],
+     "def": "to make something seem bigger, better or worse than it really is"
+    },
+    {
+     "w": "modest",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈmɑːdɪst/",
+     "syl": [
+      "mod",
+      "est"
+     ],
+     "ex": "The new rules led to a modest fall in traffic.",
+     "forms": [
+      {
+       "w": "modestly",
+       "pos": "adverb",
+       "ex": "Prices rose modestly last month."
+      },
+      {
+       "w": "modesty",
+       "pos": "noun",
+       "ex": "Despite her success, she spoke with great modesty."
+      }
+     ],
+     "def": "not very large in size or amount; also, not talking much about your own abilities"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "For scientists, it was also a good chance to explain what a supermoon really is, and what it is not.",
+     "kind": "Main idea",
+     "note": "Sets up the whole passage: explanation plus correction of common myths."
+    },
+    {
+     "para": 2,
+     "text": "The explanation begins with the shape of the Moon's orbit.",
+     "kind": "Topic sentence",
+     "note": "A short topic sentence that tells you the paragraph will explain causes."
+    },
+    {
+     "para": 3,
+     "text": "These numbers are accurate, but they are frequently misunderstood.",
+     "kind": "Critical thinking",
+     "note": "\"but\" signals a correction; TOEFL often tests what a claim does or does not compare."
+    },
+    {
+     "para": 4,
+     "text": "This, however, has nothing to do with its distance.",
+     "kind": "Key details",
+     "note": "Rules out a common explanation; useful for inference questions."
+    },
+    {
+     "para": 5,
+     "text": "Critics argue that dramatic headlines raise expectations that the sky cannot meet.",
+     "kind": "Topic sentence",
+     "note": "States the first side of the debate about the name."
+    },
+    {
+     "para": 7,
+     "text": "Perhaps the best approach is to keep the name but improve the explanation.",
+     "kind": "Author's view",
+     "note": "\"Perhaps\" hedges the author's judgement, which balances both views."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 2,
+     "q": "The word \"coincided\" in paragraph 2 is closest in meaning to",
+     "opts": [
+      "crashed into each other",
+      "happened only by luck",
+      "took place at almost the same time",
+      "moved around in a circle"
+     ],
+     "a": 2,
+     "why": "Usually full Moon and perigee happen at different times, but in December they almost happened together: perigee came about seven hours after the full phase.",
+     "evidence": "Usually these two events occur at different times, but in December they almost coincided",
+     "optWhy": [
+      "Wrong (another idea of meeting). The Moon and its orbit points cannot crash; coincide is about timing, not collision.",
+      "Wrong (word-family trap). The noun coincidence can mean a chance event, but the verb here is contrasted with \"at different times\", so it is about timing.",
+      "Correct. The contrast \"at different times\" ... \"almost coincided\" shows the meaning: they happened at nearly the same time (\"only about seven hours\" apart).",
+      "Wrong (borrowed idea). The orbit is described earlier as an oval, but the word coincided does not describe movement."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Usually these two events occur at different times, but in December they almost coincided: perigee came only about seven hours after the full phase.",
+       "hl": "almost coincided"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"coincided\" is in the middle of paragraph 2, after \"Usually these two events occur at different times\"."
+      },
+      {
+       "t": "Use the contrast",
+       "x": "\"but\" contrasts \"at different times\" with \"coincided\", and the colon adds \"only about seven hours\"."
+      },
+      {
+       "t": "Choose the timing meaning",
+       "x": "The word means happening at (almost) the same time, not luck or collision."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, a full Moon happens when",
+     "opts": [
+      "the Moon is on the opposite side of Earth from the Sun, so its whole face is lit",
+      "the Moon reaches the point in its orbit that is closest to Earth",
+      "the Moon moves around Earth in a perfect circle",
+      "the Moon comes about 25,000 miles closer than usual"
+     ],
+     "a": 0,
+     "why": "The paragraph defines a full Moon as the moment when the Moon is opposite the Sun in our sky, so its whole face is lit.",
+     "evidence": "A full Moon happens when the Moon is opposite the Sun in our sky, so its whole face is lit.",
+     "optWhy": [
+      "Correct. \"opposite the Sun in our sky, so its whole face is lit\" = on the opposite side of Earth from the Sun, so its whole face is lit.",
+      "Wrong (detail swapped). The closest point is the definition of perigee, not of a full Moon.",
+      "Wrong (contradicted). The text says the Moon does not travel \"in a perfect circle\".",
+      "Wrong (number borrowed). 25,000 miles is how much the distance changes during each orbit, not the definition of a full Moon."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "A full Moon happens when the Moon is opposite the Sun in our sky, so its whole face is lit.",
+       "hl": "opposite the Sun"
+      },
+      {
+       "para": 2,
+       "text": "The closest point is called perigee, and the farthest is called apogee.",
+       "hl": "The closest point is called perigee"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the definition",
+       "x": "Scan paragraph 2 for \"A full Moon happens when\"."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "\"opposite the Sun\" and \"whole face is lit\" appear in only one option."
+      },
+      {
+       "t": "Avoid the swap",
+       "x": "The closest point is perigee, a different idea defined one sentence earlier."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, which of the following is NOT true of the figures \"14 per cent larger and 30 per cent brighter\"?",
+     "opts": [
+      "They are accurate.",
+      "They are often misunderstood.",
+      "They compare the year's nearest and farthest full Moons.",
+      "They describe how a supermoon differs from an average full Moon."
+     ],
+     "a": 3,
+     "why": "The text says the figures compare the closest and farthest full Moons of the year, \"not ... an average full Moon\".",
+     "evidence": "not with an average full Moon",
+     "optWhy": [
+      "Wrong (it is true). \"These numbers are accurate\".",
+      "Wrong (it is true). \"they are frequently misunderstood\" = often misunderstood.",
+      "Wrong (it is true). \"the closest full Moon of the year with the farthest one\" = the year's nearest and farthest full Moons.",
+      "Correct (this is NOT true). The text says the comparison is \"not with an average full Moon\"; compared with a typical one the difference is \"much smaller\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "These numbers are accurate, but they are frequently misunderstood.",
+       "hl": "frequently misunderstood"
+      },
+      {
+       "para": 3,
+       "text": "They compare the closest full Moon of the year with the farthest one, not with an average full Moon.",
+       "hl": "not with an average full Moon"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the figures",
+       "x": "Paragraph 3 begins with the 14 per cent and 30 per cent claim."
+      },
+      {
+       "t": "Tick what is true",
+       "x": "Accurate, misunderstood, and closest-versus-farthest are all stated."
+      },
+      {
+       "t": "Spot the false one",
+       "x": "The text rejects the idea that the figures compare a supermoon with an average full Moon."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4 about the coin test?",
+     "opts": [
+      "The coin will look much larger when the Moon is high in the sky.",
+      "The coin will cover about the same part of the Moon both times.",
+      "The test only works when there are trees and buildings nearby.",
+      "The test proves that the rising Moon is closer to the viewer."
+     ],
+     "a": 1,
+     "why": "The large rising Moon is an illusion of perception, and the Moon is actually slightly closer when high, so a coin at arm's length should cover roughly the same amount of it each time, revealing the trick.",
+     "evidence": "This, however, has nothing to do with its distance.",
+     "optWhy": [
+      "Wrong (too extreme). The Moon overhead is only \"slightly\" closer; the passage gives no reason for a much larger change.",
+      "Correct. The rising Moon's size \"has nothing to do with its distance\" and is \"a trick of human perception\", so a fixed coin will measure it as about the same size both times.",
+      "Wrong (detail misused). Trees and buildings explain why the illusion happens, not when the coin test works.",
+      "Wrong (contradicted). The passage says a Moon on the horizon is \"slightly farther\" from the observer, not closer."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "This, however, has nothing to do with its distance.",
+       "hl": "nothing to do with its distance"
+      },
+      {
+       "para": 4,
+       "text": "It is known as the Moon illusion, a trick of human perception.",
+       "hl": "a trick of human perception"
+      },
+      {
+       "para": 4,
+       "text": "A simple way to test the illusion is to hold a small coin at arm's length next to the rising Moon and then repeat the test a few hours later.",
+       "hl": "test the illusion"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the test",
+       "x": "The last sentence of paragraph 4 describes the coin test."
+      },
+      {
+       "t": "Link it to the illusion",
+       "x": "The test checks an illusion that \"has nothing to do with its distance\"."
+      },
+      {
+       "t": "Predict the result",
+       "x": "If the size change is only in the brain, the coin covers about the same part of the Moon."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention that the word \"supermoon\" was coined by an astrologer?",
+     "opts": [
+      "To show that astrology can predict events in the night sky",
+      "To give credit to the person who first measured perigee",
+      "To support the point that \"supermoon\" is not a scientific term",
+      "To explain how the 14 per cent figure was first calculated"
+     ],
+     "a": 2,
+     "why": "The detail follows \"It is not an official astronomical term\" and helps explain why some scientists are uncomfortable with the word.",
+     "evidence": "It is not an official astronomical term; it was coined by an astrologer, Richard Nolle, in 1979",
+     "optWhy": [
+      "Wrong (not supported). The author does not praise astrology; the point is about where the word came from.",
+      "Wrong (detail invented). Nolle created a word; the passage never says he measured perigee.",
+      "Correct. \"not an official astronomical term\" + \"coined by an astrologer\" = the word comes from outside science, which supports scientists' discomfort.",
+      "Wrong (borrowed from paragraph 3). The 14 per cent figure is discussed earlier, but its calculation is not linked to Nolle."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Some scientists are uncomfortable with the word \"supermoon\" itself.",
+       "hl": "uncomfortable with the word"
+      },
+      {
+       "para": 5,
+       "text": "It is not an official astronomical term; it was coined by an astrologer, Richard Nolle, in 1979, and there is no agreed rule about how close a full Moon must be to deserve the name.",
+       "hl": "not an official astronomical term"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the claim",
+       "x": "Paragraph 5 opens with scientists being \"uncomfortable with the word\"."
+      },
+      {
+       "t": "See what the detail supports",
+       "x": "\"not an official astronomical term\" comes just before \"coined by an astrologer\"."
+      },
+      {
+       "t": "Rule out",
+       "x": "Nothing praises astrology, credits a measurement or explains the 14 per cent figure."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Most people prefer the term \"perigee full Moon\" because it is more accurate.",
+      "A catchy name draws far more people outside, and some may then become interested in space science.",
+      "Only people who are already curious about the solar system go out to see a supermoon.",
+      "Many people go out to see a perigee full Moon, but few of them understand orbits."
+     ],
+     "a": 1,
+     "why": "The sentence contrasts the technical name (few viewers) with the catchy name (many viewers) and adds that some viewers may become curious about science.",
+     "evidence": "but many will go out to see a supermoon",
+     "optWhy": [
+      "Wrong (contradicted). The sentence says \"Few would go outside\" for \"a perigee full Moon\"; it says nothing about preferring that term.",
+      "Correct. \"Few ... but many will go out to see a supermoon\" = a catchy name draws far more people; \"some of them may become curious\" = some may become interested.",
+      "Wrong (cause reversed). The original says viewers \"may become curious\" after going out, not that only curious people go.",
+      "Wrong (details swapped). It is the supermoon that attracts many people; few would go out for \"a perigee full Moon\"."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "In their view, a catchy name is a small price to pay for persuading millions of people to look up.",
+       "hl": "a catchy name"
+      },
+      {
+       "para": 6,
+       "text": "Few would go outside to observe \"a perigee full Moon,\" but many will go out to see a supermoon, and some of them may become curious about orbits, light and the solar system.",
+       "hl": "many will go out to see a supermoon"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Part 1: few for the technical name; part 2: many for \"supermoon\"; part 3: some become curious."
+      },
+      {
+       "t": "Keep the contrast and result",
+       "x": "The correct answer must keep both the difference in numbers and the curiosity."
+      },
+      {
+       "t": "Reject changes",
+       "x": "Rule out options that swap the names or reverse cause and effect."
+      }
+     ],
+     "highlight": "Few would go outside to observe \"a perigee full Moon,\" but many will go out to see a supermoon, and some of them may become curious about orbits, light and the solar system."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261225-2-k1",
+     "tag": "The event",
+     "fact": "December 2026's full Moon was the closest to Earth since January 2018.",
+     "q": "Since when was this the closest full Moon?",
+     "opts": [
+      "1979",
+      "January 2018",
+      "February 2028"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-2-k2",
+     "tag": "Perigee",
+     "fact": "Perigee is the closest point of the Moon's oval orbit; in December it came only about seven hours after the full phase.",
+     "q": "What is perigee?",
+     "opts": [
+      "The Moon's closest point to Earth",
+      "The Moon's farthest point from Earth",
+      "The moment the Moon is full"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261225-2-k3",
+     "tag": "Misread numbers",
+     "fact": "\"14% larger and 30% brighter\" compares the year's closest and farthest full Moons, not a supermoon and an average one.",
+     "q": "What do the 14% and 30% figures compare?",
+     "opts": [
+      "A supermoon and an average full Moon",
+      "The closest and farthest full Moons of a year",
+      "The Moon and the Sun"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-2-k4",
+     "tag": "Moon illusion",
+     "fact": "The rising Moon looks huge because the brain compares it with nearby objects, not because it is closer.",
+     "q": "Why does the rising Moon look so big?",
+     "opts": [
+      "It is much closer to Earth",
+      "A trick of human perception",
+      "Air makes it bigger"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-2-k5",
+     "tag": "The name",
+     "fact": "\"Supermoon\" is not an official astronomical term; an astrologer, Richard Nolle, coined it in 1979.",
+     "q": "Who coined the word \"supermoon\"?",
+     "opts": [
+      "NASA",
+      "An astrologer",
+      "National Geographic"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "December supermoon",
+    "question": "Does a catchy name help science, or does it raise false expectations?",
+    "branches": [
+     {
+      "title": "The event",
+      "paras": "1",
+      "blanks": [
+       "closest to Earth since January 2018"
+      ],
+      "kps": [
+       "n20261225-2-k1"
+      ]
+     },
+     {
+      "title": "Why it happens",
+      "paras": "2",
+      "blanks": [
+       "a slightly stretched oval",
+       "almost coincided"
+      ],
+      "kps": [
+       "n20261225-2-k2"
+      ]
+     },
+     {
+      "title": "Myths corrected",
+      "paras": "3–4",
+      "blanks": [
+       "frequently misunderstood",
+       "a trick of human perception"
+      ],
+      "kps": [
+       "n20261225-2-k3",
+       "n20261225-2-k4"
+      ]
+     },
+     {
+      "title": "The name debate",
+      "paras": "5–7",
+      "blanks": [
+       "not an official astronomical term",
+       "improve the explanation"
+      ],
+      "kps": [
+       "n20261225-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "the Moon was twice as big",
+     "the Moon travels in a perfect circle"
+    ]
+   },
+   "summary": {
+    "intro": "December's full Moon was the closest since 2018, giving scientists a chance to explain what a supermoon is.",
+    "model": "Because full Moon and perigee almost coincided, December's Moon was the closest since 2018. However, the difference from a typical full Moon is subtle, so while some scientists dislike the dramatic name, others think it gets people to look up.",
+    "options": [
+     {
+      "t": "The supermoon happened because the full phase came very close to perigee in the Moon's oval orbit.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 2 explains the cause.",
+      "para": 2,
+      "evidence": "in December they almost coincided"
+     },
+     {
+      "t": "Popular figures about size and brightness are accurate but often misunderstood, and the large rising Moon is an illusion.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 3–4 correct common misunderstandings.",
+      "para": 3,
+      "evidence": "These numbers are accurate, but they are frequently misunderstood."
+     },
+     {
+      "t": "Scientists disagree about whether the dramatic name helps or harms public interest in science.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 5–6 present both sides of the debate.",
+      "para": 5,
+      "evidence": "Some scientists are uncomfortable with the word \"supermoon\" itself."
+     },
+     {
+      "t": "Alex Gianninas teaches astronomy at Connecticut College.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: true, but it only identifies a source.",
+      "para": 3,
+      "evidence": "Alex Gianninas, an astronomy professor at Connecticut College"
+     },
+     {
+      "t": "The supermoon caused unusually high tides around the world.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the passage says nothing about tides.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "A supermoon looks 30 per cent brighter than an average full Moon.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: the 30 per cent figure compares the closest and farthest full Moons, not an average one.",
+      "para": 3,
+      "evidence": "not with an average full Moon"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people think news headlines should use exciting words to get people interested in science. Others think headlines should always be cautious and precise, even if they are less exciting. Which do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Choose exciting or precise, give one clear reason (attention or trust), and add an example such as the supermoon or a video you have seen online.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Your professor writes: \"Words like 'supermoon' make science sound exciting, but they can also exaggerate. Should scientists and journalists use popular, catchy names for natural events, or should they always use the technical terms?\" Write a post that gives your opinion and responds to your classmates.",
+    "steps": [
+     "Choose your position: catchy names or technical terms.",
+     "Give one main reason (public interest, accuracy or trust).",
+     "Use one example from the article, such as the 14 per cent figure or the Moon illusion.",
+     "Respond to a classmate and end with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261225-3",
+   "topic": "Environment",
+   "title": "Could Britain Have Its Warmest Christmas Ever?",
+   "dek": "Forecasters expect spring-like warmth on 25 December: is one mild day a clue about climate change, or just weather?",
+   "sources": [
+    {
+     "name": "Met Office blog, 22 Dec 2026",
+     "url": "https://www.metoffice.gov.uk/blog/2026/deep-dive-could-christmas-2026-be-the-warmest-on-record"
+    },
+    {
+     "name": "Met Office press release, 17 Dec 2026",
+     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2026-will-be-the-uks-warmest-year-on-record"
+    },
+    {
+     "name": "PA Media via The Irish News, 20 Dec 2026",
+     "url": "https://www.irishnews.com/news/uk/white-christmas-ruled-out-as-forecasters-expect-exceptionally-mild-day-GJVRGXJWOZJFPM6SZDWD6DQHFY/"
+    }
+   ],
+   "paras": [
+    "For many people in Britain, the perfect Christmas includes snow on the ground and frost on the windows. This year, however, forecasters expect something very different. On December 22, the Met Office, the UK's national weather service, said that temperatures on Christmas Eve and Christmas Day would widely reach 13 or 14°C, and possibly 15 or 16°C in some places. That is closer to a mild spring afternoon than to midwinter, and it means that 2026 has a real chance of producing the warmest Christmas Day since records began.",
+    "The record to beat is old. The highest Christmas Day temperature ever measured in the UK is 15.6°C, recorded at Killerton in Devon in 1920, more than a century ago. The Met Office put the chance of breaking it this year at about 30 per cent. It gave a much higher chance, around 70 per cent, of breaking a different record: the warmest Christmas night, when the lowest overnight temperature stays unusually high. That record, 12.4°C, was set only in 2023. As Met Office meteorologist Tom Morgan told the Press Association, \"It will be one of the warmest Christmases ever recorded, even if we don't see these records broken.\"",
+    "The immediate cause is the wind. South-westerly winds are carrying warm, moist air from the Atlantic towards the British Isles. Such winds often bring cloud, rain and strong gusts, and this week is no exception: the Met Office warned of gusts above 50 miles per hour in exposed places such as Scotland and the Pennines. The only small chance of snow is over high ground in north-western Scotland late on Christmas Day. From Boxing Day onwards, temperatures are expected to fall back towards normal.",
+    "The warm Christmas also fits a much longer pattern. In mid-December, the Met Office announced that 2026 is on course to be the UK's warmest year on record, with an estimated average temperature of 10.24°C, beating the previous record of 10.10°C, which was set only in 2025. England and Wales are also likely to set national records. Mike Kendon, a senior scientist at the Met Office, said that \"the long-term warming trend is clear\" and that breaking records like this \"is an inevitable consequence of this trend.\" The Met Office links that trend to rising greenhouse gas concentrations, largely driven by the burning of fossil fuels.",
+    "Still, scientists are careful to separate weather from climate. Weather describes what happens on a particular day, while climate describes the average pattern over decades. A single warm Christmas does not prove that the climate is changing, just as one cold winter would not prove that it is not. Some commentators warn that treating every unusual day as evidence of climate change can backfire, because people may feel misled when the next cold spell arrives. In their view, the strongest evidence lies in long-term records, not in individual holidays.",
+    "Others argue that memorable events such as Christmas are exactly how many people come to understand climate change. Graphs of average temperatures can feel abstract, but almost everyone remembers whether they needed a heavy coat on Christmas Day. When warm Christmases become more common, they can make a distant global trend feel personal. For many British children, the idea of a white Christmas already comes more from films and greeting cards than from their own experience.",
+    "The fairest conclusion is that this Christmas is a clue rather than proof. One mild day tells us little on its own, but it matches what the long-term data already show: British winters are, on average, getting warmer. Whether or not the 1920 record falls, the more important question is what people do with that information, from how they heat their homes to how their country prepares for a warmer future."
+   ],
+   "words": [
+    {
+     "w": "forecaster",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈfɔːrkæstər/",
+     "syl": [
+      "fore",
+      "cast",
+      "er"
+     ],
+     "ex": "The forecaster warned that heavy rain would arrive by the afternoon.",
+     "forms": [
+      {
+       "w": "forecast",
+       "pos": "verb",
+       "ex": "Experts forecast that prices will rise again next year."
+      }
+     ],
+     "def": "a person whose job is to say what is likely to happen, especially with the weather"
+    },
+    {
+     "w": "meteorologist",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌmiːtiəˈrɑːlədʒɪst/",
+     "syl": [
+      "me",
+      "te",
+      "or",
+      "ol",
+      "o",
+      "gist"
+     ],
+     "ex": "The meteorologist explained why the storm had changed direction.",
+     "forms": [
+      {
+       "w": "meteorology",
+       "pos": "noun",
+       "ex": "She wants to study meteorology at university."
+      },
+      {
+       "w": "meteorological",
+       "pos": "adjective",
+       "ex": "The meteorological office issued a wind warning."
+      }
+     ],
+     "def": "a scientist who studies the atmosphere and weather"
+    },
+    {
+     "w": "exposed",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ɪkˈspoʊzd/",
+     "syl": [
+      "ex",
+      "posed"
+     ],
+     "ex": "The hut stood on an exposed hilltop where the wind never stopped.",
+     "forms": [
+      {
+       "w": "expose",
+       "pos": "verb",
+       "ex": "Don't expose your skin to strong sunlight for too long."
+      },
+      {
+       "w": "exposure",
+       "pos": "noun",
+       "ex": "Long exposure to loud music can damage your hearing."
+      }
+     ],
+     "def": "not protected from wind, rain or other dangers; also, made known or visible"
+    },
+    {
+     "w": "moist",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/mɔɪst/",
+     "syl": [
+      "moist"
+     ],
+     "ex": "Keep the soil moist, but don't give the plant too much water.",
+     "forms": [
+      {
+       "w": "moisture",
+       "pos": "noun",
+       "ex": "The cream helps your skin keep its moisture in winter."
+      }
+     ],
+     "def": "slightly wet"
+    },
+    {
+     "w": "concentration",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌkɑːnsnˈtreɪʃn/",
+     "syl": [
+      "con",
+      "cen",
+      "tra",
+      "tion"
+     ],
+     "ex": "The concentration of salt in the Dead Sea is very high.",
+     "forms": [
+      {
+       "w": "concentrate",
+       "pos": "verb",
+       "ex": "It's hard to concentrate when your phone keeps buzzing."
+      },
+      {
+       "w": "concentrated",
+       "pos": "adjective",
+       "ex": "This juice is concentrated, so add water before you drink it."
+      }
+     ],
+     "def": "the amount of a substance contained in something; also, the ability to keep your attention on something"
+    },
+    {
+     "w": "consequence",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈkɑːnsəkwens/",
+     "syl": [
+      "con",
+      "se",
+      "quence"
+     ],
+     "ex": "Missing the bus had one serious consequence: I was late for the exam.",
+     "forms": [
+      {
+       "w": "consequently",
+       "pos": "adverb",
+       "ex": "The road was closed; consequently, we had to take a longer route."
+      }
+     ],
+     "def": "a result of an action or situation, often a bad one"
+    },
+    {
+     "w": "backfire",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌbækˈfaɪər/",
+     "syl": [
+      "back",
+      "fire"
+     ],
+     "ex": "His plan to save time began to backfire when he got lost.",
+     "forms": [],
+     "def": "to have the opposite effect to the one that was intended"
+    },
+    {
+     "w": "abstract",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈæbstrækt/",
+     "syl": [
+      "ab",
+      "stract"
+     ],
+     "ex": "Freedom is an abstract idea, but it affects people's daily lives.",
+     "forms": [
+      {
+       "w": "abstraction",
+       "pos": "noun",
+       "ex": "For many people, a global average temperature is just an abstraction."
+      }
+     ],
+     "def": "based on general ideas rather than real, physical things or events"
+    },
+    {
+     "w": "evidence",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈevɪdəns/",
+     "syl": [
+      "ev",
+      "i",
+      "dence"
+     ],
+     "ex": "There is strong evidence that regular exercise improves sleep.",
+     "forms": [
+      {
+       "w": "evident",
+       "pos": "adjective",
+       "ex": "It was evident from her smile that she had passed."
+      },
+      {
+       "w": "evidently",
+       "pos": "adverb",
+       "ex": "He had evidently forgotten his homework again."
+      }
+     ],
+     "def": "facts or signs that show that something is true"
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "That is closer to a mild spring afternoon than to midwinter, and it means that 2026 has a real chance of producing the warmest Christmas Day since records began.",
+     "kind": "Main idea",
+     "note": "Gives the news and its significance in one sentence."
+    },
+    {
+     "para": 2,
+     "text": "The record to beat is old.",
+     "kind": "Topic sentence",
+     "note": "A very short topic sentence; the details that follow give dates and numbers."
+    },
+    {
+     "para": 3,
+     "text": "The immediate cause is the wind.",
+     "kind": "Cause → effect",
+     "note": "\"immediate cause\" contrasts with the long-term cause in paragraph 4."
+    },
+    {
+     "para": 4,
+     "text": "The warm Christmas also fits a much longer pattern.",
+     "kind": "Topic sentence",
+     "note": "Moves from one day to the long-term trend: a typical TOEFL paragraph shift."
+    },
+    {
+     "para": 5,
+     "text": "Still, scientists are careful to separate weather from climate.",
+     "kind": "Critical thinking",
+     "note": "\"Still\" introduces a caution; definitions of weather and climate follow."
+    },
+    {
+     "para": 7,
+     "text": "The fairest conclusion is that this Christmas is a clue rather than proof.",
+     "kind": "Author's view",
+     "note": "\"rather than\" sets up the author's balanced judgement."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Vocabulary",
+     "para": 3,
+     "q": "The word \"exposed\" in paragraph 3 is closest in meaning to",
+     "opts": [
+      "made known to the public",
+      "shown on photographic film",
+      "visited by many tourists",
+      "unprotected from wind and weather"
+     ],
+     "a": 3,
+     "why": "Scotland's hills and the Pennines are high, open places where strong gusts are felt, so exposed means unprotected from the wind.",
+     "evidence": "in exposed places such as Scotland and the Pennines",
+     "optWhy": [
+      "Wrong (another meaning of the word). A secret can be \"exposed\" (made known), but places in a wind warning are not being revealed.",
+      "Wrong (another meaning of the word). Film can be exposed to light in photography, which has nothing to do with gusts.",
+      "Wrong (not mentioned). The paragraph says nothing about tourists; it is about where strong gusts occur.",
+      "Correct. \"gusts above 50 miles per hour in exposed places\" = places unprotected from wind and weather, such as hills."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Such winds often bring cloud, rain and strong gusts, and this week is no exception: the Met Office warned of gusts above 50 miles per hour in exposed places such as Scotland and the Pennines.",
+       "hl": "exposed places"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the word",
+       "x": "\"exposed\" describes \"places\" in the Met Office wind warning in paragraph 3."
+      },
+      {
+       "t": "Use the context",
+       "x": "The sentence is about \"gusts above 50 miles per hour\", so the places are open to strong wind."
+      },
+      {
+       "t": "Rule out other meanings",
+       "x": "Revealing secrets and photography are real meanings but do not fit a weather warning."
+      }
+     ]
+    },
+    {
+     "type": "Factual information",
+     "para": 2,
+     "q": "According to paragraph 2, which record did the Met Office think was more likely to be broken?",
+     "opts": [
+      "The highest Christmas Day temperature, set in Devon in 1920",
+      "The record for the warmest Christmas night, set in 2023",
+      "The record for the UK's warmest year, set in 2025",
+      "The record for the coldest Christmas Day in the UK"
+     ],
+     "a": 1,
+     "why": "The Met Office gave about a 70 per cent chance for the Christmas night record, compared with about 30 per cent for the 1920 daytime record.",
+     "evidence": "It gave a much higher chance, around 70 per cent, of breaking a different record: the warmest Christmas night",
+     "optWhy": [
+      "Wrong (detail swapped). The 1920 record had only \"about 30 per cent\" chance of being broken, the lower of the two.",
+      "Correct. \"a much higher chance, around 70 per cent\" for \"the warmest Christmas night\", a record set \"only in 2023\".",
+      "Wrong (borrowed from paragraph 4). The yearly record is discussed later and is not part of this comparison.",
+      "Wrong (not mentioned). The passage does not discuss a record for the coldest Christmas Day."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The Met Office put the chance of breaking it this year at about 30 per cent.",
+       "hl": "about 30 per cent"
+      },
+      {
+       "para": 2,
+       "text": "It gave a much higher chance, around 70 per cent, of breaking a different record: the warmest Christmas night, when the lowest overnight temperature stays unusually high.",
+       "hl": "around 70 per cent"
+      },
+      {
+       "para": 4,
+       "text": "In mid-December, the Met Office announced that 2026 is on course to be the UK's warmest year on record, with an estimated average temperature of 10.24°C, beating the previous record of 10.10°C, which was set only in 2025.",
+       "hl": "warmest year on record"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find both numbers",
+       "x": "Paragraph 2 gives 30 per cent for one record and 70 per cent for another."
+      },
+      {
+       "t": "Compare",
+       "x": "\"a much higher chance\" goes with the warmest Christmas night."
+      },
+      {
+       "t": "Ignore borrowed records",
+       "x": "The yearly record belongs to paragraph 4, and no coldest-day record is mentioned."
+      }
+     ]
+    },
+    {
+     "type": "Negative factual information",
+     "para": 3,
+     "q": "According to paragraph 3, all of the following are expected around Christmas EXCEPT",
+     "opts": [
+      "heavy snow across most of Scotland",
+      "rain and strong gusts of wind",
+      "temperatures returning towards normal after Christmas",
+      "warm, moist air arriving from the Atlantic"
+     ],
+     "a": 0,
+     "why": "The only snow mentioned is \"a small chance\" over high ground in north-western Scotland, not heavy snow across most of Scotland.",
+     "evidence": "The only small chance of snow is over high ground in north-western Scotland late on Christmas Day.",
+     "optWhy": [
+      "Correct (this is the EXCEPT answer). The text mentions only \"small chance of snow\" over \"high ground in north-western Scotland\".",
+      "Wrong (it is in the text). \"Such winds often bring cloud, rain and strong gusts\".",
+      "Wrong (it is in the text). \"From Boxing Day onwards, temperatures are expected to fall back towards normal.\"",
+      "Wrong (it is in the text). \"South-westerly winds are carrying warm, moist air from the Atlantic\"."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "South-westerly winds are carrying warm, moist air from the Atlantic towards the British Isles.",
+       "hl": "warm, moist air"
+      },
+      {
+       "para": 3,
+       "text": "The only small chance of snow is over high ground in north-western Scotland late on Christmas Day.",
+       "hl": "only small chance of snow"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the forecast",
+       "x": "Paragraph 3 lists the winds, rain, gusts, snow chance and what happens after Christmas."
+      },
+      {
+       "t": "Check each option",
+       "x": "Rain, gusts, Atlantic air and a return to normal are all stated."
+      },
+      {
+       "t": "Spot the exaggeration",
+       "x": "\"heavy snow across most of Scotland\" turns a small local chance into a big event."
+      }
+     ]
+    },
+    {
+     "type": "Inference",
+     "para": 4,
+     "q": "What can be inferred from paragraph 4?",
+     "opts": [
+      "Scotland will also set a national temperature record in 2026.",
+      "The 2025 record was broken by a larger margin than the 2026 one.",
+      "The UK's average temperature record has been broken in two consecutive years.",
+      "Mike Kendon expects the warming trend to reverse in the near future."
+     ],
+     "a": 2,
+     "why": "The previous record was \"set only in 2025\", and 2026 is on course to beat it, so the record would be broken two years in a row.",
+     "evidence": "beating the previous record of 10.10°C, which was set only in 2025",
+     "optWhy": [
+      "Wrong (not supported). Only \"England and Wales\" are said to be likely to set national records; Scotland is not mentioned.",
+      "Wrong (not supported). The paragraph gives no figures for how much the 2025 record beat earlier years.",
+      "Correct. A record \"set only in 2025\" + 2026 \"beating the previous record\" = new records in two consecutive years.",
+      "Wrong (contradicted). Kendon says \"the long-term warming trend is clear\" and record-breaking is \"inevitable\"."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "In mid-December, the Met Office announced that 2026 is on course to be the UK's warmest year on record, with an estimated average temperature of 10.24°C, beating the previous record of 10.10°C, which was set only in 2025.",
+       "hl": "set only in 2025"
+      },
+      {
+       "para": 4,
+       "text": "England and Wales are also likely to set national records.",
+       "hl": "England and Wales"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the years",
+       "x": "Paragraph 4 mentions the record of 2025 and the expected record of 2026."
+      },
+      {
+       "t": "Put them together",
+       "x": "If 2026 beats a record set in 2025, the record falls in two years in a row."
+      },
+      {
+       "t": "Rule out",
+       "x": "Scotland is not named, no margins are given, and Kendon sees a clear warming trend."
+      }
+     ]
+    },
+    {
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "q": "Why does the author mention \"one cold winter\" in paragraph 5?",
+     "opts": [
+      "To predict that next winter will be colder than this one",
+      "To show that commentators distrust long-term records",
+      "To explain why Christmas 2026 is expected to be so mild",
+      "To show that a single event cannot settle the question either way"
+     ],
+     "a": 3,
+     "why": "The cold winter example mirrors the warm Christmas example: neither single event proves or disproves climate change.",
+     "evidence": "just as one cold winter would not prove that it is not",
+     "optWhy": [
+      "Wrong (not mentioned). The author makes no forecast about next winter; the cold winter is a hypothetical example.",
+      "Wrong (contradicted). The commentators say \"the strongest evidence lies in long-term records\", so they trust them.",
+      "Wrong (borrowed from paragraph 3). The cause of the mild weather is the wind, explained in paragraph 3.",
+      "Correct. \"A single warm Christmas does not prove ... just as one cold winter would not prove\" = one event cannot decide the question in either direction."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "A single warm Christmas does not prove that the climate is changing, just as one cold winter would not prove that it is not.",
+       "hl": "just as one cold winter"
+      },
+      {
+       "para": 5,
+       "text": "In their view, the strongest evidence lies in long-term records, not in individual holidays.",
+       "hl": "long-term records"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the example",
+       "x": "\"one cold winter\" appears in the third sentence of paragraph 5."
+      },
+      {
+       "t": "Notice the parallel",
+       "x": "\"just as\" links the warm Christmas and the cold winter as two similar cases."
+      },
+      {
+       "t": "State the purpose",
+       "x": "Both show that one event cannot prove or disprove climate change."
+      }
+     ]
+    },
+    {
+     "type": "Sentence simplification",
+     "para": 6,
+     "q": "Which of the sentences below best expresses the essential information in the highlighted sentence in paragraph 6? Incorrect choices change the meaning in important ways or leave out essential information.",
+     "opts": [
+      "Charts of averages may seem distant, whereas personal experiences of Christmas weather stay in people's memories.",
+      "Most people remember temperature graphs better than the weather on Christmas Day.",
+      "People need heavy coats on Christmas Day because average temperatures are abstract.",
+      "Graphs show that people now wear lighter coats on Christmas Day than in the past."
+     ],
+     "a": 0,
+     "why": "The sentence contrasts abstract graphs with memorable personal experience of the weather on one day.",
+     "evidence": "Graphs of average temperatures can feel abstract",
+     "optWhy": [
+      "Correct. \"can feel abstract\" = may seem distant; \"almost everyone remembers whether they needed a heavy coat\" = personal experiences stay in people's memories.",
+      "Wrong (meaning reversed). The original says graphs feel abstract and personal experience is remembered, not the other way round.",
+      "Wrong (false cause). The sentence does not say graphs cause anyone to need a coat; it compares two ways of understanding.",
+      "Wrong (new information). The original makes no claim about what graphs show about coats."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Graphs of average temperatures can feel abstract, but almost everyone remembers whether they needed a heavy coat on Christmas Day.",
+       "hl": "can feel abstract"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Part 1: graphs feel abstract; \"but\"; part 2: people remember their own Christmas weather."
+      },
+      {
+       "t": "Keep the contrast",
+       "x": "The answer must keep both sides of \"but\"."
+      },
+      {
+       "t": "Reject changes",
+       "x": "Rule out options that reverse the contrast, invent a cause or add new claims."
+      }
+     ],
+     "highlight": "Graphs of average temperatures can feel abstract, but almost everyone remembers whether they needed a heavy coat on Christmas Day."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261225-3-k1",
+     "tag": "The forecast",
+     "fact": "The Met Office expected 13–14°C widely on Christmas Day, and possibly 15–16°C in some places.",
+     "q": "What temperatures were forecast in some places?",
+     "opts": [
+      "5–6°C",
+      "15–16°C",
+      "25–26°C"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-3-k2",
+     "tag": "Old record",
+     "fact": "The UK's warmest Christmas Day is 15.6°C, recorded at Killerton, Devon, in 1920.",
+     "q": "When was the Christmas Day record set?",
+     "opts": [
+      "1920",
+      "2023",
+      "2025"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261225-3-k3",
+     "tag": "Cause",
+     "fact": "South-westerly winds are carrying warm, moist Atlantic air towards the UK.",
+     "q": "What is the immediate cause of the warmth?",
+     "opts": [
+      "South-westerly winds",
+      "A volcanic eruption",
+      "City heat"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261225-3-k4",
+     "tag": "Warmest year",
+     "fact": "2026 is on course to be the UK's warmest year on record, beating the 2025 record.",
+     "q": "Which record is 2026 expected to beat?",
+     "opts": [
+      "The 1920 record",
+      "The 2025 record",
+      "The 2023 night record"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261225-3-k5",
+     "tag": "Weather vs climate",
+     "fact": "Weather is what happens on one day; climate is the average pattern over decades.",
+     "q": "What does climate describe?",
+     "opts": [
+      "One day's weather",
+      "The average pattern over decades",
+      "Only winter temperatures"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "UK's warm Christmas",
+    "question": "Is one warm Christmas a clue about climate change, or just weather?",
+    "branches": [
+     {
+      "title": "The forecast",
+      "paras": "1",
+      "blanks": [
+       "13 or 14°C",
+       "a mild spring afternoon"
+      ],
+      "kps": [
+       "n20261225-3-k1"
+      ]
+     },
+     {
+      "title": "Records",
+      "paras": "2",
+      "blanks": [
+       "Killerton in Devon in 1920",
+       "around 70 per cent"
+      ],
+      "kps": [
+       "n20261225-3-k2"
+      ]
+     },
+     {
+      "title": "Causes",
+      "paras": "3–4",
+      "blanks": [
+       "South-westerly winds",
+       "a much longer pattern"
+      ],
+      "kps": [
+       "n20261225-3-k3",
+       "n20261225-3-k4"
+      ]
+     },
+     {
+      "title": "Two views",
+      "paras": "5–7",
+      "blanks": [
+       "separate weather from climate",
+       "a clue rather than proof"
+      ],
+      "kps": [
+       "n20261225-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "heavy snow across England",
+     "the 1920 record was broken in 2023"
+    ]
+   },
+   "summary": {
+    "intro": "Forecasters expected Britain's Christmas Day 2026 to be one of the warmest ever recorded.",
+    "model": "Because south-westerly winds brought Atlantic air, the UK expected an unusually mild Christmas that could break a 1920 record. While one day cannot prove climate change, it fits the long-term trend, so the author calls it a clue rather than proof.",
+    "options": [
+     {
+      "t": "Warm Atlantic air carried by south-westerly winds could make this the UK's warmest Christmas on record.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 1–3 give the forecast, the record and the cause.",
+      "para": 3,
+      "evidence": "South-westerly winds are carrying warm, moist air from the Atlantic towards the British Isles."
+     },
+     {
+      "t": "The mild Christmas matches a long-term warming trend, with 2026 likely to be the UK's warmest year.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraph 4 connects the event to the longer pattern.",
+      "para": 4,
+      "evidence": "The warm Christmas also fits a much longer pattern."
+     },
+     {
+      "t": "People disagree about whether single memorable events should be used to talk about climate change.",
+      "ok": true,
+      "type": "main",
+      "why": "Main idea: paragraphs 5–6 present two views.",
+      "para": 5,
+      "evidence": "treating every unusual day as evidence of climate change can backfire"
+     },
+     {
+      "t": "Gusts above 50 miles per hour were possible in the Pennines.",
+      "ok": false,
+      "type": "detail",
+      "why": "Minor detail: true, but it only describes the windy weather.",
+      "para": 3,
+      "evidence": "gusts above 50 miles per hour"
+     },
+     {
+      "t": "Shops sold fewer winter coats this December because of the warm weather.",
+      "ok": false,
+      "type": "not",
+      "why": "Not mentioned: the passage gives no information about shops or sales.",
+      "para": 0,
+      "evidence": ""
+     },
+     {
+      "t": "The Met Office said the 1920 record was almost certain to be broken.",
+      "ok": false,
+      "type": "contra",
+      "why": "Contradiction: it gave only about a 30 per cent chance.",
+      "para": 2,
+      "evidence": "about 30 per cent"
+     }
+    ]
+   },
+   "speak": {
+    "p": "Some people believe that personal experiences, such as an unusually warm holiday, are a good way to help people understand climate change. Others believe that only scientific data and long-term records should be used. Which view do you agree with, and why? Use details and examples to support your answer.",
+    "hint": "Choose personal experience or data, give one clear reason (memorable or reliable), and add an example such as a warm Christmas or a cold winter.",
+    "sec": 45
+   },
+   "write": {
+    "p": "Your professor writes: \"Britain may have its warmest Christmas on record. Some say events like this help people understand climate change; others say linking one day to climate change is misleading. Should journalists connect unusual weather events to climate change?\" Write a post that gives your opinion and responds to your classmates.",
+    "steps": [
+     "Choose your position: connect events to climate change or keep them separate.",
+     "Give one main reason (public understanding or scientific accuracy).",
+     "Use one example from the article, such as the 2026 warmest year or the cold winter argument.",
+     "Respond to a classmate and finish with a short conclusion."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Three short tasks built on today's stories: a multiple-choice cloze, word families and TOEFL vocabulary in context.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "The Christmas Eve spacewalk",
+    "task": "Read the text and choose the word (A, B, C or D) that best fits each gap.",
+    "text": "When a cooling pump on the International Space Station broke down, NASA had to come {1} with a plan quickly. On Christmas Eve, two astronauts went outside to {2} the faulty part with a spare that was already on board. The job was {3} from straightforward: the pump is heavy, and it is held in place by electrical cables and fluid lines full of ammonia. For several hours the pair made steady {4}, unplugging connectors and loosening bolts. Then a clamp refused to {5} way, and after long discussions flight controllers decided to {6} it a day and try again later. NASA insists that the seven people on board are in no {7} danger, because a second cooling loop is still working. Even so, engineers on the ground are working round the {8} to find a new way to release the clamp before the next spacewalk.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "over",
+       "across",
+       "up",
+       "round"
+      ],
+      "a": 2,
+      "focus": "Phrasal verb",
+      "why": "\"come up with\" means to think of or produce a plan or idea; the other particles do not form this meaning."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "return",
+       "transfer",
+       "exchange",
+       "replace"
+      ],
+      "a": 3,
+      "focus": "Verb + preposition",
+      "why": "We \"replace\" something \"with\" something else; exchange and swap take \"for\", and return and transfer do not fit the meaning."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "long",
+       "much",
+       "way",
+       "far"
+      ],
+      "a": 3,
+      "focus": "Fixed phrase",
+      "why": "\"far from straightforward\" is a fixed phrase meaning not at all simple."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "advance",
+       "progress",
+       "development",
+       "growth"
+      ],
+      "a": 1,
+      "focus": "Collocation",
+      "why": "We \"make progress\" (uncountable); \"make steady advance\" needs a plural, and development and growth do not collocate with make in this sense."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "make",
+       "give",
+       "take",
+       "let"
+      ],
+      "a": 1,
+      "focus": "Fixed phrase",
+      "why": "\"give way\" means to break or move under pressure; make way means to move aside for someone."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "name",
+       "make",
+       "call",
+       "end"
+      ],
+      "a": 2,
+      "focus": "Idiom",
+      "why": "\"call it a day\" is an idiom meaning to stop working for now."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "immediate",
+       "instant",
+       "prompt",
+       "urgent"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "\"in no immediate danger\" is the usual collocation; instant, prompt and urgent do not combine with danger in this way."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "clock",
+       "day",
+       "hour",
+       "time"
+      ],
+      "a": 0,
+      "focus": "Idiom",
+      "why": "\"round the clock\" means all day and all night without stopping."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits the gap. Every word comes from today's word lists; after checking, read the whole word family and learn it.",
+    "text": "This week's stories all ask how we should read the evidence in front of us. Outside the space station, a clamp {9} refused to move, and the repair had to wait. Supporters say the station was designed to survive one failure without {10} the crew, although critics reply that ageing machines will {11} break down more often. In the night sky, the December supermoon was only {12} brighter than a typical full Moon, and the huge rising Moon was simply a trick of human {13}. Some scientists accuse headlines of {14}, while others welcome anything that makes people look up. Finally, {15} at the Met Office expected a spring-like Christmas, with strong gusts in {16} places such as the Pennines. One warm day may seem {17}, yet it is increasingly {18} that British winters are getting warmer.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "STUBBORN",
+      "ans": [
+       "stubbornly"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "stubborn (adj) · stubbornly (adv) · stubbornness (n)",
+      "why": "Word family: stubborn (adj) · stubbornly (adv) · stubbornness (n). The gap describes how the clamp refused, so we need an adverb before the verb."
+     },
+     {
+      "n": 10,
+      "stem": "DANGER",
+      "ans": [
+       "endangering"
+      ],
+      "focus": "Noun → verb · prefix en- · CAE & TOEFL",
+      "family": "danger (n) · dangerous (adj) · dangerously (adv) · endanger (v) · endangered (adj)",
+      "why": "Word family: danger (n) · dangerous (adj) · dangerously (adv) · endanger (v) · endangered (adj). After the preposition \"without\" we need an -ing verb with an object: without endangering the crew."
+     },
+     {
+      "n": 11,
+      "stem": "INEVITABLE",
+      "ans": [
+       "inevitably"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "inevitable (adj) · inevitably (adv) · inevitability (n)",
+      "why": "Word family: inevitable (adj) · inevitably (adv) · inevitability (n). Between \"will\" and the verb \"break down\" we need an adverb."
+     },
+     {
+      "n": 12,
+      "stem": "MODEST",
+      "ans": [
+       "modestly"
+      ],
+      "focus": "Adjective → adverb · CAE & TOEFL",
+      "family": "modest (adj) · modestly (adv) · modesty (n) · immodest (adj)",
+      "why": "Word family: modest (adj) · modestly (adv) · modesty (n) · immodest (adj). An adverb is needed to modify the adjective \"brighter\"."
+     },
+     {
+      "n": 13,
+      "stem": "PERCEIVE",
+      "ans": [
+       "perception"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "perceive (v) · perception (n) · perceptive (adj) · perceptible (adj) · imperceptible (adj)",
+      "why": "Word family: perceive (v) · perception (n) · perceptive (adj) · perceptible (adj) · imperceptible (adj). After \"human\" and \"of\" we need a noun: a trick of human perception."
+     },
+     {
+      "n": 14,
+      "stem": "EXAGGERATE",
+      "ans": [
+       "exaggeration",
+       "exaggerating"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "exaggerate (v) · exaggeration (n) · exaggerated (adj)",
+      "why": "Word family: exaggerate (v) · exaggeration (n) · exaggerated (adj). After \"accuse ... of\" we need a noun or an -ing form: exaggeration (or exaggerating)."
+     },
+     {
+      "n": 15,
+      "stem": "METEOROLOGY",
+      "ans": [
+       "meteorologists"
+      ],
+      "focus": "Subject → person noun (plural) · CAE & TOEFL",
+      "family": "meteorology (n) · meteorologist (n) · meteorological (adj)",
+      "why": "Word family: meteorology (n) · meteorologist (n) · meteorological (adj). The gap is the subject of \"expected\", so we need people: plural meteorologists."
+     },
+     {
+      "n": 16,
+      "stem": "EXPOSE",
+      "ans": [
+       "exposed"
+      ],
+      "focus": "Verb → adjective · CAE & TOEFL",
+      "family": "expose (v) · exposed (adj) · exposure (n)",
+      "why": "Word family: expose (v) · exposed (adj) · exposure (n). Before the noun \"places\" we need an adjective: exposed places are unprotected from the wind."
+     },
+     {
+      "n": 17,
+      "stem": "CONSEQUENCE",
+      "ans": [
+       "inconsequential"
+      ],
+      "focus": "Noun → negative adjective · prefix in- · CAE & TOEFL",
+      "family": "consequence (n) · consequent (adj) · consequently (adv) · inconsequential (adj)",
+      "why": "Word family: consequence (n) · consequent (adj) · consequently (adv) · inconsequential (adj). After \"seem\" we need an adjective, and \"yet\" shows the meaning is negative: unimportant = inconsequential."
+     },
+     {
+      "n": 18,
+      "stem": "EVIDENCE",
+      "ans": [
+       "evident"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "evidence (n) · evident (adj) · evidently (adv)",
+      "why": "Word family: evidence (n) · evident (adj) · evidently (adv). The pattern \"it is increasingly ___ that\" needs an adjective: evident."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "The Christmas Eve spacewalk REVEALS {19} a weakness in the ageing space station: with one cooling loop out of action, Loop A must HANDLE {20} the whole load on its own. Meanwhile, the supermoon showed how a word COINED {21} decades ago can shape what millions of people expect to see, even though the change in the Moon's APPARENT {22} size was MODEST {23}. In Britain, forecasters expected a MILD {24} Christmas Day, but some commentators warned that people may feel misled when the next cold SPELL {25} arrives.",
+    "items": [
+     {
+      "n": 19,
+      "opts": [
+       "makes known",
+       "repairs",
+       "causes",
+       "conceals"
+      ],
+      "a": 0,
+      "focus": "Verb meaning · TOEFL vocabulary",
+      "why": "The spacewalk shows something that was not obvious before: it makes the weakness known. \"Conceals\" is the opposite."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "touch with the hands",
+       "cope with",
+       "trade in",
+       "steer"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Handle can mean to touch with your hands, but a cooling loop \"handles\" a load by coping with or managing it."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "stamped into metal money",
+       "imitated",
+       "invented",
+       "spelled out"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "To coin money is to make metal coins, but to coin a word is to invent it."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "obvious",
+       "official",
+       "real",
+       "seeming"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Apparent can mean obvious, but \"apparent size\" means the size something seems to have, which may differ from its real size."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "small",
+       "humble",
+       "shy",
+       "plain"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A modest person is humble, but a modest change is a small one."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "gentle in character",
+       "not cold",
+       "not spicy",
+       "slightly ill"
+      ],
+      "a": 1,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Mild weather is not cold; the other meanings describe people, food or illness."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "magic words",
+       "series of letters",
+       "short period",
+       "turn of duty"
+      ],
+      "a": 2,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "A cold spell is a short period of cold weather; a spell can also be magic words or a turn at a job."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "On the morning of December 24, while many people on Earth were wrapping presents, two astronauts were floating outside the International Space Station (ISS) with a very different job to do. NASA's Anil Menon and Joshua Kutryk of the Canadian Space Agency left the station's Quest airlock at 7:22 a.m. Eastern time and spent six hours and twenty minutes working on a broken pump. Their goal was to begin replacing a part that keeps the orbiting laboratory from overheating. They made real progress, but a single stubborn connector meant that the repair could not be finished in one day.": "audio/2026-12-25/a1-p1.mp3",
+  "To understand why the pump matters, it helps to know that heat is one of the biggest problems in space. Computers, experiments and human bodies all produce heat, and in the vacuum of space there is no air to carry it away. The ISS solves this with two external cooling loops, known as Loop A and Loop B, which pump liquid ammonia through pipes to collect heat and carry it to large radiators that release it into space. On Monday, December 21, the pump on Loop B shut down unexpectedly. According to the news site Spaceflight Now, a circuit breaker upstream of the pump tripped, and attempts to restart it from the ground failed. Engineers therefore decided to swap the failed module for a spare that was already stored on the station.": "audio/2026-12-25/a1-p2.mp3",
+  "The work was always expected to be difficult. The pump module weighs about 780 pounds (354 kilograms) on Earth, and it is attached to the station by five electrical connectors and four fluid lines filled with ammonia, a chemical that is dangerous if it leaks. During the spacewalk, the astronauts unplugged three of the five electrical connectors, removed two of the four fluid lines, and loosened bolts on both the old pump and the spare. However, a clamp on the third line refused to move. CBS News reported that the crew tried a release handle, a large socket wrench and even a crowbar. About four hours into the spacewalk, flight controllers decided to stop work on the connector so that engineers on the ground could study photos and design a new approach.": "audio/2026-12-25/a1-p3.mp3",
+  "For now, NASA says the seven people on board are safe and the station is stable. Loop A is still working, and controllers have switched off nonessential equipment so that it can handle the load. Life support, critical electrical systems and freezers holding scientific samples continue to run. Yet the situation reveals a weakness. With only one loop operating, the station has no backup. If Loop A also failed, much of the American side of the station might have to shut down, and the crew could even be forced to return to Earth early. NASA has said that more spacewalks will be needed and that their dates are being re-evaluated.": "audio/2026-12-25/a1-p4.mp3",
+  "Some observers see the incident as a sign that the ISS is showing its age. Parts of the station have been in orbit since 1998, and NASA plans to retire it around 2030. This is not the first time an ammonia pump has failed: astronauts needed three spacewalks to replace one in 2010 and two more in 2013. Critics argue that money spent repairing an ageing station could be better used on new commercial space stations or on missions to the Moon. In their view, every new breakdown increases both the risk to crews and the cost to taxpayers.": "audio/2026-12-25/a1-p5.mp3",
+  "Others draw the opposite conclusion. They point out that the station was designed with two cooling loops precisely so that one could fail without endangering the crew, and that a spare pump was waiting on board. From this perspective, the incident demonstrates good planning rather than failure. Supporters also argue that the ISS still produces valuable research, from medicine to materials science, and that the skills learned during difficult repairs will be essential for future missions far from Earth, where no rescue ship could arrive quickly.": "audio/2026-12-25/a1-p6.mp3",
+  "Both sides have a point. An ageing machine will inevitably need more repairs, and there must be a limit to how long it is worth fixing. Still, a backup that worked, a spare that was ready and a crew that remained safe suggest that the system did what it was built to do. The real test will come during the next spacewalk, when engineers find out whether careful preparation on the ground can release a clamp that brute force could not.": "audio/2026-12-25/a1-p7.mp3",
+  "stubborn": "audio/2026-12-25/a1-w-stubborn.mp3",
+  "The stubborn stain on my shirt would not come out, even after three washes.": "audio/2026-12-25/a1-ex-stubborn.mp3",
+  "vacuum": "audio/2026-12-25/a1-w-vacuum.mp3",
+  "Sound cannot travel through a vacuum, so space is completely silent.": "audio/2026-12-25/a1-ex-vacuum.mp3",
+  "external": "audio/2026-12-25/a1-w-external.mp3",
+  "The phone has an external speaker, so you can hear music without headphones.": "audio/2026-12-25/a1-ex-external.mp3",
+  "module": "audio/2026-12-25/a1-w-module.mp3",
+  "The engineers tested each module before connecting it to the rest of the system.": "audio/2026-12-25/a1-ex-module.mp3",
+  "airlock": "audio/2026-12-25/a1-w-airlock.mp3",
+  "The diver waited in the airlock until the pressure was safe.": "audio/2026-12-25/a1-ex-airlock.mp3",
+  "reveal": "audio/2026-12-25/a1-w-reveal.mp3",
+  "The survey will reveal how much time students really spend online.": "audio/2026-12-25/a1-ex-reveal.mp3",
+  "endanger": "audio/2026-12-25/a1-w-endanger.mp3",
+  "Driving while using a phone can endanger everyone on the road.": "audio/2026-12-25/a1-ex-endanger.mp3",
+  "demonstrate": "audio/2026-12-25/a1-w-demonstrate.mp3",
+  "The teacher used a balloon to demonstrate how air pressure works.": "audio/2026-12-25/a1-ex-demonstrate.mp3",
+  "inevitably": "audio/2026-12-25/a1-w-inevitably.mp3",
+  "When a city grows quickly, traffic inevitably becomes a problem.": "audio/2026-12-25/a1-ex-inevitably.mp3",
+  "Their goal was to begin replacing a part that keeps the orbiting laboratory from overheating.": "audio/2026-12-25/a1-ks1.mp3",
+  "To understand why the pump matters, it helps to know that heat is one of the biggest problems in space.": "audio/2026-12-25/a1-ks2.mp3",
+  "However, a clamp on the third line refused to move.": "audio/2026-12-25/a1-ks3.mp3",
+  "With only one loop operating, the station has no backup.": "audio/2026-12-25/a1-ks4.mp3",
+  "Some observers see the incident as a sign that the ISS is showing its age.": "audio/2026-12-25/a1-ks5.mp3",
+  "Both sides have a point.": "audio/2026-12-25/a1-ks6.mp3",
+  "Anyone who looked east at sunset on December 23 may have noticed that the rising Moon seemed unusually bright. They were not imagining it. The full Moon of December 2026 was the closest to Earth since January 2018, a so-called supermoon that reached its fullest phase at 01:28 UTC on December 24, which was the evening of December 23 in North America. For many people, it was a beautiful start to the holiday season. For scientists, it was also a good chance to explain what a supermoon really is, and what it is not.": "audio/2026-12-25/a2-p1.mp3",
+  "The explanation begins with the shape of the Moon's orbit. The Moon does not travel around Earth in a perfect circle but in a slightly stretched oval, so its distance from us changes by roughly 25,000 miles (about 40,000 kilometres) during each orbit. The closest point is called perigee, and the farthest is called apogee. A full Moon happens when the Moon is opposite the Sun in our sky, so its whole face is lit. Usually these two events occur at different times, but in December they almost coincided: perigee came only about seven hours after the full phase. At that moment the Moon was roughly 356,740 kilometres (221,668 miles) away, just 84 miles farther than in 2018. According to the science news site Watchers, no full Moon will come closer until February 2028.": "audio/2026-12-25/a2-p2.mp3",
+  "Headlines often claim that a supermoon looks up to 14 per cent larger and 30 per cent brighter. These numbers are accurate, but they are frequently misunderstood. They compare the closest full Moon of the year with the farthest one, not with an average full Moon. Compared with a typical full Moon, the difference is much smaller, and NASA describes it as \"subtle.\" Alex Gianninas, an astronomy professor at Connecticut College, told National Geographic that \"most people notice the increase in brightness more readily than the increase in apparent size.\"": "audio/2026-12-25/a2-p3.mp3",
+  "Many viewers also report that the Moon looks enormous when it first rises above the horizon. This, however, has nothing to do with its distance. It is known as the Moon illusion, a trick of human perception. When the Moon is low, the brain compares it with trees, buildings and hills, and judges it to be huge; when it is high in an empty sky, there is nothing nearby to compare it with. In fact, a Moon on the horizon is slightly farther from the observer than a Moon overhead, because as the Moon climbs, Earth's rotation carries the viewer up to about 6,400 kilometres closer to it. A simple way to test the illusion is to hold a small coin at arm's length next to the rising Moon and then repeat the test a few hours later.": "audio/2026-12-25/a2-p4.mp3",
+  "Some scientists are uncomfortable with the word \"supermoon\" itself. It is not an official astronomical term; it was coined by an astrologer, Richard Nolle, in 1979, and there is no agreed rule about how close a full Moon must be to deserve the name. Critics argue that dramatic headlines raise expectations that the sky cannot meet. If people step outside expecting a giant Moon and see something that looks fairly ordinary, they may conclude that science news is generally exaggerated.": "audio/2026-12-25/a2-p5.mp3",
+  "Supporters of the term see things differently. In their view, a catchy name is a small price to pay for persuading millions of people to look up. Few would go outside to observe \"a perigee full Moon,\" but many will go out to see a supermoon, and some of them may become curious about orbits, light and the solar system. Science communicators also note that the event offers a natural lesson in thinking critically about numbers: asking \"larger than what?\" is exactly the kind of question students should learn to ask.": "audio/2026-12-25/a2-p6.mp3",
+  "Perhaps the best approach is to keep the name but improve the explanation. A supermoon is real, measurable and worth seeing, even if the change is modest. What matters most is that people understand what they are looking at. On a clear December night, a bright Moon rising over the horizon can still be impressive; the experience is simply richer when wonder and accurate information go together.": "audio/2026-12-25/a2-p7.mp3",
+  "orbit": "audio/2026-12-25/a2-w-orbit.mp3",
+  "It takes Earth about 365 days to complete one orbit of the Sun.": "audio/2026-12-25/a2-ex-orbit.mp3",
+  "perigee": "audio/2026-12-25/a2-w-perigee.mp3",
+  "The satellite moves fastest when it reaches perigee.": "audio/2026-12-25/a2-ex-perigee.mp3",
+  "coincide": "audio/2026-12-25/a2-w-coincide.mp3",
+  "This year my birthday will coincide with the Spring Festival.": "audio/2026-12-25/a2-ex-coincide.mp3",
+  "apparent": "audio/2026-12-25/a2-w-apparent.mp3",
+  "Despite his apparent calm, he was very nervous before the exam.": "audio/2026-12-25/a2-ex-apparent.mp3",
+  "perception": "audio/2026-12-25/a2-w-perception.mp3",
+  "Bright colours can change our perception of how big a room is.": "audio/2026-12-25/a2-ex-perception.mp3",
+  "illusion": "audio/2026-12-25/a2-w-illusion.mp3",
+  "The painted road on the wall created the illusion of a long street.": "audio/2026-12-25/a2-ex-illusion.mp3",
+  "coin": "audio/2026-12-25/a2-w-coin.mp3",
+  "Scientists often coin new words to describe their discoveries.": "audio/2026-12-25/a2-ex-coin.mp3",
+  "exaggerate": "audio/2026-12-25/a2-w-exaggerate.mp3",
+  "Don't exaggerate: the test was hard, but it wasn't impossible.": "audio/2026-12-25/a2-ex-exaggerate.mp3",
+  "modest": "audio/2026-12-25/a2-w-modest.mp3",
+  "The new rules led to a modest fall in traffic.": "audio/2026-12-25/a2-ex-modest.mp3",
+  "For scientists, it was also a good chance to explain what a supermoon really is, and what it is not.": "audio/2026-12-25/a2-ks1.mp3",
+  "The explanation begins with the shape of the Moon's orbit.": "audio/2026-12-25/a2-ks2.mp3",
+  "These numbers are accurate, but they are frequently misunderstood.": "audio/2026-12-25/a2-ks3.mp3",
+  "This, however, has nothing to do with its distance.": "audio/2026-12-25/a2-ks4.mp3",
+  "Critics argue that dramatic headlines raise expectations that the sky cannot meet.": "audio/2026-12-25/a2-ks5.mp3",
+  "Perhaps the best approach is to keep the name but improve the explanation.": "audio/2026-12-25/a2-ks6.mp3",
+  "For many people in Britain, the perfect Christmas includes snow on the ground and frost on the windows. This year, however, forecasters expect something very different. On December 22, the Met Office, the UK's national weather service, said that temperatures on Christmas Eve and Christmas Day would widely reach 13 or 14°C, and possibly 15 or 16°C in some places. That is closer to a mild spring afternoon than to midwinter, and it means that 2026 has a real chance of producing the warmest Christmas Day since records began.": "audio/2026-12-25/a3-p1.mp3",
+  "The record to beat is old. The highest Christmas Day temperature ever measured in the UK is 15.6°C, recorded at Killerton in Devon in 1920, more than a century ago. The Met Office put the chance of breaking it this year at about 30 per cent. It gave a much higher chance, around 70 per cent, of breaking a different record: the warmest Christmas night, when the lowest overnight temperature stays unusually high. That record, 12.4°C, was set only in 2023. As Met Office meteorologist Tom Morgan told the Press Association, \"It will be one of the warmest Christmases ever recorded, even if we don't see these records broken.\"": "audio/2026-12-25/a3-p2.mp3",
+  "The immediate cause is the wind. South-westerly winds are carrying warm, moist air from the Atlantic towards the British Isles. Such winds often bring cloud, rain and strong gusts, and this week is no exception: the Met Office warned of gusts above 50 miles per hour in exposed places such as Scotland and the Pennines. The only small chance of snow is over high ground in north-western Scotland late on Christmas Day. From Boxing Day onwards, temperatures are expected to fall back towards normal.": "audio/2026-12-25/a3-p3.mp3",
+  "The warm Christmas also fits a much longer pattern. In mid-December, the Met Office announced that 2026 is on course to be the UK's warmest year on record, with an estimated average temperature of 10.24°C, beating the previous record of 10.10°C, which was set only in 2025. England and Wales are also likely to set national records. Mike Kendon, a senior scientist at the Met Office, said that \"the long-term warming trend is clear\" and that breaking records like this \"is an inevitable consequence of this trend.\" The Met Office links that trend to rising greenhouse gas concentrations, largely driven by the burning of fossil fuels.": "audio/2026-12-25/a3-p4.mp3",
+  "Still, scientists are careful to separate weather from climate. Weather describes what happens on a particular day, while climate describes the average pattern over decades. A single warm Christmas does not prove that the climate is changing, just as one cold winter would not prove that it is not. Some commentators warn that treating every unusual day as evidence of climate change can backfire, because people may feel misled when the next cold spell arrives. In their view, the strongest evidence lies in long-term records, not in individual holidays.": "audio/2026-12-25/a3-p5.mp3",
+  "Others argue that memorable events such as Christmas are exactly how many people come to understand climate change. Graphs of average temperatures can feel abstract, but almost everyone remembers whether they needed a heavy coat on Christmas Day. When warm Christmases become more common, they can make a distant global trend feel personal. For many British children, the idea of a white Christmas already comes more from films and greeting cards than from their own experience.": "audio/2026-12-25/a3-p6.mp3",
+  "The fairest conclusion is that this Christmas is a clue rather than proof. One mild day tells us little on its own, but it matches what the long-term data already show: British winters are, on average, getting warmer. Whether or not the 1920 record falls, the more important question is what people do with that information, from how they heat their homes to how their country prepares for a warmer future.": "audio/2026-12-25/a3-p7.mp3",
+  "forecaster": "audio/2026-12-25/a3-w-forecaster.mp3",
+  "The forecaster warned that heavy rain would arrive by the afternoon.": "audio/2026-12-25/a3-ex-forecaster.mp3",
+  "meteorologist": "audio/2026-12-25/a3-w-meteorologist.mp3",
+  "The meteorologist explained why the storm had changed direction.": "audio/2026-12-25/a3-ex-meteorologist.mp3",
+  "exposed": "audio/2026-12-25/a3-w-exposed.mp3",
+  "The hut stood on an exposed hilltop where the wind never stopped.": "audio/2026-12-25/a3-ex-exposed.mp3",
+  "moist": "audio/2026-12-25/a3-w-moist.mp3",
+  "Keep the soil moist, but don't give the plant too much water.": "audio/2026-12-25/a3-ex-moist.mp3",
+  "concentration": "audio/2026-12-25/a3-w-concentration.mp3",
+  "The concentration of salt in the Dead Sea is very high.": "audio/2026-12-25/a3-ex-concentration.mp3",
+  "consequence": "audio/2026-12-25/a3-w-consequence.mp3",
+  "Missing the bus had one serious consequence: I was late for the exam.": "audio/2026-12-25/a3-ex-consequence.mp3",
+  "backfire": "audio/2026-12-25/a3-w-backfire.mp3",
+  "His plan to save time began to backfire when he got lost.": "audio/2026-12-25/a3-ex-backfire.mp3",
+  "abstract": "audio/2026-12-25/a3-w-abstract.mp3",
+  "Freedom is an abstract idea, but it affects people's daily lives.": "audio/2026-12-25/a3-ex-abstract.mp3",
+  "evidence": "audio/2026-12-25/a3-w-evidence.mp3",
+  "There is strong evidence that regular exercise improves sleep.": "audio/2026-12-25/a3-ex-evidence.mp3",
+  "That is closer to a mild spring afternoon than to midwinter, and it means that 2026 has a real chance of producing the warmest Christmas Day since records began.": "audio/2026-12-25/a3-ks1.mp3",
+  "The record to beat is old.": "audio/2026-12-25/a3-ks2.mp3",
+  "The immediate cause is the wind.": "audio/2026-12-25/a3-ks3.mp3",
+  "The warm Christmas also fits a much longer pattern.": "audio/2026-12-25/a3-ks4.mp3",
+  "Still, scientists are careful to separate weather from climate.": "audio/2026-12-25/a3-ks5.mp3",
+  "The fairest conclusion is that this Christmas is a clue rather than proof.": "audio/2026-12-25/a3-ks6.mp3"
+ }
+}
