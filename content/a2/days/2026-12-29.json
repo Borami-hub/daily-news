@@ -1,0 +1,1962 @@
+{
+ "date": "2026-12-29",
+ "headline": "Wild Bees, Film Plans and a Missed Bus",
+ "teaser": "How can we help bees, plan a film festival and solve a travel problem?",
+ "articles": [
+  {
+   "id": "k20261229-1",
+   "topic": "The natural world",
+   "genre": "Article",
+   "title": "How Can We Help Wild Bees?",
+   "dek": "Small changes in a garden can help these important insects.",
+   "sources": [
+    {
+     "name": "US Forest Service: Attracting Pollinators to Your Garden",
+     "url": "https://www.fs.usda.gov/wildflowers/pollinators/documents/AttractingPollinatorsV5.pdf"
+    }
+   ],
+   "paras": [
+    "Why do wild bees visit flowers? They are looking for food. A flower makes a sweet liquid called nectar. It also makes tiny grains called pollen. Bees collect food from flowers and carry some pollen to other flowers. This helps many plants make seeds and fruit. Without these little visitors, some plants cannot make seeds easily.",
+    "You can help wild bees even if you have a small garden. You should choose plants that grow naturally in your area. Local bees often find food on these plants. You should also choose different kinds of flowers. Some open in spring, others in summer, and others in autumn. Then bees can find food for many months.",
+    "Bees also need a safe place to live. Not all bees live together in large groups. Many wild bees make their nests in the ground. Some use small holes in wood or plant stems. You should leave a little space with open soil. You shouldn't cover every bit of ground with thick garden material.",
+    "You should be careful with chemicals in the garden. Some products that kill unwanted insects can also hurt bees. Try growing healthy plants without these products when possible. You shouldn't disturb a bee that is visiting a flower. Stay back and watch quietly instead.",
+    "A school garden can become a wonderful place to learn. Students can record which flowers the bees visit each week. They can compare the results in different months. Even a few pots of flowers can be a useful start. The next time you see a bee, remember how much work it is doing."
+   ],
+   "words": [
+    {
+     "w": "nectar",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈnek.tər/",
+     "syl": [
+      "nec",
+      "tar"
+     ],
+     "def": "sweet liquid in a flower",
+     "ex": "A butterfly drinks nectar from a flower."
+    },
+    {
+     "w": "pollen",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpɑː.lən/",
+     "syl": [
+      "pol",
+      "len"
+     ],
+     "def": "tiny grains that help plants make seeds",
+     "ex": "The yellow pollen stuck to my sleeve."
+    },
+    {
+     "w": "collect",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/kə.ˈlekt/",
+     "syl": [
+      "col",
+      "lect"
+     ],
+     "def": "to gather things together",
+     "ex": "We collect old books for the library."
+    },
+    {
+     "w": "naturally",
+     "level": "A2 word",
+     "pos": "adverb",
+     "ipa": "/ˈnætʃ.ər.ə.li/",
+     "syl": [
+      "nat",
+      "u",
+      "ral",
+      "ly"
+     ],
+     "def": "without people making it happen",
+     "ex": "These trees grow naturally here."
+    },
+    {
+     "w": "nest",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/nest/",
+     "syl": [
+      "nest"
+     ],
+     "def": "a place where an animal lives or has young",
+     "ex": "The bird built a nest high in the tree."
+    },
+    {
+     "w": "soil",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/sɔɪl/",
+     "syl": [
+      "soil"
+     ],
+     "def": "the earth where plants grow",
+     "ex": "The soil feels dry today."
+    },
+    {
+     "w": "chemical",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkem.ɪ.kəl/",
+     "syl": [
+      "chem",
+      "i",
+      "cal"
+     ],
+     "def": "a substance used to make or change things",
+     "ex": "The label names each chemical in the bottle."
+    },
+    {
+     "w": "disturb",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/dɪ.ˈstɜːrb/",
+     "syl": [
+      "dis",
+      "turb"
+     ],
+     "def": "to stop someone or something being peaceful",
+     "ex": "Please do not disturb the sleeping cat."
+    },
+    {
+     "w": "record",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/rɪ.ˈkɔːrd/",
+     "syl": [
+      "re",
+      "cord"
+     ],
+     "def": "to write down information or save it",
+     "ex": "We record the temperature every morning."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "This helps many plants make seeds and fruit.",
+     "kind": "Cause → effect",
+     "note": "Moving pollen helps plants grow new plants."
+    },
+    {
+     "para": 2,
+     "text": "You should also choose different kinds of flowers.",
+     "kind": "Grammar to notice",
+     "note": "Different flowers provide food at different times."
+    },
+    {
+     "para": 3,
+     "text": "Many wild bees make their nests in the ground.",
+     "kind": "Key details",
+     "note": "Wild bees do not all live in one large home."
+    },
+    {
+     "para": 4,
+     "text": "Some products that kill unwanted insects can also hurt bees.",
+     "kind": "Cause → effect",
+     "note": "Chemicals may harm useful insects too."
+    },
+    {
+     "para": 5,
+     "text": "Even a few pots of flowers can be a useful start.",
+     "kind": "Main idea",
+     "note": "Small spaces can help."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Why should a gardener choose flowers that open in different seasons?",
+     "opts": [
+      "To provide food for a longer time.",
+      "To make all flowers look the same.",
+      "To keep bees away in summer."
+     ],
+     "a": 0,
+     "evidence": "Then bees can find food for many months.",
+     "why": "原文 many months 说明开花时间错开可延长食物供应。",
+     "optWhy": [
+      "正确。原文 food for many months = food for a longer time。",
+      "错误。原文建议 different kinds，并非外观相同。",
+      "错误。原文希望 bees can find food，并非赶走蜜蜂。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "找时间",
+       "t": "看 spring, summer, autumn。"
+      },
+      {
+       "h": "找结果",
+       "t": "Then 后说明 food for many months。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 1,
+     "q": "What does 'This' refer to in 'This helps many plants make seeds and fruit'?",
+     "opts": [
+      "Making sweet liquid.",
+      "Bees moving pollen between flowers.",
+      "Plants growing without visitors."
+     ],
+     "a": 1,
+     "evidence": "Bees collect food from flowers and carry some pollen to other flowers.",
+     "why": "This 指前句蜜蜂将 pollen 带到其他花朵的行为。",
+     "optWhy": [
+      "错误。原文是花朵制造 nectar，而此处代词指前一句行为。",
+      "正确。原文 carry some pollen to other flowers = moving pollen between flowers。",
+      "错误。原文说 without these little visitors 会更难。"
+     ],
+     "traps": [
+      "指代错误",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "This 指前一句中的行为。"
+      },
+      {
+       "h": "代回验证",
+       "t": "把搬运 pollen 的行为代入结果句。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 4,
+     "q": "What does 'disturb' mean here?",
+     "opts": [
+      "Give food to.",
+      "Take a photo of.",
+      "Interrupt or bother."
+     ],
+     "a": 2,
+     "evidence": "You shouldn't disturb a bee that is visiting a flower.",
+     "why": "原文下一句说 Stay back and watch quietly，说明 disturb 是打扰。",
+     "optWhy": [
+      "错误。原文没有让人喂蜜蜂。",
+      "错误。原文没有提到拍照。",
+      "正确。原文 watch quietly 表明不要 interrupt or bother。"
+     ],
+     "traps": [
+      "无中生有",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看下句",
+       "t": "找到 Stay back and watch quietly。"
+      },
+      {
+       "h": "代回验证",
+       "t": "不要打扰正在采食的蜜蜂。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "All wild bees live together in large groups.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "Not all bees live together in large groups.",
+     "why": "原文 Not all 与题干 All 相反。",
+     "optWhy": [
+      "错误。原文 Not all，不是 All。",
+      "正确。原文 Not all bees live together 与题干直接相反。",
+      "错误。原文明示群居并非所有蜜蜂的方式。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "识别限定词",
+       "t": "题干 All 与原文 Not all 对比。"
+      },
+      {
+       "h": "判断关系",
+       "t": "直接矛盾，应选 Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 5,
+     "q": "What could students do to learn about bees?",
+     "opts": [
+      "Write down which flowers bees visit.",
+      "Move bee nests into the classroom.",
+      "Count how many seeds are in every flower."
+     ],
+     "a": 0,
+     "evidence": "Students can record which flowers the bees visit each week.",
+     "why": "原文 record which flowers the bees visit 即记录访问的花朵。",
+     "optWhy": [
+      "正确。原文 record = write down。",
+      "错误。原文没有要求移动蜂巢。",
+      "错误。原文没有要求数花朵中的种子。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位人物",
+       "t": "找 Students can 后面的动作。"
+      },
+      {
+       "h": "理解同义词",
+       "t": "record 与 write down 在此处同义。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mainly about?",
+     "opts": [
+      "How to remove bees from gardens.",
+      "How honey is made in a factory.",
+      "How people can make gardens helpful to wild bees."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "全文解释蜜蜂作用，并提出种花、留土和减少化学品等建议。",
+     "optWhy": [
+      "错误。文章提倡帮助蜜蜂，不是清除它们。",
+      "错误。原文未介绍蜂蜜工厂。",
+      "正确。种花、提供住处、减少危害均指向 helpful gardens。"
+     ],
+     "traps": [
+      "与原文相反",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看标题",
+       "t": "标题问 How Can We Help。"
+      },
+      {
+       "h": "概括建议",
+       "t": "第二至四段提供三种帮助方式。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Should and shouldn't for advice",
+    "rule": "Use should + base verb to give advice. Use shouldn't + base verb to say what is not a good idea. You do not add -s or to after should.",
+    "table": [
+     [
+      "Positive",
+      "You should plant flowers."
+     ],
+     [
+      "Negative",
+      "You shouldn't disturb bees."
+     ],
+     [
+      "Question",
+      "Should we plant more flowers?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "You should choose plants that grow naturally in your area.",
+      "mark": "should choose"
+     },
+     {
+      "para": 3,
+      "text": "You shouldn't cover every bit of ground with thick garden material.",
+      "mark": "shouldn't cover"
+     },
+     {
+      "para": 4,
+      "text": "You should be careful with chemicals in the garden.",
+      "mark": "should be"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "A bee is on a flower. You ___ touch it.",
+      "opts": [
+       "shouldn't",
+       "should to",
+       "shoulds"
+      ],
+      "a": 0,
+      "why": "Use shouldn't + the base verb to warn someone."
+     },
+     {
+      "type": "mc",
+      "q": "What ___ we plant to help insects?",
+      "opts": [
+       "do should",
+       "should",
+       "should to"
+      ],
+      "a": 1,
+      "why": "Put should before the subject in a question."
+     },
+     {
+      "type": "mc",
+      "q": "He should ___ a safe distance.",
+      "opts": [
+       "keeping",
+       "keeps",
+       "keep"
+      ],
+      "a": 2,
+      "why": "Use the base verb after should."
+     },
+     {
+      "type": "fill",
+      "q": "We ___ more local flowers. (Good idea)",
+      "hint": "(should / grow)",
+      "a": "should grow",
+      "why": "Should is followed by grow."
+     },
+     {
+      "type": "fill",
+      "q": "You ___ every part of the soil. (Bad idea)",
+      "hint": "(shouldn't / cover)",
+      "a": "shouldn't cover",
+      "why": "Shouldn't gives negative advice."
+     },
+     {
+      "type": "fill",
+      "q": "___ we ask our teacher for help?",
+      "hint": "(should)",
+      "a": "Should",
+      "why": "Begin a question with Should."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261229-1-k1",
+     "tag": "Pollen",
+     "fact": "Bees carry pollen between flowers.",
+     "q": "What do bees carry?",
+     "opts": [
+      "Pollen",
+      "Stones",
+      "Leaves"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261229-1-k2",
+     "tag": "Food",
+     "fact": "Different flowers provide food over many months.",
+     "q": "What helps bees find food longer?",
+     "opts": [
+      "Only summer flowers",
+      "Flowers in different seasons",
+      "No flowers"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261229-1-k3",
+     "tag": "Nests",
+     "fact": "Many wild bees nest in soil or small holes.",
+     "q": "Where do many wild bees nest?",
+     "opts": [
+      "In rivers",
+      "In buildings only",
+      "In the ground"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261229-1-k4",
+     "tag": "Care",
+     "fact": "Some garden chemicals hurt bees.",
+     "q": "What should gardeners be careful with?",
+     "opts": [
+      "Chemicals",
+      "Notebooks",
+      "Flower colours"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Wild bees",
+    "question": "How can a garden help?",
+    "branches": [
+     {
+      "title": "Job",
+      "paras": "1",
+      "blanks": [
+       "carry pollen"
+      ],
+      "kps": [
+       "k20261229-1-k1"
+      ]
+     },
+     {
+      "title": "Food",
+      "paras": "2",
+      "blanks": [
+       "different flowers"
+      ],
+      "kps": [
+       "k20261229-1-k2"
+      ]
+     },
+     {
+      "title": "Homes",
+      "paras": "3",
+      "blanks": [
+       "open soil"
+      ],
+      "kps": [
+       "k20261229-1-k3"
+      ]
+     },
+     {
+      "title": "Care",
+      "paras": "4",
+      "blanks": [
+       "avoid harmful chemicals"
+      ],
+      "kps": [
+       "k20261229-1-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "paint their wings",
+     "cover all soil"
+    ]
+   },
+   "summary": {
+    "intro": "Wild bees are important to many plants.",
+    "model": "Bees carry pollen between flowers, so plants can make seeds and fruit. We can help bees with flowers, nesting places and careful gardening.",
+    "options": [
+     {
+      "t": "Bees help plants make seeds and fruit.",
+      "type": "main",
+      "ok": true,
+      "para": 1,
+      "evidence": "This helps many plants make seeds and fruit.",
+      "why": "This explains why bees matter."
+     },
+     {
+      "t": "Different flowers can give bees food through several seasons.",
+      "type": "main",
+      "ok": true,
+      "para": 2,
+      "evidence": "Then bees can find food for many months.",
+      "why": "This is one main way to help."
+     },
+     {
+      "t": "Bees need nesting places and protection from harmful products.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "Bees also need a safe place to live.",
+      "why": "Safe homes and gardens help bees."
+     },
+     {
+      "t": "Students can record flower visits each week.",
+      "type": "detail",
+      "ok": false,
+      "para": 5,
+      "evidence": "Students can record which flowers the bees visit each week.",
+      "why": "This is a useful example."
+     },
+     {
+      "t": "Wild bees prefer blue flowerpots.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No favourite pot colour is given."
+     },
+     {
+      "t": "Every part of a garden should have thick ground cover.",
+      "type": "contra",
+      "ok": false,
+      "para": 3,
+      "evidence": "You shouldn't cover every bit of ground with thick garden material.",
+      "why": "The advice is the opposite."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What could your school do to help wild animals?",
+    "hint": "We should … / We shouldn't …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write an email to a friend about making a garden for bees.",
+    "steps": [
+     "Explain why bees are important.",
+     "Give two pieces of advice.",
+     "Invite your friend to help."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · male"
+  },
+  {
+   "id": "k20261229-2",
+   "topic": "Entertainment & media",
+   "genre": "Interview",
+   "title": "Our First Film Festival",
+   "dek": "A student talks about a new festival at her school.",
+   "sources": [],
+   "paras": [
+    "Q: What are you planning for next month? A: Our film club is going to hold a small festival at school. We usually watch films together on Fridays. This time, we want to show films that students have made. People from other classes can come and watch them too.",
+    "Q: What kinds of films are you looking for? A: Each film should tell a simple story in less than five minutes. Students can use a phone or a camera. They don't need expensive equipment. We are going to choose films with clear stories, not films with the best picture quality.",
+    "Q: How are you preparing your own film? A: I'm meeting my friend Leo after school tomorrow. We are going to film a story about a lost key. Leo is the actor, and I'm going to work behind the camera. We have already written the story, but we haven't chosen the music yet.",
+    "Q: Where will people watch the films? A: We are using the school hall on Friday afternoon. Our teacher has booked it for us. Two students are going to check the sound and lights before the show. We are putting chairs in rows, with a little space in the middle.",
+    "Q: Are you going to give prizes? A: Yes, but only one big prize. Each person in the audience will vote for their favourite film. We also want to give every group a chance to talk about their work. Making a film is a great way to learn about working together.",
+    "Q: What do you hope will happen afterwards? A: I hope more students will join our club. Even quiet students can be creative behind a camera. We are going to share the winning film on the school website."
+   ],
+   "words": [
+    {
+     "w": "festival",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈfes.tə.vəl/",
+     "syl": [
+      "fes",
+      "ti",
+      "val"
+     ],
+     "def": "an event with shows or activities",
+     "ex": "Our town has a music festival in June."
+    },
+    {
+     "w": "equipment",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ɪ.ˈkwɪp.mənt/",
+     "syl": [
+      "e",
+      "quip",
+      "ment"
+     ],
+     "def": "things you need to do an activity",
+     "ex": "We borrowed some sports equipment."
+    },
+    {
+     "w": "quality",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkwɑː.lə.ti/",
+     "syl": [
+      "qual",
+      "i",
+      "ty"
+     ],
+     "def": "how good something is",
+     "ex": "The sound quality is very good."
+    },
+    {
+     "w": "actor",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈæk.tər/",
+     "syl": [
+      "ac",
+      "tor"
+     ],
+     "def": "a person who plays a part in a story",
+     "ex": "The actor wore a strange hat."
+    },
+    {
+     "w": "hall",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/hɔːl/",
+     "syl": [
+      "hall"
+     ],
+     "def": "a large room for events",
+     "ex": "We met in the school hall."
+    },
+    {
+     "w": "row",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/roʊ/",
+     "syl": [
+      "row"
+     ],
+     "def": "a line of things or people",
+     "ex": "I sat in the front row."
+    },
+    {
+     "w": "audience",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈɔː.di.əns/",
+     "syl": [
+      "au",
+      "di",
+      "ence"
+     ],
+     "def": "people watching a show",
+     "ex": "The audience clapped loudly."
+    },
+    {
+     "w": "vote",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/voʊt/",
+     "syl": [
+      "vote"
+     ],
+     "def": "to choose something in a group decision",
+     "ex": "We vote for a class leader next week."
+    },
+    {
+     "w": "creative",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/kri.ˈeɪ.tɪv/",
+     "syl": [
+      "cre",
+      "a",
+      "tive"
+     ],
+     "def": "good at making new and interesting things",
+     "ex": "My sister is a creative designer."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "This time, we want to show films that students have made.",
+     "kind": "Main idea",
+     "note": "The festival is about student films."
+    },
+    {
+     "para": 2,
+     "text": "We are going to choose films with clear stories, not films with the best picture quality.",
+     "kind": "Opinion",
+     "note": "The story matters more than the picture."
+    },
+    {
+     "para": 3,
+     "text": "I'm meeting my friend Leo after school tomorrow.",
+     "kind": "Grammar to notice",
+     "note": "This is a planned meeting."
+    },
+    {
+     "para": 5,
+     "text": "Each person in the audience will vote for their favourite film.",
+     "kind": "Key details",
+     "note": "Viewers choose the prize winner."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What is most important when the club chooses films?",
+     "opts": [
+      "The price of the camera.",
+      "The story being easy to follow.",
+      "The picture looking professional."
+     ],
+     "a": 1,
+     "evidence": "We are going to choose films with clear stories, not films with the best picture quality.",
+     "why": "原文 clear stories 说明故事清楚是最重要的。",
+     "optWhy": [
+      "错误。原文说 don't need expensive equipment。",
+      "正确。原文 clear stories = the story being easy to follow。",
+      "错误。原文 not films with the best picture quality。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "找到标准",
+       "t": "看 choose films with 后面的内容。"
+      },
+      {
+       "h": "看转折",
+       "t": "not 排除仅追求画质的选项。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 5,
+     "q": "Who is the 'audience' at the festival?",
+     "opts": [
+      "People writing the films.",
+      "People checking the hall.",
+      "People watching the films."
+     ],
+     "a": 2,
+     "evidence": "Each person in the audience will vote for their favourite film.",
+     "why": "原文 audience 的成员会为最喜欢的影片投票，这里指观众。",
+     "optWhy": [
+      "错误。拍摄影片的人属于 film groups，不是该词的含义。",
+      "错误。检查大厅的学生是工作人员。",
+      "正确。原文 vote for their favourite film 的人是观看影片的人。"
+     ],
+     "traps": [
+      "偷换概念",
+      "偷换概念",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找动作",
+       "t": "这些人 vote for their favourite film。"
+      },
+      {
+       "h": "代回语境",
+       "t": "观看影片后投票的是观众。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "The student and Leo have already written their film's story.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "evidence": "We have already written the story, but we haven't chosen the music yet.",
+     "why": "原文 have already written the story 与题干一致。",
+     "optWhy": [
+      "正确。原文 already written the story = have already written their film's story。",
+      "错误。未选的是 music，不是 story。",
+      "错误。原文直接交代了故事已经写好。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位进度",
+       "t": "找到 already written。"
+      },
+      {
+       "h": "分辨对象",
+       "t": "story 已完成；music 尚未选定。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "Who has reserved the school hall?",
+     "opts": [
+      "Leo.",
+      "The teacher.",
+      "The audience."
+     ],
+     "a": 1,
+     "evidence": "Our teacher has booked it for us.",
+     "why": "原文 teacher has booked it 表示老师预订了大厅。",
+     "optWhy": [
+      "错误。第三段 Leo 是演员。",
+      "正确。原文 booked = reserved，主语是 teacher。",
+      "错误。原文没有说观众预订场地。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位地点",
+       "t": "找 school hall 后一句。"
+      },
+      {
+       "h": "看主语",
+       "t": "Our teacher 完成 booked 动作。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 4,
+     "q": "What does 'it' mean in 'Our teacher has booked it for us'?",
+     "opts": [
+      "The school website.",
+      "The film camera.",
+      "The school hall."
+     ],
+     "a": 2,
+     "evidence": "Our teacher has booked it for us.",
+     "why": "it 指前一句的 school hall。",
+     "optWhy": [
+      "错误。website 在最后一段才出现。",
+      "错误。camera 并非前句所讲地点。",
+      "正确。原文 We are using the school hall 指明 it 的对象。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "找上一句 school hall。"
+      },
+      {
+       "h": "核对动词",
+       "t": "book a hall 指预订场地。"
+      }
+     ]
+    },
+    {
+     "type": "Writer's purpose",
+     "para": 0,
+     "q": "Why has this interview been written?",
+     "opts": [
+      "To explain plans for a student film festival.",
+      "To teach readers how to repair cameras.",
+      "To list the best films in the world."
+     ],
+     "a": 0,
+     "evidence": "",
+     "why": "全文以问答介绍学生电影节的准备、安排与希望。",
+     "optWhy": [
+      "正确。六个问答均围绕 festival 的计划。",
+      "错误。原文未介绍修理相机。",
+      "错误。原文没有世界电影排行榜。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看首问",
+       "t": "What are you planning for next month?"
+      },
+      {
+       "h": "归纳其余问答",
+       "t": "地点、选片、奖项都是计划内容。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Going to and planned arrangements",
+    "rule": "Use am, is or are going to + base verb for a plan. Use the present continuous for an arrangement with a time or place. Both can talk about the future.",
+    "table": [
+     [
+      "I am going to",
+      "make a film"
+     ],
+     [
+      "She is going to",
+      "choose music"
+     ],
+     [
+      "We are meeting",
+      "at four tomorrow"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Our film club is going to hold a small festival at school.",
+      "mark": "is going to hold"
+     },
+     {
+      "para": 3,
+      "text": "I'm meeting my friend Leo after school tomorrow.",
+      "mark": "I'm meeting"
+     },
+     {
+      "para": 4,
+      "text": "We are using the school hall on Friday afternoon.",
+      "mark": "We are using"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Ben ___ going to show his film tomorrow.",
+      "opts": [
+       "am",
+       "are",
+       "is"
+      ],
+      "a": 2,
+      "why": "Use is with Ben."
+     },
+     {
+      "type": "mc",
+      "q": "I am going to ___ a short video.",
+      "opts": [
+       "make",
+       "making",
+       "made"
+      ],
+      "a": 0,
+      "why": "Use the base verb after going to."
+     },
+     {
+      "type": "mc",
+      "q": "The hall is booked. We ___ the film there at two.",
+      "opts": [
+       "shows",
+       "are showing",
+       "showed"
+      ],
+      "a": 1,
+      "why": "Use the present continuous for an arrangement."
+     },
+     {
+      "type": "fill",
+      "q": "They ___ a new film next week. (Use going to)",
+      "hint": "(make)",
+      "a": "are going to make",
+      "why": "They takes are before going to."
+     },
+     {
+      "type": "fill",
+      "q": "I ___ Sara at the cinema at six tomorrow. (Use present continuous)",
+      "hint": "(meet)",
+      "a": "am meeting",
+      "why": "A planned meeting uses am + -ing."
+     },
+     {
+      "type": "fill",
+      "q": "She ___ a camera. (Use going to)",
+      "hint": "(not / buy)",
+      "a": "isn't going to buy / is not going to buy",
+      "why": "Put not after is."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261229-2-k1",
+     "tag": "Festival",
+     "fact": "Students will show films they made.",
+     "q": "Who makes the films?",
+     "opts": [
+      "Teachers only",
+      "Students",
+      "A film company"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261229-2-k2",
+     "tag": "Choice",
+     "fact": "Clear stories matter more than image quality.",
+     "q": "What should a film have?",
+     "opts": [
+      "An expensive camera",
+      "A long running time",
+      "A clear story"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261229-2-k3",
+     "tag": "Preparation",
+     "fact": "Leo acts and his friend operates the camera.",
+     "q": "Who is the actor?",
+     "opts": [
+      "Leo",
+      "The teacher",
+      "A visitor"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261229-2-k4",
+     "tag": "Vote",
+     "fact": "The audience chooses the favourite film.",
+     "q": "Who votes?",
+     "opts": [
+      "Only the teacher",
+      "The audience",
+      "Only Leo"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Film festival",
+    "question": "What are the students planning?",
+    "branches": [
+     {
+      "title": "Films",
+      "paras": "1–2",
+      "blanks": [
+       "student films",
+       "clear stories"
+      ],
+      "kps": [
+       "k20261229-2-k1",
+       "k20261229-2-k2"
+      ]
+     },
+     {
+      "title": "Making",
+      "paras": "3",
+      "blanks": [
+       "lost key"
+      ],
+      "kps": [
+       "k20261229-2-k3"
+      ]
+     },
+     {
+      "title": "Place",
+      "paras": "4",
+      "blanks": [
+       "school hall"
+      ],
+      "kps": [
+       "k20261229-2-k1"
+      ]
+     },
+     {
+      "title": "Prize",
+      "paras": "5–6",
+      "blanks": [
+       "audience vote"
+      ],
+      "kps": [
+       "k20261229-2-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "outdoor cinema",
+     "expensive cameras required"
+    ]
+   },
+   "summary": {
+    "intro": "The film club is preparing a festival.",
+    "model": "Students will show their own short films, and viewers will choose a favourite. The event encourages teamwork, so the club hopes more students will join.",
+    "options": [
+     {
+      "t": "The club is planning a festival of student-made films.",
+      "type": "main",
+      "ok": true,
+      "para": 1,
+      "evidence": "This time, we want to show films that students have made.",
+      "why": "It explains the event."
+     },
+     {
+      "t": "The club values clear stories above picture quality.",
+      "type": "main",
+      "ok": true,
+      "para": 2,
+      "evidence": "with clear stories, not films with the best picture quality",
+      "why": "This describes the selection."
+     },
+     {
+      "t": "The festival encourages teamwork and hopes to attract new members.",
+      "type": "main",
+      "ok": true,
+      "para": 6,
+      "evidence": "I hope more students will join our club.",
+      "why": "This explains its wider purpose."
+     },
+     {
+      "t": "Leo plays the actor in a story about a lost key.",
+      "type": "detail",
+      "ok": false,
+      "para": 3,
+      "evidence": "Leo is the actor",
+      "why": "This is one group's example."
+     },
+     {
+      "t": "The festival tickets cost three dollars.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "The price is not mentioned."
+     },
+     {
+      "t": "The teacher alone will choose the winning film.",
+      "type": "contra",
+      "ok": false,
+      "para": 5,
+      "evidence": "Each person in the audience will vote for their favourite film.",
+      "why": "Viewers will vote."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What kind of film would you make with your friends?",
+    "hint": "We are going to … / I'm going to play …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Invite a friend to your school film festival by email.",
+    "steps": [
+     "Say when and where it is.",
+     "Describe the films.",
+     "Explain why your friend should come."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · female"
+  },
+  {
+   "id": "k20261229-3",
+   "topic": "Transport",
+   "genre": "Story",
+   "title": "The Last Bus Home",
+   "dek": "A missed bus leads to an unexpected act of kindness.",
+   "sources": [],
+   "paras": [
+    "At six o'clock, Ana left the town library with a heavy bag of books. She walked to the bus stop in the cold evening air. When she arrived, the last bus was already moving away. Ana waved, but the driver did not see her. She looked at the timetable on the wall and felt worried.",
+    "Her home was in another village, and the road was too dark to walk along alone. Her phone had only a little power left. 'Mum, I missed the last bus,' she said when her mother answered. 'I'll stay at the bus stop. Will you come and get me?' Her mother was still at work.",
+    "A woman at the stop heard Ana's conversation. She wore a red coat and had a bag from the supermarket. 'My son's coming to collect me,' she said. 'I'll wait here with you until your mother arrives.' Ana was glad to have someone to talk to. They sat under the shelter.",
+    "It soon began to rain. Ana moved her books away from the wet seat. The woman offered her a plastic bag to keep them dry. Then Ana's phone rang again. Her mother said that a neighbour was driving past the library and would pick Ana up.",
+    "Ten minutes later, Ana saw her neighbour's familiar green car. She thanked the woman before getting in. 'I'll check the timetable carefully next time,' she said. The woman smiled. 'And you'll remember to charge your phone!' Ana laughed. On the way home, she thought about the friendly stranger. Missing a bus was a difficult experience, but someone helped her feel safe."
+   ],
+   "words": [
+    {
+     "w": "timetable",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈtaɪm.teɪ.bəl/",
+     "syl": [
+      "time",
+      "ta",
+      "ble"
+     ],
+     "def": "a list of the times buses or activities happen",
+     "ex": "I checked the timetable before leaving."
+    },
+    {
+     "w": "village",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈvɪl.ɪdʒ/",
+     "syl": [
+      "vil",
+      "lage"
+     ],
+     "def": "a small place where people live",
+     "ex": "My uncle lives in a quiet village."
+    },
+    {
+     "w": "power",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈpaʊ.ər/",
+     "syl": [
+      "pow",
+      "er"
+     ],
+     "def": "energy that makes a machine work",
+     "ex": "The clock needs power from a battery."
+    },
+    {
+     "w": "conversation",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˌkɑːn.vər.ˈseɪ.ʃən/",
+     "syl": [
+      "con",
+      "ver",
+      "sa",
+      "tion"
+     ],
+     "def": "a talk between people",
+     "ex": "We had a conversation about our plans."
+    },
+    {
+     "w": "shelter",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈʃel.tər/",
+     "syl": [
+      "shel",
+      "ter"
+     ],
+     "def": "a place that protects you from weather",
+     "ex": "We stood in a shelter when it rained."
+    },
+    {
+     "w": "plastic",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈplæs.tɪk/",
+     "syl": [
+      "plas",
+      "tic"
+     ],
+     "def": "a common material used for bags and bottles",
+     "ex": "This box is made of plastic."
+    },
+    {
+     "w": "neighbour",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈneɪ.bər/",
+     "syl": [
+      "neigh",
+      "bour"
+     ],
+     "def": "a person who lives near you",
+     "ex": "Our neighbour grows tomatoes."
+    },
+    {
+     "w": "familiar",
+     "level": "A2 word",
+     "pos": "adjective",
+     "ipa": "/fə.ˈmɪl.i.ər/",
+     "syl": [
+      "fa",
+      "mil",
+      "i",
+      "ar"
+     ],
+     "def": "known to you already",
+     "ex": "That face looks familiar."
+    },
+    {
+     "w": "stranger",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈstreɪn.dʒər/",
+     "syl": [
+      "stran",
+      "ger"
+     ],
+     "def": "a person you do not know",
+     "ex": "A stranger asked me for directions."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "When she arrived, the last bus was already moving away.",
+     "kind": "Time order",
+     "note": "This creates the problem."
+    },
+    {
+     "para": 2,
+     "text": "Her home was in another village, and the road was too dark to walk along alone.",
+     "kind": "Key details",
+     "note": "Ana needs a safe way home."
+    },
+    {
+     "para": 3,
+     "text": "I'll wait here with you until your mother arrives.",
+     "kind": "Grammar to notice",
+     "note": "The woman makes a kind offer."
+    },
+    {
+     "para": 4,
+     "text": "The woman offered her a plastic bag to keep them dry.",
+     "kind": "Key details",
+     "note": "The woman helps protect Ana's books."
+    },
+    {
+     "para": 5,
+     "text": "Missing a bus was a difficult experience, but someone helped her feel safe.",
+     "kind": "Main idea",
+     "note": "A kind act changes Ana's evening."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Why did Ana decide to wait rather than walk home?",
+     "opts": [
+      "She wanted to read more books.",
+      "She had lost her shoes.",
+      "The road was too dark to walk along alone."
+     ],
+     "a": 2,
+     "evidence": "Her home was in another village, and the road was too dark to walk along alone.",
+     "why": "原文 too dark to walk along alone 表明独自走路不安全。",
+     "optWhy": [
+      "错误。原文未说她想继续读书。",
+      "错误。原文没有丢鞋的情节。",
+      "正确。原文 too dark to walk along alone 与选项一致。"
+     ],
+     "traps": [
+      "无中生有",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位原因",
+       "t": "看 another village 后的描述。"
+      },
+      {
+       "h": "核对安全",
+       "t": "too dark 说明不能独走。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 3,
+     "q": "How did Ana feel after the woman offered to wait?",
+     "opts": [
+      "Pleased to have company.",
+      "Angry that the woman was there.",
+      "Bored because nobody spoke."
+     ],
+     "a": 0,
+     "evidence": "Ana was glad to have someone to talk to.",
+     "why": "原文 glad to have someone to talk to 表示有人陪伴让她高兴。",
+     "optWhy": [
+      "正确。原文 glad = pleased，someone to talk to = company。",
+      "错误。glad 与 angry 相反。",
+      "错误。原文说有人可以交谈，并非无人说话。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "找情绪词",
+       "t": "定位 glad。"
+      },
+      {
+       "h": "配对原因",
+       "t": "someone to talk to 表示有人陪伴。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "Ana's mother drove to the library to collect her.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "Her mother said that a neighbour was driving past the library and would pick Ana up.",
+     "why": "原文 a neighbour 才是接 Ana 的人。",
+     "optWhy": [
+      "错误。选项把 neighbour 换成 mother。",
+      "正确。原文 a neighbour would pick Ana up 与题干不同。",
+      "错误。原文明确说明谁接她。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "找接送人",
+       "t": "定位 would pick Ana up 前面的主语。"
+      },
+      {
+       "h": "对照人物",
+       "t": "neighbour 不是 mother。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 5,
+     "q": "What does 'familiar' mean in 'familiar green car'?",
+     "opts": [
+      "Very expensive.",
+      "Already known to Ana.",
+      "Broken and old."
+     ],
+     "a": 1,
+     "evidence": "Ana saw her neighbour's familiar green car.",
+     "why": "原文 neighbour's car 是 Ana 认识的车，familiar 表示熟悉。",
+     "optWhy": [
+      "错误。原文没有说车价。",
+      "正确。原文 neighbour's familiar green car = already known to Ana。",
+      "错误。原文没有描述汽车损坏。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看所属关系",
+       "t": "her neighbour's car，她认识邻居。"
+      },
+      {
+       "h": "代回验证",
+       "t": "已知的车符合 familiar 的语境。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 4,
+     "q": "What does 'them' mean in 'to keep them dry'?",
+     "opts": [
+      "Ana's books.",
+      "The seats.",
+      "The woman's groceries."
+     ],
+     "a": 0,
+     "evidence": "The woman offered her a plastic bag to keep them dry.",
+     "why": "them 指前一句 Ana moved her books 里的 books。",
+     "optWhy": [
+      "正确。原文 Ana moved her books away from the wet seat，塑料袋保护的是书。",
+      "错误。座位不是装进塑料袋的物品。",
+      "错误。原文不涉及保护购物袋里的食物。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "上一句的复数名词 books。"
+      },
+      {
+       "h": "结合动作",
+       "t": "远离湿座位后用袋子保护书。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "Which title best describes Ana's experience?",
+     "opts": [
+      "A long walk through the village",
+      "How to buy a new phone",
+      "A missed bus and a helpful stranger"
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "全文以错过末班车开头，以陌生人帮助她安全等到接送结尾。",
+     "optWhy": [
+      "错误。原文 Ana 没有独自走回家。",
+      "错误。原文没有购买新手机。",
+      "正确。missed bus 和 friendly stranger 概括故事核心。"
+     ],
+     "traps": [
+      "与原文相反",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找问题",
+       "t": "首段是错过末班车。"
+      },
+      {
+       "h": "找解决方式",
+       "t": "陌生女子陪伴她等待邻居。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Will for predictions and offers",
+    "rule": "Use will + base verb for a future prediction or an offer made now. Use won't + base verb for a negative prediction. I'll is the short form of I will.",
+    "table": [
+     [
+      "I will help",
+      "I'll help"
+     ],
+     [
+      "She will wait",
+      "She'll wait"
+     ],
+     [
+      "He will not come",
+      "He won't come"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "I'll stay at the bus stop.",
+      "mark": "I'll stay"
+     },
+     {
+      "para": 3,
+      "text": "I'll wait here with you until your mother arrives.",
+      "mark": "I'll wait"
+     },
+     {
+      "para": 5,
+      "text": "'And you'll remember to charge your phone!'",
+      "mark": "you'll remember"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "These bags are heavy. I ___ carry one for you.",
+      "opts": [
+       "will",
+       "am",
+       "did"
+      ],
+      "a": 0,
+      "why": "Will makes an offer now."
+     },
+     {
+      "type": "mc",
+      "q": "Look at the dark sky! It ___ rain soon.",
+      "opts": [
+       "will to",
+       "will",
+       "will raining"
+      ],
+      "a": 1,
+      "why": "Use will with the base verb."
+     },
+     {
+      "type": "mc",
+      "q": "Don't worry. I ___ leave you alone.",
+      "opts": [
+       "not will",
+       "won't to",
+       "won't"
+      ],
+      "a": 2,
+      "why": "Won't means will not."
+     },
+     {
+      "type": "fill",
+      "q": "I think the bus ___ late today.",
+      "hint": "(will / be)",
+      "a": "will be",
+      "why": "Use will for a prediction."
+     },
+     {
+      "type": "fill",
+      "q": "My phone has no power, so it ___ work.",
+      "hint": "(will not)",
+      "a": "will not / won't",
+      "why": "Will not and won't give a negative prediction."
+     },
+     {
+      "type": "fill",
+      "q": "Your bag is heavy. I ___ it for you.",
+      "hint": "(will / carry)",
+      "a": "will carry",
+      "why": "Will + carry makes an offer."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261229-3-k1",
+     "tag": "Problem",
+     "fact": "Ana missed the last bus home.",
+     "q": "What had already left?",
+     "opts": [
+      "The last bus",
+      "The green car",
+      "The library worker"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261229-3-k2",
+     "tag": "Safety",
+     "fact": "Ana chose to wait rather than walk in the dark.",
+     "q": "Where did Ana stay?",
+     "opts": [
+      "On the road",
+      "At the bus stop",
+      "Inside her home"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261229-3-k3",
+     "tag": "Help",
+     "fact": "A woman waited with Ana and protected her books.",
+     "q": "What did the woman offer?",
+     "opts": [
+      "A phone",
+      "A bus ticket",
+      "A plastic bag"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261229-3-k4",
+     "tag": "Home",
+     "fact": "A neighbour drove Ana home.",
+     "q": "Who collected Ana?",
+     "opts": [
+      "Her neighbour",
+      "The bus driver",
+      "Leo"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Last bus",
+    "question": "How did Ana get home?",
+    "branches": [
+     {
+      "title": "Problem",
+      "paras": "1",
+      "blanks": [
+       "missed the bus"
+      ],
+      "kps": [
+       "k20261229-3-k1"
+      ]
+     },
+     {
+      "title": "Wait",
+      "paras": "2–3",
+      "blanks": [
+       "dark road",
+       "kind woman"
+      ],
+      "kps": [
+       "k20261229-3-k2"
+      ]
+     },
+     {
+      "title": "Rain",
+      "paras": "4",
+      "blanks": [
+       "plastic bag"
+      ],
+      "kps": [
+       "k20261229-3-k3"
+      ]
+     },
+     {
+      "title": "Home",
+      "paras": "5",
+      "blanks": [
+       "neighbour's car"
+      ],
+      "kps": [
+       "k20261229-3-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "lost ticket",
+     "walked home alone"
+    ]
+   },
+   "summary": {
+    "intro": "Ana had a difficult journey home.",
+    "model": "Ana missed the last bus, so she waited safely at the stop with a kind woman. A neighbour collected her, and Ana learned to prepare better.",
+    "options": [
+     {
+      "t": "Ana missed her last bus and needed a safe way home.",
+      "type": "main",
+      "ok": true,
+      "para": 2,
+      "evidence": "the road was too dark to walk along alone",
+      "why": "This is the main problem."
+     },
+     {
+      "t": "A stranger stayed with Ana while she waited.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "I'll wait here with you until your mother arrives.",
+      "why": "This describes the help."
+     },
+     {
+      "t": "A neighbour collected Ana and she learned to prepare better.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "I'll check the timetable carefully next time",
+      "why": "This explains the ending and lesson."
+     },
+     {
+      "t": "The friendly woman wore a red coat.",
+      "type": "detail",
+      "ok": false,
+      "para": 3,
+      "evidence": "She wore a red coat",
+      "why": "This is a small visual detail."
+     },
+     {
+      "t": "Ana had borrowed three history books.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "The book subjects and number are not given."
+     },
+     {
+      "t": "Ana walked home by herself along the dark road.",
+      "type": "contra",
+      "ok": false,
+      "para": 5,
+      "evidence": "Ana saw her neighbour's familiar green car.",
+      "why": "She went home by car."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What would you do if you missed the last bus?",
+    "hint": "I'll call … / I'll wait in …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a story about someone helping you during a journey.",
+    "steps": [
+     "Describe the problem.",
+     "Explain how someone helped.",
+     "Say what you learned."
+    ],
+    "minWords": 35
+   },
+   "voice": "American English · male"
+  }
+ ],
+ "audio": {
+  "Why do wild bees visit flowers? They are looking for food. A flower makes a sweet liquid called nectar. It also makes tiny grains called pollen. Bees collect food from flowers and carry some pollen to other flowers. This helps many plants make seeds and fruit. Without these little visitors, some plants cannot make seeds easily.": "audio/2026-12-29/a1-p1.mp3",
+  "You can help wild bees even if you have a small garden. You should choose plants that grow naturally in your area. Local bees often find food on these plants. You should also choose different kinds of flowers. Some open in spring, others in summer, and others in autumn. Then bees can find food for many months.": "audio/2026-12-29/a1-p2.mp3",
+  "Bees also need a safe place to live. Not all bees live together in large groups. Many wild bees make their nests in the ground. Some use small holes in wood or plant stems. You should leave a little space with open soil. You shouldn't cover every bit of ground with thick garden material.": "audio/2026-12-29/a1-p3.mp3",
+  "You should be careful with chemicals in the garden. Some products that kill unwanted insects can also hurt bees. Try growing healthy plants without these products when possible. You shouldn't disturb a bee that is visiting a flower. Stay back and watch quietly instead.": "audio/2026-12-29/a1-p4.mp3",
+  "A school garden can become a wonderful place to learn. Students can record which flowers the bees visit each week. They can compare the results in different months. Even a few pots of flowers can be a useful start. The next time you see a bee, remember how much work it is doing.": "audio/2026-12-29/a1-p5.mp3",
+  "nectar": "audio/2026-12-29/a1-w-nectar.mp3",
+  "A butterfly drinks nectar from a flower.": "audio/2026-12-29/a1-ex-nectar.mp3",
+  "pollen": "audio/2026-12-29/a1-w-pollen.mp3",
+  "The yellow pollen stuck to my sleeve.": "audio/2026-12-29/a1-ex-pollen.mp3",
+  "collect": "audio/2026-12-29/a1-w-collect.mp3",
+  "We collect old books for the library.": "audio/2026-12-29/a1-ex-collect.mp3",
+  "naturally": "audio/2026-12-29/a1-w-naturally.mp3",
+  "These trees grow naturally here.": "audio/2026-12-29/a1-ex-naturally.mp3",
+  "nest": "audio/2026-12-29/a1-w-nest.mp3",
+  "The bird built a nest high in the tree.": "audio/2026-12-29/a1-ex-nest.mp3",
+  "soil": "audio/2026-12-29/a1-w-soil.mp3",
+  "The soil feels dry today.": "audio/2026-12-29/a1-ex-soil.mp3",
+  "chemical": "audio/2026-12-29/a1-w-chemical.mp3",
+  "The label names each chemical in the bottle.": "audio/2026-12-29/a1-ex-chemical.mp3",
+  "disturb": "audio/2026-12-29/a1-w-disturb.mp3",
+  "Please do not disturb the sleeping cat.": "audio/2026-12-29/a1-ex-disturb.mp3",
+  "record": "audio/2026-12-29/a1-w-record.mp3",
+  "We record the temperature every morning.": "audio/2026-12-29/a1-ex-record.mp3",
+  "This helps many plants make seeds and fruit.": "audio/2026-12-29/a1-ks1.mp3",
+  "You should also choose different kinds of flowers.": "audio/2026-12-29/a1-ks2.mp3",
+  "Many wild bees make their nests in the ground.": "audio/2026-12-29/a1-ks3.mp3",
+  "Some products that kill unwanted insects can also hurt bees.": "audio/2026-12-29/a1-ks4.mp3",
+  "Even a few pots of flowers can be a useful start.": "audio/2026-12-29/a1-ks5.mp3",
+  "You should choose plants that grow naturally in your area.": "audio/2026-12-29/a1-g1.mp3",
+  "You shouldn't cover every bit of ground with thick garden material.": "audio/2026-12-29/a1-g2.mp3",
+  "You should be careful with chemicals in the garden.": "audio/2026-12-29/a1-g3.mp3",
+  "Q: What are you planning for next month? A: Our film club is going to hold a small festival at school. We usually watch films together on Fridays. This time, we want to show films that students have made. People from other classes can come and watch them too.": "audio/2026-12-29/a2-p1.mp3",
+  "Q: What kinds of films are you looking for? A: Each film should tell a simple story in less than five minutes. Students can use a phone or a camera. They don't need expensive equipment. We are going to choose films with clear stories, not films with the best picture quality.": "audio/2026-12-29/a2-p2.mp3",
+  "Q: How are you preparing your own film? A: I'm meeting my friend Leo after school tomorrow. We are going to film a story about a lost key. Leo is the actor, and I'm going to work behind the camera. We have already written the story, but we haven't chosen the music yet.": "audio/2026-12-29/a2-p3.mp3",
+  "Q: Where will people watch the films? A: We are using the school hall on Friday afternoon. Our teacher has booked it for us. Two students are going to check the sound and lights before the show. We are putting chairs in rows, with a little space in the middle.": "audio/2026-12-29/a2-p4.mp3",
+  "Q: Are you going to give prizes? A: Yes, but only one big prize. Each person in the audience will vote for their favourite film. We also want to give every group a chance to talk about their work. Making a film is a great way to learn about working together.": "audio/2026-12-29/a2-p5.mp3",
+  "Q: What do you hope will happen afterwards? A: I hope more students will join our club. Even quiet students can be creative behind a camera. We are going to share the winning film on the school website.": "audio/2026-12-29/a2-p6.mp3",
+  "festival": "audio/2026-12-29/a2-w-festival.mp3",
+  "Our town has a music festival in June.": "audio/2026-12-29/a2-ex-festival.mp3",
+  "equipment": "audio/2026-12-29/a2-w-equipment.mp3",
+  "We borrowed some sports equipment.": "audio/2026-12-29/a2-ex-equipment.mp3",
+  "quality": "audio/2026-12-29/a2-w-quality.mp3",
+  "The sound quality is very good.": "audio/2026-12-29/a2-ex-quality.mp3",
+  "actor": "audio/2026-12-29/a2-w-actor.mp3",
+  "The actor wore a strange hat.": "audio/2026-12-29/a2-ex-actor.mp3",
+  "hall": "audio/2026-12-29/a2-w-hall.mp3",
+  "We met in the school hall.": "audio/2026-12-29/a2-ex-hall.mp3",
+  "row": "audio/2026-12-29/a2-w-row.mp3",
+  "I sat in the front row.": "audio/2026-12-29/a2-ex-row.mp3",
+  "audience": "audio/2026-12-29/a2-w-audience.mp3",
+  "The audience clapped loudly.": "audio/2026-12-29/a2-ex-audience.mp3",
+  "vote": "audio/2026-12-29/a2-w-vote.mp3",
+  "We vote for a class leader next week.": "audio/2026-12-29/a2-ex-vote.mp3",
+  "creative": "audio/2026-12-29/a2-w-creative.mp3",
+  "My sister is a creative designer.": "audio/2026-12-29/a2-ex-creative.mp3",
+  "This time, we want to show films that students have made.": "audio/2026-12-29/a2-ks1.mp3",
+  "We are going to choose films with clear stories, not films with the best picture quality.": "audio/2026-12-29/a2-ks2.mp3",
+  "I'm meeting my friend Leo after school tomorrow.": "audio/2026-12-29/a2-ks3.mp3",
+  "Each person in the audience will vote for their favourite film.": "audio/2026-12-29/a2-ks4.mp3",
+  "Our film club is going to hold a small festival at school.": "audio/2026-12-29/a2-g1.mp3",
+  "We are using the school hall on Friday afternoon.": "audio/2026-12-29/a2-g3.mp3",
+  "At six o'clock, Ana left the town library with a heavy bag of books. She walked to the bus stop in the cold evening air. When she arrived, the last bus was already moving away. Ana waved, but the driver did not see her. She looked at the timetable on the wall and felt worried.": "audio/2026-12-29/a3-p1.mp3",
+  "Her home was in another village, and the road was too dark to walk along alone. Her phone had only a little power left. 'Mum, I missed the last bus,' she said when her mother answered. 'I'll stay at the bus stop. Will you come and get me?' Her mother was still at work.": "audio/2026-12-29/a3-p2.mp3",
+  "A woman at the stop heard Ana's conversation. She wore a red coat and had a bag from the supermarket. 'My son's coming to collect me,' she said. 'I'll wait here with you until your mother arrives.' Ana was glad to have someone to talk to. They sat under the shelter.": "audio/2026-12-29/a3-p3.mp3",
+  "It soon began to rain. Ana moved her books away from the wet seat. The woman offered her a plastic bag to keep them dry. Then Ana's phone rang again. Her mother said that a neighbour was driving past the library and would pick Ana up.": "audio/2026-12-29/a3-p4.mp3",
+  "Ten minutes later, Ana saw her neighbour's familiar green car. She thanked the woman before getting in. 'I'll check the timetable carefully next time,' she said. The woman smiled. 'And you'll remember to charge your phone!' Ana laughed. On the way home, she thought about the friendly stranger. Missing a bus was a difficult experience, but someone helped her feel safe.": "audio/2026-12-29/a3-p5.mp3",
+  "timetable": "audio/2026-12-29/a3-w-timetable.mp3",
+  "I checked the timetable before leaving.": "audio/2026-12-29/a3-ex-timetable.mp3",
+  "village": "audio/2026-12-29/a3-w-village.mp3",
+  "My uncle lives in a quiet village.": "audio/2026-12-29/a3-ex-village.mp3",
+  "power": "audio/2026-12-29/a3-w-power.mp3",
+  "The clock needs power from a battery.": "audio/2026-12-29/a3-ex-power.mp3",
+  "conversation": "audio/2026-12-29/a3-w-conversation.mp3",
+  "We had a conversation about our plans.": "audio/2026-12-29/a3-ex-conversation.mp3",
+  "shelter": "audio/2026-12-29/a3-w-shelter.mp3",
+  "We stood in a shelter when it rained.": "audio/2026-12-29/a3-ex-shelter.mp3",
+  "plastic": "audio/2026-12-29/a3-w-plastic.mp3",
+  "This box is made of plastic.": "audio/2026-12-29/a3-ex-plastic.mp3",
+  "neighbour": "audio/2026-12-29/a3-w-neighbour.mp3",
+  "Our neighbour grows tomatoes.": "audio/2026-12-29/a3-ex-neighbour.mp3",
+  "familiar": "audio/2026-12-29/a3-w-familiar.mp3",
+  "That face looks familiar.": "audio/2026-12-29/a3-ex-familiar.mp3",
+  "stranger": "audio/2026-12-29/a3-w-stranger.mp3",
+  "A stranger asked me for directions.": "audio/2026-12-29/a3-ex-stranger.mp3",
+  "When she arrived, the last bus was already moving away.": "audio/2026-12-29/a3-ks1.mp3",
+  "Her home was in another village, and the road was too dark to walk along alone.": "audio/2026-12-29/a3-ks2.mp3",
+  "I'll wait here with you until your mother arrives.": "audio/2026-12-29/a3-ks3.mp3",
+  "The woman offered her a plastic bag to keep them dry.": "audio/2026-12-29/a3-ks4.mp3",
+  "Missing a bus was a difficult experience, but someone helped her feel safe.": "audio/2026-12-29/a3-ks5.mp3",
+  "I'll stay at the bus stop.": "audio/2026-12-29/a3-g1.mp3",
+  "'And you'll remember to charge your phone!'": "audio/2026-12-29/a3-g3.mp3"
+ }
+}
