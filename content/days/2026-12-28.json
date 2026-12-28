@@ -1,0 +1,2516 @@
+{
+ "date": "2026-12-28",
+ "headline": "Life below the waves, digital trust and the meaning of a vote",
+ "teaser": "How can life thrive without sunlight, how does a data breach differ from service disruption, and what does a voting percentage really tell us?",
+ "articles": [
+  {
+   "id": "n20261228-1",
+   "topic": "Science",
+   "title": "Exploring Life in the Deep Indian Ocean",
+   "dek": "An international expedition investigates how extraordinary underwater habitats sustain life.",
+   "sources": [
+    {
+     "name": "Xinhua, Dec. 25, 2026",
+     "url": "https://english.news.cn/20261225/dc1adcadcb744a188f155acd0394792e/c.html"
+    },
+    {
+     "name": "RTHK, Dec. 25, 2026",
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm?spTabChangeable=0"
+    },
+    {
+     "name": "NOAA, chemosynthesis background",
+     "url": "https://oceanexplorer.noaa.gov/ocean-fact/photochemo/"
+    }
+   ],
+   "paras": [
+    "Far below the ocean surface, sunlight disappears, pressure increases and temperatures generally fall. Yet the deep sea is not a uniform, lifeless desert. Some of its most remarkable communities occur near geological features that provide unusual sources of energy or shelter. Understanding why organisms inhabit these places can help researchers reconstruct the connections between geology, chemistry and biological diversity.",
+    "On December 25, China’s Ocean Expedition 101 departed Shenzhen for a roughly 50-day scientific voyage, according to Xinhua and RTHK. The research ship Deep Sea No. 1 carries the crewed submersible Jiaolong. Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images. The expedition is intended to gather evidence rather than announce discoveries that have already been made.",
+    "Hydrothermal vents form where seawater circulates through hot material beneath the seabed and returns to the ocean enriched with dissolved chemicals. Unlike plants at the surface, certain microorganisms obtain energy from chemical reactions rather than sunlight. This process, called chemosynthesis, enables them to build organic matter that supports other organisms. Some animals feed on microbes directly, while others house them in their bodies. In this way, a geological process can sustain a complex food web.",
+    "Seamounts, by contrast, are underwater mountains whose shape can influence currents and the distribution of food. Fracture zones are extensive geological structures associated with the history of moving oceanic plates. Examining multiple habitats may reveal whether similar species occur in separate locations, or whether environmental differences restrict their distribution. Such comparisons are especially useful in an ocean region where observations remain limited.",
+    "However, finding the same species at two sites does not establish that individuals regularly travel between them. Scientists may need genetic evidence, measurements of currents and repeated observations to assess ecological connectivity. The voyage illustrates a central principle of field research: a carefully designed survey can narrow the range of possible explanations, but reliable conclusions depend on the quality and quantity of evidence returned."
+   ],
+   "words": [
+    {
+     "w": "expedition",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌekspəˈdɪʃən/",
+     "syl": [
+      "ex",
+      "pe",
+      "di",
+      "tion"
+     ],
+     "def": "a journey organized for a particular purpose",
+     "ex": "The expedition mapped previously unexplored caves.",
+     "forms": []
+    },
+    {
+     "w": "hydrothermal vent",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌhaɪdrəʊˈθɜːməl vent/",
+     "syl": [
+      "hy",
+      "dro",
+      "ther",
+      "mal vent"
+     ],
+     "def": "an opening in the seabed emitting heated water",
+     "ex": "A hydrothermal vent can support unusual life.",
+     "forms": []
+    },
+    {
+     "w": "chemosynthesis",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌkiːməʊˈsɪnθəsɪs/",
+     "syl": [
+      "che",
+      "mo",
+      "syn",
+      "the",
+      "sis"
+     ],
+     "def": "production of organic matter using chemical energy",
+     "ex": "Certain bacteria rely on chemosynthesis.",
+     "forms": [
+      {
+       "w": "chemosynthetic",
+       "pos": "adjective",
+       "ex": "Chemosynthetic bacteria can thrive without sunlight."
+      }
+     ]
+    },
+    {
+     "w": "seamount",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsiːmaʊnt/",
+     "syl": [
+      "sea",
+      "mount"
+     ],
+     "def": "a mountain rising from the ocean floor",
+     "ex": "The seamount changes local water currents.",
+     "forms": []
+    },
+    {
+     "w": "reconstruct",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌriːkənˈstrʌkt/",
+     "syl": [
+      "re",
+      "con",
+      "struct"
+     ],
+     "def": "to build a picture of something from available evidence",
+     "ex": "Historians reconstruct past events using letters.",
+     "forms": [
+      {
+       "w": "reconstruction",
+       "pos": "noun",
+       "ex": "The reconstruction of the ancient city took decades."
+      }
+     ]
+    },
+    {
+     "w": "distribution",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌdɪstrɪˈbjuːʃən/",
+     "syl": [
+      "dis",
+      "tri",
+      "bu",
+      "tion"
+     ],
+     "def": "the way something is spread across an area",
+     "ex": "The distribution of rainfall affects farming.",
+     "forms": [
+      {
+       "w": "distribute",
+       "pos": "verb",
+       "ex": "Volunteers distribute meals every evening."
+      }
+     ]
+    },
+    {
+     "w": "restrict",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪˈstrɪkt/",
+     "syl": [
+      "re",
+      "strict"
+     ],
+     "def": "to limit what is possible or permitted",
+     "ex": "Cold winters restrict the growth of many plants.",
+     "forms": [
+      {
+       "w": "restriction",
+       "pos": "noun",
+       "ex": "The restriction applies to heavy vehicles."
+      },
+      {
+       "w": "restricted",
+       "pos": "adjective",
+       "ex": "Visitors cannot enter the restricted zone."
+      }
+     ]
+    },
+    {
+     "w": "connectivity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌkɒnekˈtɪvəti/",
+     "syl": [
+      "con",
+      "nec",
+      "tiv",
+      "i",
+      "ty"
+     ],
+     "def": "the degree to which things or places are linked",
+     "ex": "Wildlife corridors improve forest connectivity.",
+     "forms": [
+      {
+       "w": "connect",
+       "pos": "verb",
+       "ex": "Bridges connect the two islands."
+      },
+      {
+       "w": "connected",
+       "pos": "adjective",
+       "ex": "The connected habitats support migrating birds."
+      }
+     ]
+    },
+    {
+     "w": "ecological",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌiːkəˈlɒdʒɪkəl/",
+     "syl": [
+      "e",
+      "co",
+      "log",
+      "i",
+      "cal"
+     ],
+     "def": "relating to organisms and their environment",
+     "ex": "The ecological impact of the road was assessed.",
+     "forms": [
+      {
+       "w": "ecology",
+       "pos": "noun",
+       "ex": "Marine ecology explores interactions among organisms."
+      },
+      {
+       "w": "ecologically",
+       "pos": "adverb",
+       "ex": "The wetland is ecologically important."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Yet the deep sea is not a uniform, lifeless desert.",
+     "kind": "Main idea",
+     "note": "The contrast establishes the scientific puzzle."
+    },
+    {
+     "para": 2,
+     "text": "Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images.",
+     "kind": "Key details",
+     "note": "The list names the survey sites and evidence rather than findings."
+    },
+    {
+     "para": 3,
+     "text": "This process, called chemosynthesis, enables them to build organic matter that supports other organisms.",
+     "kind": "Cause → effect",
+     "note": "Connect chemical energy to the production of organic matter."
+    },
+    {
+     "para": 4,
+     "text": "Examining multiple habitats may reveal whether similar species occur in separate locations, or whether environmental differences restrict their distribution.",
+     "kind": "Hedging",
+     "note": "May indicates a hypothesis rather than an established result."
+    },
+    {
+     "para": 5,
+     "text": "The voyage illustrates a central principle of field research: a carefully designed survey can narrow the range of possible explanations, but reliable conclusions depend on the quality and quantity of evidence returned.",
+     "kind": "Critical thinking",
+     "note": "The author distinguishes useful surveys from definitive conclusions."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which statement best summarizes the passage?",
+     "opts": [
+      "A new expedition will compare deep-sea habitats to investigate how geology and ecological processes influence marine life.",
+      "Scientists have confirmed that all deep-sea organisms migrate between hydrothermal vents.",
+      "The expedition primarily seeks to establish that the Indian Ocean contains fewer species than other oceans.",
+      "Hydrothermal vents are the only geological features capable of influencing ocean ecosystems."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 0,
+     "why": "The passage combines the expedition's purpose, the different geological settings, and the need for reliable evidence.",
+     "optWhy": [
+      "Correct. The expedition compares geological habitats and asks how their processes shape marine communities.",
+      "Too certain: paragraph 5 says identical species do not establish regular movement.",
+      "Unsupported: paragraph 2 describes a survey, not a comparison of total species counts among oceans.",
+      "Too narrow: paragraph 4 explains the ecological influence of seamounts and fracture zones."
+     ],
+     "evidence": "",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Understanding why organisms inhabit these places can help researchers reconstruct the connections between geology, chemistry and biological diversity.",
+       "hl": "Understanding why organisms"
+      },
+      {
+       "para": 2,
+       "text": "Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images.",
+       "hl": "Scientists will investigate"
+      },
+      {
+       "para": 5,
+       "text": "The voyage illustrates a central principle of field research: a carefully designed survey can narrow the range of possible explanations, but reliable conclusions depend on the quality and quantity of evidence returned.",
+       "hl": "The voyage illustrates"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 1 and paragraph 2 and paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The passage combines the expedition's purpose, the different geological settings, and the need for reliable evidence."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The expedition compares geological habitats and asks how their processes shape marine communities."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author contrast darkness in the deep ocean with the existence of remarkable communities in paragraph 1?",
+     "opts": [
+      "To demonstrate that sunlight penetrates the deepest ocean trenches",
+      "To introduce an apparent contradiction that makes deep-sea ecosystems worth investigating",
+      "To imply that pressure has little influence on marine life",
+      "To argue that deep-sea environments are more uniform than surface environments"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "a": 1,
+     "why": "The contrast introduces the surprising existence of thriving communities despite challenging conditions.",
+     "optWhy": [
+      "Opposite: the opening states that sunlight disappears.",
+      "Correct. The apparent contradiction between darkness and thriving life motivates the investigation.",
+      "Unsupported: the opening describes increasing pressure but never dismisses its importance.",
+      "Reversed: the paragraph rejects the idea of a uniform, lifeless desert."
+     ],
+     "evidence": "Yet the deep sea is not a uniform, lifeless desert.",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Yet the deep sea is not a uniform, lifeless desert.",
+       "hl": "Yet the deep sea"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 1 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The contrast introduces the surprising existence of thriving communities despite challenging conditions."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The apparent contradiction between darkness and thriving life motivates the investigation."
+      }
+     ]
+    },
+    {
+     "q": "Which of the following is a stated purpose of the expedition?",
+     "opts": [
+      "To transport deep-sea animals to distant habitats",
+      "To test methods for extracting mineral resources commercially",
+      "To collect comparable environmental evidence from different types of habitat",
+      "To establish that all fracture zones contain hydrothermal vents"
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 2,
+     "why": "The stated aim is to collect evidence from multiple geological habitats.",
+     "optWhy": [
+      "Not mentioned: the scientists collect samples, not move animals between sites.",
+      "Not mentioned: the mission collects environmental evidence rather than testing mining methods.",
+      "Correct. The different habitats and the same kinds of measurements provide a basis for comparison.",
+      "Too absolute: fracture zones and hydrothermal areas are listed as distinct objects of investigation."
+     ],
+     "evidence": "Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images.",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images.",
+       "hl": "Scientists will investigate"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 2 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The stated aim is to collect evidence from multiple geological habitats."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The different habitats and the same kinds of measurements provide a basis for comparison."
+      }
+     ]
+    },
+    {
+     "q": "The word “enriched” in paragraph 3 is closest in meaning to:",
+     "opts": [
+      "separated",
+      "cooled",
+      "purified",
+      "made richer"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 3,
+     "why": "Enriched describes water that has acquired additional dissolved substances.",
+     "optWhy": [
+      "Wrong meaning: the water is not divided into parts.",
+      "Wrong meaning: the water circulates through hot material.",
+      "Opposite: dissolved substances are added, not removed.",
+      "Correct. Enriched means made richer in dissolved chemicals."
+     ],
+     "evidence": "Hydrothermal vents form where seawater circulates through hot material beneath the seabed and returns to the ocean enriched with dissolved chemicals.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Hydrothermal vents form where seawater circulates through hot material beneath the seabed and returns to the ocean enriched with dissolved chemicals.",
+       "hl": "Hydrothermal vents form"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 3 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Enriched describes water that has acquired additional dissolved substances."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Enriched means made richer in dissolved chemicals."
+      }
+     ]
+    },
+    {
+     "q": "Which inference is best supported by paragraph 4?",
+     "opts": [
+      "A single photograph can establish how currents distribute marine organisms.",
+      "Identical species distributions must occur throughout the Indian Ocean.",
+      "Differences in habitat conditions may help explain the distribution of marine organisms.",
+      "Fracture zones are necessarily more biologically diverse than other habitats."
+     ],
+     "type": "Inference",
+     "para": 4,
+     "a": 2,
+     "why": "The passage suggests that local differences in currents and other conditions can affect which species are found.",
+     "optWhy": [
+      "Too certain: examining multiple habitats rather than one photograph is needed.",
+      "Contradicted: environmental differences may restrict distribution.",
+      "Correct. Conditions such as currents and food supply may explain where organisms occur.",
+      "Unsupported comparison: no diversity ranking is established."
+     ],
+     "evidence": "Seamounts, by contrast, are underwater mountains whose shape can influence currents and the distribution of food.",
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Seamounts, by contrast, are underwater mountains whose shape can influence currents and the distribution of food.",
+       "hl": "Seamounts, by contrast"
+      },
+      {
+       "para": 4,
+       "text": "Examining multiple habitats may reveal whether similar species occur in separate locations, or whether environmental differences restrict their distribution.",
+       "hl": "Examining multiple habitats"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 4 and paragraph 4 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The passage suggests that local differences in currents and other conditions can affect which species are found."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Conditions such as currents and food supply may explain where organisms occur."
+      }
+     ]
+    },
+    {
+     "q": "Which evidence would most directly strengthen the hypothesis of ecological connectivity between distant sites?",
+     "opts": [
+      "Measurements of the ship’s fuel consumption",
+      "Images showing differences in seabed color",
+      "Records of the maximum pressure the submersible can withstand",
+      "Genetic similarities combined with plausible current pathways between populations"
+     ],
+     "type": "Inference",
+     "para": 5,
+     "a": 3,
+     "why": "Genetic evidence alongside a feasible route of movement supports a proposed connection.",
+     "optWhy": [
+      "Irrelevant: fuel consumption says nothing about relationships between populations.",
+      "Irrelevant: seabed color does not show whether organisms move among sites.",
+      "Irrelevant: pressure tolerance of the vehicle is unrelated to the populations.",
+      "Correct. Genetic similarities and current pathways directly address the two kinds of evidence suggested."
+     ],
+     "evidence": "Scientists may need genetic evidence, measurements of currents and repeated observations to assess ecological connectivity.",
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Scientists may need genetic evidence, measurements of currents and repeated observations to assess ecological connectivity.",
+       "hl": "Scientists may need genetic evidence"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Genetic evidence alongside a feasible route of movement supports a proposed connection."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Genetic similarities and current pathways directly address the two kinds of evidence suggested."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261228-1-k1",
+     "tag": "Mission",
+     "fact": "The expedition gathers evidence from several geological habitats.",
+     "q": "What is the main purpose?",
+     "opts": [
+      "Collect environmental evidence",
+      "Confirm a new species immediately",
+      "Extract minerals commercially"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261228-1-k2",
+     "tag": "Energy",
+     "fact": "Vent microorganisms can make organic matter using chemical reactions.",
+     "q": "Which process uses chemical energy?",
+     "opts": [
+      "Photosynthesis",
+      "Chemosynthesis",
+      "Evaporation"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261228-1-k3",
+     "tag": "Habitats",
+     "fact": "Seamounts can affect currents and food distribution.",
+     "q": "How can seamounts affect life?",
+     "opts": [
+      "By eliminating all microbes",
+      "By producing sunlight",
+      "By changing currents and food supply"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261228-1-k4",
+     "tag": "Evidence",
+     "fact": "Genetics and currents help assess ecological connectivity.",
+     "q": "What helps test connectivity?",
+     "opts": [
+      "Genetic evidence and current measurements",
+      "The ship's fuel consumption",
+      "The age of the crew"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261228-1-k5",
+     "tag": "Limits",
+     "fact": "A well-designed survey narrows hypotheses but does not guarantee a conclusion.",
+     "q": "What is required for reliable conclusions?",
+     "opts": [
+      "A single photograph",
+      "Sufficient reliable evidence",
+      "More hypotheses alone"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Deep ocean life",
+    "question": "Complete the map using the passage.",
+    "branches": [
+     {
+      "title": "Expedition",
+      "paras": "1–2",
+      "blanks": [
+       "Comparative habitat survey"
+      ],
+      "kps": [
+       "n20261228-1-k1"
+      ]
+     },
+     {
+      "title": "Vent ecology",
+      "paras": "3",
+      "blanks": [
+       "Chemical energy",
+       "Organic matter"
+      ],
+      "kps": [
+       "n20261228-1-k2"
+      ]
+     },
+     {
+      "title": "Seamounts",
+      "paras": "4",
+      "blanks": [
+       "Currents and food"
+      ],
+      "kps": [
+       "n20261228-1-k3"
+      ]
+     },
+     {
+      "title": "Connectivity",
+      "paras": "5",
+      "blanks": [
+       "Genetic evidence",
+       "Reliable observations"
+      ],
+      "kps": [
+       "n20261228-1-k4",
+       "n20261228-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "Satellite images of forests",
+     "All vents need sunlight"
+    ]
+   },
+   "summary": {
+    "intro": "The Jiaolong expedition illustrates how researchers explore deep-sea habitats.",
+    "model": "The voyage will compare habitats to investigate geological influences on marine life, while chemosynthesis and currents illustrate distinct ecological mechanisms. However, reliable conclusions about connectivity require multiple lines of evidence.",
+    "options": [
+     {
+      "ok": true,
+      "type": "main",
+      "para": 2,
+      "t": "The expedition compares different habitats using measurements and samples.",
+      "why": "The survey purpose is central.",
+      "evidence": "Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images."
+     },
+     {
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "t": "The research ship is named Deep Sea No. 1.",
+      "why": "The vessel name is a supporting detail.",
+      "evidence": "The research ship Deep Sea No."
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "t": "Chemical energy supports food webs at hydrothermal vents.",
+      "why": "This explains a major ecological mechanism.",
+      "evidence": "This process, called chemosynthesis, enables them to build organic matter that supports other organisms."
+     },
+     {
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "t": "The mission will map surface coral bleaching.",
+      "why": "Coral bleaching is not discussed.",
+      "evidence": ""
+     },
+     {
+      "ok": false,
+      "type": "contra",
+      "para": 5,
+      "t": "Identical species alone prove regular movement between sites.",
+      "why": "The final paragraph explicitly rejects that conclusion.",
+      "evidence": "However, finding the same species at two sites does not establish that individuals regularly travel between them."
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "t": "Assessing connectivity requires multiple forms of evidence.",
+      "why": "This captures the final scientific reasoning principle.",
+      "evidence": "Scientists may need genetic evidence, measurements of currents and repeated observations to assess ecological connectivity."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Should governments invest more in deep-ocean exploration? Explain your view.",
+    "hint": "Consider knowledge, cost and environmental protection; give a specific example.",
+    "sec": 60
+   },
+   "write": {
+    "p": "Explain how a geological feature can influence biological communities and how scientists could test the relationship.",
+    "steps": [
+     "State the relationship",
+     "Describe the energy or current mechanism",
+     "Suggest evidence",
+     "Explain limitations"
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  },
+  {
+   "id": "n20261228-2",
+   "topic": "Technology",
+   "title": "Vodafone’s Data Breach and Digital Privacy",
+   "dek": "A cyberattack reveals why protecting personal data is different from keeping communications available.",
+   "sources": [
+    {
+     "name": "Reuters, Dec. 27, 2026",
+     "url": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/"
+    },
+    {
+     "name": "Associated Press, Dec. 27, 2026",
+     "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614"
+    }
+   ],
+   "paras": [
+    "When a telecommunications network continues to operate normally, its customers may assume that all aspects of the system are secure. In reality, service availability is only one part of information security. A company may be able to transmit messages while facing a separate incident involving the confidentiality of customer records. Distinguishing these risks is essential to understanding cybersecurity news.",
+    "On December 27, Vodafone confirmed that it had detected unauthorized activity in parts of its digital systems on December 22. Reuters and the Associated Press reported the company’s statement that some customer information had been accessed. It isolated affected systems, contacted impacted customers and said communications services remained operational. Those reports confirm the company’s account, but do not independently establish the full extent or precise cause of the breach.",
+    "Security specialists often distinguish confidentiality, integrity and availability. Confidentiality means that information is accessible only to authorized people. Integrity concerns whether information remains accurate and has not been improperly altered. Availability means that systems and information can be accessed when legitimately needed. An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted.",
+    "Organizations can reduce the impact of a breach through layered protection. Access controls restrict who is permitted to use particular resources, while encryption transforms readable information into a protected form that requires an appropriate key. Network segmentation divides a large system into smaller, controlled areas. If one area is compromised, this separation may limit the attacker’s ability to reach others. No single measure, however, can guarantee complete protection.",
+    "Incident response involves detecting suspicious activity, containing it, investigating what happened and communicating appropriately with affected people. A company’s statement that it has seen no further suspicious activity is not equivalent to proof that no information was copied earlier. Accurate reporting must distinguish established observations from unverified assumptions. The broader lesson is that digital trust depends both on technical safeguards and on transparent communication about what is known, what remains uncertain and what is being done."
+   ],
+   "words": [
+    {
+     "w": "confidentiality",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌkɒnfɪdenʃiˈæləti/",
+     "syl": [
+      "con",
+      "fi",
+      "den",
+      "ti",
+      "al",
+      "i",
+      "ty"
+     ],
+     "def": "keeping information private from unauthorized people",
+     "ex": "Doctors must respect patient confidentiality.",
+     "forms": [
+      {
+       "w": "confidential",
+       "pos": "adjective",
+       "ex": "The report contains confidential information."
+      }
+     ]
+    },
+    {
+     "w": "integrity",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪnˈteɡrəti/",
+     "syl": [
+      "in",
+      "teg",
+      "ri",
+      "ty"
+     ],
+     "def": "the state of being complete and unaltered",
+     "ex": "A checksum helps verify file integrity.",
+     "forms": []
+    },
+    {
+     "w": "availability",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/əˌveɪləˈbɪləti/",
+     "syl": [
+      "a",
+      "vail",
+      "a",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "def": "the state of being accessible when needed",
+     "ex": "The availability of fresh water varies by season.",
+     "forms": [
+      {
+       "w": "available",
+       "pos": "adjective",
+       "ex": "The textbooks are available online."
+      }
+     ]
+    },
+    {
+     "w": "encryption",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪnˈkrɪpʃən/",
+     "syl": [
+      "en",
+      "cryp",
+      "tion"
+     ],
+     "def": "the conversion of information into protected coded form",
+     "ex": "Encryption protects the contents of messages.",
+     "forms": [
+      {
+       "w": "encrypt",
+       "pos": "verb",
+       "ex": "We encrypt files before storing them."
+      },
+      {
+       "w": "encrypted",
+       "pos": "adjective",
+       "ex": "The encrypted folder requires a password."
+      }
+     ]
+    },
+    {
+     "w": "segmentation",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌseɡmenˈteɪʃən/",
+     "syl": [
+      "seg",
+      "men",
+      "ta",
+      "tion"
+     ],
+     "def": "division into separate sections",
+     "ex": "Network segmentation separates independent services.",
+     "forms": [
+      {
+       "w": "segment",
+       "pos": "verb",
+       "ex": "Researchers segment the sample by age."
+      }
+     ]
+    },
+    {
+     "w": "unauthorized",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ʌnˈɔːθəraɪzd/",
+     "syl": [
+      "un",
+      "au",
+      "thor",
+      "ized"
+     ],
+     "def": "not officially permitted",
+     "ex": "The door prevents unauthorized access.",
+     "forms": [
+      {
+       "w": "authorization",
+       "pos": "noun",
+       "ex": "You need authorization to enter."
+      },
+      {
+       "w": "authorize",
+       "pos": "verb",
+       "ex": "Managers authorize changes to the schedule."
+      }
+     ]
+    },
+    {
+     "w": "precise",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prɪˈsaɪs/",
+     "syl": [
+      "pre",
+      "cise"
+     ],
+     "def": "exact and clearly specified",
+     "ex": "The scientist made a precise measurement.",
+     "forms": [
+      {
+       "w": "precision",
+       "pos": "noun",
+       "ex": "The instrument measures pressure with precision."
+      },
+      {
+       "w": "precisely",
+       "pos": "adverb",
+       "ex": "The machine cuts each piece precisely."
+      }
+     ]
+    },
+    {
+     "w": "safeguard",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈseɪfɡɑːd/",
+     "syl": [
+      "safe",
+      "guard"
+     ],
+     "def": "a measure that protects against harm",
+     "ex": "A backup is a useful safeguard.",
+     "forms": []
+    },
+    {
+     "w": "transparent",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/trænˈspærənt/",
+     "syl": [
+      "trans",
+      "par",
+      "ent"
+     ],
+     "def": "open and clear rather than concealed",
+     "ex": "A transparent process builds public trust.",
+     "forms": [
+      {
+       "w": "transparency",
+       "pos": "noun",
+       "ex": "The organization improved financial transparency."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "In reality, service availability is only one part of information security.",
+     "kind": "Main idea",
+     "note": "Establishes the distinction between network function and data protection."
+    },
+    {
+     "para": 2,
+     "text": "Those reports confirm the company’s account, but do not independently establish the full extent or precise cause of the breach.",
+     "kind": "Hedging",
+     "note": "Distinguishes company statements from independent verification."
+    },
+    {
+     "para": 3,
+     "text": "An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted.",
+     "kind": "Cause → effect",
+     "note": "Shows that security goals can be affected independently."
+    },
+    {
+     "para": 4,
+     "text": "No single measure, however, can guarantee complete protection.",
+     "kind": "Critical thinking",
+     "note": "Explains why layered protection matters."
+    },
+    {
+     "para": 5,
+     "text": "The broader lesson is that digital trust depends both on technical safeguards and on transparent communication about what is known, what remains uncertain and what is being done.",
+     "kind": "Author's view",
+     "note": "Connects technical protection and communication."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which of the following best expresses the main idea?",
+     "opts": [
+      "The operation of a mobile network proves that all stored information is protected.",
+      "Companies should prioritize communications services over customer privacy.",
+      "A telecommunications incident illustrates why information security requires multiple safeguards and careful communication.",
+      "All cyberattacks can be prevented through a single technical measure."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 2,
+     "why": "The incident illustrates distinct security goals, layered prevention and clear evidence-based communication.",
+     "optWhy": [
+      "Contradicted: service availability is only one aspect of security.",
+      "Unsupported: confidentiality, integrity and availability are distinguished, not ranked.",
+      "Correct. Multiple safeguards and transparent communication capture the article's broad purpose.",
+      "Too absolute: no single measure guarantees complete protection."
+     ],
+     "evidence": "",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "In reality, service availability is only one part of information security.",
+       "hl": "In reality, service availability"
+      },
+      {
+       "para": 4,
+       "text": "No single measure, however, can guarantee complete protection.",
+       "hl": "No single measure"
+      },
+      {
+       "para": 5,
+       "text": "The broader lesson is that digital trust depends both on technical safeguards and on transparent communication about what is known, what remains uncertain and what is being done.",
+       "hl": "The broader lesson"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 1 and paragraph 4 and paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The incident illustrates distinct security goals, layered prevention and clear evidence-based communication."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Multiple safeguards and transparent communication capture the article's broad purpose."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author describe a network that continues to operate normally in paragraph 1?",
+     "opts": [
+      "To provide evidence that Vodafone’s systems were never attacked",
+      "To explain why customer records cannot exist separately from telecommunications services",
+      "To suggest that users should stop relying on digital communications",
+      "To introduce the difference between service availability and data confidentiality"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "a": 3,
+     "why": "The opening shows why operating normally and protecting records are separate issues.",
+     "optWhy": [
+      "Contradicted by paragraph 2, which reports unauthorized access.",
+      "Reversed: the paragraph explains precisely how records can be at risk separately.",
+      "Unsupported: it does not recommend abandoning communications.",
+      "Correct. A functioning network can coexist with compromised confidentiality."
+     ],
+     "evidence": "In reality, service availability is only one part of information security.",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "In reality, service availability is only one part of information security.",
+       "hl": "In reality, service availability"
+      },
+      {
+       "para": 1,
+       "text": "A company may be able to transmit messages while facing a separate incident involving the confidentiality of customer records.",
+       "hl": "A company may be able"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 1 and paragraph 1 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The opening shows why operating normally and protecting records are separate issues."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. A functioning network can coexist with compromised confidentiality."
+      }
+     ]
+    },
+    {
+     "q": "Which claim is supported by paragraph 2?",
+     "opts": [
+      "The company publicly identified the precise cause of the attack.",
+      "Vodafone reported that the incident did not disrupt communications services.",
+      "The company confirmed that all customer records were accessed.",
+      "Independent investigators established how every affected system was compromised."
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 1,
+     "why": "The company said its communications services remained operational.",
+     "optWhy": [
+      "Too certain: the precise cause was not independently established.",
+      "Correct. Remaining operational is a paraphrase of no disruption to services.",
+      "Too broad: the statement describes some customer information, not all records.",
+      "Contradicted: the full extent and precise cause were not independently established."
+     ],
+     "evidence": "It isolated affected systems, contacted impacted customers and said communications services remained operational.",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "It isolated affected systems, contacted impacted customers and said communications services remained operational.",
+       "hl": "It isolated affected systems"
+      },
+      {
+       "para": 2,
+       "text": "Those reports confirm the company’s account, but do not independently establish the full extent or precise cause of the breach.",
+       "hl": "Those reports confirm"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 2 and paragraph 2 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The company said its communications services remained operational."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Remaining operational is a paraphrase of no disruption to services."
+      }
+     ]
+    },
+    {
+     "q": "Which example best illustrates a loss of confidentiality without a loss of integrity?",
+     "opts": [
+      "An unauthorized person reads a record but does not modify it.",
+      "A file is erased permanently from the authorized user’s computer.",
+      "An administrator corrects an inaccurate record with permission.",
+      "A network is temporarily unavailable for routine maintenance."
+     ],
+     "type": "Application",
+     "para": 3,
+     "a": 0,
+     "why": "Reading without changing a record compromises confidentiality while preserving integrity.",
+     "optWhy": [
+      "Correct. Unauthorized reading violates privacy but leaves the contents unchanged.",
+      "Wrong property: erasure affects integrity and availability.",
+      "Wrong condition: an authorized correction is not a confidentiality breach.",
+      "Wrong property: temporary downtime refers to availability."
+     ],
+     "evidence": "An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted.",
+       "hl": "An incident can damage"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 3 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Reading without changing a record compromises confidentiality while preserving integrity."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Unauthorized reading violates privacy but leaves the contents unchanged."
+      }
+     ]
+    },
+    {
+     "q": "What can be inferred about encryption from paragraph 4?",
+     "opts": [
+      "It makes incident investigation unnecessary.",
+      "It automatically verifies that a person has permission to access a network.",
+      "It eliminates every possible type of security threat.",
+      "Its effectiveness as a protective layer should be considered alongside other safeguards."
+     ],
+     "type": "Inference",
+     "para": 4,
+     "a": 3,
+     "why": "Encryption is one part of layered protection and has limitations on its own.",
+     "optWhy": [
+      "Unsupported: incident investigation is discussed separately in paragraph 5.",
+      "Wrong function: access controls, not encryption itself, restrict permission.",
+      "Too extreme: the passage rejects a guarantee of complete protection.",
+      "Correct. Encryption works alongside other measures rather than replacing them."
+     ],
+     "evidence": "Access controls restrict who is permitted to use particular resources, while encryption transforms readable information into a protected form that requires an appropriate key.",
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Access controls restrict who is permitted to use particular resources, while encryption transforms readable information into a protected form that requires an appropriate key.",
+       "hl": "Access controls restrict"
+      },
+      {
+       "para": 4,
+       "text": "No single measure, however, can guarantee complete protection.",
+       "hl": "No single measure"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 4 and paragraph 4 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Encryption is one part of layered protection and has limitations on its own."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Encryption works alongside other measures rather than replacing them."
+      }
+     ]
+    },
+    {
+     "q": "What is the function of the distinction between detecting no further activity and proving no earlier copying in paragraph 5?",
+     "opts": [
+      "It illustrates the difference between the absence of new observations and certainty about past events.",
+      "It proves that the company deliberately concealed information.",
+      "It establishes that earlier data copying occurred in every affected system.",
+      "It explains why notification of customers inevitably increases cyberattacks."
+     ],
+     "type": "Rhetorical purpose",
+     "para": 5,
+     "a": 0,
+     "why": "The distinction teaches readers that absence of later evidence cannot prove absence of an earlier event.",
+     "optWhy": [
+      "Correct. The two claims concern different times and levels of certainty.",
+      "Unsupported: the passage makes no accusation of deliberate concealment.",
+      "Too certain: the author explicitly avoids proving earlier copying.",
+      "Unsupported causal claim: customer notification is part of response, not a cause of attacks."
+     ],
+     "evidence": "A company’s statement that it has seen no further suspicious activity is not equivalent to proof that no information was copied earlier.",
+     "ctx": [
+      {
+       "para": 5,
+       "text": "A company’s statement that it has seen no further suspicious activity is not equivalent to proof that no information was copied earlier.",
+       "hl": "A company’s statement"
+      },
+      {
+       "para": 5,
+       "text": "Accurate reporting must distinguish established observations from unverified assumptions.",
+       "hl": "Accurate reporting"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 5 and paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The distinction teaches readers that absence of later evidence cannot prove absence of an earlier event."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The two claims concern different times and levels of certainty."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261228-2-k1",
+     "tag": "Incident",
+     "fact": "Vodafone reported unauthorized activity while communications remained operational.",
+     "q": "What did Vodafone report?",
+     "opts": [
+      "Communications stopped nationwide",
+      "Some digital systems were affected; services continued",
+      "All records were accessed"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261228-2-k2",
+     "tag": "Security goals",
+     "fact": "Confidentiality, integrity and availability refer to different properties.",
+     "q": "Which goal protects against unauthorized reading?",
+     "opts": [
+      "Confidentiality",
+      "Availability",
+      "Integrity"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261228-2-k3",
+     "tag": "Protection",
+     "fact": "Layered controls include encryption and segmentation.",
+     "q": "What is segmentation?",
+     "opts": [
+      "Publicly sharing files",
+      "Making one larger network",
+      "Dividing a network into controlled areas"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261228-2-k4",
+     "tag": "Evidence",
+     "fact": "No further suspicious activity does not prove nothing was copied earlier.",
+     "q": "Which statement is justified?",
+     "opts": [
+      "Earlier copying is ruled out",
+      "A later quiet period does not settle earlier events",
+      "No investigation is ever needed"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261228-2-k5",
+     "tag": "Trust",
+     "fact": "Transparent communication and safeguards together build digital trust.",
+     "q": "What contributes to trust?",
+     "opts": [
+      "Technical controls and honest communication",
+      "Confidentiality only",
+      "Ignoring uncertainty"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Digital security",
+    "question": "Complete the map using the passage.",
+    "branches": [
+     {
+      "title": "Incident",
+      "paras": "1–2",
+      "blanks": [
+       "Unauthorized access"
+      ],
+      "kps": [
+       "n20261228-2-k1"
+      ]
+     },
+     {
+      "title": "Three goals",
+      "paras": "3",
+      "blanks": [
+       "Confidentiality",
+       "Integrity and availability"
+      ],
+      "kps": [
+       "n20261228-2-k2"
+      ]
+     },
+     {
+      "title": "Safeguards",
+      "paras": "4",
+      "blanks": [
+       "Encryption",
+       "Network segmentation"
+      ],
+      "kps": [
+       "n20261228-2-k3"
+      ]
+     },
+     {
+      "title": "Response",
+      "paras": "5",
+      "blanks": [
+       "Investigation",
+       "Transparent communication"
+      ],
+      "kps": [
+       "n20261228-2-k4",
+       "n20261228-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "Quantum computers caused the breach",
+     "One safeguard guarantees protection"
+    ]
+   },
+   "summary": {
+    "intro": "The incident illustrates why digital trust requires more than a functioning network.",
+    "model": "The Vodafone incident illustrates distinct security goals and the need for layered protection. Because evidence may remain incomplete, organizations must investigate incidents and communicate transparently.",
+    "options": [
+     {
+      "ok": false,
+      "type": "contra",
+      "para": 1,
+      "t": "A working telecommunications network proves customer information is secure.",
+      "why": "Service availability is only one part of security.",
+      "evidence": "In reality, service availability is only one part of information security."
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "t": "Confidentiality, integrity and availability are distinct security properties.",
+      "why": "The conceptual distinction is central.",
+      "evidence": "An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted."
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "t": "Layered safeguards can reduce risk, though none guarantees protection.",
+      "why": "The author explains complementary controls.",
+      "evidence": "Organizations can reduce the impact of a breach through layered protection."
+     },
+     {
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "t": "The activity was detected on December 22.",
+      "why": "The date supports the news context but is not a central concept.",
+      "evidence": "On December 27, Vodafone confirmed that it had detected unauthorized activity in parts of its digital systems on December 22."
+     },
+     {
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "t": "The company paid a ransom to regain its data.",
+      "why": "No ransom payment is mentioned.",
+      "evidence": ""
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "t": "Responsible investigation and transparent communication are central to digital trust.",
+      "why": "This completes the author's argument.",
+      "evidence": "The broader lesson is that digital trust depends both on technical safeguards and on transparent communication about what is known, what remains uncertain and what is being done."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Should companies always tell customers immediately when a possible data breach is discovered?",
+    "hint": "Consider uncertainty, practical protection and transparency.",
+    "sec": 60
+   },
+   "write": {
+    "p": "Explain why a functioning online service does not necessarily mean its information is secure.",
+    "steps": [
+     "Define the three goals",
+     "Use a concrete example",
+     "Explain layered safeguards",
+     "Discuss evidence and communication"
+    ],
+    "minWords": 120
+   },
+   "voice": "bf_emma"
+  },
+  {
+   "id": "n20261228-3",
+   "topic": "Society",
+   "title": "Serbia’s Election and the Meaning of a Mandate",
+   "dek": "Preliminary voting figures put a student-backed candidate far ahead, but interpreting them requires care.",
+   "sources": [
+    {
+     "name": "Reuters, Dec. 27, 2026",
+     "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
+    },
+    {
+     "name": "Associated Press, Dec. 27, 2026",
+     "url": "https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d"
+    }
+   ],
+   "paras": [
+    "An election is not simply a competition between candidates. It also provides information about who participates, how political authority is transferred and which institutions are responsible for governing. Understanding election news therefore requires more than remembering the winner’s name or the percentage printed in a headline.",
+    "In Serbia’s December 27 presidential election, chemistry professor Radomir Saicic, backed by a student-led movement, established a substantial lead. Reuters reported that election commission figures gave him 82.87 percent of votes after results from 56 percent of polling stations had been counted. A separate earlier tally reported by Serbia’s Tanjug news agency also showed a large lead. By the reporting cutoff for this edition, a certified final result had not been verified.",
+    "The difference between preliminary and final figures matters. Preliminary results describe ballots or polling stations processed so far; the proportions can change as additional returns arrive. A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities. Readers should pay attention to what fraction has been counted and whether a figure comes from an electoral commission, a polling organization or a campaign.",
+    "Turnout is another important statistic. Reuters reported that the opposition Serbian Progressive Party boycotted the vote and that participation was markedly lower than in the October parliamentary election, according to the monitoring organization Crta. A large share of votes cast is not necessarily a large share of all eligible citizens. The distinction does not erase an electoral lead, but it affects how one interprets the breadth of public participation and the political mandate claimed by a winner.",
+    "The powers associated with the office also matter. In Serbia, executive authority is exercised primarily by the government and prime minister, while the president has a distinct constitutional role. Thus the election of a president does not automatically determine every government policy. Youth civic engagement can influence political outcomes, including through public debate and organizing, but institutions and legal procedures determine how electoral support becomes governing authority. Responsible civic analysis separates electoral evidence, institutional powers and expectations about future policy."
+   ],
+   "words": [
+    {
+     "w": "preliminary",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prɪˈlɪmɪnəri/",
+     "syl": [
+      "pre",
+      "lim",
+      "i",
+      "nar",
+      "y"
+     ],
+     "def": "occurring before the final stage and subject to change",
+     "ex": "The preliminary results suggest a pattern.",
+     "forms": []
+    },
+    {
+     "w": "certification",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌsɜːtɪfɪˈkeɪʃən/",
+     "syl": [
+      "cer",
+      "ti",
+      "fi",
+      "ca",
+      "tion"
+     ],
+     "def": "formal confirmation by an authorized body",
+     "ex": "The building requires safety certification.",
+     "forms": [
+      {
+       "w": "certify",
+       "pos": "verb",
+       "ex": "Inspectors certify that the equipment is safe."
+      },
+      {
+       "w": "certified",
+       "pos": "adjective",
+       "ex": "The certified copy is valid."
+      }
+     ]
+    },
+    {
+     "w": "turnout",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈtɜːnaʊt/",
+     "syl": [
+      "turn",
+      "out"
+     ],
+     "def": "the proportion of eligible people who take part, especially voting",
+     "ex": "Voter turnout was unusually high.",
+     "forms": []
+    },
+    {
+     "w": "mandate",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈmændeɪt/",
+     "syl": [
+      "man",
+      "date"
+     ],
+     "def": "authority granted through approval or an election",
+     "ex": "The council received a mandate to reform transport.",
+     "forms": []
+    },
+    {
+     "w": "civic engagement",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsɪvɪk ɪnˈɡeɪdʒmənt/",
+     "syl": [
+      "civ",
+      "ic en",
+      "gage",
+      "ment"
+     ],
+     "def": "participation in public and community affairs",
+     "ex": "Civic engagement includes community volunteering.",
+     "forms": []
+    },
+    {
+     "w": "participation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/pɑːˌtɪsɪˈpeɪʃən/",
+     "syl": [
+      "par",
+      "tic",
+      "i",
+      "pa",
+      "tion"
+     ],
+     "def": "the act of taking part in an activity",
+     "ex": "Public participation improved the project.",
+     "forms": [
+      {
+       "w": "participate",
+       "pos": "verb",
+       "ex": "Students participate in local debates."
+      },
+      {
+       "w": "participant",
+       "pos": "noun",
+       "ex": "Each participant completed a survey."
+      }
+     ]
+    },
+    {
+     "w": "constitutional",
+     "level": "Topic term",
+     "pos": "adjective",
+     "ipa": "/ˌkɒnstɪˈtjuːʃənəl/",
+     "syl": [
+      "con",
+      "sti",
+      "tu",
+      "tion",
+      "al"
+     ],
+     "def": "relating to the fundamental rules of government",
+     "ex": "The court examined the constitutional issue.",
+     "forms": [
+      {
+       "w": "constitution",
+       "pos": "noun",
+       "ex": "The constitution defines government powers."
+      }
+     ]
+    },
+    {
+     "w": "eligible",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˈelɪdʒəbəl/",
+     "syl": [
+      "el",
+      "i",
+      "gi",
+      "ble"
+     ],
+     "def": "meeting the requirements to take part",
+     "ex": "All residents over eighteen are eligible to vote.",
+     "forms": [
+      {
+       "w": "eligibility",
+       "pos": "noun",
+       "ex": "The rules determine eligibility."
+      },
+      {
+       "w": "ineligible",
+       "pos": "adjective",
+       "ex": "Late applicants are ineligible for the award."
+      }
+     ]
+    },
+    {
+     "w": "institutional",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌɪnstɪˈtjuːʃənəl/",
+     "syl": [
+      "in",
+      "sti",
+      "tu",
+      "tion",
+      "al"
+     ],
+     "def": "relating to established organizations or systems",
+     "ex": "Institutional reform can take years.",
+     "forms": [
+      {
+       "w": "institution",
+       "pos": "noun",
+       "ex": "The university is a respected institution."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Understanding election news therefore requires more than remembering the winner’s name or the percentage printed in a headline.",
+     "kind": "Main idea",
+     "note": "Introduces the need for context beyond a headline."
+    },
+    {
+     "para": 2,
+     "text": "By the reporting cutoff for this edition, a certified final result had not been verified.",
+     "kind": "Hedging",
+     "note": "Distinguishes preliminary reporting from certification."
+    },
+    {
+     "para": 3,
+     "text": "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities.",
+     "kind": "Interpretation",
+     "note": "Separates an apparent winner from an official result."
+    },
+    {
+     "para": 4,
+     "text": "A large share of votes cast is not necessarily a large share of all eligible citizens.",
+     "kind": "Critical thinking",
+     "note": "Distinguishes votes cast from all eligible voters."
+    },
+    {
+     "para": 5,
+     "text": "Responsible civic analysis separates electoral evidence, institutional powers and expectations about future policy.",
+     "kind": "Author's view",
+     "note": "Shows that political influence and legal authority are not identical."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which statement best captures the main purpose of the passage?",
+     "opts": [
+      "To argue that all presidential elections should have the same rules",
+      "To use Serbia’s election to explain how voting statistics, certification and institutions shape political interpretation",
+      "To demonstrate that political participation always declines after an election",
+      "To prove that academic qualifications determine political success"
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 1,
+     "why": "The passage uses one election to show how evidence, turnout and institutions shape interpretation.",
+     "optWhy": [
+      "Unsupported: it does not propose uniform election rules.",
+      "Correct. The article considers voting statistics, certification, turnout and the powers of office.",
+      "Too certain: it discusses lower turnout in a specific comparison, not a universal trend.",
+      "Not mentioned: the candidate's academic background is not presented as the cause of success."
+     ],
+     "evidence": "",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Understanding election news therefore requires more than remembering the winner’s name or the percentage printed in a headline.",
+       "hl": "Understanding election news"
+      },
+      {
+       "para": 3,
+       "text": "The difference between preliminary and final figures matters.",
+       "hl": "The difference between"
+      },
+      {
+       "para": 5,
+       "text": "Responsible civic analysis separates electoral evidence, institutional powers and expectations about future policy.",
+       "hl": "Responsible civic analysis"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 1 and paragraph 3 and paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The passage uses one election to show how evidence, turnout and institutions shape interpretation."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The article considers voting statistics, certification, turnout and the powers of office."
+      }
+     ]
+    },
+    {
+     "q": "Why does paragraph 2 include the percentage of polling stations counted?",
+     "opts": [
+      "To establish that the reported share was based on an incomplete count",
+      "To suggest that the reported vote share was a measure of turnout",
+      "To demonstrate that every polling station had already certified its result",
+      "To imply that the election commission was conducting an opinion poll"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 2,
+     "a": 0,
+     "why": "The percentage of stations indicates that the count represents only part of all returns.",
+     "optWhy": [
+      "Correct. The 56 percent shows that processing was incomplete.",
+      "Swapped details: count coverage differs from the turnout of voters.",
+      "Contradicted: a certified final result had not been verified.",
+      "Wrong source: the commission reports votes, not responses to an opinion poll."
+     ],
+     "evidence": "Reuters reported that election commission figures gave him 82.87 percent of votes after results from 56 percent of polling stations had been counted.",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Reuters reported that election commission figures gave him 82.87 percent of votes after results from 56 percent of polling stations had been counted.",
+       "hl": "Reuters reported"
+      },
+      {
+       "para": 2,
+       "text": "By the reporting cutoff for this edition, a certified final result had not been verified.",
+       "hl": "By the reporting cutoff"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 2 and paragraph 2 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The percentage of stations indicates that the count represents only part of all returns."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The 56 percent shows that processing was incomplete."
+      }
+     ]
+    },
+    {
+     "q": "The word “certification” in paragraph 3 is closest in meaning to:",
+     "opts": [
+      "prediction",
+      "campaigning",
+      "formal confirmation",
+      "public disagreement"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 2,
+     "why": "Certification denotes formal confirmation by the authorized election body.",
+     "optWhy": [
+      "Wrong meaning: a prediction estimates a result before confirmation.",
+      "Wrong stage: campaigning is political activity before voting.",
+      "Correct. Formal confirmation is explicitly distinguished from reporting an apparent winner.",
+      "Wrong meaning: disagreement is not a confirmation process."
+     ],
+     "evidence": "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities.",
+       "hl": "A margin can become"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 3 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Certification denotes formal confirmation by the authorized election body."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Formal confirmation is explicitly distinguished from reporting an apparent winner."
+      }
+     ]
+    },
+    {
+     "q": "Why does paragraph 3 distinguish an election authority from a campaign or polling organization?",
+     "opts": [
+      "Because opinion polls are always more accurate than official counts",
+      "Because figures have different evidentiary status depending on their source and stage of reporting",
+      "Because only campaigns have the right to count votes",
+      "Because electoral commissions never publish partial data"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 3,
+     "a": 1,
+     "why": "Different sources and stages can provide different kinds of evidence and certainty.",
+     "optWhy": [
+      "Too absolute: no claim says polls are always more accurate.",
+      "Correct. Formal authority and count completion alter the significance of a reported figure.",
+      "Reversed: certification belongs to election authorities, not campaigns.",
+      "Contradicted: paragraph 2 presents partial commission figures."
+     ],
+     "evidence": "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities.",
+       "hl": "A margin can become"
+      },
+      {
+       "para": 3,
+       "text": "Readers should pay attention to what fraction has been counted and whether a figure comes from an electoral commission, a polling organization or a campaign.",
+       "hl": "Readers should pay attention"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 3 and paragraph 3 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Different sources and stages can provide different kinds of evidence and certainty."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. Formal authority and count completion alter the significance of a reported figure."
+      }
+     ]
+    },
+    {
+     "q": "Which of the following is NOT presented as relevant to interpreting an electoral mandate?",
+     "opts": [
+      "The extent of voter participation",
+      "The source of the reported voting figures",
+      "The constitutional responsibilities of the office",
+      "The candidate’s favorite scientific research topic"
+     ],
+     "type": "Negative fact",
+     "para": 4,
+     "a": 3,
+     "why": "The passage considers participation, source and institutional powers, not research preferences.",
+     "optWhy": [
+      "Mentioned: paragraph 4 highlights turnout and breadth of participation.",
+      "Mentioned: paragraph 3 asks readers to consider the source.",
+      "Mentioned: paragraph 5 discusses constitutional responsibilities.",
+      "Correct. The candidate's favorite research topic is not a factor discussed."
+     ],
+     "evidence": "A large share of votes cast is not necessarily a large share of all eligible citizens.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Readers should pay attention to what fraction has been counted and whether a figure comes from an electoral commission, a polling organization or a campaign.",
+       "hl": "Readers should pay attention"
+      },
+      {
+       "para": 4,
+       "text": "A large share of votes cast is not necessarily a large share of all eligible citizens.",
+       "hl": "A large share"
+      },
+      {
+       "para": 5,
+       "text": "The powers associated with the office also matter.",
+       "hl": "The powers associated"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 3 and paragraph 4 and paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "The passage considers participation, source and institutional powers, not research preferences."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The candidate's favorite research topic is not a factor discussed."
+      }
+     ]
+    },
+    {
+     "q": "Which conclusion is most consistent with the author’s discussion of civic engagement?",
+     "opts": [
+      "Young participants can directly determine all government decisions after an election.",
+      "Civic participation can influence electoral outcomes, while constitutional procedures shape government authority.",
+      "Only elected officials can contribute to public political discussion.",
+      "Political organizing is irrelevant if turnout differs across elections."
+     ],
+     "type": "Inference",
+     "para": 5,
+     "a": 1,
+     "why": "Civic involvement can shape an election, but constitutional institutions determine how authority is exercised.",
+     "optWhy": [
+      "Too broad: the president does not automatically determine every policy.",
+      "Correct. The two parts mirror the distinction between electoral influence and governing authority.",
+      "Contradicted: youth participation through organizing and debate can influence outcomes.",
+      "Unsupported: turnout affects interpretation but does not make organizing irrelevant."
+     ],
+     "evidence": "Youth civic engagement can influence political outcomes, including through public debate and organizing, but institutions and legal procedures determine how electoral support becomes governing authority.",
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Youth civic engagement can influence political outcomes, including through public debate and organizing, but institutions and legal procedures determine how electoral support becomes governing authority.",
+       "hl": "Youth civic engagement"
+      },
+      {
+       "para": 5,
+       "text": "Thus the election of a president does not automatically determine every government policy.",
+       "hl": "Thus the election"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Read paragraph 5 and paragraph 5 for the relevant wording."
+      },
+      {
+       "t": "Connect the ideas",
+       "x": "Civic involvement can shape an election, but constitutional institutions determine how authority is exercised."
+      },
+      {
+       "t": "Evaluate the options",
+       "x": "Correct. The two parts mirror the distinction between electoral influence and governing authority."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261228-3-k1",
+     "tag": "Count",
+     "fact": "Preliminary figures covered only a portion of polling stations.",
+     "q": "What did the 56 percent refer to?",
+     "opts": [
+      "Polling stations counted",
+      "Eligible voters who voted",
+      "The winning vote share"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261228-3-k2",
+     "tag": "Certification",
+     "fact": "Reported leads and formally certified outcomes are not identical.",
+     "q": "Who formally confirms an election result?",
+     "opts": [
+      "A campaign's supporters",
+      "Election authorities",
+      "Any media organization"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261228-3-k3",
+     "tag": "Turnout",
+     "fact": "A vote share measures votes cast rather than the whole eligible population.",
+     "q": "Which figure measures participation?",
+     "opts": [
+      "Candidate's age",
+      "Winning vote share",
+      "Turnout"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261228-3-k4",
+     "tag": "Institutions",
+     "fact": "Serbia's president has a distinct role while the government and prime minister exercise executive authority primarily.",
+     "q": "Which institutions primarily exercise executive authority?",
+     "opts": [
+      "Government and prime minister",
+      "The polling organization",
+      "The election campaign"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261228-3-k5",
+     "tag": "Engagement",
+     "fact": "Civic engagement can influence outcomes, while legal procedures shape authority.",
+     "q": "What is the role of civic engagement?",
+     "opts": [
+      "It directly decides all future policies",
+      "It can influence elections within institutional limits",
+      "It is unrelated to elections"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Interpreting elections",
+    "question": "Complete the map using the passage.",
+    "branches": [
+     {
+      "title": "Reported count",
+      "paras": "1–2",
+      "blanks": [
+       "Preliminary lead"
+      ],
+      "kps": [
+       "n20261228-3-k1"
+      ]
+     },
+     {
+      "title": "Certification",
+      "paras": "3",
+      "blanks": [
+       "Formal confirmation"
+      ],
+      "kps": [
+       "n20261228-3-k2"
+      ]
+     },
+     {
+      "title": "Participation",
+      "paras": "4",
+      "blanks": [
+       "Eligible population",
+       "Voter turnout"
+      ],
+      "kps": [
+       "n20261228-3-k3"
+      ]
+     },
+     {
+      "title": "Authority",
+      "paras": "5",
+      "blanks": [
+       "Constitutional powers",
+       "Civic engagement"
+      ],
+      "kps": [
+       "n20261228-3-k4",
+       "n20261228-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "Mandatory voting in Serbia",
+     "Vote share equals eligible population"
+    ]
+   },
+   "summary": {
+    "intro": "The Serbian election offers a case study in interpreting electoral evidence and authority.",
+    "model": "Preliminary election figures must be distinguished from certified results, and turnout affects how vote shares are interpreted. While civic engagement can shape outcomes, constitutional institutions determine governing authority.",
+    "options": [
+     {
+      "ok": true,
+      "type": "main",
+      "para": 3,
+      "t": "Preliminary results and certified results must be distinguished.",
+      "why": "This is a central reporting principle.",
+      "evidence": "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities."
+     },
+     {
+      "ok": false,
+      "type": "detail",
+      "para": 2,
+      "t": "The candidate is a chemistry professor.",
+      "why": "His occupation is a supporting detail.",
+      "evidence": "In Serbia’s December 27 presidential election, chemistry professor Radomir Saicic, backed by a student-led movement, established a substantial lead."
+     },
+     {
+      "ok": false,
+      "type": "not",
+      "para": 0,
+      "t": "The country will introduce mandatory voting next year.",
+      "why": "No such policy is mentioned.",
+      "evidence": ""
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 4,
+      "t": "Turnout affects how the breadth of support is interpreted.",
+      "why": "This adds the crucial denominator distinction.",
+      "evidence": "A large share of votes cast is not necessarily a large share of all eligible citizens."
+     },
+     {
+      "ok": true,
+      "type": "main",
+      "para": 5,
+      "t": "Participation influences outcomes within constitutional constraints.",
+      "why": "This captures the relationship between engagement and authority.",
+      "evidence": "Youth civic engagement can influence political outcomes, including through public debate and organizing, but institutions and legal procedures determine how electoral support becomes governing authority."
+     },
+     {
+      "ok": false,
+      "type": "contra",
+      "para": 5,
+      "t": "The presidential election automatically determines all government policies.",
+      "why": "The passage explicitly rejects that inference.",
+      "evidence": "Thus the election of a president does not automatically determine every government policy."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What information should a reader look for when seeing an election headline?",
+    "hint": "Consider vote count coverage, turnout, sources and the office's responsibilities.",
+    "sec": 60
+   },
+   "write": {
+    "p": "Explain the difference between a large vote share and a broad political mandate.",
+    "steps": [
+     "Define vote share",
+     "Explain turnout and count coverage",
+     "Discuss certification",
+     "Explain institutions"
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Practise collocation, word formation and academic spelling using today's topics.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "Evidence across disciplines",
+    "task": "Choose the word that best completes each gap.",
+    "text": "In scientific research and public affairs, responsible conclusions rarely emerge from a single observation. The ocean expedition will {1} evidence on how habitats influence biodiversity. Scientists must also {2} account of differences in currents before interpreting the distribution of organisms. In digital security, an organization should {3} a balance between protecting information and keeping legitimate services accessible. When an incident occurs, investigators may need to {4} the extent of unauthorized access. Honest reporting requires companies to {5} a distinction between established information and unresolved questions. Similarly, journalists should avoid {6} premature conclusions from an incomplete election count. Even an impressive vote share is best understood in {7} with turnout. Across these examples, careful analysis helps people {8} informed judgments rather than relying on isolated figures.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "gather",
+       "invent",
+       "compose",
+       "predict"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "Gather evidence means collect observations; invent, compose and predict do not describe the research team's collection of measurements."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "make",
+       "take",
+       "put",
+       "give"
+      ],
+      "a": 1,
+      "focus": "Fixed phrase",
+      "why": "Take account of means consider a factor when reaching a decision."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "hit",
+       "set",
+       "strike",
+       "beat"
+      ],
+      "a": 2,
+      "focus": "Collocation",
+      "why": "Strike a balance between two objectives means find a workable compromise."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "acquire",
+       "appoint",
+       "attribute",
+       "assess"
+      ],
+      "a": 3,
+      "focus": "Verb choice",
+      "why": "Assess the extent of something means evaluate how widespread it was."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "draw",
+       "paint",
+       "write",
+       "trace"
+      ],
+      "a": 0,
+      "focus": "Fixed phrase",
+      "why": "Draw a distinction between concepts means separate them clearly."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "pulling",
+       "drawing",
+       "fetching",
+       "raising"
+      ],
+      "a": 1,
+      "focus": "Collocation",
+      "why": "Draw conclusions from evidence is the conventional expression for deriving a judgment."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "opposition",
+       "isolation",
+       "conjunction",
+       "contrast"
+      ],
+      "a": 2,
+      "focus": "Fixed phrase",
+      "why": "In conjunction with means together with; the point is to examine vote share and turnout together."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "perform",
+       "execute",
+       "operate",
+       "make"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "Make informed judgments is the standard expression."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Complete each gap with a different form of the word in capitals.",
+    "text": "Ocean science relies on careful {9} of previously unknown environments. Understanding how currents {10} nutrients may explain where species live, while the strength of links between habitats has {11} importance. Cybersecurity requires access to be {12} before a person can view private records. Organizations should communicate with {13}, especially when investigators have not established the exact cause of an incident. Records may be protected using {14} files. In election reporting, official {15} differs from an early prediction, and citizens who do not meet voting requirements are {16} to take part. A fair interpretation depends on who can vote and who chooses to {17}.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "RECONSTRUCT",
+      "ans": [
+       "reconstruction"
+      ],
+      "focus": "Verb → noun",
+      "family": "reconstruct (v) · reconstruction (n)",
+      "why": "Word family: reconstruct (v) · reconstruction (n). A noun is needed after careful and before of."
+     },
+     {
+      "n": 10,
+      "stem": "DISTRIBUTION",
+      "ans": [
+       "distribute"
+      ],
+      "focus": "Noun → verb",
+      "family": "distribute (v) · distribution (n)",
+      "why": "Word family: distribute (v) · distribution (n). The plural subject currents needs a base-form verb."
+     },
+     {
+      "n": 11,
+      "stem": "ECOLOGY",
+      "ans": [
+       "ecological"
+      ],
+      "focus": "Noun → adjective",
+      "family": "ecology (n) · ecological (adj) · ecologically (adv)",
+      "why": "Word family: ecology (n) · ecological (adj) · ecologically (adv). An adjective modifies importance."
+     },
+     {
+      "n": 12,
+      "stem": "UNAUTHORIZED",
+      "ans": [
+       "authorized"
+      ],
+      "focus": "Negative adjective → positive participle",
+      "family": "authorize (v) · authorization (n) · authorized (adj) · unauthorized (adj)",
+      "why": "Word family: authorize (v) · authorization (n) · authorized (adj) · unauthorized (adj). The context requires permission, not its absence."
+     },
+     {
+      "n": 13,
+      "stem": "TRANSPARENT",
+      "ans": [
+       "transparency"
+      ],
+      "focus": "Adjective → noun",
+      "family": "transparent (adj) · transparency (n)",
+      "why": "Word family: transparent (adj) · transparency (n). With requires a noun expressing the quality."
+     },
+     {
+      "n": 14,
+      "stem": "ENCRYPTION",
+      "ans": [
+       "encrypted"
+      ],
+      "focus": "Noun → participial adjective",
+      "family": "encrypt (v) · encryption (n) · encrypted (adj)",
+      "why": "Word family: encrypt (v) · encryption (n) · encrypted (adj). The participle describes files whose contents are coded."
+     },
+     {
+      "n": 15,
+      "stem": "CERTIFY",
+      "ans": [
+       "certification"
+      ],
+      "focus": "Verb → noun",
+      "family": "certify (v) · certification (n) · certified (adj)",
+      "why": "Word family: certify (v) · certification (n) · certified (adj). Official modifies a noun naming the confirmation process."
+     },
+     {
+      "n": 16,
+      "stem": "ELIGIBLE",
+      "ans": [
+       "ineligible"
+      ],
+      "focus": "Prefix trap",
+      "family": "eligible (adj) · ineligible (adj) · eligibility (n)",
+      "why": "Word family: eligible (adj) · ineligible (adj) · eligibility (n). Not meeting requirements calls for the negative adjective."
+     },
+     {
+      "n": 17,
+      "stem": "PARTICIPATION",
+      "ans": [
+       "participate"
+      ],
+      "focus": "Noun → verb",
+      "family": "participate (v) · participation (n) · participant (n)",
+      "why": "Word family: participate (v) · participation (n) · participant (n). The infinitive after chooses to requires a verb."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "Fill in the missing letters to complete each word.",
+    "text": "Evidence is essential when interpreting scientific and public events. An exped{18} examines underwater habitats, where chemical energy can support ecological connec{19}. In digital security, confide{20} protects private data, while inte{21} helps preserve accurate records. For example, encry{22} is only one safeguard, so communication should remain trans{23}. Preliminary election results may change before certif{24}, and tur{25} helps readers interpret the extent of support. Constitutional rules define the powers associated with an electoral man{26}.",
+    "items": [
+     {
+      "n": 18,
+      "word": "expedition",
+      "ans": [
+       "ition",
+       "expedition"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "A research journey."
+     },
+     {
+      "n": 19,
+      "word": "connectivity",
+      "ans": [
+       "tivity",
+       "connectivity"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "The degree to which habitats are linked."
+     },
+     {
+      "n": 20,
+      "word": "confidentiality",
+      "ans": [
+       "ntiality",
+       "confidentiality"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "Protection from unauthorized access."
+     },
+     {
+      "n": 21,
+      "word": "integrity",
+      "ans": [
+       "grity",
+       "integrity"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "Preservation of accurate, unaltered data."
+     },
+     {
+      "n": 22,
+      "word": "encryption",
+      "ans": [
+       "ption",
+       "encryption"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "Coding data to protect its contents."
+     },
+     {
+      "n": 23,
+      "word": "transparent",
+      "ans": [
+       "parent",
+       "transparent"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "Open and clear."
+     },
+     {
+      "n": 24,
+      "word": "certification",
+      "ans": [
+       "ication",
+       "certification"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "Formal confirmation."
+     },
+     {
+      "n": 25,
+      "word": "turnout",
+      "ans": [
+       "nout",
+       "turnout"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "The proportion of eligible voters who participate."
+     },
+     {
+      "n": 26,
+      "word": "mandate",
+      "ans": [
+       "date",
+       "mandate"
+      ],
+      "focus": "Academic spelling in context",
+      "why": "Authority based on electoral support."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Far below the ocean surface, sunlight disappears, pressure increases and temperatures generally fall. Yet the deep sea is not a uniform, lifeless desert. Some of its most remarkable communities occur near geological features that provide unusual sources of energy or shelter. Understanding why organisms inhabit these places can help researchers reconstruct the connections between geology, chemistry and biological diversity.": "audio/2026-12-28/a1-p1.mp3",
+  "On December 25, China’s Ocean Expedition 101 departed Shenzhen for a roughly 50-day scientific voyage, according to Xinhua and RTHK. The research ship Deep Sea No. 1 carries the crewed submersible Jiaolong. Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images. The expedition is intended to gather evidence rather than announce discoveries that have already been made.": "audio/2026-12-28/a1-p2.mp3",
+  "Hydrothermal vents form where seawater circulates through hot material beneath the seabed and returns to the ocean enriched with dissolved chemicals. Unlike plants at the surface, certain microorganisms obtain energy from chemical reactions rather than sunlight. This process, called chemosynthesis, enables them to build organic matter that supports other organisms. Some animals feed on microbes directly, while others house them in their bodies. In this way, a geological process can sustain a complex food web.": "audio/2026-12-28/a1-p3.mp3",
+  "Seamounts, by contrast, are underwater mountains whose shape can influence currents and the distribution of food. Fracture zones are extensive geological structures associated with the history of moving oceanic plates. Examining multiple habitats may reveal whether similar species occur in separate locations, or whether environmental differences restrict their distribution. Such comparisons are especially useful in an ocean region where observations remain limited.": "audio/2026-12-28/a1-p4.mp3",
+  "However, finding the same species at two sites does not establish that individuals regularly travel between them. Scientists may need genetic evidence, measurements of currents and repeated observations to assess ecological connectivity. The voyage illustrates a central principle of field research: a carefully designed survey can narrow the range of possible explanations, but reliable conclusions depend on the quality and quantity of evidence returned.": "audio/2026-12-28/a1-p5.mp3",
+  "expedition": "audio/2026-12-28/a1-w-expedition.mp3",
+  "The expedition mapped previously unexplored caves.": "audio/2026-12-28/a1-ex-expedition.mp3",
+  "hydrothermal vent": "audio/2026-12-28/a1-w-hydrothermal-vent.mp3",
+  "A hydrothermal vent can support unusual life.": "audio/2026-12-28/a1-ex-hydrothermal-vent.mp3",
+  "chemosynthesis": "audio/2026-12-28/a1-w-chemosynthesis.mp3",
+  "Certain bacteria rely on chemosynthesis.": "audio/2026-12-28/a1-ex-chemosynthesis.mp3",
+  "seamount": "audio/2026-12-28/a1-w-seamount.mp3",
+  "The seamount changes local water currents.": "audio/2026-12-28/a1-ex-seamount.mp3",
+  "reconstruct": "audio/2026-12-28/a1-w-reconstruct.mp3",
+  "Historians reconstruct past events using letters.": "audio/2026-12-28/a1-ex-reconstruct.mp3",
+  "distribution": "audio/2026-12-28/a1-w-distribution.mp3",
+  "The distribution of rainfall affects farming.": "audio/2026-12-28/a1-ex-distribution.mp3",
+  "restrict": "audio/2026-12-28/a1-w-restrict.mp3",
+  "Cold winters restrict the growth of many plants.": "audio/2026-12-28/a1-ex-restrict.mp3",
+  "connectivity": "audio/2026-12-28/a1-w-connectivity.mp3",
+  "Wildlife corridors improve forest connectivity.": "audio/2026-12-28/a1-ex-connectivity.mp3",
+  "ecological": "audio/2026-12-28/a1-w-ecological.mp3",
+  "The ecological impact of the road was assessed.": "audio/2026-12-28/a1-ex-ecological.mp3",
+  "Yet the deep sea is not a uniform, lifeless desert.": "audio/2026-12-28/a1-ks1.mp3",
+  "Scientists will investigate hydrothermal areas, seamounts and fracture zones in the central Indian Ocean, collecting environmental measurements, water and seabed samples, and detailed images.": "audio/2026-12-28/a1-ks2.mp3",
+  "This process, called chemosynthesis, enables them to build organic matter that supports other organisms.": "audio/2026-12-28/a1-ks3.mp3",
+  "Examining multiple habitats may reveal whether similar species occur in separate locations, or whether environmental differences restrict their distribution.": "audio/2026-12-28/a1-ks4.mp3",
+  "The voyage illustrates a central principle of field research: a carefully designed survey can narrow the range of possible explanations, but reliable conclusions depend on the quality and quantity of evidence returned.": "audio/2026-12-28/a1-ks5.mp3",
+  "When a telecommunications network continues to operate normally, its customers may assume that all aspects of the system are secure. In reality, service availability is only one part of information security. A company may be able to transmit messages while facing a separate incident involving the confidentiality of customer records. Distinguishing these risks is essential to understanding cybersecurity news.": "audio/2026-12-28/a2-p1.mp3",
+  "On December 27, Vodafone confirmed that it had detected unauthorized activity in parts of its digital systems on December 22. Reuters and the Associated Press reported the company’s statement that some customer information had been accessed. It isolated affected systems, contacted impacted customers and said communications services remained operational. Those reports confirm the company’s account, but do not independently establish the full extent or precise cause of the breach.": "audio/2026-12-28/a2-p2.mp3",
+  "Security specialists often distinguish confidentiality, integrity and availability. Confidentiality means that information is accessible only to authorized people. Integrity concerns whether information remains accurate and has not been improperly altered. Availability means that systems and information can be accessed when legitimately needed. An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted.": "audio/2026-12-28/a2-p3.mp3",
+  "Organizations can reduce the impact of a breach through layered protection. Access controls restrict who is permitted to use particular resources, while encryption transforms readable information into a protected form that requires an appropriate key. Network segmentation divides a large system into smaller, controlled areas. If one area is compromised, this separation may limit the attacker’s ability to reach others. No single measure, however, can guarantee complete protection.": "audio/2026-12-28/a2-p4.mp3",
+  "Incident response involves detecting suspicious activity, containing it, investigating what happened and communicating appropriately with affected people. A company’s statement that it has seen no further suspicious activity is not equivalent to proof that no information was copied earlier. Accurate reporting must distinguish established observations from unverified assumptions. The broader lesson is that digital trust depends both on technical safeguards and on transparent communication about what is known, what remains uncertain and what is being done.": "audio/2026-12-28/a2-p5.mp3",
+  "confidentiality": "audio/2026-12-28/a2-w-confidentiality.mp3",
+  "Doctors must respect patient confidentiality.": "audio/2026-12-28/a2-ex-confidentiality.mp3",
+  "integrity": "audio/2026-12-28/a2-w-integrity.mp3",
+  "A checksum helps verify file integrity.": "audio/2026-12-28/a2-ex-integrity.mp3",
+  "availability": "audio/2026-12-28/a2-w-availability.mp3",
+  "The availability of fresh water varies by season.": "audio/2026-12-28/a2-ex-availability.mp3",
+  "encryption": "audio/2026-12-28/a2-w-encryption.mp3",
+  "Encryption protects the contents of messages.": "audio/2026-12-28/a2-ex-encryption.mp3",
+  "segmentation": "audio/2026-12-28/a2-w-segmentation.mp3",
+  "Network segmentation separates independent services.": "audio/2026-12-28/a2-ex-segmentation.mp3",
+  "unauthorized": "audio/2026-12-28/a2-w-unauthorized.mp3",
+  "The door prevents unauthorized access.": "audio/2026-12-28/a2-ex-unauthorized.mp3",
+  "precise": "audio/2026-12-28/a2-w-precise.mp3",
+  "The scientist made a precise measurement.": "audio/2026-12-28/a2-ex-precise.mp3",
+  "safeguard": "audio/2026-12-28/a2-w-safeguard.mp3",
+  "A backup is a useful safeguard.": "audio/2026-12-28/a2-ex-safeguard.mp3",
+  "transparent": "audio/2026-12-28/a2-w-transparent.mp3",
+  "A transparent process builds public trust.": "audio/2026-12-28/a2-ex-transparent.mp3",
+  "In reality, service availability is only one part of information security.": "audio/2026-12-28/a2-ks1.mp3",
+  "Those reports confirm the company’s account, but do not independently establish the full extent or precise cause of the breach.": "audio/2026-12-28/a2-ks2.mp3",
+  "An incident can damage one of these properties without necessarily affecting the other two: a file might be read without being changed or deleted.": "audio/2026-12-28/a2-ks3.mp3",
+  "No single measure, however, can guarantee complete protection.": "audio/2026-12-28/a2-ks4.mp3",
+  "The broader lesson is that digital trust depends both on technical safeguards and on transparent communication about what is known, what remains uncertain and what is being done.": "audio/2026-12-28/a2-ks5.mp3",
+  "An election is not simply a competition between candidates. It also provides information about who participates, how political authority is transferred and which institutions are responsible for governing. Understanding election news therefore requires more than remembering the winner’s name or the percentage printed in a headline.": "audio/2026-12-28/a3-p1.mp3",
+  "In Serbia’s December 27 presidential election, chemistry professor Radomir Saicic, backed by a student-led movement, established a substantial lead. Reuters reported that election commission figures gave him 82.87 percent of votes after results from 56 percent of polling stations had been counted. A separate earlier tally reported by Serbia’s Tanjug news agency also showed a large lead. By the reporting cutoff for this edition, a certified final result had not been verified.": "audio/2026-12-28/a3-p2.mp3",
+  "The difference between preliminary and final figures matters. Preliminary results describe ballots or polling stations processed so far; the proportions can change as additional returns arrive. A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities. Readers should pay attention to what fraction has been counted and whether a figure comes from an electoral commission, a polling organization or a campaign.": "audio/2026-12-28/a3-p3.mp3",
+  "Turnout is another important statistic. Reuters reported that the opposition Serbian Progressive Party boycotted the vote and that participation was markedly lower than in the October parliamentary election, according to the monitoring organization Crta. A large share of votes cast is not necessarily a large share of all eligible citizens. The distinction does not erase an electoral lead, but it affects how one interprets the breadth of public participation and the political mandate claimed by a winner.": "audio/2026-12-28/a3-p4.mp3",
+  "The powers associated with the office also matter. In Serbia, executive authority is exercised primarily by the government and prime minister, while the president has a distinct constitutional role. Thus the election of a president does not automatically determine every government policy. Youth civic engagement can influence political outcomes, including through public debate and organizing, but institutions and legal procedures determine how electoral support becomes governing authority. Responsible civic analysis separates electoral evidence, institutional powers and expectations about future policy.": "audio/2026-12-28/a3-p5.mp3",
+  "preliminary": "audio/2026-12-28/a3-w-preliminary.mp3",
+  "The preliminary results suggest a pattern.": "audio/2026-12-28/a3-ex-preliminary.mp3",
+  "certification": "audio/2026-12-28/a3-w-certification.mp3",
+  "The building requires safety certification.": "audio/2026-12-28/a3-ex-certification.mp3",
+  "turnout": "audio/2026-12-28/a3-w-turnout.mp3",
+  "Voter turnout was unusually high.": "audio/2026-12-28/a3-ex-turnout.mp3",
+  "mandate": "audio/2026-12-28/a3-w-mandate.mp3",
+  "The council received a mandate to reform transport.": "audio/2026-12-28/a3-ex-mandate.mp3",
+  "civic engagement": "audio/2026-12-28/a3-w-civic-engagement.mp3",
+  "Civic engagement includes community volunteering.": "audio/2026-12-28/a3-ex-civic-engagement.mp3",
+  "participation": "audio/2026-12-28/a3-w-participation.mp3",
+  "Public participation improved the project.": "audio/2026-12-28/a3-ex-participation.mp3",
+  "constitutional": "audio/2026-12-28/a3-w-constitutional.mp3",
+  "The court examined the constitutional issue.": "audio/2026-12-28/a3-ex-constitutional.mp3",
+  "eligible": "audio/2026-12-28/a3-w-eligible.mp3",
+  "All residents over eighteen are eligible to vote.": "audio/2026-12-28/a3-ex-eligible.mp3",
+  "institutional": "audio/2026-12-28/a3-w-institutional.mp3",
+  "Institutional reform can take years.": "audio/2026-12-28/a3-ex-institutional.mp3",
+  "Understanding election news therefore requires more than remembering the winner’s name or the percentage printed in a headline.": "audio/2026-12-28/a3-ks1.mp3",
+  "By the reporting cutoff for this edition, a certified final result had not been verified.": "audio/2026-12-28/a3-ks2.mp3",
+  "A margin can become large enough for news organizations to report an apparent winner, but that judgment is different from formal certification by election authorities.": "audio/2026-12-28/a3-ks3.mp3",
+  "A large share of votes cast is not necessarily a large share of all eligible citizens.": "audio/2026-12-28/a3-ks4.mp3",
+  "Responsible civic analysis separates electoral evidence, institutional powers and expectations about future policy.": "audio/2026-12-28/a3-ks5.mp3"
+ }
+}
