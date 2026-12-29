@@ -1,0 +1,1970 @@
+{
+ "date": "2026-12-30",
+ "headline": "Sunshine, School Memories and a Birthday Gift",
+ "teaser": "How can sunlight light a home, and what happens when an old bag or a new shirt has a story?",
+ "articles": [
+  {
+   "id": "k20261230-1",
+   "title": "How Do Solar Panels Work?",
+   "topic": "Technology",
+   "genre": "Article",
+   "dek": "Discover how a little sunshine can help light your home.",
+   "sources": [
+    {
+     "name": "US Department of Energy: Solar photovoltaic cell basics",
+     "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics"
+    },
+    {
+     "name": "US Department of Energy: Solar photovoltaic system design basics",
+     "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics"
+    }
+   ],
+   "paras": [
+    "Have you ever seen dark squares on the roof of a house? They are often solar panels. A panel is a flat piece of equipment that catches light from the sun. People use these panels to make electricity. You may even have a small solar panel on your calculator.",
+    "Inside each panel are many small parts called solar cells. Most cells use a material called silicon. When light hits a cell, it gives energy to tiny things inside the material. They can then move and make an electric current. Wires carry this current away from the cells.",
+    "Have you ever wondered how that electricity reaches a lamp? The power from the panels is not quite ready for most home equipment. A special box changes it into a form that your home can use. Then the electricity can help run lights and other machines.",
+    "Perhaps you have never noticed how much the weather matters. On a bright day, more light usually reaches the panels. On a cloudy day, they can still make some electricity, but usually less. When it is dark, sunlight cannot reach the cells at all.",
+    "Some homes have a battery to save energy for later. The battery can give power back when people need it at night. Other homes get extra power from the usual electricity network. A solar panel does not work alone in every home.",
+    "Have you ever counted the panels in your street? Next time you walk past them, look from a safe place on the ground. Think about the journey from light to electricity. A simple square on a roof is doing a very interesting job."
+   ],
+   "words": [
+    {
+     "w": "solar",
+     "level": "Topic word",
+     "pos": "adj",
+     "ipa": "/ˈsoʊ.lər/",
+     "syl": [
+      "so",
+      "lar"
+     ],
+     "def": "using energy from the sun",
+     "ex": "The school has a solar light."
+    },
+    {
+     "w": "panel",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈpæn.əl/",
+     "syl": [
+      "pan",
+      "el"
+     ],
+     "def": "a flat piece of equipment",
+     "ex": "A small panel sits above the door."
+    },
+    {
+     "w": "electricity",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ɪ.lekˈtrɪ.sə.ti/",
+     "syl": [
+      "e",
+      "lec",
+      "tric",
+      "i",
+      "ty"
+     ],
+     "def": "energy that makes lights and machines work",
+     "ex": "The village needs electricity."
+    },
+    {
+     "w": "cell",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/sel/",
+     "syl": [
+      "cell"
+     ],
+     "def": "a small part of a solar panel",
+     "ex": "This cell catches light."
+    },
+    {
+     "w": "silicon",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈsɪl.ɪ.kən/",
+     "syl": [
+      "sil",
+      "i",
+      "con"
+     ],
+     "def": "a material used in many solar cells",
+     "ex": "The device uses silicon."
+    },
+    {
+     "w": "current",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkɜːr.ənt/",
+     "syl": [
+      "cur",
+      "rent"
+     ],
+     "def": "the flow of electricity",
+     "ex": "A wire carries current."
+    },
+    {
+     "w": "battery",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈbæt.ər.i/",
+     "syl": [
+      "bat",
+      "ter",
+      "y"
+     ],
+     "def": "something that stores energy",
+     "ex": "My clock needs a battery."
+    },
+    {
+     "w": "equipment",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "syl": [
+      "e",
+      "quip",
+      "ment"
+     ],
+     "def": "things needed for a job",
+     "ex": "We bought new sports equipment."
+    },
+    {
+     "w": "network",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈnet.wɜːrk/",
+     "syl": [
+      "net",
+      "work"
+     ],
+     "def": "a group of things joined together",
+     "ex": "Our town has a bus network."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "People use these panels to make electricity.",
+     "kind": "Main idea",
+     "note": "This tells us their job."
+    },
+    {
+     "para": 2,
+     "text": "Wires carry this current away from the cells.",
+     "kind": "Cause → effect",
+     "note": "The current leaves through wires."
+    },
+    {
+     "para": 4,
+     "text": "On a cloudy day, they can still make some electricity, but usually less.",
+     "kind": "Key details",
+     "note": "Clouds reduce the light."
+    },
+    {
+     "para": 5,
+     "text": "Some homes have a battery to save energy for later.",
+     "kind": "Key details",
+     "note": "Stored energy can be used at night."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What do wires do?",
+     "opts": [
+      "Take electric current away from the cells.",
+      "Keep sunlight away from the cells.",
+      "Make new silicon inside the cells."
+     ],
+     "a": 0,
+     "evidence": "Wires carry this current away from the cells.",
+     "why": "原文 carry this current away = take electric current away。",
+     "optWhy": [
+      "正确。原文 carry this current away = take electric current away。",
+      "原文说传输电流，而非挡住阳光。",
+      "原文没有说电线生产硅。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 Wires。"
+      },
+      {
+       "h": "换词",
+       "t": "carry away 表示 take away。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "What does “it” (changes it) mean?",
+     "opts": [
+      "A lamp.",
+      "The power from the panels.",
+      "The special box."
+     ],
+     "a": 1,
+     "evidence": "The power from the panels is not quite ready for most home equipment. A special box changes it into a form that your home can use.",
+     "why": "原文 it 指上句 The power from the panels。",
+     "optWhy": [
+      "lamp 是前面举例，不是被改变的对象。",
+      "正确。原文 it 指上句 The power from the panels。",
+      "box 是执行改变的主语。"
+     ],
+     "traps": [
+      "指代错误",
+      null,
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "读 it 前一句。"
+      },
+      {
+       "h": "代回验证",
+       "t": "box changes the power，意思通顺。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 4,
+     "q": "Solar panels make no electricity on cloudy days.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "On a cloudy day, they can still make some electricity, but usually less.",
+     "why": "原文 still make some 与 no electricity 相反。",
+     "optWhy": [
+      "错误。原文 some，不是 no。",
+      "正确。原文 still make some 与 no electricity 相反。",
+      "原文明确说 cloudy day。"
+     ],
+     "traps": [
+      "混淆 Wrong / Doesn't say",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "看 cloudy day 和 still。"
+      },
+      {
+       "h": "分清",
+       "t": "原文明确相反，选 Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 5,
+     "q": "What does “save” mean here?",
+     "opts": [
+      "Spend money.",
+      "Repair something.",
+      "Keep for later."
+     ],
+     "a": 2,
+     "evidence": "Some homes have a battery to save energy for later.",
+     "why": "原文 for later 表明 save 是 keep for later。",
+     "optWhy": [
+      "这里是 energy 而非钱。",
+      "原文没有说修理电池。",
+      "正确。原文 for later 表明 save 是 keep for later。"
+     ],
+     "traps": [
+      "望文生义",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "读语境",
+       "t": "看 save energy for later。"
+      },
+      {
+       "h": "换词",
+       "t": "keep energy for another time。"
+      }
+     ]
+    },
+    {
+     "type": "Writer's purpose",
+     "para": 6,
+     "q": "Why does the writer invite readers to look at roofs?",
+     "opts": [
+      "To notice how science is part of daily life.",
+      "To ask them to climb onto the roofs.",
+      "To sell them a new calculator."
+     ],
+     "a": 0,
+     "evidence": "Think about the journey from light to electricity.",
+     "why": "原文 Think about the journey 是让读者观察身边的科学。",
+     "optWhy": [
+      "正确。原文 Think about the journey 是让读者观察身边的科学。",
+      "原文要求 from a safe place on the ground。",
+      "原文没有推销 calculator。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "找目的",
+       "t": "注意 Think about。"
+      },
+      {
+       "h": "排除",
+       "t": "safe place on the ground 排除爬屋顶。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the whole article mainly about?",
+     "opts": [
+      "How to choose a new lamp.",
+      "How solar panels turn sunlight into useful power.",
+      "How to build a house in winter."
+     ],
+     "a": 1,
+     "evidence": "",
+     "why": "全文从 solar cells 到 home electricity 解释阳光如何变成可用电力。",
+     "optWhy": [
+      "lamp 只是用途例子。",
+      "正确。全文从 solar cells 到 home electricity 解释阳光如何变成可用电力。",
+      "文章不讲建房。"
+     ],
+     "traps": [
+      "以偏概全",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看标题",
+       "t": "How Do Solar Panels Work?"
+      },
+      {
+       "h": "概括",
+       "t": "从光到电，再到家庭使用。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect with ever / never",
+    "rule": "Use have or has + past participle for life experience. Ever means at any time before now. Never means not at any time before now.",
+    "table": [
+     [
+      "Question",
+      "Have you ever seen it?"
+     ],
+     [
+      "Negative",
+      "I have never seen it."
+     ],
+     [
+      "He / she",
+      "Has she ever tried?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Have you ever seen dark squares on the roof of a house?",
+      "mark": "Have you ever seen"
+     },
+     {
+      "para": 3,
+      "text": "Have you ever wondered how that electricity reaches a lamp?",
+      "mark": "Have you ever wondered"
+     },
+     {
+      "para": 4,
+      "text": "Perhaps you have never noticed how much the weather matters.",
+      "mark": "have never noticed"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Have you ever ___ a solar light?",
+      "opts": [
+       "seen",
+       "saw",
+       "see"
+      ],
+      "a": 0,
+      "why": "Use seen after have."
+     },
+     {
+      "type": "mc",
+      "q": "She ___ never used a solar calculator.",
+      "opts": [
+       "have",
+       "has",
+       "is"
+      ],
+      "a": 1,
+      "why": "Use has with she."
+     },
+     {
+      "type": "mc",
+      "q": "___ your brother ever visited a science museum?",
+      "opts": [
+       "Does",
+       "Is",
+       "Has"
+      ],
+      "a": 2,
+      "why": "Use Has plus the subject and visited."
+     },
+     {
+      "type": "fill",
+      "q": "I ___ a solar farm. (never / visit)",
+      "hint": "(never / visit)",
+      "a": "have never visited",
+      "why": "Use have never plus visited."
+     },
+     {
+      "type": "fill",
+      "q": "Have you ever ___ a robot?",
+      "hint": "(build)",
+      "a": "built",
+      "why": "Use the past participle built."
+     },
+     {
+      "type": "fill",
+      "q": "He ___ such a large battery.",
+      "hint": "(never / see)",
+      "a": "has never seen",
+      "why": "Use has never seen with he."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261230-1-k1",
+     "tag": "Purpose",
+     "fact": "Panels make electricity from sunlight.",
+     "q": "What do panels use?",
+     "opts": [
+      "Rain",
+      "Sunlight",
+      "Wind"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261230-1-k2",
+     "tag": "Inside",
+     "fact": "Solar cells make electric current.",
+     "q": "What carries current away?",
+     "opts": [
+      "Wires",
+      "Leaves",
+      "Glass"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261230-1-k3",
+     "tag": "Home",
+     "fact": "A special box changes the power for home use.",
+     "q": "Why is the box useful?",
+     "opts": [
+      "It makes light",
+      "It catches rain",
+      "It changes the power"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261230-1-k4",
+     "tag": "Weather",
+     "fact": "Cloudy days usually give less electricity.",
+     "q": "When is there less sunlight?",
+     "opts": [
+      "Cloudy days",
+      "Bright days",
+      "Both always equal"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261230-1-k5",
+     "tag": "Storage",
+     "fact": "A battery can save energy for later.",
+     "q": "What can save energy?",
+     "opts": [
+      "A roof",
+      "A battery",
+      "A window"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Solar panels",
+    "question": "How does sunshine help a home?",
+    "branches": [
+     {
+      "title": "Cells",
+      "paras": "1–2",
+      "blanks": [
+       "make electric current"
+      ],
+      "kps": [
+       "k20261230-1-k1",
+       "k20261230-1-k2"
+      ]
+     },
+     {
+      "title": "Home",
+      "paras": "3",
+      "blanks": [
+       "special box"
+      ],
+      "kps": [
+       "k20261230-1-k3"
+      ]
+     },
+     {
+      "title": "Weather",
+      "paras": "4",
+      "blanks": [
+       "less on cloudy days"
+      ],
+      "kps": [
+       "k20261230-1-k4"
+      ]
+     },
+     {
+      "title": "Storage",
+      "paras": "5",
+      "blanks": [
+       "battery"
+      ],
+      "kps": [
+       "k20261230-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "grow fruit",
+     "work without light"
+    ]
+   },
+   "summary": {
+    "intro": "Solar panels use sunlight.",
+    "model": "Solar cells make electricity from sunlight, and a box changes it for home use. Batteries can save energy because panels need light.",
+    "options": [
+     {
+      "t": "Cells make electricity from sunshine.",
+      "type": "main",
+      "ok": true,
+      "para": 2,
+      "evidence": "They can then move and make an electric current.",
+      "why": "This explains the process."
+     },
+     {
+      "t": "A special box changes power for home equipment.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "A special box changes it into a form that your home can use.",
+      "why": "This explains home use."
+     },
+     {
+      "t": "Weather matters, and a battery can save power.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "Some homes have a battery to save energy for later.",
+      "why": "This explains storage."
+     },
+     {
+      "t": "A calculator may have a solar panel.",
+      "type": "detail",
+      "ok": false,
+      "para": 1,
+      "evidence": "You may even have a small solar panel on your calculator.",
+      "why": "This is an example."
+     },
+     {
+      "t": "Each roof has exactly twelve panels.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No exact number is given."
+     },
+     {
+      "t": "Panels make the same power on dark and bright days.",
+      "type": "contra",
+      "ok": false,
+      "para": 4,
+      "evidence": "When it is dark, sunlight cannot reach the cells at all.",
+      "why": "Light is needed."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever seen solar panels? Where were they?",
+    "hint": "I have seen … / I have never seen …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a message to a friend about a solar panel.",
+    "steps": [
+     "Say where you saw one.",
+     "Explain what it does.",
+     "Ask your friend a question."
+    ],
+    "minWords": 30
+   },
+   "voice": "British English · female"
+  },
+  {
+   "id": "k20261230-2",
+   "title": "Our Class Exhibition",
+   "topic": "School & study",
+   "genre": "Email",
+   "dek": "Two classmates get ready to show their work.",
+   "sources": [],
+   "paras": [
+    "Hi Sofia, I have just spoken to Mr Lee about our class exhibition on Friday. He has booked the hall from nine until twelve. Each group will have one table for its work. We can use the wall behind it, too. Our group is making a show about old school objects.",
+    "I have already found three photos of our school from the 1980s. One shows children in a very small classroom with only a blackboard. Another shows the playground before the new gym opened. I have printed the photos, but I haven't written the labels yet. Can you help with those?",
+    "Please bring the old school bag that your grandmother gave you. We can put it beside a modern school bag. Visitors can compare them and see what has changed. I think we should ask visitors a question about each object. Thanks, Leo.",
+    "Hi Leo, I have just finished my history homework, so I can work on the labels now. I have already asked Grandma about her bag. She said she carried her lunch and two books in it every day. I will write that information on a small card.",
+    "I haven't packed the bag yet because Grandma wants to clean it first. I will bring it tomorrow. Have you made the poster yet? I can bring some coloured paper from home if you need it. We should make the letters large, so visitors can read them from a few steps away.",
+    "Let's meet in the library at lunchtime tomorrow. We can finish our poster there and check the labels together. I have already put a reminder on my phone. We don't want to leave everything until Friday morning! See you, Sofia."
+   ],
+   "words": [
+    {
+     "w": "exhibition",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˌek.sɪˈbɪʃ.ən/",
+     "syl": [
+      "ex",
+      "hi",
+      "bi",
+      "tion"
+     ],
+     "def": "a show of things for people to see",
+     "ex": "The museum has an exhibition."
+    },
+    {
+     "w": "hall",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/hɔːl/",
+     "syl": [
+      "hall"
+     ],
+     "def": "a large room in a building",
+     "ex": "We met in the school hall."
+    },
+    {
+     "w": "book",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/bʊk/",
+     "syl": [
+      "book"
+     ],
+     "def": "arrange to use something at a time",
+     "ex": "We need to book a room."
+    },
+    {
+     "w": "object",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈɑːb.dʒekt/",
+     "syl": [
+      "ob",
+      "ject"
+     ],
+     "def": "a thing you can see or touch",
+     "ex": "Draw an object on your desk."
+    },
+    {
+     "w": "blackboard",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈblæk.bɔːrd/",
+     "syl": [
+      "black",
+      "board"
+     ],
+     "def": "a dark board for writing with chalk",
+     "ex": "The teacher cleaned the blackboard."
+    },
+    {
+     "w": "label",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈleɪ.bəl/",
+     "syl": [
+      "la",
+      "bel"
+     ],
+     "def": "a small note that names something",
+     "ex": "Read the label on this box."
+    },
+    {
+     "w": "compare",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/kəmˈper/",
+     "syl": [
+      "com",
+      "pare"
+     ],
+     "def": "look at how two things are different",
+     "ex": "Compare the two pictures."
+    },
+    {
+     "w": "modern",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ˈmɑː.dərn/",
+     "syl": [
+      "mod",
+      "ern"
+     ],
+     "def": "new or from recent times",
+     "ex": "It is a modern library."
+    },
+    {
+     "w": "reminder",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/rɪˈmaɪn.dər/",
+     "syl": [
+      "re",
+      "mind",
+      "er"
+     ],
+     "def": "something that helps you remember",
+     "ex": "I set a reminder for lunch."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Each group will have one table for its work.",
+     "kind": "Key details",
+     "note": "There is one table per group."
+    },
+    {
+     "para": 2,
+     "text": "I have printed the photos, but I haven't written the labels yet.",
+     "kind": "Grammar to notice",
+     "note": "The photos are ready, but the labels are not."
+    },
+    {
+     "para": 3,
+     "text": "Visitors can compare them and see what has changed.",
+     "kind": "Main idea",
+     "note": "The show lets visitors see changes."
+    },
+    {
+     "para": 6,
+     "text": "We can finish our poster there and check the labels together.",
+     "kind": "Time order",
+     "note": "They plan to finish before Friday."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "How long can the group use the hall?",
+     "opts": [
+      "One hour.",
+      "Three hours.",
+      "All day."
+     ],
+     "a": 1,
+     "evidence": "He has booked the hall from nine until twelve.",
+     "why": "原文 from nine until twelve = three hours。",
+     "optWhy": [
+      "9点到12点不是一小时。",
+      "正确。原文 from nine until twelve = three hours。",
+      "原文到12点结束。"
+     ],
+     "traps": [
+      "数字偷换",
+      null,
+      "数字偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 from nine until twelve。"
+      },
+      {
+       "h": "计算",
+       "t": "12 − 9 = 3。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Which job has Leo not finished?",
+     "opts": [
+      "Finding old photos.",
+      "Printing the photos.",
+      "Writing the labels."
+     ],
+     "a": 2,
+     "evidence": "I have printed the photos, but I haven't written the labels yet.",
+     "why": "原文 haven’t written the labels yet 说明标签未完成。",
+     "optWhy": [
+      "原文 already found three photos。",
+      "原文 have printed the photos。",
+      "正确。原文 haven’t written the labels yet 说明标签未完成。"
+     ],
+     "traps": [
+      "与原文相反",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找转折",
+       "t": "but 后说明尚未完成。"
+      },
+      {
+       "h": "看时态",
+       "t": "haven’t … yet 表示还没做。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "What does “them” refer to?",
+     "opts": [
+      "The old and modern school bags.",
+      "The school photos.",
+      "The visitors."
+     ],
+     "a": 0,
+     "evidence": "We can put it beside a modern school bag. Visitors can compare them and see what has changed.",
+     "why": "原文先说旧包放在 modern school bag 旁，them 指两个包。",
+     "optWhy": [
+      "正确。原文先说旧包放在 modern school bag 旁，them 指两个包。",
+      "本段没有提到照片。",
+      "Visitors 是比较的人，不是比较的对象。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "读 them 前一句。"
+      },
+      {
+       "h": "代回验证",
+       "t": "compare the two bags。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Sofia has already packed the old school bag.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "I haven't packed the bag yet because Grandma wants to clean it first.",
+     "why": "原文 haven’t packed the bag yet 与 already packed 相反。",
+     "optWhy": [
+      "原文说未打包。",
+      "正确。原文 haven’t packed the bag yet 与 already packed 相反。",
+      "原文明确说明了。"
+     ],
+     "traps": [
+      "混淆 Wrong / Doesn't say",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 packed the bag。"
+      },
+      {
+       "h": "分清",
+       "t": "yet 表示尚未完成，选 Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 6,
+     "q": "What is a “reminder” here?",
+     "opts": [
+      "A coloured poster.",
+      "An old school object.",
+      "A message or alert to help her remember."
+     ],
+     "a": 2,
+     "evidence": "I have already put a reminder on my phone.",
+     "why": "原文 on my phone 和后文不要拖到周五，说明 reminder 是提醒。",
+     "optWhy": [
+      "poster 在前一句提到，是要完成的物品。",
+      "old object 是展品，不是在手机上的提醒。",
+      "正确。原文 on my phone 和后文不要拖到周五，说明 reminder 是提醒。"
+     ],
+     "traps": [
+      "细节偷换",
+      "偷换概念",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看语境",
+       "t": "reminder on my phone。"
+      },
+      {
+       "h": "联系目的",
+       "t": "帮助记住时间。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "Why are Leo and Sofia writing these emails?",
+     "opts": [
+      "To organise their group exhibition.",
+      "To change the date of a history test.",
+      "To buy new school bags."
+     ],
+     "a": 0,
+     "evidence": "",
+     "why": "两封邮件围绕 exhibition 的照片、展品、标签和海报准备。",
+     "optWhy": [
+      "正确。两封邮件围绕 exhibition 的照片、展品、标签和海报准备。",
+      "没有更改考试日期。",
+      "书包是展品，并非要购买。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "偷换概念"
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "Leo 提到 class exhibition。"
+      },
+      {
+       "h": "结合结尾",
+       "t": "两人约时间完成展品准备。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect: just, already, yet",
+    "rule": "Use just for something that happened a short time ago. Already means something is done before now. Use yet in questions and negatives for something you expect to happen.",
+    "table": [
+     [
+      "just",
+      "I have just arrived."
+     ],
+     [
+      "already",
+      "We have already eaten."
+     ],
+     [
+      "yet",
+      "Have you eaten yet?"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "I have just spoken to Mr Lee about our class exhibition on Friday.",
+      "mark": "have just spoken"
+     },
+     {
+      "para": 2,
+      "text": "I have already found three photos of our school from the 1980s.",
+      "mark": "have already found"
+     },
+     {
+      "para": 5,
+      "text": "I haven't packed the bag yet because Grandma wants to clean it first.",
+      "mark": "haven't packed the bag yet"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Have you finished the poster ___?",
+      "opts": [
+       "just",
+       "yet",
+       "ever never"
+      ],
+      "a": 1,
+      "why": "Use yet at the end of questions."
+     },
+     {
+      "type": "mc",
+      "q": "The bell rang a moment ago. Class has ___ started.",
+      "opts": [
+       "yet",
+       "never",
+       "just"
+      ],
+      "a": 2,
+      "why": "Just means a short time ago."
+     },
+     {
+      "type": "mc",
+      "q": "I do not need to send it again. I have ___ sent it.",
+      "opts": [
+       "already",
+       "yet",
+       "tomorrow"
+      ],
+      "a": 0,
+      "why": "Already means the task is done."
+     },
+     {
+      "type": "fill",
+      "q": "We ___ the cards yet.",
+      "hint": "(not / make)",
+      "a": "haven't made",
+      "why": "Use haven't made with yet."
+     },
+     {
+      "type": "fill",
+      "q": "She has just ___ the door.",
+      "hint": "(open)",
+      "a": "opened",
+      "why": "Use the past participle opened."
+     },
+     {
+      "type": "fill",
+      "q": "Has he ___ the teacher yet?",
+      "hint": "(ask)",
+      "a": "asked",
+      "why": "Use asked after has."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261230-2-k1",
+     "tag": "Time",
+     "fact": "The hall is booked for Friday morning.",
+     "q": "When is the exhibition?",
+     "opts": [
+      "Friday morning",
+      "Monday evening",
+      "Tuesday night"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261230-2-k2",
+     "tag": "Photos",
+     "fact": "Leo found photos but needs labels.",
+     "q": "What is missing?",
+     "opts": [
+      "The photos",
+      "The labels",
+      "The hall"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261230-2-k3",
+     "tag": "Objects",
+     "fact": "Sofia will bring an old school bag.",
+     "q": "Whose bag was it?",
+     "opts": [
+      "Her teacher’s",
+      "Her brother’s",
+      "Her grandmother’s"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261230-2-k4",
+     "tag": "Plan",
+     "fact": "They will meet in the library at lunch.",
+     "q": "Where will they meet?",
+     "opts": [
+      "Library",
+      "Gym",
+      "Playground"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Class exhibition",
+    "question": "How will the group prepare?",
+    "branches": [
+     {
+      "title": "Time",
+      "paras": "1",
+      "blanks": [
+       "Friday morning"
+      ],
+      "kps": [
+       "k20261230-2-k1"
+      ]
+     },
+     {
+      "title": "Photos",
+      "paras": "2",
+      "blanks": [
+       "write labels"
+      ],
+      "kps": [
+       "k20261230-2-k2"
+      ]
+     },
+     {
+      "title": "Objects",
+      "paras": "3–5",
+      "blanks": [
+       "old school bag"
+      ],
+      "kps": [
+       "k20261230-2-k3"
+      ]
+     },
+     {
+      "title": "Finish",
+      "paras": "6",
+      "blanks": [
+       "meet at lunch"
+      ],
+      "kps": [
+       "k20261230-2-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "new school shoes",
+     "meet on Sunday"
+    ]
+   },
+   "summary": {
+    "intro": "Leo and Sofia are making a school exhibition.",
+    "model": "Leo has found photos, and Sofia will bring an old bag. They will meet at lunch because they still need to finish the poster.",
+    "options": [
+     {
+      "t": "Their show is about old school objects.",
+      "type": "main",
+      "ok": true,
+      "para": 1,
+      "evidence": "Our group is making a show about old school objects.",
+      "why": "This explains the topic."
+     },
+     {
+      "t": "Photos and a bag will help visitors see changes.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "Visitors can compare them and see what has changed.",
+      "why": "This explains the exhibits."
+     },
+     {
+      "t": "They will finish the poster and labels together.",
+      "type": "main",
+      "ok": true,
+      "para": 6,
+      "evidence": "We can finish our poster there and check the labels together.",
+      "why": "This explains the plan."
+     },
+     {
+      "t": "Grandma carried two books in her bag.",
+      "type": "detail",
+      "ok": false,
+      "para": 4,
+      "evidence": "She said she carried her lunch and two books in it every day.",
+      "why": "A small detail about one object."
+     },
+     {
+      "t": "The class will sell tickets for the show.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No tickets are mentioned."
+     },
+     {
+      "t": "They plan to start everything on Friday morning.",
+      "type": "contra",
+      "ok": false,
+      "para": 6,
+      "evidence": "We don't want to leave everything until Friday morning!",
+      "why": "They plan to finish earlier."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What old object would you bring to a school exhibition?",
+    "hint": "I would bring … / It belonged to …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write an email to a partner about a class project.",
+    "steps": [
+     "Say what you have already done.",
+     "Say what you have not finished yet.",
+     "Suggest a time to meet."
+    ],
+    "minWords": 30
+   },
+   "voice": "British English · male"
+  },
+  {
+   "id": "k20261230-3",
+   "title": "The Wrong Size",
+   "topic": "Shopping",
+   "genre": "Story",
+   "dek": "A birthday surprise sends a teenager back to the shop.",
+   "sources": [],
+   "paras": [
+    "Maya wanted a birthday present for her brother, Daniel. Last Saturday, she went to a small sports shop near the station. She found a blue shirt with a picture of a mountain on it. Daniel liked hiking, so she bought the shirt and kept the receipt.",
+    "On Tuesday, Daniel opened his present at breakfast. He smiled when he saw the picture, but the shirt was too small. Maya felt disappointed. Daniel said, 'Don't worry. I have had this problem before. Shops often let you change a present for a different size.'",
+    "Maya put the shirt and the receipt in a paper bag. After school, she returned to the shop. The shop assistant checked the receipt and looked for a larger shirt. There were several green ones, but he couldn't find another blue one. Maya didn't know what to choose.",
+    "The assistant said, 'We have sold all the large blue shirts today, but there is one in our other shop.' He called the other shop. They agreed to keep it for Maya until Thursday. Maya thanked him and asked how to get there by bus.",
+    "On Wednesday, Maya took the bus to the other shop. She showed her receipt again, and the assistant gave her the larger blue shirt. It cost the same amount, so she did not pay any more money. She put the new shirt carefully in her bag.",
+    "That evening Daniel tried it on. This time it fitted perfectly. Maya laughed. 'I have learned something useful this week,' she said. 'Always keep the receipt when you buy someone clothes!' Daniel promised to wear his new shirt on their next walk in the hills."
+   ],
+   "words": [
+    {
+     "w": "present",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈprez.ənt/",
+     "syl": [
+      "pres",
+      "ent"
+     ],
+     "def": "something you give to someone",
+     "ex": "I made a present for Dad."
+    },
+    {
+     "w": "hiking",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈhaɪ.kɪŋ/",
+     "syl": [
+      "hik",
+      "ing"
+     ],
+     "def": "walking a long way for fun",
+     "ex": "We enjoy hiking in spring."
+    },
+    {
+     "w": "receipt",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/rɪˈsiːt/",
+     "syl": [
+      "re",
+      "ceipt"
+     ],
+     "def": "a paper showing you paid for something",
+     "ex": "Keep your receipt in your bag."
+    },
+    {
+     "w": "disappointed",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ˌdɪs.əˈpɔɪn.tɪd/",
+     "syl": [
+      "dis",
+      "ap",
+      "point",
+      "ed"
+     ],
+     "def": "sad because something did not go well",
+     "ex": "She felt disappointed after the match."
+    },
+    {
+     "w": "size",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/saɪz/",
+     "syl": [
+      "size"
+     ],
+     "def": "how big or small something is",
+     "ex": "What size do you need?"
+    },
+    {
+     "w": "assistant",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/əˈsɪs.tənt/",
+     "syl": [
+      "as",
+      "sis",
+      "tant"
+     ],
+     "def": "a person who helps customers",
+     "ex": "Ask the assistant for a red pen."
+    },
+    {
+     "w": "several",
+     "level": "A2 word",
+     "pos": "det",
+     "ipa": "/ˈsev.ər.əl/",
+     "syl": [
+      "sev",
+      "er",
+      "al"
+     ],
+     "def": "more than two but not many",
+     "ex": "I found several books."
+    },
+    {
+     "w": "amount",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/əˈmaʊnt/",
+     "syl": [
+      "a",
+      "mount"
+     ],
+     "def": "how much of something there is",
+     "ex": "Write the amount on the form."
+    },
+    {
+     "w": "carefully",
+     "level": "A2 word",
+     "pos": "adv",
+     "ipa": "/ˈker.fə.li/",
+     "syl": [
+      "care",
+      "ful",
+      "ly"
+     ],
+     "def": "with care to avoid a mistake",
+     "ex": "Please carry the glass carefully."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Daniel liked hiking, so she bought the shirt and kept the receipt.",
+     "kind": "Cause → effect",
+     "note": "The picture suits Daniel’s hobby."
+    },
+    {
+     "para": 2,
+     "text": "He smiled when he saw the picture, but the shirt was too small.",
+     "kind": "Key details",
+     "note": "The present has a problem."
+    },
+    {
+     "para": 4,
+     "text": "They agreed to keep it for Maya until Thursday.",
+     "kind": "Time order",
+     "note": "The second shop saves the shirt."
+    },
+    {
+     "para": 6,
+     "text": "This time it fitted perfectly.",
+     "kind": "Key details",
+     "note": "The problem is solved."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "Why did Maya choose the blue shirt?",
+     "opts": [
+      "Daniel needed it for school.",
+      "It was the cheapest shirt.",
+      "Its picture matched a hobby Daniel liked."
+     ],
+     "a": 2,
+     "evidence": "Daniel liked hiking, so she bought the shirt and kept the receipt.",
+     "why": "原文 Daniel liked hiking 解释山图案符合他的爱好。",
+     "optWhy": [
+      "没有说是校服。",
+      "没有提最低价。",
+      "正确。原文 Daniel liked hiking 解释山图案符合他的爱好。"
+     ],
+     "traps": [
+      "无中生有",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "读 so 前面。"
+      },
+      {
+       "h": "找原因",
+       "t": "hiking 与 mountain 图案有关。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 2,
+     "q": "How did Maya feel when Daniel tried the shirt?",
+     "opts": [
+      "Sad about the size.",
+      "Angry with her brother.",
+      "Excited about going hiking."
+     ],
+     "a": 0,
+     "evidence": "Maya felt disappointed.",
+     "why": "原文 disappointed 表示她对尺码不合适感到失望。",
+     "optWhy": [
+      "正确。原文 disappointed 表示她对尺码不合适感到失望。",
+      "没有说对 Daniel 生气。",
+      "hiking 是 Daniel 的爱好，不是这里的感受。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "看 Maya felt。"
+      },
+      {
+       "h": "换词",
+       "t": "disappointed 表示失望。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "What does “ones” mean in “several green ones”?",
+     "opts": [
+      "Receipts.",
+      "Paper bags.",
+      "Shirts."
+     ],
+     "a": 2,
+     "evidence": "There were several green ones, but he couldn't find another blue one.",
+     "why": "原文前句 looked for a larger shirt，所以 ones 指 shirts。",
+     "optWhy": [
+      "收据不是要更换的商品。",
+      "paper bag 用来装衣服。",
+      "正确。原文前句 looked for a larger shirt，所以 ones 指 shirts。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前句 a larger shirt。"
+      },
+      {
+       "h": "代回验证",
+       "t": "several green shirts。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "The larger shirt cost the same as the smaller shirt.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "evidence": "It cost the same amount, so she did not pay any more money.",
+     "why": "原文 the same amount = the same price。",
+     "optWhy": [
+      "正确。原文 the same amount = the same price。",
+      "原文明说同价。",
+      "原文提供了价格关系。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "找信息",
+       "t": "the same amount。"
+      },
+      {
+       "h": "判断",
+       "t": "与题目一致，选 Right。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "What did the first shop assistant do to help?",
+     "opts": [
+      "He gave Maya a green shirt.",
+      "He called the other shop.",
+      "He drove Maya to the other shop."
+     ],
+     "a": 1,
+     "evidence": "He called the other shop.",
+     "why": "原文 called the other shop 与选项完全一致。",
+     "optWhy": [
+      "Maya 没有选择绿色。",
+      "正确。原文 called the other shop 与选项完全一致。",
+      "原文 Maya 问如何坐公交，非店员开车。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 assistant 的行动。"
+      },
+      {
+       "h": "核对",
+       "t": "called the other shop。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the main lesson of this story?",
+     "opts": [
+      "Never buy gifts for family.",
+      "Always choose a green shirt.",
+      "Keep the receipt in case a gift needs changing."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "Daniel 的礼物尺码不合适，Maya 用 receipt 成功换货。",
+     "optWhy": [
+      "她最终送出了合适的礼物。",
+      "她最终选择蓝色。",
+      "正确。Daniel 的礼物尺码不合适，Maya 用 receipt 成功换货。"
+     ],
+     "traps": [
+      "与原文相反",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "回顾问题",
+       "t": "shirt was too small。"
+      },
+      {
+       "h": "看结尾",
+       "t": "Always keep the receipt 说明启示。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Present perfect vs past simple",
+    "rule": "Use past simple when you say when a finished action happened. Use present perfect for an experience or result connected to now. Do not use present perfect with a finished time like last Saturday.",
+    "table": [
+     [
+      "Finished time",
+      "I bought it last week."
+     ],
+     [
+      "Experience",
+      "I have had this problem before."
+     ],
+     [
+      "Result now",
+      "We have sold all the shirts today."
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Last Saturday, she went to a small sports shop near the station.",
+      "mark": "Last Saturday, she went"
+     },
+     {
+      "para": 2,
+      "text": "I have had this problem before.",
+      "mark": "have had"
+     },
+     {
+      "para": 4,
+      "text": "We have sold all the large blue shirts today, but there is one in our other shop.",
+      "mark": "have sold"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "I ___ a jacket yesterday.",
+      "opts": [
+       "have bought",
+       "bought",
+       "buy"
+      ],
+      "a": 1,
+      "why": "Yesterday is a finished time."
+     },
+     {
+      "type": "mc",
+      "q": "She ___ three shops today and is still shopping.",
+      "opts": [
+       "visited last year",
+       "visits yesterday",
+       "has visited"
+      ],
+      "a": 2,
+      "why": "The time today is still continuing."
+     },
+     {
+      "type": "mc",
+      "q": "We ___ the receipt last night.",
+      "opts": [
+       "lost",
+       "have lost yesterday",
+       "lose"
+      ],
+      "a": 0,
+      "why": "Use past simple with last night."
+     },
+     {
+      "type": "fill",
+      "q": "I ___ my bag last Sunday.",
+      "hint": "(buy)",
+      "a": "bought",
+      "why": "Last Sunday is a finished time."
+     },
+     {
+      "type": "fill",
+      "q": "He has never ___ this shop before.",
+      "hint": "(visit)",
+      "a": "visited",
+      "why": "Use the past participle visited."
+     },
+     {
+      "type": "fill",
+      "q": "Mina ___ the shirt an hour ago.",
+      "hint": "(try on)",
+      "a": "tried on",
+      "why": "An hour ago is a finished time."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20261230-3-k1",
+     "tag": "Gift",
+     "fact": "Maya chose a blue shirt for Daniel.",
+     "q": "What was on it?",
+     "opts": [
+      "A mountain",
+      "A car",
+      "A lion"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20261230-3-k2",
+     "tag": "Problem",
+     "fact": "The shirt was too small.",
+     "q": "What did Daniel need?",
+     "opts": [
+      "A smaller shirt",
+      "A larger shirt",
+      "A red bag"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20261230-3-k3",
+     "tag": "Help",
+     "fact": "The first shop called another shop.",
+     "q": "What did the other shop agree to do?",
+     "opts": [
+      "Send money",
+      "Close the shop",
+      "Keep the blue shirt"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20261230-3-k4",
+     "tag": "Result",
+     "fact": "Maya changed the shirt at the same price.",
+     "q": "Did she pay more?",
+     "opts": [
+      "No",
+      "Yes",
+      "Twice as much"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "The wrong size",
+    "question": "How does Maya solve the problem?",
+    "branches": [
+     {
+      "title": "Gift",
+      "paras": "1",
+      "blanks": [
+       "blue shirt"
+      ],
+      "kps": [
+       "k20261230-3-k1"
+      ]
+     },
+     {
+      "title": "Problem",
+      "paras": "2",
+      "blanks": [
+       "too small"
+      ],
+      "kps": [
+       "k20261230-3-k2"
+      ]
+     },
+     {
+      "title": "Help",
+      "paras": "3–4",
+      "blanks": [
+       "another shop"
+      ],
+      "kps": [
+       "k20261230-3-k3"
+      ]
+     },
+     {
+      "title": "Result",
+      "paras": "5–6",
+      "blanks": [
+       "same price"
+      ],
+      "kps": [
+       "k20261230-3-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "lost the receipt",
+     "paid double"
+    ]
+   },
+   "summary": {
+    "intro": "Maya buys Daniel a birthday shirt.",
+    "model": "Daniel’s shirt is too small, so Maya returns it with the receipt. Another shop has the right size, and she changes it.",
+    "options": [
+     {
+      "t": "The birthday shirt does not fit.",
+      "type": "main",
+      "ok": true,
+      "para": 2,
+      "evidence": "He smiled when he saw the picture, but the shirt was too small.",
+      "why": "This is the main problem."
+     },
+     {
+      "t": "Maya returns to the shop and gets help.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "The shop assistant checked the receipt and looked for a larger shirt.",
+      "why": "This is the main action."
+     },
+     {
+      "t": "She changes it for a larger blue shirt.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "She showed her receipt again, and the assistant gave her the larger blue shirt.",
+      "why": "This is the solution."
+     },
+     {
+      "t": "The first shop is near the station.",
+      "type": "detail",
+      "ok": false,
+      "para": 1,
+      "evidence": "Last Saturday, she went to a small sports shop near the station.",
+      "why": "A small location detail."
+     },
+     {
+      "t": "Maya also buys Daniel a hat.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No hat is mentioned."
+     },
+     {
+      "t": "The larger shirt costs Maya extra money.",
+      "type": "contra",
+      "ok": false,
+      "para": 5,
+      "evidence": "It cost the same amount, so she did not pay any more money.",
+      "why": "It costs the same."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever had to change something you bought? What happened?",
+    "hint": "I bought … / I have never …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a short story about changing a present.",
+    "steps": [
+     "Say what you bought.",
+     "Explain the problem.",
+     "Describe how you solved it."
+    ],
+    "minWords": 35
+   },
+   "voice": "American English · female"
+  }
+ ],
+ "audio": {
+  "Have you ever seen dark squares on the roof of a house? They are often solar panels. A panel is a flat piece of equipment that catches light from the sun. People use these panels to make electricity. You may even have a small solar panel on your calculator.": "audio/2026-12-30/a1-p1.mp3",
+  "Inside each panel are many small parts called solar cells. Most cells use a material called silicon. When light hits a cell, it gives energy to tiny things inside the material. They can then move and make an electric current. Wires carry this current away from the cells.": "audio/2026-12-30/a1-p2.mp3",
+  "Have you ever wondered how that electricity reaches a lamp? The power from the panels is not quite ready for most home equipment. A special box changes it into a form that your home can use. Then the electricity can help run lights and other machines.": "audio/2026-12-30/a1-p3.mp3",
+  "Perhaps you have never noticed how much the weather matters. On a bright day, more light usually reaches the panels. On a cloudy day, they can still make some electricity, but usually less. When it is dark, sunlight cannot reach the cells at all.": "audio/2026-12-30/a1-p4.mp3",
+  "Some homes have a battery to save energy for later. The battery can give power back when people need it at night. Other homes get extra power from the usual electricity network. A solar panel does not work alone in every home.": "audio/2026-12-30/a1-p5.mp3",
+  "Have you ever counted the panels in your street? Next time you walk past them, look from a safe place on the ground. Think about the journey from light to electricity. A simple square on a roof is doing a very interesting job.": "audio/2026-12-30/a1-p6.mp3",
+  "solar": "audio/2026-12-30/a1-w-solar.mp3",
+  "The school has a solar light.": "audio/2026-12-30/a1-ex-solar.mp3",
+  "panel": "audio/2026-12-30/a1-w-panel.mp3",
+  "A small panel sits above the door.": "audio/2026-12-30/a1-ex-panel.mp3",
+  "electricity": "audio/2026-12-30/a1-w-electricity.mp3",
+  "The village needs electricity.": "audio/2026-12-30/a1-ex-electricity.mp3",
+  "cell": "audio/2026-12-30/a1-w-cell.mp3",
+  "This cell catches light.": "audio/2026-12-30/a1-ex-cell.mp3",
+  "silicon": "audio/2026-12-30/a1-w-silicon.mp3",
+  "The device uses silicon.": "audio/2026-12-30/a1-ex-silicon.mp3",
+  "current": "audio/2026-12-30/a1-w-current.mp3",
+  "A wire carries current.": "audio/2026-12-30/a1-ex-current.mp3",
+  "battery": "audio/2026-12-30/a1-w-battery.mp3",
+  "My clock needs a battery.": "audio/2026-12-30/a1-ex-battery.mp3",
+  "equipment": "audio/2026-12-30/a1-w-equipment.mp3",
+  "We bought new sports equipment.": "audio/2026-12-30/a1-ex-equipment.mp3",
+  "network": "audio/2026-12-30/a1-w-network.mp3",
+  "Our town has a bus network.": "audio/2026-12-30/a1-ex-network.mp3",
+  "People use these panels to make electricity.": "audio/2026-12-30/a1-ks1.mp3",
+  "Wires carry this current away from the cells.": "audio/2026-12-30/a1-ks2.mp3",
+  "On a cloudy day, they can still make some electricity, but usually less.": "audio/2026-12-30/a1-ks3.mp3",
+  "Some homes have a battery to save energy for later.": "audio/2026-12-30/a1-ks4.mp3",
+  "Have you ever seen dark squares on the roof of a house?": "audio/2026-12-30/a1-g1.mp3",
+  "Have you ever wondered how that electricity reaches a lamp?": "audio/2026-12-30/a1-g2.mp3",
+  "Perhaps you have never noticed how much the weather matters.": "audio/2026-12-30/a1-g3.mp3",
+  "Hi Sofia, I have just spoken to Mr Lee about our class exhibition on Friday. He has booked the hall from nine until twelve. Each group will have one table for its work. We can use the wall behind it, too. Our group is making a show about old school objects.": "audio/2026-12-30/a2-p1.mp3",
+  "I have already found three photos of our school from the 1980s. One shows children in a very small classroom with only a blackboard. Another shows the playground before the new gym opened. I have printed the photos, but I haven't written the labels yet. Can you help with those?": "audio/2026-12-30/a2-p2.mp3",
+  "Please bring the old school bag that your grandmother gave you. We can put it beside a modern school bag. Visitors can compare them and see what has changed. I think we should ask visitors a question about each object. Thanks, Leo.": "audio/2026-12-30/a2-p3.mp3",
+  "Hi Leo, I have just finished my history homework, so I can work on the labels now. I have already asked Grandma about her bag. She said she carried her lunch and two books in it every day. I will write that information on a small card.": "audio/2026-12-30/a2-p4.mp3",
+  "I haven't packed the bag yet because Grandma wants to clean it first. I will bring it tomorrow. Have you made the poster yet? I can bring some coloured paper from home if you need it. We should make the letters large, so visitors can read them from a few steps away.": "audio/2026-12-30/a2-p5.mp3",
+  "Let's meet in the library at lunchtime tomorrow. We can finish our poster there and check the labels together. I have already put a reminder on my phone. We don't want to leave everything until Friday morning! See you, Sofia.": "audio/2026-12-30/a2-p6.mp3",
+  "exhibition": "audio/2026-12-30/a2-w-exhibition.mp3",
+  "The museum has an exhibition.": "audio/2026-12-30/a2-ex-exhibition.mp3",
+  "hall": "audio/2026-12-30/a2-w-hall.mp3",
+  "We met in the school hall.": "audio/2026-12-30/a2-ex-hall.mp3",
+  "book": "audio/2026-12-30/a2-w-book.mp3",
+  "We need to book a room.": "audio/2026-12-30/a2-ex-book.mp3",
+  "object": "audio/2026-12-30/a2-w-object.mp3",
+  "Draw an object on your desk.": "audio/2026-12-30/a2-ex-object.mp3",
+  "blackboard": "audio/2026-12-30/a2-w-blackboard.mp3",
+  "The teacher cleaned the blackboard.": "audio/2026-12-30/a2-ex-blackboard.mp3",
+  "label": "audio/2026-12-30/a2-w-label.mp3",
+  "Read the label on this box.": "audio/2026-12-30/a2-ex-label.mp3",
+  "compare": "audio/2026-12-30/a2-w-compare.mp3",
+  "Compare the two pictures.": "audio/2026-12-30/a2-ex-compare.mp3",
+  "modern": "audio/2026-12-30/a2-w-modern.mp3",
+  "It is a modern library.": "audio/2026-12-30/a2-ex-modern.mp3",
+  "reminder": "audio/2026-12-30/a2-w-reminder.mp3",
+  "I set a reminder for lunch.": "audio/2026-12-30/a2-ex-reminder.mp3",
+  "Each group will have one table for its work.": "audio/2026-12-30/a2-ks1.mp3",
+  "I have printed the photos, but I haven't written the labels yet.": "audio/2026-12-30/a2-ks2.mp3",
+  "Visitors can compare them and see what has changed.": "audio/2026-12-30/a2-ks3.mp3",
+  "We can finish our poster there and check the labels together.": "audio/2026-12-30/a2-ks4.mp3",
+  "I have just spoken to Mr Lee about our class exhibition on Friday.": "audio/2026-12-30/a2-g1.mp3",
+  "I have already found three photos of our school from the 1980s.": "audio/2026-12-30/a2-g2.mp3",
+  "I haven't packed the bag yet because Grandma wants to clean it first.": "audio/2026-12-30/a2-g3.mp3",
+  "Maya wanted a birthday present for her brother, Daniel. Last Saturday, she went to a small sports shop near the station. She found a blue shirt with a picture of a mountain on it. Daniel liked hiking, so she bought the shirt and kept the receipt.": "audio/2026-12-30/a3-p1.mp3",
+  "On Tuesday, Daniel opened his present at breakfast. He smiled when he saw the picture, but the shirt was too small. Maya felt disappointed. Daniel said, 'Don't worry. I have had this problem before. Shops often let you change a present for a different size.'": "audio/2026-12-30/a3-p2.mp3",
+  "Maya put the shirt and the receipt in a paper bag. After school, she returned to the shop. The shop assistant checked the receipt and looked for a larger shirt. There were several green ones, but he couldn't find another blue one. Maya didn't know what to choose.": "audio/2026-12-30/a3-p3.mp3",
+  "The assistant said, 'We have sold all the large blue shirts today, but there is one in our other shop.' He called the other shop. They agreed to keep it for Maya until Thursday. Maya thanked him and asked how to get there by bus.": "audio/2026-12-30/a3-p4.mp3",
+  "On Wednesday, Maya took the bus to the other shop. She showed her receipt again, and the assistant gave her the larger blue shirt. It cost the same amount, so she did not pay any more money. She put the new shirt carefully in her bag.": "audio/2026-12-30/a3-p5.mp3",
+  "That evening Daniel tried it on. This time it fitted perfectly. Maya laughed. 'I have learned something useful this week,' she said. 'Always keep the receipt when you buy someone clothes!' Daniel promised to wear his new shirt on their next walk in the hills.": "audio/2026-12-30/a3-p6.mp3",
+  "present": "audio/2026-12-30/a3-w-present.mp3",
+  "I made a present for Dad.": "audio/2026-12-30/a3-ex-present.mp3",
+  "hiking": "audio/2026-12-30/a3-w-hiking.mp3",
+  "We enjoy hiking in spring.": "audio/2026-12-30/a3-ex-hiking.mp3",
+  "receipt": "audio/2026-12-30/a3-w-receipt.mp3",
+  "Keep your receipt in your bag.": "audio/2026-12-30/a3-ex-receipt.mp3",
+  "disappointed": "audio/2026-12-30/a3-w-disappointed.mp3",
+  "She felt disappointed after the match.": "audio/2026-12-30/a3-ex-disappointed.mp3",
+  "size": "audio/2026-12-30/a3-w-size.mp3",
+  "What size do you need?": "audio/2026-12-30/a3-ex-size.mp3",
+  "assistant": "audio/2026-12-30/a3-w-assistant.mp3",
+  "Ask the assistant for a red pen.": "audio/2026-12-30/a3-ex-assistant.mp3",
+  "several": "audio/2026-12-30/a3-w-several.mp3",
+  "I found several books.": "audio/2026-12-30/a3-ex-several.mp3",
+  "amount": "audio/2026-12-30/a3-w-amount.mp3",
+  "Write the amount on the form.": "audio/2026-12-30/a3-ex-amount.mp3",
+  "carefully": "audio/2026-12-30/a3-w-carefully.mp3",
+  "Please carry the glass carefully.": "audio/2026-12-30/a3-ex-carefully.mp3",
+  "Daniel liked hiking, so she bought the shirt and kept the receipt.": "audio/2026-12-30/a3-ks1.mp3",
+  "He smiled when he saw the picture, but the shirt was too small.": "audio/2026-12-30/a3-ks2.mp3",
+  "They agreed to keep it for Maya until Thursday.": "audio/2026-12-30/a3-ks3.mp3",
+  "This time it fitted perfectly.": "audio/2026-12-30/a3-ks4.mp3",
+  "Last Saturday, she went to a small sports shop near the station.": "audio/2026-12-30/a3-g1.mp3",
+  "I have had this problem before.": "audio/2026-12-30/a3-g2.mp3",
+  "We have sold all the large blue shirts today, but there is one in our other shop.": "audio/2026-12-30/a3-g3.mp3"
+ }
+}
