@@ -1,0 +1,2522 @@
+{
+ "date": "2026-12-29",
+ "headline": "Trade, a Cretaceous Flower and Greenland's Ancient Ice",
+ "teaser": "How does AI demand affect trade, what can a tiny fossil reveal, and why does the duration of warming matter?",
+ "articles": [
+  {
+   "id": "n20261229-1",
+   "topic": "Economy",
+   "title": "Why America Is Buying More Goods from Abroad",
+   "dek": "A simple guide to the trade deficit and the growing demand for AI equipment.",
+   "paras": [
+    "Imagine that your school runs a small shop. During one week, it buys notebooks from another school for 100 dollars and sells handmade cards to other schools for 60 dollars. It has bought 40 dollars more in goods than it has sold. Countries keep similar records when they trade with one another, although the amounts are much larger.",
+    "Goods bought from other countries are called imports, while goods sold to other countries are exports. When the value of imports is greater than the value of exports, the difference is called a goods trade deficit. The word deficit describes a gap between two amounts. It does not mean that a country has lost all that money or that every business is doing badly.",
+    "On December 28, the U.S. Census Bureau released its preliminary statistics for November 2026. American businesses and consumers imported goods worth 373.6 billion dollars and exported goods worth 210.9 billion dollars. The difference, 162.7 billion dollars, was a record monthly goods trade deficit, according to Reuters. It was 8.7 percent larger than in October. The preliminary government figures may be revised later.",
+    "What does artificial intelligence have to do with this? AI systems require powerful computers and other equipment. Companies building data centers need machinery, electronic components and materials, and some of these products are supplied by businesses overseas. Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased. Other types of imports also rose, while the value of exports fell.",
+    "A trade deficit alone cannot tell us whether international trade is helpful or harmful. For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future. To understand the wider economic picture, we need to ask what a country buys, what it sells and how those goods are used. We also need to remember that this particular report measures goods, not services such as online subscriptions or tourism."
+   ],
+   "sources": [
+    {
+     "name": "U.S. Census Bureau, Dec. 28, 2026",
+     "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+    },
+    {
+     "name": "Reuters, Dec. 28, 2026",
+     "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+    }
+   ],
+   "words": [
+    {
+     "w": "import",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɪm.pɔːrt/",
+     "syl": [
+      "im",
+      "port"
+     ],
+     "def": "a good bought from another country",
+     "ex": "A computer may be an import.",
+     "forms": [
+      {
+       "w": "importer",
+       "pos": "noun",
+       "ex": "The importer buys goods abroad."
+      },
+      {
+       "w": "importation",
+       "pos": "noun",
+       "ex": "Importation of machinery can support a factory."
+      }
+     ]
+    },
+    {
+     "w": "export",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈek.spɔːrt/",
+     "syl": [
+      "ex",
+      "port"
+     ],
+     "def": "a good sold to another country",
+     "ex": "Coffee is an important export for some countries.",
+     "forms": [
+      {
+       "w": "exporter",
+       "pos": "noun",
+       "ex": "The exporter sells fruit overseas."
+      }
+     ]
+    },
+    {
+     "w": "deficit",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈdef.ɪ.sɪt/",
+     "syl": [
+      "def",
+      "i",
+      "cit"
+     ],
+     "def": "a gap when one amount is less than another",
+     "ex": "The shop recorded a trade deficit.",
+     "forms": []
+    },
+    {
+     "w": "preliminary",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/prɪ.ˈlɪm.ə.ner.i/",
+     "syl": [
+      "pre",
+      "lim",
+      "i",
+      "nar",
+      "y"
+     ],
+     "def": "initial and subject to later revision",
+     "ex": "The preliminary results may change.",
+     "forms": []
+    },
+    {
+     "w": "consumer",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/kən.ˈsuː.mər/",
+     "syl": [
+      "con",
+      "sum",
+      "er"
+     ],
+     "def": "a person who buys or uses goods and services",
+     "ex": "A consumer compares different prices.",
+     "forms": [
+      {
+       "w": "consume",
+       "pos": "verb",
+       "ex": "Factories consume energy."
+      },
+      {
+       "w": "consumption",
+       "pos": "noun",
+       "ex": "Household consumption increased."
+      }
+     ]
+    },
+    {
+     "w": "revise",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/rɪ.ˈvaɪz/",
+     "syl": [
+      "re",
+      "vise"
+     ],
+     "def": "to change or correct something after reviewing it",
+     "ex": "The agency may revise its figures.",
+     "forms": [
+      {
+       "w": "revision",
+       "pos": "noun",
+       "ex": "A revision changed the original estimate."
+      },
+      {
+       "w": "revised",
+       "pos": "adjective",
+       "ex": "The revised figures appeared in January."
+      }
+     ]
+    },
+    {
+     "w": "component",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/kəm.ˈpoʊ.nənt/",
+     "syl": [
+      "com",
+      "po",
+      "nent"
+     ],
+     "def": "one part of a larger system",
+     "ex": "The battery is a component of the device.",
+     "forms": []
+    },
+    {
+     "w": "investment",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ɪn.ˈvest.mənt/",
+     "syl": [
+      "in",
+      "vest",
+      "ment"
+     ],
+     "def": "resources spent now to obtain future benefits",
+     "ex": "The new laboratory requires investment.",
+     "forms": [
+      {
+       "w": "invest",
+       "pos": "verb",
+       "ex": "Companies invest in new equipment."
+      },
+      {
+       "w": "investor",
+       "pos": "noun",
+       "ex": "An investor expects a future return."
+      }
+     ]
+    },
+    {
+     "w": "economic",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌiː.kə.ˈnɑː.mɪk/",
+     "syl": [
+      "e",
+      "co",
+      "nom",
+      "ic"
+     ],
+     "def": "related to the production and use of money and goods",
+     "ex": "Trade can support economic growth.",
+     "forms": [
+      {
+       "w": "economy",
+       "pos": "noun",
+       "ex": "The local economy depends on farming."
+      },
+      {
+       "w": "economically",
+       "pos": "adverb",
+       "ex": "The project is economically important."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Countries keep similar records when they trade with one another, although the amounts are much larger.",
+     "kind": "Topic sentence",
+     "note": "The school shop provides a small-scale analogy for international trade."
+    },
+    {
+     "para": 2,
+     "text": "When the value of imports is greater than the value of exports, the difference is called a goods trade deficit.",
+     "kind": "Main idea",
+     "note": "The trade deficit is defined by the difference between imports and exports."
+    },
+    {
+     "para": 3,
+     "text": "The difference, 162.7 billion dollars, was a record monthly goods trade deficit, according to Reuters.",
+     "kind": "Key details",
+     "note": "The number describes a monthly goods balance, not all economic activity."
+    },
+    {
+     "para": 4,
+     "text": "Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased.",
+     "kind": "Cause → effect",
+     "note": "AI equipment demand helps explain increased imports."
+    },
+    {
+     "para": 5,
+     "text": "A trade deficit alone cannot tell us whether international trade is helpful or harmful.",
+     "kind": "Critical thinking",
+     "note": "The author warns against reducing economic performance to a single statistic."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which statement best summarizes the passage?",
+     "opts": [
+      "A trade deficit measures a gap between imports and exports, and demand for AI equipment helped widen the recent U.S. goods deficit.",
+      "AI development caused the United States to stop exporting manufactured goods.",
+      "A country’s economic success can be measured entirely by its monthly goods exports.",
+      "Trade deficits occur only when businesses buy equipment that they cannot immediately use."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 0,
+     "evidence": "",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "When the value of imports is greater than the value of exports, the difference is called a goods trade deficit.",
+       "hl": "goods trade deficit"
+      },
+      {
+       "para": 4,
+       "text": "Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased.",
+       "hl": "AI investment"
+      },
+      {
+       "para": 5,
+       "text": "A trade deficit alone cannot tell us whether international trade is helpful or harmful.",
+       "hl": "cannot tell us"
+      }
+     ],
+     "why": "The passage defines the statistic, explains recent demand for equipment, and cautions against overinterpreting it.",
+     "optWhy": [
+      "Correct. Combines the definition and an important cause of the recent widening.",
+      "Extreme: paragraph 4 says exports fell, not that manufactured exports stopped.",
+      "Overgeneralization: paragraph 5 warns one statistic is insufficient.",
+      "Not mentioned: a deficit depends on values, not when equipment is used."
+     ],
+     "steps": [
+      {
+       "t": "Identify scope",
+       "x": "Review the definition in paragraph 2."
+      },
+      {
+       "t": "Find the news angle",
+       "x": "Paragraph 4 links AI purchases with imports."
+      },
+      {
+       "t": "Test breadth",
+       "x": "Choose the option covering both rather than an absolute claim."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author begin with the example of a school shop?",
+     "opts": [
+      "To suggest that school shops play a significant role in international trade",
+      "To illustrate a numerical relationship that also applies to international goods trade",
+      "To show that exporting goods is always more profitable than importing them",
+      "To explain why small businesses should avoid buying goods from outside their communities"
+     ],
+     "type": "Author's purpose",
+     "para": 1,
+     "a": 1,
+     "evidence": "Countries keep similar records when they trade with one another, although the amounts are much larger.",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "It has bought 40 dollars more in goods than it has sold.",
+       "hl": "40 dollars more"
+      },
+      {
+       "para": 1,
+       "text": "Countries keep similar records when they trade with one another, although the amounts are much larger.",
+       "hl": "similar records"
+      }
+     ],
+     "why": "The analogy makes an abstract import-export gap easier to understand.",
+     "optWhy": [
+      "Irrelevant: the shop is hypothetical and illustrates national trade.",
+      "Correct. The shop buys more than it sells, mirroring the numerical relationship between imports and exports.",
+      "Reversed purpose: the example does not compare profitability.",
+      "Not stated: the author does not advise businesses to avoid outside suppliers."
+     ],
+     "steps": [
+      {
+       "t": "Read the example",
+       "x": "Compare 100 dollars spent with 60 earned."
+      },
+      {
+       "t": "Link the analogy",
+       "x": "The next sentence connects the school shop to countries."
+      },
+      {
+       "t": "Eliminate judgments",
+       "x": "No profitability or policy conclusion follows."
+      }
+     ]
+    },
+    {
+     "q": "Which combination contributed to the wider November goods trade deficit?",
+     "opts": [
+      "Both imports and exports fell by approximately the same amount.",
+      "Exports increased more rapidly than imports.",
+      "Imports rose while exports fell.",
+      "Imports remained unchanged while exports increased."
+     ],
+     "type": "Detail",
+     "para": 4,
+     "a": 2,
+     "evidence": "Other types of imports also rose, while the value of exports fell.",
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased.",
+       "hl": "imports increased"
+      },
+      {
+       "para": 4,
+       "text": "Other types of imports also rose, while the value of exports fell.",
+       "hl": "exports fell"
+      }
+     ],
+     "why": "The two movements increase the difference between imports and exports.",
+     "optWhy": [
+      "Contradicts both the increase in imports and the fall in exports.",
+      "Reverses the export trend.",
+      "Correct. Imports rose and exports fell, as the final paragraph 4 sentence states.",
+      "Contradicts both trends."
+     ],
+     "steps": [
+      {
+       "t": "Locate evidence",
+       "x": "Find the paragraph that describes import demand."
+      },
+      {
+       "t": "Track directions",
+       "x": "Imports rose; exports fell."
+      },
+      {
+       "t": "Check both variables",
+       "x": "Only the paired movement is correct."
+      }
+     ]
+    },
+    {
+     "q": "The word “preliminary” in paragraph 3 is closest in meaning to:",
+     "opts": [
+      "permanent",
+      "unrelated",
+      "unexpected",
+      "initial"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 3,
+     "evidence": "The preliminary government figures may be revised later.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The preliminary government figures may be revised later.",
+       "hl": "may be revised later"
+      }
+     ],
+     "why": "Preliminary describes figures released before possible later revision.",
+     "optWhy": [
+      "Opposite: permanent figures would not be revised.",
+      "Unrelated does not describe the stage of the statistics.",
+      "Unexpected refers to surprise rather than timing.",
+      "Correct. Initial is consistent with the figures being subject to later revision."
+     ],
+     "steps": [
+      {
+       "t": "Find the context",
+       "x": "Read the final sentence of paragraph 3."
+      },
+      {
+       "t": "Use the clue",
+       "x": "May be revised later means not final."
+      },
+      {
+       "t": "Substitute",
+       "x": "Initial government figures preserves the meaning."
+      }
+     ]
+    },
+    {
+     "q": "What does the passage imply about equipment purchased for AI development?",
+     "opts": [
+      "All of it must be produced in the country where data centers are built.",
+      "Spending on imported equipment can increase the trade deficit while potentially supporting future production.",
+      "It is classified as an export whenever it is used to provide an online service.",
+      "The value of all AI equipment is included in the figure for U.S. exports."
+     ],
+     "type": "Inference",
+     "para": 5,
+     "a": 1,
+     "evidence": "For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future.",
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased.",
+       "hl": "AI investment"
+      },
+      {
+       "para": 5,
+       "text": "For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future.",
+       "hl": "produce more useful products in the future"
+      }
+     ],
+     "why": "The imports widen the deficit now but imported machines may create future benefits.",
+     "optWhy": [
+      "Too absolute: paragraph 4 states some equipment comes from overseas.",
+      "Correct. Matches the short-term cost and possible long-term production benefit.",
+      "Misclassification: goods and services are distinguished in paragraph 5.",
+      "Reversed: overseas purchases are imports, not exports."
+     ],
+     "steps": [
+      {
+       "t": "Combine paragraphs",
+       "x": "Link AI equipment purchases in paragraph 4 to the machine example."
+      },
+      {
+       "t": "Notice the contrast",
+       "x": "But signals a possible future benefit."
+      },
+      {
+       "t": "Avoid certainty",
+       "x": "May does not guarantee output."
+      }
+     ]
+    },
+    {
+     "q": "Which option best restates the second sentence of paragraph 5?",
+     "opts": [
+      "An imported machine may involve a cost now but provide productive benefits later.",
+      "Machine purchases are helpful only if they reduce a country’s imports immediately.",
+      "Businesses that buy expensive machines will inevitably produce more goods.",
+      "The costs of imported machines are excluded from goods trade statistics."
+     ],
+     "type": "Sentence simplification",
+     "para": 5,
+     "a": 0,
+     "evidence": "For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future.",
+     "ctx": [
+      {
+       "para": 5,
+       "text": "For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future.",
+       "hl": "may help a company produce more useful products"
+      }
+     ],
+     "why": "The best restatement keeps both present cost and potential future advantage.",
+     "optWhy": [
+      "Correct. Preserves the present cost and possible later productive benefit.",
+      "Changes the condition to immediately reducing imports, not stated.",
+      "Too certain: may does not mean inevitably.",
+      "Contradiction: imported machinery counts as goods."
+     ],
+     "steps": [
+      {
+       "t": "Split the sentence",
+       "x": "Separate cost and future benefits."
+      },
+      {
+       "t": "Preserve modality",
+       "x": "May expresses possibility, not certainty."
+      },
+      {
+       "t": "Match the contrast",
+       "x": "Choose the restatement that retains both ideas."
+      }
+     ],
+     "highlight": "For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261229-1-k1",
+     "tag": "Trade balance",
+     "fact": "A goods deficit means imports exceed exports.",
+     "q": "What produces a goods trade deficit?",
+     "opts": [
+      "Imports exceed exports",
+      "Exports exceed imports",
+      "Imports equal exports"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261229-1-k2",
+     "tag": "November",
+     "fact": "The preliminary November deficit was $162.7 billion.",
+     "q": "What was the November figure?",
+     "opts": [
+      "$210.9 billion",
+      "$162.7 billion",
+      "$373.6 billion"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261229-1-k3",
+     "tag": "AI demand",
+     "fact": "Imports increased partly because of AI equipment purchases.",
+     "q": "What helped increase imports?",
+     "opts": [
+      "Lower AI spending",
+      "Fewer data centers",
+      "AI equipment demand"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261229-1-k4",
+     "tag": "Limits",
+     "fact": "A goods deficit alone does not show whether trade is beneficial.",
+     "q": "Why can a deficit be misleading?",
+     "opts": [
+      "Imported machines can support future output",
+      "All trade creates losses",
+      "Services always count as goods"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Goods trade deficit",
+    "question": "How does the trade gap work?",
+    "branches": [
+     {
+      "title": "Definition",
+      "paras": "1–2",
+      "blanks": [
+       "imports exceed exports"
+      ],
+      "kps": [
+       "n20261229-1-k1"
+      ]
+     },
+     {
+      "title": "Latest figures",
+      "paras": "3",
+      "blanks": [
+       "162.7 billion dollars",
+       "preliminary statistics"
+      ],
+      "kps": [
+       "n20261229-1-k2"
+      ]
+     },
+     {
+      "title": "AI demand",
+      "paras": "4",
+      "blanks": [
+       "overseas equipment purchases"
+      ],
+      "kps": [
+       "n20261229-1-k3"
+      ]
+     },
+     {
+      "title": "Interpretation",
+      "paras": "5",
+      "blanks": [
+       "possible future benefits",
+       "goods not services"
+      ],
+      "kps": [
+       "n20261229-1-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "all imports are losses",
+     "exports increased"
+    ]
+   },
+   "summary": {
+    "intro": "The passage introduces the trade deficit and recent U.S. goods trade.",
+    "model": "A goods trade deficit is the difference when imports exceed exports, and AI equipment demand helped widen the U.S. deficit. However, the figure alone cannot show whether trade is beneficial, since imported equipment may support future production.",
+    "options": [
+     {
+      "t": "The deficit measures how much more a country imports than exports.",
+      "type": "main",
+      "ok": true,
+      "para": 2,
+      "evidence": "the difference is called a goods trade deficit",
+      "why": "This is the central definition."
+     },
+     {
+      "t": "AI investment helped increase goods imports as exports fell.",
+      "type": "main",
+      "ok": true,
+      "para": 4,
+      "evidence": "Other types of imports also rose, while the value of exports fell.",
+      "why": "This explains the recent change."
+     },
+     {
+      "t": "The deficit alone cannot determine whether trade helps a country.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "A trade deficit alone cannot tell us whether international trade is helpful or harmful.",
+      "why": "The text emphasizes interpretation."
+     },
+     {
+      "t": "The example school shop spent 100 dollars on notebooks.",
+      "type": "detail",
+      "ok": false,
+      "para": 1,
+      "evidence": "for 100 dollars",
+      "why": "A supporting illustration, not a main claim."
+     },
+     {
+      "t": "The largest share of imports came from Germany.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No country-by-country breakdown appears."
+     },
+     {
+      "t": "The report includes online subscriptions and tourism as goods.",
+      "type": "contra",
+      "ok": false,
+      "para": 5,
+      "evidence": "measures goods, not services such as online subscriptions or tourism",
+      "why": "The report excludes services."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Should a country worry whenever imports exceed exports? Explain with an example.",
+    "hint": "A deficit tells us … / However, imported goods can …",
+    "sec": 45
+   },
+   "write": {
+    "p": "Explain the trade deficit to a younger student and discuss why it is not always harmful.",
+    "steps": [
+     "Define imports and exports.",
+     "Use a numerical example.",
+     "Explain AI equipment demand.",
+     "Distinguish the statistic from economic well-being."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_fenrir"
+  },
+  {
+   "id": "n20261229-2",
+   "topic": "Science",
+   "title": "A Flower Hidden in Sandstone for 100 Million Years",
+   "dek": "Non-destructive imaging reveals an ancient floral structure and new clues to plant evolution.",
+   "paras": [
+    "The fossil record is necessarily incomplete: most organisms decompose before their remains can be preserved, and even preserved structures may remain inaccessible inside solid rock. Modern imaging techniques, however, are transforming museum collections into sources of evidence that earlier scientists could not have examined. A tiny Cretaceous flower demonstrates the potential of revisiting specimens with new instruments.",
+    "In a paper dated November 2, 2026, in the American Journal of Botany, researchers described Tomlinsoniella pedicellata, a fossil flower approximately 100 million years old from the Dakota Formation in Kansas. Royal Botanic Gardens, Kew, announced the research on November 23; ScienceDaily covered it on December 25. The Smithsonian specimen had been collected more than 130 years earlier, and the flower was encountered unexpectedly while another fossil was being investigated.",
+    "The specimen is remarkable because it preserves a cavity rather than original plant tissue. After sediment surrounded the flower and hardened, the organic material decomposed, leaving an impression of its external form. Micro-computed tomography, or micro-CT, uses X-rays to produce a sequence of virtual cross sections. By digitally reconstructing the cavity, researchers can examine the three-dimensional shape without physically cutting the sandstone. The fossil measures about 1.5 millimeters in height.",
+    "Its floral morphology is particularly informative. The structure displays three sepals, three petals, six stamens and three separate carpels. This arrangement resembles the characteristic organization of many monocots, the plant group that includes grasses, orchids and palms. Separate carpels, which normally contain ovules, are comparatively uncommon among living monocots. The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.",
+    "The distinction between resemblance and evolutionary identity is essential. A shared anatomical pattern may indicate common ancestry, but similar structures may also emerge independently, and fossils rarely preserve all the characteristics used in modern classification. The specimen establishes that a recognizable monocot floral plan existed by the middle of the Cretaceous. It does not, by itself, identify the exact ancestor of modern palms or the date when flowering plants first appeared. Its significance lies in constraining evolutionary hypotheses through tangible anatomical evidence."
+   ],
+   "sources": [
+    {
+     "name": "American Journal of Botany, Nov. 2, 2026",
+     "url": "https://doi.org/10.1002/ajb2.70286"
+    },
+    {
+     "name": "Royal Botanic Gardens, Kew, Nov. 23, 2026",
+     "url": "https://www.kew.org/about-us/press-media/fossil-flower-Tomlinsoniella-pedicellata"
+    }
+   ],
+   "words": [
+    {
+     "w": "decompose",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌdiː.kəm.ˈpoʊz/",
+     "syl": [
+      "de",
+      "com",
+      "pose"
+     ],
+     "def": "to break down into simpler substances",
+     "ex": "Leaves decompose in moist soil.",
+     "forms": [
+      {
+       "w": "decomposition",
+       "pos": "noun",
+       "ex": "Decomposition releases nutrients."
+      }
+     ]
+    },
+    {
+     "w": "preserve",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/prɪ.ˈzɜːrv/",
+     "syl": [
+      "pre",
+      "serve"
+     ],
+     "def": "to keep something from being damaged or lost",
+     "ex": "Museums preserve fragile objects.",
+     "forms": [
+      {
+       "w": "preservation",
+       "pos": "noun",
+       "ex": "Preservation requires careful storage."
+      },
+      {
+       "w": "preserved",
+       "pos": "adjective",
+       "ex": "The preserved leaf was remarkably clear."
+      }
+     ]
+    },
+    {
+     "w": "inaccessible",
+     "level": "Academic",
+     "pos": "adjective",
+     "ipa": "/ˌɪn.ək.ˈses.ə.bəl/",
+     "syl": [
+      "in",
+      "ac",
+      "ces",
+      "si",
+      "ble"
+     ],
+     "def": "not possible to reach or examine",
+     "ex": "The chamber remained inaccessible for years.",
+     "forms": [
+      {
+       "w": "accessible",
+       "pos": "adjective",
+       "ex": "The records are now accessible online."
+      },
+      {
+       "w": "accessibility",
+       "pos": "noun",
+       "ex": "Accessibility has improved."
+      }
+     ]
+    },
+    {
+     "w": "specimen",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈspes.ə.mən/",
+     "syl": [
+      "spec",
+      "i",
+      "men"
+     ],
+     "def": "an individual sample studied by scientists",
+     "ex": "The specimen was sent to the laboratory.",
+     "forms": []
+    },
+    {
+     "w": "cavity",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈkæv.ə.ti/",
+     "syl": [
+      "cav",
+      "i",
+      "ty"
+     ],
+     "def": "a hollow space inside a solid material",
+     "ex": "Air filled the small cavity.",
+     "forms": []
+    },
+    {
+     "w": "reconstruct",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˌriː.kən.ˈstrʌkt/",
+     "syl": [
+      "re",
+      "con",
+      "struct"
+     ],
+     "def": "to create a representation from available evidence",
+     "ex": "Researchers reconstruct ancient buildings from their remains.",
+     "forms": [
+      {
+       "w": "reconstruction",
+       "pos": "noun",
+       "ex": "The digital reconstruction revealed a hidden shape."
+      },
+      {
+       "w": "reconstructed",
+       "pos": "adjective",
+       "ex": "The reconstructed image showed the pattern."
+      }
+     ]
+    },
+    {
+     "w": "morphology",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/mɔːr.ˈfɑː.lə.dʒi/",
+     "syl": [
+      "mor",
+      "phol",
+      "o",
+      "gy"
+     ],
+     "def": "the shape and structure of an organism",
+     "ex": "Biologists compare leaf morphology across species.",
+     "forms": [
+      {
+       "w": "morphological",
+       "pos": "adjective",
+       "ex": "The morphological evidence supported the hypothesis."
+      }
+     ]
+    },
+    {
+     "w": "monocot",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈmɑː.nə.kɑːt/",
+     "syl": [
+      "mon",
+      "o",
+      "cot"
+     ],
+     "def": "a flowering plant with one embryonic seed leaf",
+     "ex": "An orchid is a monocot.",
+     "forms": []
+    },
+    {
+     "w": "affinity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ə.ˈfɪn.ə.ti/",
+     "syl": [
+      "af",
+      "fin",
+      "i",
+      "ty"
+     ],
+     "def": "a relationship or similarity between things",
+     "ex": "The fossils show an affinity with modern species.",
+     "forms": []
+    },
+    {
+     "w": "lineage",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈlɪn.i.ɪdʒ/",
+     "syl": [
+      "lin",
+      "e",
+      "age"
+     ],
+     "def": "a group of organisms linked by descent",
+     "ex": "The lineage survived several environmental changes.",
+     "forms": []
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Modern imaging techniques, however, are transforming museum collections into sources of evidence that earlier scientists could not have examined.",
+     "kind": "Topic sentence",
+     "note": "Imaging can reveal evidence in long-held museum collections."
+    },
+    {
+     "para": 2,
+     "text": "The Smithsonian specimen had been collected more than 130 years earlier, and the flower was encountered unexpectedly while another fossil was being investigated.",
+     "kind": "Key details",
+     "note": "The flower was discovered by chance in a much older specimen."
+    },
+    {
+     "para": 3,
+     "text": "By digitally reconstructing the cavity, researchers can examine the three-dimensional shape without physically cutting the sandstone.",
+     "kind": "Cause → effect",
+     "note": "The cavity can be digitally reconstructed without destroying the rock."
+    },
+    {
+     "para": 4,
+     "text": "The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.",
+     "kind": "Hedging",
+     "note": "The proposed palm relationship is a hypothesis, not a certainty."
+    },
+    {
+     "para": 5,
+     "text": "A shared anatomical pattern may indicate common ancestry, but similar structures may also emerge independently, and fossils rarely preserve all the characteristics used in modern classification.",
+     "kind": "Critical thinking",
+     "note": "Similar forms may arise by different evolutionary routes."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which statement best captures the main idea?",
+     "opts": [
+      "The earliest flowering plants can be identified solely from their geological location.",
+      "Museum specimens are generally less informative than newly collected fossils.",
+      "An ancient flower revealed by advanced imaging provides evidence of early monocot anatomy while leaving its exact evolutionary relationships uncertain.",
+      "The fossil demonstrates that modern fan palms existed in their present form during the Cretaceous."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 2,
+     "evidence": "",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "A tiny Cretaceous flower demonstrates the potential of revisiting specimens with new instruments.",
+       "hl": "revisiting specimens"
+      },
+      {
+       "para": 4,
+       "text": "The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.",
+       "hl": "plausible alternative"
+      },
+      {
+       "para": 5,
+       "text": "It does not, by itself, identify the exact ancestor of modern palms or the date when flowering plants first appeared.",
+       "hl": "does not"
+      }
+     ],
+     "why": "The discovery reveals early monocot anatomy, but the specific ancestral relationship remains uncertain.",
+     "optWhy": [
+      "Too narrow and unsupported: geological location alone cannot identify early flowering plants.",
+      "Opposite: the old museum specimen yielded new evidence.",
+      "Correct. Combines the imaging discovery, early floral structure and limits of classification.",
+      "Overclaim: a plausible affinity does not establish modern palms."
+     ],
+     "steps": [
+      {
+       "t": "Identify discovery",
+       "x": "Paragraphs 1–3 introduce the fossil and imaging."
+      },
+      {
+       "t": "Locate interpretation",
+       "x": "Paragraphs 4–5 explain the monocot evidence."
+      },
+      {
+       "t": "Keep uncertainty",
+       "x": "A correct summary preserves the alternative explanation."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author mention the incompleteness of the fossil record in paragraph 1?",
+     "opts": [
+      "To argue that evolutionary relationships cannot be studied using fossils",
+      "To suggest that previously collected fossils are usually damaged beyond repair",
+      "To establish that flowers are less likely to become fossils than all other organisms",
+      "To explain why recovering otherwise inaccessible evidence can be scientifically valuable"
+     ],
+     "type": "Author's purpose",
+     "para": 1,
+     "a": 3,
+     "evidence": "Modern imaging techniques, however, are transforming museum collections into sources of evidence that earlier scientists could not have examined.",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "The fossil record is necessarily incomplete: most organisms decompose before their remains can be preserved, and even preserved structures may remain inaccessible inside solid rock.",
+       "hl": "necessarily incomplete"
+      },
+      {
+       "para": 1,
+       "text": "Modern imaging techniques, however, are transforming museum collections into sources of evidence that earlier scientists could not have examined.",
+       "hl": "earlier scientists could not have examined"
+      }
+     ],
+     "why": "The author uses the limitations of preservation to explain why hidden evidence matters.",
+     "optWhy": [
+      "Too extreme: the rest of the passage shows that fossils illuminate evolution.",
+      "Not stated: inaccessible does not mean damaged beyond repair.",
+      "Unfounded comparison with every other organism.",
+      "Correct. The opening creates a contrast between incomplete evidence and new imaging opportunities."
+     ],
+     "steps": [
+      {
+       "t": "Read the opening",
+       "x": "Identify the limitation on fossil preservation."
+      },
+      {
+       "t": "Follow the transition",
+       "x": "However introduces imaging as a response."
+      },
+      {
+       "t": "Explain the function",
+       "x": "The example demonstrates access to new evidence."
+      }
+     ]
+    },
+    {
+     "q": "Which statement about the sequence of events is supported by paragraph 2?",
+     "opts": [
+      "The fossil was collected in December 2026 and scanned before November.",
+      "The rock was collected long before modern imaging revealed the flower, and the research was published before the December coverage.",
+      "The December news report preceded both the journal paper and Kew’s announcement.",
+      "The flower was the original objective of the researchers’ investigation of the specimen."
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 1,
+     "evidence": "The Smithsonian specimen had been collected more than 130 years earlier, and the flower was encountered unexpectedly while another fossil was being investigated.",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Royal Botanic Gardens, Kew, announced the research on November 23; ScienceDaily covered it on December 25.",
+       "hl": "November 23"
+      },
+      {
+       "para": 2,
+       "text": "The Smithsonian specimen had been collected more than 130 years earlier, and the flower was encountered unexpectedly while another fossil was being investigated.",
+       "hl": "more than 130 years earlier"
+      }
+     ],
+     "why": "The specimen predates the discovery by generations, and the paper preceded December reporting.",
+     "optWhy": [
+      "Wrong chronology: the specimen was collected more than 130 years earlier.",
+      "Correct. Matches the decades-old collection and later publication followed by news coverage.",
+      "Reversed: the paper was dated November 2 and Kew announced November 23.",
+      "Wrong objective: another fossil was under investigation."
+     ],
+     "steps": [
+      {
+       "t": "Build timeline",
+       "x": "Identify collection, journal publication, and news report dates."
+      },
+      {
+       "t": "Read the last sentence",
+       "x": "Another fossil was the initial objective."
+      },
+      {
+       "t": "Compare sequence",
+       "x": "Select the order consistent with all events."
+      }
+     ]
+    },
+    {
+     "q": "According to paragraph 3, why was the cavity useful for studying the ancient flower?",
+     "opts": [
+      "It retained the shape of external structures even though the original tissue had decayed.",
+      "It preserved living plant cells that could be used to grow new flowers.",
+      "It enabled scientists to date the flower directly from its genetic material.",
+      "It contained minerals that uniquely identified the flower as a modern palm."
+     ],
+     "type": "Detail",
+     "para": 3,
+     "a": 0,
+     "evidence": "After sediment surrounded the flower and hardened, the organic material decomposed, leaving an impression of its external form.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The specimen is remarkable because it preserves a cavity rather than original plant tissue.",
+       "hl": "cavity rather than original plant tissue"
+      },
+      {
+       "para": 3,
+       "text": "After sediment surrounded the flower and hardened, the organic material decomposed, leaving an impression of its external form.",
+       "hl": "impression of its external form"
+      }
+     ],
+     "why": "The cavity is a physical impression left after the tissue decayed.",
+     "optWhy": [
+      "Correct. Retained shape corresponds to impression of external form.",
+      "Contradiction: the original plant tissue was not preserved.",
+      "Unsupported: no genetic dating is described.",
+      "Overclaim: the affinity to fan palms is uncertain."
+     ],
+     "steps": [
+      {
+       "t": "Identify material",
+       "x": "The fossil preserves a cavity, not tissue."
+      },
+      {
+       "t": "Trace formation",
+       "x": "Sediment hardened and the organic material decomposed."
+      },
+      {
+       "t": "Connect to utility",
+       "x": "The cavity records the exterior shape."
+      }
+     ]
+    },
+    {
+     "q": "The word “affinity” in paragraph 4 is closest in meaning to:",
+     "opts": [
+      "difference in preservation",
+      "geographical proximity",
+      "relationship or similarity",
+      "dependence on environmental conditions"
+     ],
+     "type": "Vocabulary",
+     "para": 4,
+     "a": 2,
+     "evidence": "The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.",
+     "ctx": [
+      {
+       "para": 4,
+       "text": "This arrangement resembles the characteristic organization of many monocots, the plant group that includes grasses, orchids and palms.",
+       "hl": "resembles"
+      },
+      {
+       "para": 4,
+       "text": "The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.",
+       "hl": "affinity with fan palms"
+      }
+     ],
+     "why": "Affinity refers to a possible anatomical or evolutionary relationship.",
+     "optWhy": [
+      "Preservation is discussed separately in paragraph 3.",
+      "Geographical closeness is not the issue.",
+      "Correct. Resemblance of traits suggests a relationship or similarity.",
+      "Environmental dependence is not mentioned."
+     ],
+     "steps": [
+      {
+       "t": "Locate term",
+       "x": "Read the final sentence in paragraph 4."
+      },
+      {
+       "t": "Find clues",
+       "x": "The preceding sentences describe shared flower anatomy."
+      },
+      {
+       "t": "Check substitute",
+       "x": "A possible relationship with fan palms fits."
+      }
+     ]
+    },
+    {
+     "q": "What is the main advantage of micro-CT for examining this specimen?",
+     "opts": [
+      "It determines evolutionary ancestry without reference to anatomy.",
+      "It replaces the need to compare fossils with living organisms.",
+      "It recovers original genetic material from the sediment.",
+      "It permits reconstruction of concealed structures while preserving the physical rock."
+     ],
+     "type": "Detail",
+     "para": 3,
+     "a": 3,
+     "evidence": "By digitally reconstructing the cavity, researchers can examine the three-dimensional shape without physically cutting the sandstone.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Micro-computed tomography, or micro-CT, uses X-rays to produce a sequence of virtual cross sections.",
+       "hl": "virtual cross sections"
+      },
+      {
+       "para": 3,
+       "text": "By digitally reconstructing the cavity, researchers can examine the three-dimensional shape without physically cutting the sandstone.",
+       "hl": "without physically cutting the sandstone"
+      }
+     ],
+     "why": "Micro-CT preserves the specimen while revealing its concealed form.",
+     "optWhy": [
+      "Overclaim: anatomy remains essential to evolutionary analysis.",
+      "Wrong: researchers compare structures with living monocots.",
+      "Not stated: micro-CT reconstructs shape, not DNA.",
+      "Correct. Reconstruction of concealed structures without cutting matches the described method."
+     ],
+     "steps": [
+      {
+       "t": "Find method",
+       "x": "Micro-CT produces virtual cross sections."
+      },
+      {
+       "t": "Find benefit",
+       "x": "These images permit digital reconstruction."
+      },
+      {
+       "t": "Check limits",
+       "x": "No extraction of DNA or certain ancestry is claimed."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261229-2-k1",
+     "tag": "Age",
+     "fact": "The Cretaceous flower is approximately 100 million years old.",
+     "q": "When did the flower live?",
+     "opts": [
+      "100 million years ago",
+      "130 years ago",
+      "2,300 years ago"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261229-2-k2",
+     "tag": "Imaging",
+     "fact": "Micro-CT reconstructs the impression without cutting the rock.",
+     "q": "What does micro-CT reveal?",
+     "opts": [
+      "Living DNA",
+      "A concealed 3D shape",
+      "Tree rings"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261229-2-k3",
+     "tag": "Morphology",
+     "fact": "The floral structure resembles that of many monocots.",
+     "q": "Which group does it resemble?",
+     "opts": [
+      "Ferns",
+      "Fungi",
+      "Monocots"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261229-2-k4",
+     "tag": "Uncertainty",
+     "fact": "A fan palm affinity is plausible, not conclusive.",
+     "q": "What does the fossil establish?",
+     "opts": [
+      "Early monocot floral structure",
+      "The precise ancestor of all palms",
+      "The date flowering plants first appeared"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Ancient fossil flower",
+    "question": "What can a tiny fossil tell us?",
+    "branches": [
+     {
+      "title": "Discovery",
+      "paras": "1–2",
+      "blanks": [
+       "old museum specimen",
+       "unexpected flower"
+      ],
+      "kps": [
+       "n20261229-2-k1"
+      ]
+     },
+     {
+      "title": "Imaging",
+      "paras": "3",
+      "blanks": [
+       "cavity in sandstone",
+       "virtual cross sections"
+      ],
+      "kps": [
+       "n20261229-2-k2"
+      ]
+     },
+     {
+      "title": "Anatomy",
+      "paras": "4",
+      "blanks": [
+       "three-part floral pattern",
+       "separate carpels"
+      ],
+      "kps": [
+       "n20261229-2-k3"
+      ]
+     },
+     {
+      "title": "Interpretation",
+      "paras": "5",
+      "blanks": [
+       "uncertain ancestral identity"
+      ],
+      "kps": [
+       "n20261229-2-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "preserved living tissue",
+     "proven modern palm"
+    ]
+   },
+   "summary": {
+    "intro": "A fossil flower reveals early plant evolution.",
+    "model": "Micro-CT imaging exposed a tiny Cretaceous flower hidden in sandstone, revealing a floral arrangement typical of monocots. Although its anatomy suggests a connection with palms, it constrains evolutionary hypotheses without conclusively identifying its lineage.",
+    "options": [
+     {
+      "t": "Modern imaging can reveal previously inaccessible fossil evidence.",
+      "type": "main",
+      "ok": true,
+      "para": 1,
+      "evidence": "evidence that earlier scientists could not have examined",
+      "why": "This explains why reexamining collections matters."
+     },
+     {
+      "t": "The fossil's anatomy resembles a monocot floral plan.",
+      "type": "main",
+      "ok": true,
+      "para": 4,
+      "evidence": "characteristic organization of many monocots",
+      "why": "This is the main anatomical finding."
+     },
+     {
+      "t": "The exact relationship with modern palms remains uncertain.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "It does not, by itself, identify the exact ancestor of modern palms",
+      "why": "This establishes the limit of inference."
+     },
+     {
+      "t": "The flower measures about 1.5 millimeters in height.",
+      "type": "detail",
+      "ok": false,
+      "para": 3,
+      "evidence": "The fossil measures about 1.5 millimeters in height.",
+      "why": "This detail illustrates scale."
+     },
+     {
+      "t": "The rock contains fossilized insects as well.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No insects are mentioned."
+     },
+     {
+      "t": "The original flower tissue remained intact.",
+      "type": "contra",
+      "ok": false,
+      "para": 3,
+      "evidence": "preserves a cavity rather than original plant tissue",
+      "why": "The preserved feature is a cavity."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Why might a museum collection produce important discoveries many decades after it was collected?",
+    "hint": "Previously inaccessible … / Non-destructive technology …",
+    "sec": 60
+   },
+   "write": {
+    "p": "Explain why anatomical resemblance is important but insufficient to prove an evolutionary relationship.",
+    "steps": [
+     "Describe the fossil's preservation.",
+     "Explain the imaging method.",
+     "Compare the floral traits.",
+     "Discuss uncertainty and possible additional evidence."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_sarah"
+  },
+  {
+   "id": "n20261229-3",
+   "topic": "Environment",
+   "title": "When Part of Greenland Was Free of Ice",
+   "dek": "Ancient sediment reveals how the intensity and duration of warming shape the ice sheet.",
+   "paras": [
+    "Ice sheets are not static features of the landscape. They expand and contract in response to the balance between snow accumulation and ice loss, but their responses can unfold over very long timescales. Reconstructing past warm intervals allows scientists to investigate conditions that modern instruments have never directly recorded. Greenland’s Camp Century site offers an unusual record of this kind.",
+    "On September 28, 2026, a University at Buffalo-led team published a study in Climate of the Past, followed by a university report on October 23 and ScienceDaily coverage on December 20. The researchers examined sediment retrieved in the 1960s from beneath approximately 1,387 meters of ice in northwestern Greenland. Earlier work had indicated that the site was ice-free around 416,000 years ago, during a prolonged interglacial period. The 2026 study instead sought to quantify the climate during that interval.",
+    "To reconstruct summer temperatures, the researchers analyzed biomarkers: molecular traces produced by microorganisms and preserved within sediment. Certain bacterial lipids vary in composition and relative abundance according to environmental temperature. By comparing the ancient molecules with modern reference samples from Arctic lakes, scientists can estimate the conditions in which those microorganisms lived. This is an indirect measurement, dependent on the reliability of its calibration and the preservation of the molecules.",
+    "The reconstructed summer temperature at Camp Century was approximately 4.7 degrees Celsius above modern local summer conditions. An ice-free site implies considerable regional retreat, but it does not establish that the entire Greenland Ice Sheet disappeared. Furthermore, Greenland experienced comparably warm summers during a more recent warm interval while Camp Century remained ice-covered. The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.",
+    "The ancient climate provides a valuable test for models of ice-sheet behavior, yet it is not an exact forecast. Past climate forcing, snowfall, ocean conditions and ice geometry can differ from those of the present. Scientists must therefore distinguish evidence concerning one location from conclusions about the whole ice sheet. The study demonstrates why temperature estimates gain explanatory power when interpreted alongside evidence of timescale, regional geography and geological change."
+   ],
+   "sources": [
+    {
+     "name": "Climate of the Past, Sep. 28, 2026",
+     "url": "https://cp.copernicus.org/articles/22/1757/2026/index.html"
+    },
+    {
+     "name": "University at Buffalo, Oct. 23, 2026 (department news)",
+     "url": "https://arts-sciences.buffalo.edu/earth-sciences/news-events/news/2026/green-drill-prudhoe-dome.html"
+    }
+   ],
+   "words": [
+    {
+     "w": "accumulation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ə.ˌkjuː.mjə.ˈleɪ.ʃən/",
+     "syl": [
+      "ac",
+      "cu",
+      "mu",
+      "la",
+      "tion"
+     ],
+     "def": "the gradual gathering or increase of something",
+     "ex": "Snow accumulation increases in winter.",
+     "forms": [
+      {
+       "w": "accumulate",
+       "pos": "verb",
+       "ex": "Ice can accumulate over years."
+      },
+      {
+       "w": "accumulated",
+       "pos": "adjective",
+       "ex": "The accumulated snow covered the roof."
+      }
+     ]
+    },
+    {
+     "w": "sediment",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsed.ə.mənt/",
+     "syl": [
+      "sed",
+      "i",
+      "ment"
+     ],
+     "def": "particles that settle and collect in layers",
+     "ex": "The lake sediment contained ancient pollen.",
+     "forms": [
+      {
+       "w": "sedimentary",
+       "pos": "adjective",
+       "ex": "Sedimentary rocks often contain fossils."
+      }
+     ]
+    },
+    {
+     "w": "interglacial",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌɪn.tər.ˈɡleɪ.ʃəl/",
+     "syl": [
+      "in",
+      "ter",
+      "gla",
+      "cial"
+     ],
+     "def": "a relatively warm period between glacial periods",
+     "ex": "The interglacial lasted thousands of years.",
+     "forms": [
+      {
+       "w": "glacial",
+       "pos": "adjective",
+       "ex": "Glacial conditions can expand ice sheets."
+      }
+     ]
+    },
+    {
+     "w": "quantify",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈkwɑːn.tə.faɪ/",
+     "syl": [
+      "quan",
+      "ti",
+      "fy"
+     ],
+     "def": "to measure or express something numerically",
+     "ex": "Researchers quantify the change in temperature.",
+     "forms": [
+      {
+       "w": "quantification",
+       "pos": "noun",
+       "ex": "Quantification reduces reliance on vague descriptions."
+      },
+      {
+       "w": "quantifiable",
+       "pos": "adjective",
+       "ex": "The effect was quantifiable."
+      }
+     ]
+    },
+    {
+     "w": "biomarker",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈbaɪ.oʊ.ˌmɑːr.kər/",
+     "syl": [
+      "bi",
+      "o",
+      "mark",
+      "er"
+     ],
+     "def": "a biological substance that indicates a condition",
+     "ex": "The biomarker indicated a change in the environment.",
+     "forms": []
+    },
+    {
+     "w": "abundance",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ə.ˈbʌn.dəns/",
+     "syl": [
+      "a",
+      "bun",
+      "dance"
+     ],
+     "def": "the amount of something present",
+     "ex": "The abundance of algae increased in summer.",
+     "forms": [
+      {
+       "w": "abundant",
+       "pos": "adjective",
+       "ex": "Fish were abundant near the shore."
+      },
+      {
+       "w": "abundantly",
+       "pos": "adverb",
+       "ex": "The plant grew abundantly."
+      }
+     ]
+    },
+    {
+     "w": "calibration",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌkæl.ə.ˈbreɪ.ʃən/",
+     "syl": [
+      "cal",
+      "i",
+      "bra",
+      "tion"
+     ],
+     "def": "establishing a relationship between measurements and reliable references",
+     "ex": "The instrument needs careful calibration.",
+     "forms": [
+      {
+       "w": "calibrate",
+       "pos": "verb",
+       "ex": "Scientists calibrate the sensor using known temperatures."
+      },
+      {
+       "w": "calibrated",
+       "pos": "adjective",
+       "ex": "The calibrated device gave accurate readings."
+      }
+     ]
+    },
+    {
+     "w": "retreat",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/rɪ.ˈtriːt/",
+     "syl": [
+      "re",
+      "treat"
+     ],
+     "def": "a movement backward or a decrease in coverage",
+     "ex": "The glacier's retreat exposed new ground.",
+     "forms": [
+      {
+       "w": "retreating",
+       "pos": "adjective",
+       "ex": "The retreating glacier left a lake behind."
+      }
+     ]
+    },
+    {
+     "w": "magnitude",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈmæɡ.nə.tuːd/",
+     "syl": [
+      "mag",
+      "ni",
+      "tude"
+     ],
+     "def": "the size or extent of a change",
+     "ex": "The magnitude of the temperature rise was uncertain.",
+     "forms": []
+    },
+    {
+     "w": "sustain",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/sə.ˈsteɪn/",
+     "syl": [
+      "sus",
+      "tain"
+     ],
+     "def": "to maintain an action or condition over time",
+     "ex": "Long-term studies can sustain scientific progress.",
+     "forms": [
+      {
+       "w": "sustained",
+       "pos": "adjective",
+       "ex": "Sustained warmth may affect ice loss."
+      },
+      {
+       "w": "sustainable",
+       "pos": "adjective",
+       "ex": "The town developed a sustainable energy plan."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "They expand and contract in response to the balance between snow accumulation and ice loss, but their responses can unfold over very long timescales.",
+     "kind": "Cause → effect",
+     "note": "Ice-sheet responses depend on accumulation and loss over long timescales."
+    },
+    {
+     "para": 2,
+     "text": "The 2026 study instead sought to quantify the climate during that interval.",
+     "kind": "Topic sentence",
+     "note": "The new study quantified past climate rather than newly establishing the ice-free period."
+    },
+    {
+     "para": 3,
+     "text": "This is an indirect measurement, dependent on the reliability of its calibration and the preservation of the molecules.",
+     "kind": "Hedging",
+     "note": "Reconstructed temperatures rely on calibration and preservation."
+    },
+    {
+     "para": 4,
+     "text": "The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.",
+     "kind": "Interpretation",
+     "note": "Duration as well as magnitude affects the ice response."
+    },
+    {
+     "para": 5,
+     "text": "Scientists must therefore distinguish evidence concerning one location from conclusions about the whole ice sheet.",
+     "kind": "Critical thinking",
+     "note": "Local evidence should not be generalized to the entire sheet."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which statement best summarizes the passage?",
+     "opts": [
+      "A recent warming episode caused all of Greenland to lose its ice sheet.",
+      "Ancient sediments help estimate past local warming and illuminate the importance of both warming intensity and duration for ice-sheet retreat.",
+      "Modern temperature measurements make ancient sediment analysis unnecessary.",
+      "The Camp Century study provides an exact prediction of when Greenland will become ice-free."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 1,
+     "evidence": "",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The 2026 study instead sought to quantify the climate during that interval.",
+       "hl": "quantify the climate"
+      },
+      {
+       "para": 4,
+       "text": "The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.",
+       "hl": "duration of warming"
+      },
+      {
+       "para": 5,
+       "text": "Scientists must therefore distinguish evidence concerning one location from conclusions about the whole ice sheet.",
+       "hl": "one location"
+      }
+     ],
+     "why": "The study reconstructs local warmth and explains why warming duration may influence ice retreat.",
+     "optWhy": [
+      "Too broad: the ancient site was ice-free, not all Greenland.",
+      "Correct. Combines the reconstruction, local temperature, and timescale insight.",
+      "Opposite: sediment extends the record beyond modern measurements.",
+      "Overclaim: paragraph 5 calls it not an exact forecast."
+     ],
+     "steps": [
+      {
+       "t": "Identify the study",
+       "x": "Paragraphs 2–3 describe the sediment and method."
+      },
+      {
+       "t": "Find the interpretation",
+       "x": "Paragraph 4 contrasts duration and magnitude."
+      },
+      {
+       "t": "Keep limits",
+       "x": "No whole-island or exact forecast claim is supported."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author describe the timescales of ice-sheet responses in paragraph 1?",
+     "opts": [
+      "To introduce the importance of long-term processes that cannot be fully observed in instrumental records",
+      "To suggest that modern snowfall has no effect on ice sheets",
+      "To explain why ice sheets respond instantly to changes in summer temperature",
+      "To argue that climate reconstructions are less useful than direct observations of modern weather"
+     ],
+     "type": "Author's purpose",
+     "para": 1,
+     "a": 0,
+     "evidence": "Reconstructing past warm intervals allows scientists to investigate conditions that modern instruments have never directly recorded.",
+     "ctx": [
+      {
+       "para": 1,
+       "text": "They expand and contract in response to the balance between snow accumulation and ice loss, but their responses can unfold over very long timescales.",
+       "hl": "very long timescales"
+      },
+      {
+       "para": 1,
+       "text": "Reconstructing past warm intervals allows scientists to investigate conditions that modern instruments have never directly recorded.",
+       "hl": "never directly recorded"
+      }
+     ],
+     "why": "The opening explains why records of past climates are valuable for slow processes.",
+     "optWhy": [
+      "Correct. Long timescales exceed the scope of direct instrument records.",
+      "Contradiction: snow accumulation affects ice balance.",
+      "Opposite: changes can unfold over very long timescales.",
+      "Opposite: the text specifically values past reconstructions."
+     ],
+     "steps": [
+      {
+       "t": "Read the opening",
+       "x": "Ice sheets expand and contract slowly."
+      },
+      {
+       "t": "Link to study",
+       "x": "Modern instruments have not directly recorded past warm intervals."
+      },
+      {
+       "t": "Test purpose",
+       "x": "The paragraph justifies reconstruction."
+      }
+     ]
+    },
+    {
+     "q": "Which distinction does paragraph 2 make between earlier research and the 2026 study?",
+     "opts": [
+      "Earlier research measured the modern temperature, whereas the new study dated the ice sheet’s formation.",
+      "Earlier research analyzed bacterial molecules, whereas the new study used only historical photographs.",
+      "Earlier research concluded that Greenland was entirely ice-free, whereas the new study proved that all ice remained.",
+      "Earlier work identified an ancient ice-free period at the site, whereas the new study estimated its summer temperatures."
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 3,
+     "evidence": "The 2026 study instead sought to quantify the climate during that interval.",
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Earlier work had indicated that the site was ice-free around 416,000 years ago, during a prolonged interglacial period.",
+       "hl": "ice-free around 416,000 years ago"
+      },
+      {
+       "para": 2,
+       "text": "The 2026 study instead sought to quantify the climate during that interval.",
+       "hl": "quantify the climate"
+      }
+     ],
+     "why": "Previous work established the local ice-free interval, while the new work estimated its conditions.",
+     "optWhy": [
+      "Not stated: previous research did not focus on modern temperature.",
+      "Wrong: current work analyzes biomarkers, not photographs.",
+      "Extreme: the site is not the entire Greenland Ice Sheet.",
+      "Correct. Matches earlier evidence of local ice absence and the new study's climate estimates."
+     ],
+     "steps": [
+      {
+       "t": "Locate earlier work",
+       "x": "Read the third sentence in paragraph 2."
+      },
+      {
+       "t": "Notice instead",
+       "x": "The next sentence states the different objective."
+      },
+      {
+       "t": "Compare carefully",
+       "x": "Identify local ice history versus temperature reconstruction."
+      }
+     ]
+    },
+    {
+     "q": "The word “calibration” in paragraph 3 is closest in meaning to:",
+     "opts": [
+      "the geological dating of a sediment layer",
+      "the removal of contaminants from an ancient sample",
+      "the establishment of a measurement relationship using known references",
+      "the reconstruction of a region’s ice-sheet boundary"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 2,
+     "evidence": "This is an indirect measurement, dependent on the reliability of its calibration and the preservation of the molecules.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "By comparing the ancient molecules with modern reference samples from Arctic lakes, scientists can estimate the conditions in which those microorganisms lived.",
+       "hl": "modern reference samples"
+      },
+      {
+       "para": 3,
+       "text": "This is an indirect measurement, dependent on the reliability of its calibration and the preservation of the molecules.",
+       "hl": "calibration"
+      }
+     ],
+     "why": "Calibration relates the molecular record to known temperature references.",
+     "optWhy": [
+      "Dating refers to age, not the relationship with temperature.",
+      "Cleaning samples is not calibration.",
+      "Correct. Modern reference samples establish a relationship for interpreting molecular measurements.",
+      "Mapping ice coverage is a separate task."
+     ],
+     "steps": [
+      {
+       "t": "Find the term",
+       "x": "Read the last sentence of paragraph 3."
+      },
+      {
+       "t": "Use previous context",
+       "x": "Modern Arctic samples provide known references."
+      },
+      {
+       "t": "Substitute meaning",
+       "x": "A measurement relationship using references fits."
+      }
+     ]
+    },
+    {
+     "q": "Why are modern Arctic lake samples useful in the analysis?",
+     "opts": [
+      "They reveal the exact chemical composition of ancient Greenland snowfall.",
+      "They provide reference relationships between molecular characteristics and environmental temperature.",
+      "They establish the precise length of the earlier interglacial period.",
+      "They demonstrate that microorganisms have remained genetically unchanged for 416,000 years."
+     ],
+     "type": "Detail",
+     "para": 3,
+     "a": 1,
+     "evidence": "By comparing the ancient molecules with modern reference samples from Arctic lakes, scientists can estimate the conditions in which those microorganisms lived.",
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Certain bacterial lipids vary in composition and relative abundance according to environmental temperature.",
+       "hl": "according to environmental temperature"
+      },
+      {
+       "para": 3,
+       "text": "By comparing the ancient molecules with modern reference samples from Arctic lakes, scientists can estimate the conditions in which those microorganisms lived.",
+       "hl": "modern reference samples"
+      }
+     ],
+     "why": "The reference samples help relate molecular composition to climate.",
+     "optWhy": [
+      "Wrong target: research estimates temperature, not exact snowfall chemistry.",
+      "Correct. Connects molecular characteristics to environmental temperature.",
+      "Unstated: these modern samples do not date the duration.",
+      "Unsupported: no genetic stability claim is made."
+     ],
+     "steps": [
+      {
+       "t": "Identify variable",
+       "x": "Bacterial lipid composition changes with temperature."
+      },
+      {
+       "t": "Identify reference",
+       "x": "Modern samples help interpret the ancient samples."
+      },
+      {
+       "t": "Choose relationship",
+       "x": "The reference provides climate calibration."
+      }
+     ]
+    },
+    {
+     "q": "Which inference is most consistent with the contrast described in paragraph 4?",
+     "opts": [
+      "Similar summer temperatures can produce different ice-sheet outcomes if warming persists for different lengths of time.",
+      "A warm summer automatically causes the entire ice sheet to retreat by the same amount.",
+      "Modern temperatures must already exceed all temperatures during past interglacials.",
+      "The magnitude of warming is irrelevant as long as ice remains at Camp Century."
+     ],
+     "type": "Inference",
+     "para": 4,
+     "a": 0,
+     "evidence": "The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.",
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Furthermore, Greenland experienced comparably warm summers during a more recent warm interval while Camp Century remained ice-covered.",
+       "hl": "comparably warm summers"
+      },
+      {
+       "para": 4,
+       "text": "The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.",
+       "hl": "duration of warming"
+      }
+     ],
+     "why": "The contrasting ice conditions suggest that similar warmth may have different cumulative effects.",
+     "optWhy": [
+      "Correct. Preserves the contrast and the importance of duration.",
+      "Too absolute: one warm summer does not imply uniform retreat.",
+      "Not supported: the passage does not compare all past temperatures.",
+      "Wrong: magnitude matters alongside duration."
+     ],
+     "steps": [
+      {
+       "t": "Compare intervals",
+       "x": "Both intervals had similar summer warmth."
+      },
+      {
+       "t": "Compare outcomes",
+       "x": "Camp Century was ice-free in one but ice-covered in another."
+      },
+      {
+       "t": "Infer cautiously",
+       "x": "Duration may change cumulative melting."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261229-3-k1",
+     "tag": "Past interval",
+     "fact": "Camp Century was ice-free around 416,000 years ago.",
+     "q": "What had earlier research shown?",
+     "opts": [
+      "A local ice-free interval",
+      "The entire island was ice-free",
+      "All ice remained"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261229-3-k2",
+     "tag": "Biomarkers",
+     "fact": "Bacterial lipids provide indirect evidence of temperature.",
+     "q": "What did researchers analyze?",
+     "opts": [
+      "Modern photographs",
+      "Ancient molecular traces",
+      "Ocean currents only"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261229-3-k3",
+     "tag": "Temperature",
+     "fact": "The estimate is about 4.7°C above modern local summer conditions.",
+     "q": "How warm was the ancient summer?",
+     "opts": [
+      "4.7°C colder",
+      "Exactly identical",
+      "About 4.7°C warmer"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261229-3-k4",
+     "tag": "Timescale",
+     "fact": "Prolonged warmth may produce greater cumulative melting.",
+     "q": "Which factor matters alongside magnitude?",
+     "opts": [
+      "Duration",
+      "Longitude alone",
+      "The drilling date"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261229-3-k5",
+     "tag": "Limits",
+     "fact": "One site does not prove that all Greenland was ice-free.",
+     "q": "What is the geographical limit?",
+     "opts": [
+      "All polar ice vanished",
+      "Evidence concerns one site",
+      "Sea levels never changed"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Greenland past climate",
+    "question": "What does Camp Century reveal?",
+    "branches": [
+     {
+      "title": "Evidence",
+      "paras": "1–2",
+      "blanks": [
+       "sediment beneath ice",
+       "416,000 years ago"
+      ],
+      "kps": [
+       "n20261229-3-k1"
+      ]
+     },
+     {
+      "title": "Method",
+      "paras": "3",
+      "blanks": [
+       "molecular biomarkers",
+       "modern reference samples"
+      ],
+      "kps": [
+       "n20261229-3-k2"
+      ]
+     },
+     {
+      "title": "Findings",
+      "paras": "4",
+      "blanks": [
+       "4.7 degrees warmer",
+       "duration and magnitude"
+      ],
+      "kps": [
+       "n20261229-3-k3",
+       "n20261229-3-k4"
+      ]
+     },
+     {
+      "title": "Limits",
+      "paras": "5",
+      "blanks": [
+       "local rather than global evidence"
+      ],
+      "kps": [
+       "n20261229-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "exact future forecast",
+     "entire island ice-free"
+    ]
+   },
+   "summary": {
+    "intro": "Ancient sediment helps researchers investigate the ice sheet's sensitivity.",
+    "model": "Biomarkers in sediment suggest that Camp Century experienced summer temperatures about 4.7°C above today's local conditions during an ancient ice-free interval. Similar warmth at another time produced different ice coverage, so both warming intensity and duration matter, but regional findings cannot establish Greenland-wide loss.",
+    "options": [
+     {
+      "t": "Biomarkers can reveal past environmental conditions indirectly.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "scientists can estimate the conditions in which those microorganisms lived.",
+      "why": "This is the research method."
+     },
+     {
+      "t": "Past local warmth and prolonged melting may explain regional ice retreat.",
+      "type": "main",
+      "ok": true,
+      "para": 4,
+      "evidence": "duration of warming, alongside its magnitude, may be crucial",
+      "why": "This is the central interpretation."
+     },
+     {
+      "t": "Local climate evidence informs models but cannot establish exact future outcomes.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "it is not an exact forecast",
+      "why": "The passage emphasizes evidence limits."
+     },
+     {
+      "t": "Sediment was retrieved in the 1960s.",
+      "type": "detail",
+      "ok": false,
+      "para": 2,
+      "evidence": "sediment retrieved in the 1960s",
+      "why": "A historical detail about the sample."
+     },
+     {
+      "t": "The scientists analyzed ancient polar bear bones.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "The study describes molecular traces, not bear bones."
+     },
+     {
+      "t": "The study proves the entire Greenland Ice Sheet disappeared.",
+      "type": "contra",
+      "ok": false,
+      "para": 4,
+      "evidence": "it does not establish that the entire Greenland Ice Sheet disappeared",
+      "why": "The text explicitly rejects that conclusion."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Why is an ancient warm climate useful for studying the future, even though it is not an exact forecast?",
+    "hint": "Past evidence constrains … / However, conditions may differ …",
+    "sec": 60
+   },
+   "write": {
+    "p": "Discuss the role of duration and magnitude of warming in explaining the Greenland ice sheet's response.",
+    "steps": [
+     "Explain the ancient sediment evidence.",
+     "Describe the temperature estimate.",
+     "Compare the two warm intervals.",
+     "Explain uncertainty and regional limitations."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Practise grammatical structures, word families and precise vocabulary using today's three stories.",
+  "parts": [
+   {
+    "part": 2,
+    "type": "open",
+    "title": "Open cloze",
+    "topic": "Evidence and interpretation",
+    "task": "Read the text and write one word in each gap.",
+    "text": "A figure reported in the news is often less straightforward {1} it appears. Although imports can widen a trade deficit, the extent {2} which they benefit the economy depends on how they are used. This distinction is comparable to the way scientists interpret evidence. A flower concealed inside a rock could not {3} been reconstructed without modern imaging. Even {4} a fossil resembles a living species, its evolutionary identity should not be treated as certain. Much the same applies to climate reconstruction. No {5} how precise a temperature estimate seems, it tells us little about the whole ice sheet unless we consider other locations. Rather {6} drawing a broad conclusion from a single observation, researchers compare several lines of evidence. Only by examining the duration of warming alongside its magnitude {7} we begin to understand ice-sheet responses. In each case, the question is not simply what the evidence shows, {8} what it leaves unresolved.",
+    "items": [
+     {
+      "n": 1,
+      "ans": [
+       "than"
+      ],
+      "focus": "Comparative clause",
+      "why": "Less straightforward than introduces a comparison."
+     },
+     {
+      "n": 2,
+      "ans": [
+       "to"
+      ],
+      "focus": "Prepositional relative clause",
+      "why": "The fixed expression is the extent to which."
+     },
+     {
+      "n": 3,
+      "ans": [
+       "have"
+      ],
+      "focus": "Modal perfect",
+      "why": "Could not have been reconstructed expresses past impossibility."
+     },
+     {
+      "n": 4,
+      "ans": [
+       "if",
+       "when",
+       "though"
+      ],
+      "focus": "Concessive or conditional clause",
+      "why": "Even if, even when and even though all introduce a contrast here."
+     },
+     {
+      "n": 5,
+      "ans": [
+       "matter"
+      ],
+      "focus": "Concessive expression",
+      "why": "No matter how means regardless of how."
+     },
+     {
+      "n": 6,
+      "ans": [
+       "than"
+      ],
+      "focus": "Contrast construction",
+      "why": "Rather than introduces an alternative action."
+     },
+     {
+      "n": 7,
+      "ans": [
+       "can",
+       "could",
+       "do",
+       "may",
+       "might"
+      ],
+      "focus": "Inversion after only",
+      "why": "Only by at the beginning triggers subject–auxiliary inversion."
+     },
+     {
+      "n": 8,
+      "ans": [
+       "but"
+      ],
+      "focus": "Correlative conjunction",
+      "why": "Not simply X, but Y introduces a second consideration."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Use the word in capitals to form a word that fits each gap.",
+    "text": "Preliminary trade figures remain subject to {9} as further data arrive (REVISE). Changes in household {10} and purchases of industrial equipment can both influence imports (CONSUMER). AI-related spending may reflect decisions by companies to {11} in future capacity (INVESTMENT). Meanwhile, an old fossil offers evidence that was previously {12} to scientists, hidden inside solid sandstone (ACCESSIBLE). The {13} of its outer shape made it possible to compare it with living species (PRESERVE). The flower's {14} features suggest a possible relationship with palms, although uncertainty remains (MORPHOLOGY). In Greenland, the {15} of a temperature signal from ancient molecules depended on a modern reference dataset (QUANTIFY). The {16} of those relationships allows scientists to interpret the biomarker evidence (CALIBRATE). Instead of treating one warm summer as decisive, researchers examined the implications of {17} warming over long timescales (SUSTAIN).",
+    "items": [
+     {
+      "n": 9,
+      "stem": "REVISE",
+      "ans": [
+       "revision"
+      ],
+      "focus": "Verb → noun",
+      "family": "revise (v) · revision (n) · revised (adj)",
+      "why": "Word family: revise (v) · revision (n) · revised (adj). Subject to takes a noun; revision means later correction."
+     },
+     {
+      "n": 10,
+      "stem": "CONSUMER",
+      "ans": [
+       "consumption"
+      ],
+      "focus": "Noun → noun (related process)",
+      "family": "consume (v) · consumer (n) · consumption (n)",
+      "why": "Word family: consume (v) · consumer (n) · consumption (n). Household consumption refers to the act or amount of using goods."
+     },
+     {
+      "n": 11,
+      "stem": "INVESTMENT",
+      "ans": [
+       "invest"
+      ],
+      "focus": "Noun → verb",
+      "family": "invest (v) · investment (n) · investor (n)",
+      "why": "Word family: invest (v) · investment (n) · investor (n). To is followed by the base verb invest."
+     },
+     {
+      "n": 12,
+      "stem": "ACCESSIBLE",
+      "ans": [
+       "inaccessible"
+      ],
+      "focus": "Negative prefix",
+      "family": "access (n/v) · accessible (adj) · inaccessible (adj) · accessibility (n)",
+      "why": "Word family: access (n/v) · accessible (adj) · inaccessible (adj) · accessibility (n). Hidden inside solid rock indicates that the evidence could not be reached."
+     },
+     {
+      "n": 13,
+      "stem": "PRESERVE",
+      "ans": [
+       "preservation"
+      ],
+      "focus": "Verb → noun",
+      "family": "preserve (v) · preservation (n) · preserved (adj)",
+      "why": "Word family: preserve (v) · preservation (n) · preserved (adj). The noun after the refers to the maintenance of its outer shape."
+     },
+     {
+      "n": 14,
+      "stem": "MORPHOLOGY",
+      "ans": [
+       "morphological"
+      ],
+      "focus": "Noun → adjective",
+      "family": "morphology (n) · morphological (adj)",
+      "why": "Word family: morphology (n) · morphological (adj). An adjective modifies features."
+     },
+     {
+      "n": 15,
+      "stem": "QUANTIFY",
+      "ans": [
+       "quantification"
+      ],
+      "focus": "Verb → noun",
+      "family": "quantify (v) · quantification (n) · quantifiable (adj)",
+      "why": "Word family: quantify (v) · quantification (n) · quantifiable (adj). The noun identifies numerical measurement of a signal."
+     },
+     {
+      "n": 16,
+      "stem": "CALIBRATE",
+      "ans": [
+       "calibration"
+      ],
+      "focus": "Verb → noun",
+      "family": "calibrate (v) · calibration (n) · calibrated (adj)",
+      "why": "Word family: calibrate (v) · calibration (n) · calibrated (adj). Calibration is the establishment of a reference relationship."
+     },
+     {
+      "n": 17,
+      "stem": "SUSTAIN",
+      "ans": [
+       "sustained"
+      ],
+      "focus": "Verb → past participial adjective",
+      "family": "sustain (v) · sustained (adj) · sustainable (adj)",
+      "why": "Word family: sustain (v) · sustained (adj) · sustainable (adj). Sustained warming is warming maintained over time."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "A PRELIMINARY {18} trade estimate can be revised as more information is collected. AI equipment is an INVESTMENT {19} when companies buy it to improve future production. In paleobotany, researchers RECONSTRUCT {20} a flower's shape from a preserved cavity. Its AFFINITY {21} with palms is a possible relationship rather than an established identity. In Greenland, scientists QUANTIFY {22} the temperature of an earlier warm period using molecular clues. The relative ABUNDANCE {23} of lipids can indicate environmental temperature. An ice-free site suggests regional RETREAT {24}, not that all ice disappeared. Both the MAGNITUDE {25} and duration of warmth influence the interpretation.",
+    "items": [
+     {
+      "n": 18,
+      "opts": [
+       "initial",
+       "permanent",
+       "unrelated",
+       "accidental"
+      ],
+      "a": 0,
+      "focus": "Contextual meaning",
+      "why": "The possibility of later revision indicates an early estimate."
+     },
+     {
+      "n": 19,
+      "opts": [
+       "unpaid loan",
+       "resources committed for future benefit",
+       "completed export",
+       "unexpected loss"
+      ],
+      "a": 1,
+      "focus": "Academic vocabulary",
+      "why": "The equipment is purchased to improve later production."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "conceal",
+       "ignore",
+       "recreate from evidence",
+       "destroy entirely"
+      ],
+      "a": 2,
+      "focus": "Academic vocabulary",
+      "why": "Researchers digitally recreate the form using a preserved trace."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "exact age",
+       "physical distance",
+       "geological layer",
+       "possible relationship"
+      ],
+      "a": 3,
+      "focus": "Contextual meaning",
+      "why": "The text contrasts an affinity with a proven evolutionary identity."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "measure numerically",
+       "make invisible",
+       "criticize",
+       "prevent"
+      ],
+      "a": 0,
+      "focus": "Academic vocabulary",
+      "why": "A temperature estimate expresses a climate condition numerically."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "chemical name",
+       "relative amount present",
+       "length of time",
+       "genetic identity"
+      ],
+      "a": 1,
+      "focus": "Contextual meaning",
+      "why": "The relative amount of lipids varies with temperature."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "increase in size",
+       "holiday",
+       "reduction in ice coverage",
+       "an exact prediction"
+      ],
+      "a": 2,
+      "focus": "Polysemy",
+      "why": "Here retreat refers to an ice margin moving backward, not a holiday."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "location",
+       "previous date",
+       "chemical structure",
+       "extent or size"
+      ],
+      "a": 3,
+      "focus": "Academic vocabulary",
+      "why": "Magnitude is the amount of warmth, contrasted with its duration."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "Imagine that your school runs a small shop. During one week, it buys notebooks from another school for 100 dollars and sells handmade cards to other schools for 60 dollars. It has bought 40 dollars more in goods than it has sold. Countries keep similar records when they trade with one another, although the amounts are much larger.": "audio/2026-12-29/a1-p1.mp3",
+  "Goods bought from other countries are called imports, while goods sold to other countries are exports. When the value of imports is greater than the value of exports, the difference is called a goods trade deficit. The word deficit describes a gap between two amounts. It does not mean that a country has lost all that money or that every business is doing badly.": "audio/2026-12-29/a1-p2.mp3",
+  "On December 28, the U.S. Census Bureau released its preliminary statistics for November 2026. American businesses and consumers imported goods worth 373.6 billion dollars and exported goods worth 210.9 billion dollars. The difference, 162.7 billion dollars, was a record monthly goods trade deficit, according to Reuters. It was 8.7 percent larger than in October. The preliminary government figures may be revised later.": "audio/2026-12-29/a1-p3.mp3",
+  "What does artificial intelligence have to do with this? AI systems require powerful computers and other equipment. Companies building data centers need machinery, electronic components and materials, and some of these products are supplied by businesses overseas. Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased. Other types of imports also rose, while the value of exports fell.": "audio/2026-12-29/a1-p4.mp3",
+  "A trade deficit alone cannot tell us whether international trade is helpful or harmful. For example, buying machines from abroad can be expensive, but those machines may help a company produce more useful products in the future. To understand the wider economic picture, we need to ask what a country buys, what it sells and how those goods are used. We also need to remember that this particular report measures goods, not services such as online subscriptions or tourism.": "audio/2026-12-29/a1-p5.mp3",
+  "import": "audio/2026-12-29/a1-w-import.mp3",
+  "A computer may be an import.": "audio/2026-12-29/a1-ex-import.mp3",
+  "export": "audio/2026-12-29/a1-w-export.mp3",
+  "Coffee is an important export for some countries.": "audio/2026-12-29/a1-ex-export.mp3",
+  "deficit": "audio/2026-12-29/a1-w-deficit.mp3",
+  "The shop recorded a trade deficit.": "audio/2026-12-29/a1-ex-deficit.mp3",
+  "preliminary": "audio/2026-12-29/a1-w-preliminary.mp3",
+  "The preliminary results may change.": "audio/2026-12-29/a1-ex-preliminary.mp3",
+  "consumer": "audio/2026-12-29/a1-w-consumer.mp3",
+  "A consumer compares different prices.": "audio/2026-12-29/a1-ex-consumer.mp3",
+  "revise": "audio/2026-12-29/a1-w-revise.mp3",
+  "The agency may revise its figures.": "audio/2026-12-29/a1-ex-revise.mp3",
+  "component": "audio/2026-12-29/a1-w-component.mp3",
+  "The battery is a component of the device.": "audio/2026-12-29/a1-ex-component.mp3",
+  "investment": "audio/2026-12-29/a1-w-investment.mp3",
+  "The new laboratory requires investment.": "audio/2026-12-29/a1-ex-investment.mp3",
+  "economic": "audio/2026-12-29/a1-w-economic.mp3",
+  "Trade can support economic growth.": "audio/2026-12-29/a1-ex-economic.mp3",
+  "Countries keep similar records when they trade with one another, although the amounts are much larger.": "audio/2026-12-29/a1-ks1.mp3",
+  "When the value of imports is greater than the value of exports, the difference is called a goods trade deficit.": "audio/2026-12-29/a1-ks2.mp3",
+  "The difference, 162.7 billion dollars, was a record monthly goods trade deficit, according to Reuters.": "audio/2026-12-29/a1-ks3.mp3",
+  "Reuters reported that rising purchases of equipment for AI investment were an important reason why imports increased.": "audio/2026-12-29/a1-ks4.mp3",
+  "A trade deficit alone cannot tell us whether international trade is helpful or harmful.": "audio/2026-12-29/a1-ks5.mp3",
+  "The fossil record is necessarily incomplete: most organisms decompose before their remains can be preserved, and even preserved structures may remain inaccessible inside solid rock. Modern imaging techniques, however, are transforming museum collections into sources of evidence that earlier scientists could not have examined. A tiny Cretaceous flower demonstrates the potential of revisiting specimens with new instruments.": "audio/2026-12-29/a2-p1.mp3",
+  "In a paper dated November 2, 2026, in the American Journal of Botany, researchers described Tomlinsoniella pedicellata, a fossil flower approximately 100 million years old from the Dakota Formation in Kansas. Royal Botanic Gardens, Kew, announced the research on November 23; ScienceDaily covered it on December 25. The Smithsonian specimen had been collected more than 130 years earlier, and the flower was encountered unexpectedly while another fossil was being investigated.": "audio/2026-12-29/a2-p2.mp3",
+  "The specimen is remarkable because it preserves a cavity rather than original plant tissue. After sediment surrounded the flower and hardened, the organic material decomposed, leaving an impression of its external form. Micro-computed tomography, or micro-CT, uses X-rays to produce a sequence of virtual cross sections. By digitally reconstructing the cavity, researchers can examine the three-dimensional shape without physically cutting the sandstone. The fossil measures about 1.5 millimeters in height.": "audio/2026-12-29/a2-p3.mp3",
+  "Its floral morphology is particularly informative. The structure displays three sepals, three petals, six stamens and three separate carpels. This arrangement resembles the characteristic organization of many monocots, the plant group that includes grasses, orchids and palms. Separate carpels, which normally contain ovules, are comparatively uncommon among living monocots. The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.": "audio/2026-12-29/a2-p4.mp3",
+  "The distinction between resemblance and evolutionary identity is essential. A shared anatomical pattern may indicate common ancestry, but similar structures may also emerge independently, and fossils rarely preserve all the characteristics used in modern classification. The specimen establishes that a recognizable monocot floral plan existed by the middle of the Cretaceous. It does not, by itself, identify the exact ancestor of modern palms or the date when flowering plants first appeared. Its significance lies in constraining evolutionary hypotheses through tangible anatomical evidence.": "audio/2026-12-29/a2-p5.mp3",
+  "decompose": "audio/2026-12-29/a2-w-decompose.mp3",
+  "Leaves decompose in moist soil.": "audio/2026-12-29/a2-ex-decompose.mp3",
+  "preserve": "audio/2026-12-29/a2-w-preserve.mp3",
+  "Museums preserve fragile objects.": "audio/2026-12-29/a2-ex-preserve.mp3",
+  "inaccessible": "audio/2026-12-29/a2-w-inaccessible.mp3",
+  "The chamber remained inaccessible for years.": "audio/2026-12-29/a2-ex-inaccessible.mp3",
+  "specimen": "audio/2026-12-29/a2-w-specimen.mp3",
+  "The specimen was sent to the laboratory.": "audio/2026-12-29/a2-ex-specimen.mp3",
+  "cavity": "audio/2026-12-29/a2-w-cavity.mp3",
+  "Air filled the small cavity.": "audio/2026-12-29/a2-ex-cavity.mp3",
+  "reconstruct": "audio/2026-12-29/a2-w-reconstruct.mp3",
+  "Researchers reconstruct ancient buildings from their remains.": "audio/2026-12-29/a2-ex-reconstruct.mp3",
+  "morphology": "audio/2026-12-29/a2-w-morphology.mp3",
+  "Biologists compare leaf morphology across species.": "audio/2026-12-29/a2-ex-morphology.mp3",
+  "monocot": "audio/2026-12-29/a2-w-monocot.mp3",
+  "An orchid is a monocot.": "audio/2026-12-29/a2-ex-monocot.mp3",
+  "affinity": "audio/2026-12-29/a2-w-affinity.mp3",
+  "The fossils show an affinity with modern species.": "audio/2026-12-29/a2-ex-affinity.mp3",
+  "lineage": "audio/2026-12-29/a2-w-lineage.mp3",
+  "The lineage survived several environmental changes.": "audio/2026-12-29/a2-ex-lineage.mp3",
+  "Modern imaging techniques, however, are transforming museum collections into sources of evidence that earlier scientists could not have examined.": "audio/2026-12-29/a2-ks1.mp3",
+  "The Smithsonian specimen had been collected more than 130 years earlier, and the flower was encountered unexpectedly while another fossil was being investigated.": "audio/2026-12-29/a2-ks2.mp3",
+  "By digitally reconstructing the cavity, researchers can examine the three-dimensional shape without physically cutting the sandstone.": "audio/2026-12-29/a2-ks3.mp3",
+  "The combination of traits suggests an affinity with fan palms, although an extinct monocot lineage remains a plausible alternative.": "audio/2026-12-29/a2-ks4.mp3",
+  "A shared anatomical pattern may indicate common ancestry, but similar structures may also emerge independently, and fossils rarely preserve all the characteristics used in modern classification.": "audio/2026-12-29/a2-ks5.mp3",
+  "Ice sheets are not static features of the landscape. They expand and contract in response to the balance between snow accumulation and ice loss, but their responses can unfold over very long timescales. Reconstructing past warm intervals allows scientists to investigate conditions that modern instruments have never directly recorded. Greenland’s Camp Century site offers an unusual record of this kind.": "audio/2026-12-29/a3-p1.mp3",
+  "On September 28, 2026, a University at Buffalo-led team published a study in Climate of the Past, followed by a university report on October 23 and ScienceDaily coverage on December 20. The researchers examined sediment retrieved in the 1960s from beneath approximately 1,387 meters of ice in northwestern Greenland. Earlier work had indicated that the site was ice-free around 416,000 years ago, during a prolonged interglacial period. The 2026 study instead sought to quantify the climate during that interval.": "audio/2026-12-29/a3-p2.mp3",
+  "To reconstruct summer temperatures, the researchers analyzed biomarkers: molecular traces produced by microorganisms and preserved within sediment. Certain bacterial lipids vary in composition and relative abundance according to environmental temperature. By comparing the ancient molecules with modern reference samples from Arctic lakes, scientists can estimate the conditions in which those microorganisms lived. This is an indirect measurement, dependent on the reliability of its calibration and the preservation of the molecules.": "audio/2026-12-29/a3-p3.mp3",
+  "The reconstructed summer temperature at Camp Century was approximately 4.7 degrees Celsius above modern local summer conditions. An ice-free site implies considerable regional retreat, but it does not establish that the entire Greenland Ice Sheet disappeared. Furthermore, Greenland experienced comparably warm summers during a more recent warm interval while Camp Century remained ice-covered. The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.": "audio/2026-12-29/a3-p4.mp3",
+  "The ancient climate provides a valuable test for models of ice-sheet behavior, yet it is not an exact forecast. Past climate forcing, snowfall, ocean conditions and ice geometry can differ from those of the present. Scientists must therefore distinguish evidence concerning one location from conclusions about the whole ice sheet. The study demonstrates why temperature estimates gain explanatory power when interpreted alongside evidence of timescale, regional geography and geological change.": "audio/2026-12-29/a3-p5.mp3",
+  "accumulation": "audio/2026-12-29/a3-w-accumulation.mp3",
+  "Snow accumulation increases in winter.": "audio/2026-12-29/a3-ex-accumulation.mp3",
+  "sediment": "audio/2026-12-29/a3-w-sediment.mp3",
+  "The lake sediment contained ancient pollen.": "audio/2026-12-29/a3-ex-sediment.mp3",
+  "interglacial": "audio/2026-12-29/a3-w-interglacial.mp3",
+  "The interglacial lasted thousands of years.": "audio/2026-12-29/a3-ex-interglacial.mp3",
+  "quantify": "audio/2026-12-29/a3-w-quantify.mp3",
+  "Researchers quantify the change in temperature.": "audio/2026-12-29/a3-ex-quantify.mp3",
+  "biomarker": "audio/2026-12-29/a3-w-biomarker.mp3",
+  "The biomarker indicated a change in the environment.": "audio/2026-12-29/a3-ex-biomarker.mp3",
+  "abundance": "audio/2026-12-29/a3-w-abundance.mp3",
+  "The abundance of algae increased in summer.": "audio/2026-12-29/a3-ex-abundance.mp3",
+  "calibration": "audio/2026-12-29/a3-w-calibration.mp3",
+  "The instrument needs careful calibration.": "audio/2026-12-29/a3-ex-calibration.mp3",
+  "retreat": "audio/2026-12-29/a3-w-retreat.mp3",
+  "The glacier's retreat exposed new ground.": "audio/2026-12-29/a3-ex-retreat.mp3",
+  "magnitude": "audio/2026-12-29/a3-w-magnitude.mp3",
+  "The magnitude of the temperature rise was uncertain.": "audio/2026-12-29/a3-ex-magnitude.mp3",
+  "sustain": "audio/2026-12-29/a3-w-sustain.mp3",
+  "Long-term studies can sustain scientific progress.": "audio/2026-12-29/a3-ex-sustain.mp3",
+  "They expand and contract in response to the balance between snow accumulation and ice loss, but their responses can unfold over very long timescales.": "audio/2026-12-29/a3-ks1.mp3",
+  "The 2026 study instead sought to quantify the climate during that interval.": "audio/2026-12-29/a3-ks2.mp3",
+  "This is an indirect measurement, dependent on the reliability of its calibration and the preservation of the molecules.": "audio/2026-12-29/a3-ks3.mp3",
+  "The contrast suggests that the duration of warming, alongside its magnitude, may be crucial: sustained melting can accumulate over thousands of years.": "audio/2026-12-29/a3-ks4.mp3",
+  "Scientists must therefore distinguish evidence concerning one location from conclusions about the whole ice sheet.": "audio/2026-12-29/a3-ks5.mp3"
+ }
+}
