@@ -1,0 +1,2464 @@
+{
+ "date": "2026-12-30",
+ "headline": "Zombie Ants, Fish-Cell Lasers and AI Proofs",
+ "teaser": "Why do infected ants remain for months, how can fish cells support laser emission, and what can AI prove?",
+ "articles": [
+  {
+   "id": "n20261230-1",
+   "topic": "Science",
+   "title": "The Remarkably Long Afterlife of a Zombie Ant",
+   "dek": "A rainforest survey reveals why dead, fungus-infected insects can complicate our understanding of disease.",
+   "paras": [
+    "In tropical forests, certain parasitic fungi can manipulate the behaviour of their insect hosts. The best-known examples infect ants, inducing them to attach themselves to vegetation before dying. A fungal structure subsequently develops from the cadaver and may release spores capable of infecting suitable hosts. Although this phenomenon has inspired fictional epidemics, its ecological significance lies in the interaction between parasites, insects and their surroundings.",
+    "On December 28, 2026, a study published in PeerJ reported observations from a lowland tropical rainforest in Borneo. Researchers repeatedly surveyed three plots, each covering 25 square metres, examining vegetation up to 2.2 metres above the ground. Seven surveys conducted over ten months enabled them to follow individual fungus-infected arthropod cadavers instead of merely recording their abundance on a single occasion.",
+    "Some infected ant cadavers remained in place for at least ten months, considerably longer than many other infected arthropods. Cadavers situated higher on vegetation tended to persist longer. One possible explanation is that fungi and other organisms responsible for decomposition are more active near the forest floor. However, the researchers did not experimentally manipulate height or measure decomposition mechanisms, so this association cannot establish causation.",
+    "The findings have methodological implications. Suppose a researcher discovers twenty infected ants during a survey. Some may have died recently, whereas others may have remained attached for months. Consequently, the number of visible cadavers reflects both the occurrence of infections and the longevity of their remains. Treating this accumulated evidence as a direct measure of new infections could produce misleading estimates of disease dynamics.",
+    "The researchers also observed spatial clustering, but the precise mechanisms generating these patterns remain uncertain. Long persistence does not demonstrate that a cadaver continuously releases infectious spores, nor does the study establish a threat to humans. Its contribution is more specific: it demonstrates that the physical traces of parasitism may substantially outlast the events that produced them. Understanding such persistence is essential when reconstructing ecological processes from field observations."
+   ],
+   "questions": [
+    {
+     "q": "What is the central argument of the passage?",
+     "opts": [
+      "Fungal parasites are becoming increasingly dangerous to mammals.",
+      "The longevity of infected insect remains affects how researchers interpret forest disease patterns.",
+      "Most rainforest ants survive infections by migrating to higher vegetation.",
+      "A single survey can accurately establish the rate of fungal infection."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 1,
+     "evidence": "",
+     "why": "The passage links the longevity of remains to the interpretation of disease patterns.",
+     "optWhy": [
+      "Too extreme: paragraph 5 says no human threat is established.",
+      "Correct. The passage links the longevity of remains to the interpretation of disease patterns.",
+      "Contradiction: the ants attach before dying, not to survive.",
+      "Contradiction: paragraph 4 explains why a count can mislead."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Some infected ant cadavers remained in place for at least ten months, considerably longer than many other infected arthropods.",
+       "hl": "for at least ten months"
+      },
+      {
+       "para": 4,
+       "text": "Consequently, the number of visible cadavers reflects both the occurrence of infections and the longevity of their remains.",
+       "hl": "both the occurrence of infections and the longevity of their remains"
+      },
+      {
+       "para": 5,
+       "text": "Long persistence does not demonstrate that a cadaver continuously releases infectious spores, nor does the study establish a threat to humans.",
+       "hl": "does not demonstrate"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the focus",
+       "x": "Read the study result in paragraph 3."
+      },
+      {
+       "t": "Interpret the impact",
+       "x": "Paragraph 4 distinguishes old remains from new infections."
+      },
+      {
+       "t": "Test breadth",
+       "x": "Choose the conclusion that connects both."
+      }
+     ]
+    },
+    {
+     "q": "Why was the repeated survey design particularly useful?",
+     "opts": [
+      "It allowed researchers to compare identical habitats across continents.",
+      "It eliminated every possible influence of environmental conditions.",
+      "It established precisely when each insect first became infected.",
+      "It enabled researchers to track the continued presence of individual cadavers."
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 3,
+     "evidence": "enabled them to follow individual fungus-infected arthropod cadavers",
+     "why": "Tracking individual cadavers over ten months reveals their continued presence.",
+     "optWhy": [
+      "Not mentioned: the study examined Borneo plots, not continents.",
+      "Too extreme: the design did not remove environmental influences.",
+      "Unsupported: the study followed remains, not the first moment of infection.",
+      "Correct. Tracking individual cadavers over ten months reveals their continued presence."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Seven surveys conducted over ten months enabled them to follow individual fungus-infected arthropod cadavers instead of merely recording their abundance on a single occasion.",
+       "hl": "enabled them to follow individual fungus-infected arthropod cadavers"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the method",
+       "x": "Find Seven surveys."
+      },
+      {
+       "t": "Identify its function",
+       "x": "Follow individual cadavers rather than just count them."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Continued presence matches persistence."
+      }
+     ]
+    },
+    {
+     "q": "The word “cadaver” in paragraph 1 refers to:",
+     "opts": [
+      "a dead organism",
+      "a reproductive spore",
+      "a living parasite",
+      "a plant surface"
+     ],
+     "type": "Vocabulary",
+     "para": 1,
+     "a": 0,
+     "evidence": "develops from the cadaver",
+     "why": "The previous sentence says the ants die; a cadaver is their dead body.",
+     "optWhy": [
+      "Correct. The previous sentence says the ants die; a cadaver is their dead body.",
+      "Detail swapped: spores are released from the fungal structure.",
+      "Contradiction: the organism is dead.",
+      "Detail swapped: vegetation is the surface to which ants attach."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "A fungal structure subsequently develops from the cadaver and may release spores capable of infecting suitable hosts.",
+       "hl": "develops from the cadaver"
+      },
+      {
+       "para": 1,
+       "text": "The best-known examples infect ants, inducing them to attach themselves to vegetation before dying.",
+       "hl": "before dying"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read before",
+       "x": "Ants attach before dying."
+      },
+      {
+       "t": "Read after",
+       "x": "A fungal structure develops from the body."
+      },
+      {
+       "t": "Substitute",
+       "x": "Dead organism fits the sequence."
+      }
+     ]
+    },
+    {
+     "q": "What can be inferred about the observed relationship between height and persistence?",
+     "opts": [
+      "Height necessarily determines the species of fungus involved.",
+      "Decomposition was experimentally prevented on higher vegetation.",
+      "Factors correlated with height may contribute to the observed pattern.",
+      "All cadavers near the ground disappeared before the first survey."
+     ],
+     "type": "Inference",
+     "para": 3,
+     "a": 2,
+     "evidence": "this association cannot establish causation",
+     "why": "Height is associated with persistence, but related factors such as decomposition may explain it.",
+     "optWhy": [
+      "Unsupported: fungal species are not determined by height.",
+      "Contradiction: decomposition mechanisms were not measured experimentally.",
+      "Correct. Height is associated with persistence, but related factors such as decomposition may explain it.",
+      "Too extreme: no universal disappearance was reported."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "However, the researchers did not experimentally manipulate height or measure decomposition mechanisms, so this association cannot establish causation.",
+       "hl": "this association cannot establish causation"
+      },
+      {
+       "para": 3,
+       "text": "One possible explanation is that fungi and other organisms responsible for decomposition are more active near the forest floor.",
+       "hl": "One possible explanation"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the association",
+       "x": "Higher cadavers tended to persist longer."
+      },
+      {
+       "t": "Check the caveat",
+       "x": "The study did not manipulate height."
+      },
+      {
+       "t": "Infer cautiously",
+       "x": "Choose a possibility rather than a certainty."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author introduce a hypothetical group of twenty infected ants?",
+     "opts": [
+      "To recommend twenty specimens as a universal minimum sample size",
+      "To illustrate the distinction between accumulated remains and newly occurring infections",
+      "To indicate that the study measured a fixed infection rate",
+      "To argue that individual cadavers should not be monitored"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 4,
+     "a": 1,
+     "evidence": "both the occurrence of infections and the longevity of their remains",
+     "why": "The hypothetical count illustrates the difference between accumulated cadavers and new infections.",
+     "optWhy": [
+      "Not mentioned: no sample-size rule is proposed.",
+      "Correct. The hypothetical count illustrates the difference between accumulated cadavers and new infections.",
+      "Invented: twenty is a hypothetical count, not a rate.",
+      "Contradiction: repeated monitoring is useful."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Consequently, the number of visible cadavers reflects both the occurrence of infections and the longevity of their remains.",
+       "hl": "both the occurrence of infections and the longevity of their remains"
+      },
+      {
+       "para": 4,
+       "text": "Suppose a researcher discovers twenty infected ants during a survey.",
+       "hl": "Suppose a researcher discovers twenty infected ants"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the example",
+       "x": "Read Suppose a researcher."
+      },
+      {
+       "t": "Read the explanation",
+       "x": "Consequently connects the example to the issue."
+      },
+      {
+       "t": "Identify purpose",
+       "x": "It demonstrates why the counts may mislead."
+      }
+     ]
+    },
+    {
+     "q": "Which observation is directly supported by the reported field study?",
+     "opts": [
+      "Infected ants invariably remained infectious for ten months.",
+      "Decomposer organisms were experimentally removed from the ground.",
+      "The fungi acquired the ability to manipulate mammalian hosts.",
+      "Certain infected ant remains were still present after ten months."
+     ],
+     "type": "Detail",
+     "para": 3,
+     "a": 3,
+     "evidence": "Some infected ant cadavers remained in place for at least ten months",
+     "why": "This is the directly observed result: some remains were still present after ten months.",
+     "optWhy": [
+      "Too extreme: persistence does not establish continuous infection.",
+      "Contradiction: decomposition was not manipulated.",
+      "Unsupported: no mammalian host manipulation was reported.",
+      "Correct. This is the directly observed result: some remains were still present after ten months."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Some infected ant cadavers remained in place for at least ten months, considerably longer than many other infected arthropods.",
+       "hl": "Some infected ant cadavers remained in place for at least ten months"
+      },
+      {
+       "para": 5,
+       "text": "Long persistence does not demonstrate that a cadaver continuously releases infectious spores, nor does the study establish a threat to humans.",
+       "hl": "does not demonstrate that a cadaver continuously releases infectious spores"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the result",
+       "x": "Find at least ten months."
+      },
+      {
+       "t": "Separate hypothesis",
+       "x": "A possible explanation is not an observed intervention."
+      },
+      {
+       "t": "Check scope",
+       "x": "Choose some remains, not all infectious cadavers."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "PeerJ, Dec. 28, 2026",
+     "url": "https://peerj.com/articles/22065/"
+    },
+    {
+     "name": "Queen Mary University of London, Dec. 28, 2026",
+     "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/the-last-of-us-zombie-ant-fungus-corpses-really-do-last.html"
+    }
+   ],
+   "words": [
+    {
+     "w": "parasitism",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈpær.ə.sɪ.tɪ.zəm/",
+     "syl": [
+      "par",
+      "a",
+      "sit",
+      "i",
+      "sm"
+     ],
+     "def": "a relationship in which one organism benefits at a host’s expense",
+     "ex": "Parasitism can alter the balance of an ecosystem.",
+     "forms": [
+      {
+       "w": "parasite",
+       "pos": "noun",
+       "ex": "A parasite obtains resources from a host."
+      },
+      {
+       "w": "parasitic",
+       "pos": "adj",
+       "ex": "The parasitic plant depends on its neighbour."
+      }
+     ]
+    },
+    {
+     "w": "cadaver",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/kəˈdæv.ər/",
+     "syl": [
+      "ca",
+      "dav",
+      "er"
+     ],
+     "def": "the dead body of an organism",
+     "ex": "The cadaver was still attached to the stem.",
+     "forms": []
+    },
+    {
+     "w": "persistence",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/pərˈsɪs.təns/",
+     "syl": [
+      "per",
+      "sis",
+      "tence"
+     ],
+     "def": "continued existence over time",
+     "ex": "The persistence of ice affected the survey.",
+     "forms": [
+      {
+       "w": "persist",
+       "pos": "verb",
+       "ex": "Some symptoms persist for weeks."
+      },
+      {
+       "w": "persistent",
+       "pos": "adj",
+       "ex": "Persistent rain delayed the race."
+      }
+     ]
+    },
+    {
+     "w": "decomposition",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌdiː.kɑːm.pəˈzɪʃ.ən/",
+     "syl": [
+      "de",
+      "com",
+      "po",
+      "si",
+      "tion"
+     ],
+     "def": "the breakdown of organic matter",
+     "ex": "Decomposition returns nutrients to the soil.",
+     "forms": [
+      {
+       "w": "decompose",
+       "pos": "verb",
+       "ex": "Leaves decompose more rapidly in warm conditions."
+      }
+     ]
+    },
+    {
+     "w": "causation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/kɔːˈzeɪ.ʃən/",
+     "syl": [
+      "cau",
+      "sa",
+      "tion"
+     ],
+     "def": "a relationship in which one factor produces an effect",
+     "ex": "Correlation alone cannot demonstrate causation.",
+     "forms": [
+      {
+       "w": "causal",
+       "pos": "adj",
+       "ex": "The team tested a causal hypothesis."
+      }
+     ]
+    },
+    {
+     "w": "arthropod",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɑːr.θrə.pɑːd/",
+     "syl": [
+      "ar",
+      "thro",
+      "pod"
+     ],
+     "def": "an invertebrate with jointed legs and an external skeleton",
+     "ex": "A spider is an arthropod.",
+     "forms": []
+    },
+    {
+     "w": "abundance",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/əˈbʌn.dəns/",
+     "syl": [
+      "a",
+      "bun",
+      "dance"
+     ],
+     "def": "the amount or number of something present",
+     "ex": "Bird abundance changed across seasons.",
+     "forms": [
+      {
+       "w": "abundant",
+       "pos": "adj",
+       "ex": "Food was abundant after the rain."
+      }
+     ]
+    },
+    {
+     "w": "longevity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/lɑːnˈdʒev.ə.ti/",
+     "syl": [
+      "lon",
+      "gev",
+      "i",
+      "ty"
+     ],
+     "def": "the length of time something lives or lasts",
+     "ex": "The material’s longevity depends on its environment.",
+     "forms": []
+    },
+    {
+     "w": "spore",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/spɔːr/",
+     "syl": [
+      "spore"
+     ],
+     "def": "a small reproductive structure of fungi or plants",
+     "ex": "A spore can travel through the air.",
+     "forms": []
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "In tropical forests, certain parasitic fungi can manipulate the behaviour of their insect hosts.",
+     "kind": "Topic sentence",
+     "note": "Introduces the biological mechanism behind the unusual remains."
+    },
+    {
+     "para": 2,
+     "text": "Seven surveys conducted over ten months enabled them to follow individual fungus-infected arthropod cadavers instead of merely recording their abundance on a single occasion.",
+     "kind": "Key details",
+     "note": "Repeated observation allowed researchers to track persistence."
+    },
+    {
+     "para": 3,
+     "text": "However, the researchers did not experimentally manipulate height or measure decomposition mechanisms, so this association cannot establish causation.",
+     "kind": "Hedging",
+     "note": "An observed association does not establish a causal mechanism."
+    },
+    {
+     "para": 4,
+     "text": "Consequently, the number of visible cadavers reflects both the occurrence of infections and the longevity of their remains.",
+     "kind": "Cause → effect",
+     "note": "This distinction explains why counts may mislead."
+    },
+    {
+     "para": 5,
+     "text": "Long persistence does not demonstrate that a cadaver continuously releases infectious spores, nor does the study establish a threat to humans.",
+     "kind": "Critical thinking",
+     "note": "The presence of cadavers is not proof of continuous infectiousness."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261230-1-k1",
+     "tag": "Host manipulation",
+     "fact": "Some fungi manipulate insect hosts before the hosts die.",
+     "q": "What changes before death?",
+     "opts": [
+      "Host behaviour",
+      "Tree species",
+      "Forest area"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261230-1-k2",
+     "tag": "Study design",
+     "fact": "Seven repeated surveys monitored individual cadavers.",
+     "q": "Why repeat a survey?",
+     "opts": [
+      "Estimate tree height only",
+      "Follow persistence",
+      "Remove spores"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261230-1-k3",
+     "tag": "Height",
+     "fact": "Higher remains tended to last longer without causal proof.",
+     "q": "Is a causal effect of height established?",
+     "opts": [
+      "Yes",
+      "Only in mammals",
+      "No"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261230-1-k4",
+     "tag": "Count bias",
+     "fact": "Visible cadavers can include old and new infections.",
+     "q": "What does a single count combine?",
+     "opts": [
+      "Occurrence and longevity",
+      "Only new infections",
+      "Only live ants"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261230-1-k5",
+     "tag": "Infectiousness",
+     "fact": "Persistence does not demonstrate continuous spore release.",
+     "q": "What remains uncertain?",
+     "opts": [
+      "Forest location",
+      "Continuous spore release",
+      "Number of plots"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Zombie ants",
+    "question": "Why does persistence matter?",
+    "branches": [
+     {
+      "title": "Mechanism",
+      "paras": "1",
+      "blanks": [
+       "host manipulation"
+      ],
+      "kps": [
+       "n20261230-1-k1"
+      ]
+     },
+     {
+      "title": "Field study",
+      "paras": "2",
+      "blanks": [
+       "seven repeated surveys"
+      ],
+      "kps": [
+       "n20261230-1-k2"
+      ]
+     },
+     {
+      "title": "Persistence",
+      "paras": "3",
+      "blanks": [
+       "height association"
+      ],
+      "kps": [
+       "n20261230-1-k3"
+      ]
+     },
+     {
+      "title": "Interpretation",
+      "paras": "4–5",
+      "blanks": [
+       "accumulated remains",
+       "unknown infectiousness"
+      ],
+      "kps": [
+       "n20261230-1-k4",
+       "n20261230-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "measured mammalian infections",
+     "all cadavers disappeared immediately"
+    ]
+   },
+   "summary": {
+    "intro": "Long-lasting fungus-infected remains complicate ecological surveys.",
+    "model": "Repeated surveys found infected ants persisting for months, especially higher on vegetation, although the causal mechanism remains uncertain. Consequently, visible remains may reflect past infections rather than current transmission, so persistence must be considered when interpreting counts.",
+    "options": [
+     {
+      "t": "Repeat surveys revealed some ant remains lasting at least ten months.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "Some infected ant cadavers remained in place for at least ten months",
+      "why": "This is the central finding."
+     },
+     {
+      "t": "Higher remains tended to persist, but the association does not establish a cause.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "this association cannot establish causation",
+      "why": "This preserves the crucial limitation."
+     },
+     {
+      "t": "Cadaver counts can misrepresent recent infections, and infectiousness remains uncertain.",
+      "type": "main",
+      "ok": true,
+      "para": 4,
+      "evidence": "Treating this accumulated evidence as a direct measure of new infections could produce misleading estimates",
+      "why": "This explains the methodological implication."
+     },
+     {
+      "t": "The plots covered 25 square metres each.",
+      "type": "detail",
+      "ok": false,
+      "para": 2,
+      "evidence": "each covering 25 square metres",
+      "why": "This is a methodological detail."
+     },
+     {
+      "t": "The researchers compared fungi on two continents.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No comparison of continents is described."
+     },
+     {
+      "t": "All persistent cadavers release infectious spores continuously.",
+      "type": "contra",
+      "ok": false,
+      "para": 5,
+      "evidence": "Long persistence does not demonstrate that a cadaver continuously releases infectious spores",
+      "why": "The text explicitly rejects this conclusion."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Why should scientists repeat observations rather than rely on a single survey?",
+    "hint": "A count may include … / Repeated observations allow …",
+    "sec": 60
+   },
+   "write": {
+    "p": "Explain why the persistence of infected ants matters for ecological measurements and propose a careful follow-up study.",
+    "steps": [
+     "Explain the fungal phenomenon.",
+     "Describe the reported survey design.",
+     "Distinguish persistence from new infections.",
+     "Propose a controlled comparison of decomposition."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_heart"
+  },
+  {
+   "id": "n20261230-2",
+   "topic": "Science",
+   "title": "Turning a Neon Tetra Cell into a Microscopic Laser",
+   "dek": "Reflective structures in a tropical fish provide a surprising platform for engineered light emission.",
+   "paras": [
+    "The brilliant blue stripe of a neon tetra, Paracheirodon innesi, does not owe its appearance solely to coloured pigments. Its skin contains specialized reflective cells called iridophores. Within these cells, layers of microscopic guanine crystals interact with light. Their orderly arrangement selectively reflects certain wavelengths, producing structural colour, a phenomenon also found in butterfly wings and other biological materials.",
+    "In research published online on December 22, 2026, in APL Photonics, scientists investigated whether these naturally occurring optical structures could support laser emission. Their approach exploited the ability of the guanine layers to influence the propagation of light. Instead of constructing an entirely artificial optical architecture, the researchers used the existing organization of the fish cells as a component of their experimental system.",
+    "A laser requires an energy source, a gain medium that amplifies light and sufficient optical feedback. In this experiment, researchers introduced a fluorescent dye into samples containing iridophores and illuminated them with an external light source. The dye served as the gain medium. When the excitation exceeded a threshold, the system produced emission with characteristics of lasing. The output exhibited directionality and a preference for particular polarization orientations.",
+    "The distinction between natural reflection and induced laser emission is fundamental. Ordinary iridescence involves the selective reflection of incident light, whereas stimulated emission amplifies light under appropriate conditions. The experimental result therefore does not imply that freely swimming neon tetras generate lasers spontaneously. Moreover, differences in the organization of the biological structures can influence the optical behaviour of individual samples.",
+    "The research suggests that biological materials may provide templates for designing miniature photonic devices. Such structures could potentially reduce the complexity of fabricating some optical components, and biological lasers might inspire future sensing technologies. Nevertheless, demonstrating lasing under controlled conditions is not equivalent to establishing a practical or medically useful device. Further work would need to evaluate reproducibility, stability and performance. The achievement illustrates how evolution can generate structures with physical properties that become useful in contexts entirely different from their original biological function."
+   ],
+   "questions": [
+    {
+     "q": "Which statement best summarizes the passage?",
+     "opts": [
+      "Natural guanine crystals make neon tetras emit laser beams while swimming.",
+      "Fluorescent dyes are responsible for every form of biological structural colour.",
+      "Researchers used naturally organized fish cells to support experimentally induced laser emission.",
+      "Scientists demonstrated that all biological reflective cells function as medical sensors."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 2,
+     "evidence": "",
+     "why": "The passage explains how natural fish-cell architecture supports induced laser emission, rather than spontaneous biological lasing.",
+     "optWhy": [
+      "Contradiction: paragraph 4 explicitly says swimming fish do not spontaneously lase.",
+      "Overgeneralization: guanine crystals reflect light and dye is used in the experiment.",
+      "Correct. The passage explains how natural fish-cell architecture supports induced laser emission, rather than spontaneous biological lasing.",
+      "Unsupported: the final paragraph states practical devices are not established."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Instead of constructing an entirely artificial optical architecture, the researchers used the existing organization of the fish cells as a component of their experimental system.",
+       "hl": "existing organization of the fish cells"
+      },
+      {
+       "para": 3,
+       "text": "In this experiment, researchers introduced a fluorescent dye into samples containing iridophores and illuminated them with an external light source.",
+       "hl": "fluorescent dye"
+      },
+      {
+       "para": 4,
+       "text": "The experimental result therefore does not imply that freely swimming neon tetras generate lasers spontaneously.",
+       "hl": "does not imply"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify the subject",
+       "x": "Read paragraph 2 about naturally occurring structures."
+      },
+      {
+       "t": "Separate experiment",
+       "x": "Paragraph 3 describes external illumination and dye."
+      },
+      {
+       "t": "Check scope",
+       "x": "The summary should not imply a natural or clinical laser."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author mention butterfly wings in paragraph 1?",
+     "opts": [
+      "To place the fish’s structural colour within a broader biological phenomenon",
+      "To suggest that butterfly wings contain the same type of reflective cells",
+      "To identify the original source of the fluorescent dye",
+      "To contrast flying animals with organisms that cannot reflect light"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "a": 0,
+     "evidence": "a phenomenon also found in butterfly wings and other biological materials",
+     "why": "Butterfly wings show structural colour is a broader biological phenomenon.",
+     "optWhy": [
+      "Correct. Butterfly wings show structural colour is a broader biological phenomenon.",
+      "Detail swapped: the author does not claim butterfly wings contain iridophores.",
+      "Not mentioned: the dye is introduced later, with no butterfly connection.",
+      "Unsupported: the comparison concerns structural colour, not flight."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Their orderly arrangement selectively reflects certain wavelengths, producing structural colour, a phenomenon also found in butterfly wings and other biological materials.",
+       "hl": "a phenomenon also found in butterfly wings and other biological materials"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the comparison",
+       "x": "Find butterfly wings."
+      },
+      {
+       "t": "Read the preceding clause",
+       "x": "The phenomenon is structural colour."
+      },
+      {
+       "t": "Infer why",
+       "x": "The example broadens the concept beyond fish."
+      }
+     ]
+    },
+    {
+     "q": "What role did the fluorescent dye play in the experiment?",
+     "opts": [
+      "It eliminated the need for an external energy source.",
+      "It arranged the guanine crystals into artificial layers.",
+      "It replaced the fish cells with an electronic circuit.",
+      "It provided a medium capable of amplifying light."
+     ],
+     "type": "Detail",
+     "para": 3,
+     "a": 3,
+     "evidence": "The dye served as the gain medium",
+     "why": "The laser requires a gain medium that amplifies light, and the dye serves this role.",
+     "optWhy": [
+      "Contradiction: the samples are illuminated externally.",
+      "Detail swapped: guanine layers already exist naturally.",
+      "Invented: no electronic circuit replaces cells.",
+      "Correct. The laser requires a gain medium that amplifies light, and the dye serves this role."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The dye served as the gain medium.",
+       "hl": "The dye served as the gain medium"
+      },
+      {
+       "para": 3,
+       "text": "A laser requires an energy source, a gain medium that amplifies light and sufficient optical feedback.",
+       "hl": "a gain medium that amplifies light"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate dye",
+       "x": "Read paragraph 3."
+      },
+      {
+       "t": "Define its role",
+       "x": "The gain medium increases light intensity."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Amplifying light is the function."
+      }
+     ]
+    },
+    {
+     "q": "The word “threshold” in paragraph 3 is closest in meaning to:",
+     "opts": [
+      "direction of movement",
+      "minimum required level",
+      "average wavelength",
+      "period of observation"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 1,
+     "evidence": "excitation exceeded a threshold",
+     "why": "A threshold is the minimum level of excitation needed for lasing.",
+     "optWhy": [
+      "Wrong meaning: directionality is a property of output. ",
+      "Correct. A threshold is the minimum level of excitation needed for lasing.",
+      "Wrong meaning: wavelength is not the onset level.",
+      "Wrong meaning: a threshold is a level, not a duration."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "When the excitation exceeded a threshold, the system produced emission with characteristics of lasing.",
+       "hl": "excitation exceeded a threshold"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the condition",
+       "x": "When the excitation exceeded a threshold."
+      },
+      {
+       "t": "Link outcome",
+       "x": "Lasing appeared after crossing that level."
+      },
+      {
+       "t": "Substitute",
+       "x": "Minimum required level fits."
+      }
+     ]
+    },
+    {
+     "q": "What is implied by differences in the organization of individual biological structures?",
+     "opts": [
+      "Every sample must exhibit exactly the same emission spectrum.",
+      "The dye determines optical behaviour independently of the surrounding structure.",
+      "Optical output may vary between samples even under comparable experimental conditions.",
+      "Variation prevents any biological material from supporting lasing."
+     ],
+     "type": "Inference",
+     "para": 4,
+     "a": 2,
+     "evidence": "differences in the organization of the biological structures can influence the optical behaviour of individual samples",
+     "why": "Structural differences may produce different optical results between samples.",
+     "optWhy": [
+      "Contradiction: the sentence suggests variation, not identity.",
+      "Contradiction: the surrounding structure matters.",
+      "Correct. Structural differences may produce different optical results between samples.",
+      "Too extreme: variation does not preclude lasing."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Moreover, differences in the organization of the biological structures can influence the optical behaviour of individual samples.",
+       "hl": "differences in the organization of the biological structures can influence the optical behaviour of individual samples"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate differences",
+       "x": "Find the sentence about individual samples."
+      },
+      {
+       "t": "Connect causes",
+       "x": "Organization can influence optical behaviour."
+      },
+      {
+       "t": "Infer without exaggeration",
+       "x": "Different samples may vary."
+      }
+     ]
+    },
+    {
+     "q": "Which statement best explains the distinction discussed in paragraph 4?",
+     "opts": [
+      "Reflection redirects existing light, whereas lasing depends on light amplification under appropriate conditions.",
+      "Reflection and lasing are physically identical except for their colour.",
+      "Lasing occurs whenever a reflective cell is exposed to ordinary daylight.",
+      "Reflection requires fluorescent dye, whereas lasing always occurs without it."
+     ],
+     "type": "Sentence simplification",
+     "para": 4,
+     "a": 0,
+     "evidence": "Ordinary iridescence involves the selective reflection of incident light, whereas stimulated emission amplifies light under appropriate conditions.",
+     "why": "Reflection redirects incident light, whereas stimulated emission amplifies light under suitable conditions.",
+     "optWhy": [
+      "Correct. Reflection redirects incident light, whereas stimulated emission amplifies light under suitable conditions.",
+      "Contradiction: the passage distinguishes two mechanisms.",
+      "Overgeneralization: external excitation and a gain medium are required.",
+      "Reversed: dye was used for induced lasing, not ordinary reflection."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Ordinary iridescence involves the selective reflection of incident light, whereas stimulated emission amplifies light under appropriate conditions.",
+       "hl": "Ordinary iridescence involves the selective reflection of incident light, whereas stimulated emission amplifies light under appropriate conditions."
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify contrast",
+       "x": "Locate whereas."
+      },
+      {
+       "t": "Keep both clauses",
+       "x": "Reflection selects light; stimulated emission amplifies it."
+      },
+      {
+       "t": "Compare alternatives",
+       "x": "Do not introduce spontaneity or reverse the roles."
+      }
+     ],
+     "highlight": "Ordinary iridescence involves the selective reflection of incident light, whereas stimulated emission amplifies light under appropriate conditions."
+    }
+   ],
+   "sources": [
+    {
+     "name": "APL Photonics, Dec. 22, 2026",
+     "url": "https://doi.org/10.1063/5.0345833"
+    },
+    {
+     "name": "Ars Technica, Dec. 28, 2026",
+     "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+    }
+   ],
+   "words": [
+    {
+     "w": "iridophore",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪˈrɪd.ə.fɔːr/",
+     "syl": [
+      "i",
+      "rid",
+      "o",
+      "phore"
+     ],
+     "def": "a reflective cell that contributes to structural colour",
+     "ex": "An iridophore reflects light in a fish’s skin.",
+     "forms": []
+    },
+    {
+     "w": "propagation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌprɑː.pəˈɡeɪ.ʃən/",
+     "syl": [
+      "prop",
+      "a",
+      "ga",
+      "tion"
+     ],
+     "def": "transmission or movement of a wave",
+     "ex": "Sound propagation depends on the surrounding material.",
+     "forms": [
+      {
+       "w": "propagate",
+       "pos": "verb",
+       "ex": "Waves propagate through the liquid."
+      }
+     ]
+    },
+    {
+     "w": "amplify",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/ˈæm.plɪ.faɪ/",
+     "syl": [
+      "am",
+      "pli",
+      "fy"
+     ],
+     "def": "to increase the strength of a signal",
+     "ex": "A microphone can amplify a quiet voice.",
+     "forms": [
+      {
+       "w": "amplification",
+       "pos": "noun",
+       "ex": "The instrument provides signal amplification."
+      },
+      {
+       "w": "amplifier",
+       "pos": "noun",
+       "ex": "An amplifier increases signal strength."
+      }
+     ]
+    },
+    {
+     "w": "threshold",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈθreʃ.hoʊld/",
+     "syl": [
+      "thresh",
+      "old"
+     ],
+     "def": "a level at which a process begins",
+     "ex": "The temperature crossed a critical threshold.",
+     "forms": []
+    },
+    {
+     "w": "reproducibility",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌriː.prə.duː.səˈbɪ.lə.ti/",
+     "syl": [
+      "re",
+      "pro",
+      "duc",
+      "i",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "def": "the ability to obtain consistent results under specified conditions",
+     "ex": "Reproducibility is crucial in experimental science.",
+     "forms": [
+      {
+       "w": "reproduce",
+       "pos": "verb",
+       "ex": "Another team tried to reproduce the results."
+      },
+      {
+       "w": "reproducible",
+       "pos": "adj",
+       "ex": "A reproducible test is valuable."
+      }
+     ]
+    },
+    {
+     "w": "guanine",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɡwɑː.niːn/",
+     "syl": [
+      "gua",
+      "nine"
+     ],
+     "def": "a molecule found in DNA and reflective biological crystals",
+     "ex": "Guanine crystals contribute to shiny fish scales.",
+     "forms": []
+    },
+    {
+     "w": "fluorescent",
+     "level": "Topic term",
+     "pos": "adj",
+     "ipa": "/flʊˈres.ənt/",
+     "syl": [
+      "fluo",
+      "res",
+      "cent"
+     ],
+     "def": "emitting light after absorbing energy",
+     "ex": "A fluorescent marker glowed under the lamp.",
+     "forms": [
+      {
+       "w": "fluorescence",
+       "pos": "noun",
+       "ex": "Fluorescence makes some materials glow."
+      }
+     ]
+    },
+    {
+     "w": "polarization",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌpoʊ.lər.əˈzeɪ.ʃən/",
+     "syl": [
+      "po",
+      "lar",
+      "i",
+      "za",
+      "tion"
+     ],
+     "def": "the orientation of the oscillation of a light wave",
+     "ex": "The filter changes the polarization of transmitted light.",
+     "forms": [
+      {
+       "w": "polarize",
+       "pos": "verb",
+       "ex": "Some filters polarize light."
+      },
+      {
+       "w": "polarized",
+       "pos": "adj",
+       "ex": "Polarized lenses can reduce glare."
+      }
+     ]
+    },
+    {
+     "w": "iridescence",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌɪr.ɪˈdes.əns/",
+     "syl": [
+      "ir",
+      "i",
+      "des",
+      "cence"
+     ],
+     "def": "a visual effect in which colours change with viewing angle",
+     "ex": "Iridescence makes the shell appear to change colours.",
+     "forms": [
+      {
+       "w": "iridescent",
+       "pos": "adj",
+       "ex": "The iridescent surface shimmered in sunlight."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Their orderly arrangement selectively reflects certain wavelengths, producing structural colour, a phenomenon also found in butterfly wings and other biological materials.",
+     "kind": "Cause → effect",
+     "note": "Explains the optical mechanism of structural colour."
+    },
+    {
+     "para": 2,
+     "text": "Instead of constructing an entirely artificial optical architecture, the researchers used the existing organization of the fish cells as a component of their experimental system.",
+     "kind": "Key details",
+     "note": "Researchers reused a natural optical structure."
+    },
+    {
+     "para": 3,
+     "text": "The dye served as the gain medium.",
+     "kind": "Key details",
+     "note": "Identifies the component that amplifies light."
+    },
+    {
+     "para": 4,
+     "text": "The experimental result therefore does not imply that freely swimming neon tetras generate lasers spontaneously.",
+     "kind": "Critical thinking",
+     "note": "Separates natural reflection from engineered lasing."
+    },
+    {
+     "para": 5,
+     "text": "Nevertheless, demonstrating lasing under controlled conditions is not equivalent to establishing a practical or medically useful device.",
+     "kind": "Hedging",
+     "note": "Potential applications require more evidence."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261230-2-k1",
+     "tag": "Structural colour",
+     "fact": "Guanine layers selectively reflect wavelengths in iridophores.",
+     "q": "What causes the structural colour?",
+     "opts": [
+      "Reflective layers",
+      "External dye only",
+      "Electronic circuits"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261230-2-k2",
+     "tag": "Architecture",
+     "fact": "Existing fish-cell structures were part of the experimental system.",
+     "q": "What did the researchers reuse?",
+     "opts": [
+      "Butterfly wings",
+      "Fish-cell organization",
+      "Artificial circuitry"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261230-2-k3",
+     "tag": "Gain medium",
+     "fact": "The fluorescent dye amplifies light under external excitation.",
+     "q": "What served as gain medium?",
+     "opts": [
+      "Guanine only",
+      "Water",
+      "Fluorescent dye"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261230-2-k4",
+     "tag": "Distinction",
+     "fact": "Natural reflection is not spontaneous lasing.",
+     "q": "Can swimming fish naturally produce laser light based on this experiment?",
+     "opts": [
+      "No",
+      "Yes",
+      "Only in daylight"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261230-2-k5",
+     "tag": "Applications",
+     "fact": "Reproducibility, stability and performance need evaluation.",
+     "q": "What is still needed?",
+     "opts": [
+      "More pigment colours only",
+      "Tests of consistent performance",
+      "Clinical claims without trials"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Fish-cell lasers",
+    "question": "How can biological structures support lasing?",
+    "branches": [
+     {
+      "title": "Natural optics",
+      "paras": "1",
+      "blanks": [
+       "guanine crystal layers"
+      ],
+      "kps": [
+       "n20261230-2-k1"
+      ]
+     },
+     {
+      "title": "Experiment",
+      "paras": "2–3",
+      "blanks": [
+       "fluorescent gain medium",
+       "external illumination"
+      ],
+      "kps": [
+       "n20261230-2-k2",
+       "n20261230-2-k3"
+      ]
+     },
+     {
+      "title": "Distinction",
+      "paras": "4",
+      "blanks": [
+       "reflection versus amplification"
+      ],
+      "kps": [
+       "n20261230-2-k4"
+      ]
+     },
+     {
+      "title": "Future uses",
+      "paras": "5",
+      "blanks": [
+       "reproducibility and stability"
+      ],
+      "kps": [
+       "n20261230-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "electric circuit replacing fish cells",
+     "spontaneous lasers in swimming fish"
+    ]
+   },
+   "summary": {
+    "intro": "Neon tetra reflective cells can support experimentally induced lasing.",
+    "model": "Guanine structures in fish cells normally reflect selected wavelengths, but dye and external illumination enabled induced laser emission. The result suggests possibilities for miniature optical devices; however, reproducibility and practical usefulness remain to be established.",
+    "options": [
+     {
+      "t": "Guanine crystal layers create structural colour through selective reflection.",
+      "type": "main",
+      "ok": true,
+      "para": 1,
+      "evidence": "selectively reflects certain wavelengths",
+      "why": "This explains the natural starting point."
+     },
+     {
+      "t": "Natural cell structures supported laser emission with dye and external light.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "researchers introduced a fluorescent dye into samples containing iridophores",
+      "why": "This is the experimental finding."
+     },
+     {
+      "t": "Possible applications need further validation, not immediate clinical claims.",
+      "type": "main",
+      "ok": true,
+      "para": 5,
+      "evidence": "not equivalent to establishing a practical or medically useful device",
+      "why": "The conclusion is appropriately limited."
+     },
+     {
+      "t": "The output exhibited directionality.",
+      "type": "detail",
+      "ok": false,
+      "para": 3,
+      "evidence": "The output exhibited directionality",
+      "why": "This is a property of the emitted light."
+     },
+     {
+      "t": "The team tested an implant in human volunteers.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No trial involving patients is described."
+     },
+     {
+      "t": "Neon tetras emit lasers spontaneously while swimming.",
+      "type": "contra",
+      "ok": false,
+      "para": 4,
+      "evidence": "does not imply that freely swimming neon tetras generate lasers spontaneously",
+      "why": "The author explicitly rejects this."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Why is it important to distinguish a laboratory demonstration from a natural phenomenon?",
+    "hint": "The experiment required … / This does not mean …",
+    "sec": 60
+   },
+   "write": {
+    "p": "Discuss how a naturally evolved structure may inspire a new technology while distinguishing evidence from anticipation.",
+    "steps": [
+     "Describe the fish’s natural colour.",
+     "Explain the induced optical effect.",
+     "Identify what the experiment does not establish.",
+     "Discuss potential applications and further tests."
+    ],
+    "minWords": 120
+   },
+   "voice": "am_michael"
+  },
+  {
+   "id": "n20261230-3",
+   "topic": "Technology",
+   "title": "When Artificial Intelligence Helps Discover a Proof",
+   "dek": "Machine-assisted theorem proving is changing mathematical research, but verification and insight remain distinct.",
+   "paras": [
+    "Mathematics differs from many empirical sciences in its standard of justification. Repeated observations may suggest that a proposition is true, but a mathematical proof must demonstrate that it follows logically from specified assumptions. A pattern that holds for thousands of examples can still fail in an untested case. This distinction explains why artificial intelligence offers mathematicians both an extraordinary opportunity and a considerable verification challenge.",
+    "On December 29, 2026, The Washington Post reviewed the growing influence of AI on mathematical research during the year. One concrete illustration comes from a research preprint released on May 21, 2026, entitled Advancing Mathematics Research with AI-Driven Formal Proof Search. Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set. This is a reported research result from a preprint, not evidence that AI can solve arbitrary mathematical problems or that every claim has undergone peer review.",
+    "Formal proof assistants provide an important safeguard. In systems such as Lean, statements and proofs are expressed in a precise language. A checking mechanism verifies whether the proof follows accepted inference rules. An AI system may generate candidate arguments, explore alternative approaches or fill gaps in a proof. A formal checker can reject an invalid argument even if its natural-language presentation appears highly convincing.",
+    "However, formal verification does not remove every difficulty. If researchers translate a mathematical conjecture incorrectly, a machine might prove a statement that is different from the intended one. Furthermore, a valid proof may be lengthy and difficult for humans to interpret. Correctness and explanatory power are distinct qualities: a proof can establish a proposition without offering an elegant account of why the result is significant or how it relates to other mathematical ideas.",
+    "The emerging research model is therefore collaborative rather than simply autonomous. AI may accelerate the exploration of possible arguments, while mathematicians formulate meaningful questions, inspect assumptions and evaluate the broader conceptual implications of results. Predictions that AI will independently transform every field of mathematics remain speculative. What current demonstrations do establish is that computational systems can contribute to some genuine mathematical investigations, provided their conclusions are subjected to appropriate verification."
+   ],
+   "questions": [
+    {
+     "q": "Which statement best expresses the main argument?",
+     "opts": [
+      "AI can assist mathematical discovery, but reliable conclusions require verification and careful interpretation.",
+      "AI has eliminated the distinction between mathematical proof and scientific observation.",
+      "All open mathematical problems are now accessible through formal proof search.",
+      "Human mathematicians are necessary only when computers lack sufficient processing power."
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 0,
+     "evidence": "",
+     "why": "The article describes AI’s ability to assist mathematical discovery while emphasizing verification and interpretation.",
+     "optWhy": [
+      "Correct. The article describes AI’s ability to assist mathematical discovery while emphasizing verification and interpretation.",
+      "Contradiction: paragraph 1 emphasizes the distinction.",
+      "Too extreme: paragraph 2 refers to a selected set, not all problems.",
+      "Unsupported: paragraph 5 assigns humans conceptual roles."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "This distinction explains why artificial intelligence offers mathematicians both an extraordinary opportunity and a considerable verification challenge.",
+       "hl": "considerable verification challenge"
+      },
+      {
+       "para": 4,
+       "text": "Correctness and explanatory power are distinct qualities: a proof can establish a proposition without offering an elegant account of why the result is significant or how it relates to other mathematical ideas.",
+       "hl": "Correctness and explanatory power are distinct qualities"
+      },
+      {
+       "para": 5,
+       "text": "The emerging research model is therefore collaborative rather than simply autonomous.",
+       "hl": "collaborative rather than simply autonomous"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify the problem",
+       "x": "Paragraph 1 explains why proofs must be logical."
+      },
+      {
+       "t": "Find the key caveat",
+       "x": "Paragraph 4 separates correctness and explanation."
+      },
+      {
+       "t": "Combine ideas",
+       "x": "The main argument is assistance plus careful verification."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author mention patterns that hold for thousands of examples?",
+     "opts": [
+      "To explain why mathematicians prefer large data sets to reasoning",
+      "To indicate that AI systems cannot recognize numerical patterns",
+      "To demonstrate that mathematical statements cannot be tested with examples",
+      "To emphasize that extensive empirical support is not equivalent to logical proof"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 1,
+     "a": 3,
+     "evidence": "A pattern that holds for thousands of examples can still fail in an untested case.",
+     "why": "Thousands of examples can support a pattern without proving it is universally true.",
+     "optWhy": [
+      "Unsupported: the author does not prefer datasets to reasoning.",
+      "Unsupported: the example is about proof standards, not pattern recognition ability.",
+      "Too extreme: examples can suggest a proposition; they just cannot prove it.",
+      "Correct. Thousands of examples can support a pattern without proving it is universally true."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "A pattern that holds for thousands of examples can still fail in an untested case.",
+       "hl": "A pattern that holds for thousands of examples can still fail in an untested case."
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the example",
+       "x": "Find thousands of examples."
+      },
+      {
+       "t": "Read the contrast",
+       "x": "A pattern may still fail in an untested case."
+      },
+      {
+       "t": "Infer purpose",
+       "x": "Empirical support is not logical proof."
+      }
+     ]
+    },
+    {
+     "q": "Which statement accurately describes the May 2026 preprint?",
+     "opts": [
+      "It establishes the performance of AI on every known mathematical conjecture.",
+      "Its authors report solutions to nine problems in a selected set of 353 open Erdős problems.",
+      "It was published on the same day as the December newspaper review.",
+      "Its results constitute proof that mathematicians are no longer needed."
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 1,
+     "evidence": "Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set.",
+     "why": "The exact preprint claim is nine solved problems from a selected set of 353.",
+     "optWhy": [
+      "Overgeneralization: selected evaluation set is not every conjecture.",
+      "Correct. The exact preprint claim is nine solved problems from a selected set of 353.",
+      "Detail swapped: May 21 precedes December 29.",
+      "Unsupported: the result does not show humans are unnecessary."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set.",
+       "hl": "Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set."
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the date",
+       "x": "Find May 21, 2026."
+      },
+      {
+       "t": "Check the figure",
+       "x": "Nine of 353."
+      },
+      {
+       "t": "Check the scope",
+       "x": "The authors report a selected evaluation, not all of mathematics."
+      }
+     ]
+    },
+    {
+     "q": "The word “safeguard” in paragraph 3 is closest in meaning to:",
+     "opts": [
+      "obstacle",
+      "prediction",
+      "protective mechanism",
+      "alternative hypothesis"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 2,
+     "evidence": "Formal proof assistants provide an important safeguard.",
+     "why": "A safeguard is a protective mechanism; formal checking protects against invalid arguments.",
+     "optWhy": [
+      "Wrong meaning: a safeguard prevents errors, rather than obstructing progress.",
+      "Wrong meaning: no forecast is described.",
+      "Correct. A safeguard is a protective mechanism; formal checking protects against invalid arguments.",
+      "Wrong meaning: the checker does not function as an alternative hypothesis."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Formal proof assistants provide an important safeguard.",
+       "hl": "Formal proof assistants provide an important safeguard."
+      },
+      {
+       "para": 3,
+       "text": "A formal checker can reject an invalid argument even if its natural-language presentation appears highly convincing.",
+       "hl": "A formal checker can reject an invalid argument"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the next sentences",
+       "x": "A checking mechanism verifies the proof."
+      },
+      {
+       "t": "Infer function",
+       "x": "It can reject invalid reasoning."
+      },
+      {
+       "t": "Substitute",
+       "x": "Protective mechanism is the best fit."
+      }
+     ]
+    },
+    {
+     "q": "What is implied about formal proof assistants?",
+     "opts": [
+      "They can assess logical validity without necessarily judging whether a theorem is interesting.",
+      "They independently determine the importance of every statement they verify.",
+      "They accept incorrect arguments if their wording is persuasive.",
+      "They remove the need to represent assumptions explicitly."
+     ],
+     "type": "Inference",
+     "para": 4,
+     "a": 0,
+     "evidence": "Correctness and explanatory power are distinct qualities",
+     "why": "Formal validity does not itself evaluate the significance or elegance of a theorem.",
+     "optWhy": [
+      "Correct. Formal validity does not itself evaluate the significance or elegance of a theorem.",
+      "Overstatement: a proof can lack an account of significance.",
+      "Contradiction: paragraph 3 states persuasive invalid arguments can be rejected.",
+      "Contradiction: paragraph 1 requires specified assumptions."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "Correctness and explanatory power are distinct qualities: a proof can establish a proposition without offering an elegant account of why the result is significant or how it relates to other mathematical ideas.",
+       "hl": "Correctness and explanatory power are distinct qualities"
+      },
+      {
+       "para": 3,
+       "text": "A checking mechanism verifies whether the proof follows accepted inference rules.",
+       "hl": "A checking mechanism verifies whether the proof follows accepted inference rules"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Compare two qualities",
+       "x": "Correctness and explanatory power are distinct."
+      },
+      {
+       "t": "Review formal checking",
+       "x": "It checks inference rules, not broader significance."
+      },
+      {
+       "t": "Infer the limit",
+       "x": "Logical validity need not establish interest."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author discuss an incorrectly translated conjecture?",
+     "opts": [
+      "To suggest that translation errors invalidate every theorem ever proved by machines",
+      "To show why mathematical language should be replaced by everyday speech",
+      "To explain why checking mechanisms must operate without inference rules",
+      "To illustrate a limitation that can remain even when a formal proof is correct"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 4,
+     "a": 3,
+     "evidence": "a machine might prove a statement that is different from the intended one",
+     "why": "A proof can be valid for the formal statement while failing to address the intended conjecture.",
+     "optWhy": [
+      "Too extreme: a possible translation error does not invalidate all machine proofs.",
+      "Unsupported: formal language remains necessary.",
+      "Contradiction: accepted inference rules are essential.",
+      "Correct. A proof can be valid for the formal statement while failing to address the intended conjecture."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "If researchers translate a mathematical conjecture incorrectly, a machine might prove a statement that is different from the intended one.",
+       "hl": "a machine might prove a statement that is different from the intended one"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the example",
+       "x": "Read the sentence beginning If researchers translate."
+      },
+      {
+       "t": "Distinguish statements",
+       "x": "The formal statement may differ from the intended one."
+      },
+      {
+       "t": "Identify the purpose",
+       "x": "The example demonstrates a residual limitation."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Washington Post, Dec. 29, 2026 (retrospective)",
+     "url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/"
+    },
+    {
+     "name": "arXiv, May 21, 2026 (preprint)",
+     "url": "https://arxiv.org/abs/2605.22763"
+    },
+    {
+     "name": "Science, Oct. 8, 2026 (subsequent journal publication)",
+     "url": "https://doi.org/10.1126/science.aej2213"
+    },
+    {
+     "name": "Lean Language Reference",
+     "url": "https://lean-lang.org/"
+    }
+   ],
+   "words": [
+    {
+     "w": "proposition",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌprɑː.pəˈzɪʃ.ən/",
+     "syl": [
+      "prop",
+      "o",
+      "si",
+      "tion"
+     ],
+     "def": "a statement that can be true or false",
+     "ex": "The proposition follows from the assumptions.",
+     "forms": []
+    },
+    {
+     "w": "conjecture",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/kənˈdʒek.tʃər/",
+     "syl": [
+      "con",
+      "jec",
+      "ture"
+     ],
+     "def": "a statement believed true but not yet proved",
+     "ex": "The conjecture remains open.",
+     "forms": [
+      {
+       "w": "conjectural",
+       "pos": "adj",
+       "ex": "The explanation is still conjectural."
+      }
+     ]
+    },
+    {
+     "w": "inference",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈɪn.fər.əns/",
+     "syl": [
+      "in",
+      "fer",
+      "ence"
+     ],
+     "def": "a conclusion drawn logically from evidence or premises",
+     "ex": "The inference follows from two established facts.",
+     "forms": [
+      {
+       "w": "infer",
+       "pos": "verb",
+       "ex": "We can infer the answer from the diagram."
+      }
+     ]
+    },
+    {
+     "w": "verification",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌver.ɪ.fɪˈkeɪ.ʃən/",
+     "syl": [
+      "ver",
+      "i",
+      "fi",
+      "ca",
+      "tion"
+     ],
+     "def": "the process of checking whether a result is valid",
+     "ex": "Independent verification is important.",
+     "forms": [
+      {
+       "w": "verify",
+       "pos": "verb",
+       "ex": "The team will verify the proof."
+      },
+      {
+       "w": "verifiable",
+       "pos": "adj",
+       "ex": "The claim is verifiable."
+      }
+     ]
+    },
+    {
+     "w": "autonomous",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/ɔːˈtɑː.nə.məs/",
+     "syl": [
+      "au",
+      "ton",
+      "o",
+      "mous"
+     ],
+     "def": "capable of operating independently",
+     "ex": "The autonomous system completed the search.",
+     "forms": [
+      {
+       "w": "autonomy",
+       "pos": "noun",
+       "ex": "The robot has limited autonomy."
+      },
+      {
+       "w": "autonomously",
+       "pos": "adv",
+       "ex": "The system operates autonomously."
+      }
+     ]
+    },
+    {
+     "w": "empirical",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/ɪmˈpɪr.ɪ.kəl/",
+     "syl": [
+      "em",
+      "pir",
+      "i",
+      "cal"
+     ],
+     "def": "based on observation or experiment",
+     "ex": "The theory needs empirical support.",
+     "forms": [
+      {
+       "w": "empirically",
+       "pos": "adv",
+       "ex": "The prediction was tested empirically."
+      }
+     ]
+    },
+    {
+     "w": "assumption",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/əˈsʌmp.ʃən/",
+     "syl": [
+      "as",
+      "sump",
+      "tion"
+     ],
+     "def": "a starting statement accepted for reasoning",
+     "ex": "The calculation depends on one assumption.",
+     "forms": [
+      {
+       "w": "assume",
+       "pos": "verb",
+       "ex": "Let us assume the triangles are equal."
+      }
+     ]
+    },
+    {
+     "w": "preprint",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈpriː.prɪnt/",
+     "syl": [
+      "pre",
+      "print"
+     ],
+     "def": "a research manuscript shared before journal publication",
+     "ex": "The researchers posted a preprint online.",
+     "forms": []
+    },
+    {
+     "w": "speculative",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/ˈspek.jə.lə.tɪv/",
+     "syl": [
+      "spec",
+      "u",
+      "la",
+      "tive"
+     ],
+     "def": "based on guesses rather than established evidence",
+     "ex": "The long-term forecast remains speculative.",
+     "forms": [
+      {
+       "w": "speculation",
+       "pos": "noun",
+       "ex": "The explanation is speculation without data."
+      },
+      {
+       "w": "speculate",
+       "pos": "verb",
+       "ex": "We should not speculate about the result."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Repeated observations may suggest that a proposition is true, but a mathematical proof must demonstrate that it follows logically from specified assumptions.",
+     "kind": "Topic sentence",
+     "note": "The passage contrasts observed patterns with logical proof."
+    },
+    {
+     "para": 2,
+     "text": "Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set.",
+     "kind": "Key details",
+     "note": "The result refers to a specified evaluation set."
+    },
+    {
+     "para": 3,
+     "text": "A checking mechanism verifies whether the proof follows accepted inference rules.",
+     "kind": "Cause → effect",
+     "note": "Formal checking tests whether the proof follows rules."
+    },
+    {
+     "para": 4,
+     "text": "Correctness and explanatory power are distinct qualities: a proof can establish a proposition without offering an elegant account of why the result is significant or how it relates to other mathematical ideas.",
+     "kind": "Critical thinking",
+     "note": "Correctness alone is not explanatory insight."
+    },
+    {
+     "para": 5,
+     "text": "The emerging research model is therefore collaborative rather than simply autonomous.",
+     "kind": "Author’s view",
+     "note": "The author advocates a complementary relationship."
+    }
+   ],
+   "kps": [
+    {
+     "id": "n20261230-3-k1",
+     "tag": "Proof standard",
+     "fact": "Examples can support a pattern but do not establish a universal proof.",
+     "q": "What establishes mathematical truth?",
+     "opts": [
+      "Logical proof",
+      "A thousand examples alone",
+      "A plausible prediction"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261230-3-k2",
+     "tag": "Reported result",
+     "fact": "The preprint reported nine of 353 selected open Erdős problems solved.",
+     "q": "What was the reported number solved?",
+     "opts": [
+      "353",
+      "9",
+      "21"
+     ],
+     "a": 1
+    },
+    {
+     "id": "n20261230-3-k3",
+     "tag": "Formal checking",
+     "fact": "Lean checks whether a proof follows accepted inference rules.",
+     "q": "What is checked?",
+     "opts": [
+      "The popularity of a theorem",
+      "The number of researchers",
+      "Logical validity"
+     ],
+     "a": 2
+    },
+    {
+     "id": "n20261230-3-k4",
+     "tag": "Translation",
+     "fact": "An incorrect formal statement can lead to proving the wrong proposition.",
+     "q": "What can a valid proof fail to address?",
+     "opts": [
+      "The intended conjecture",
+      "Its own formal statement",
+      "Text formatting only"
+     ],
+     "a": 0
+    },
+    {
+     "id": "n20261230-3-k5",
+     "tag": "Collaboration",
+     "fact": "AI may accelerate exploration while humans evaluate assumptions and significance.",
+     "q": "Why do mathematicians remain important?",
+     "opts": [
+      "All machines fail",
+      "They formulate questions and evaluate implications",
+      "They avoid logical reasoning"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "AI and proofs",
+    "question": "What is the role of AI in mathematics?",
+    "branches": [
+     {
+      "title": "Proof standard",
+      "paras": "1",
+      "blanks": [
+       "logical justification"
+      ],
+      "kps": [
+       "n20261230-3-k1"
+      ]
+     },
+     {
+      "title": "Research example",
+      "paras": "2",
+      "blanks": [
+       "nine selected problems"
+      ],
+      "kps": [
+       "n20261230-3-k2"
+      ]
+     },
+     {
+      "title": "Verification",
+      "paras": "3–4",
+      "blanks": [
+       "formal checking",
+       "translation limitation"
+      ],
+      "kps": [
+       "n20261230-3-k3",
+       "n20261230-3-k4"
+      ]
+     },
+     {
+      "title": "Collaboration",
+      "paras": "5",
+      "blanks": [
+       "human conceptual insight"
+      ],
+      "kps": [
+       "n20261230-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "AI solved every open conjecture",
+     "proofs need no assumptions"
+    ]
+   },
+   "summary": {
+    "intro": "AI-assisted proof search offers opportunities and limitations.",
+    "model": "AI can explore candidate mathematical arguments and formal checkers can test their logical validity. However, accurate formalization and meaningful interpretation remain important human responsibilities, so successful limited demonstrations support collaboration rather than unrestricted autonomous discovery.",
+    "options": [
+     {
+      "t": "Mathematical proof requires logical reasoning rather than observation alone.",
+      "type": "main",
+      "ok": true,
+      "para": 1,
+      "evidence": "a mathematical proof must demonstrate that it follows logically",
+      "why": "The proof standard frames the entire passage."
+     },
+     {
+      "t": "AI generates candidate proofs, and formal checkers test their validity.",
+      "type": "main",
+      "ok": true,
+      "para": 3,
+      "evidence": "A checking mechanism verifies whether the proof follows accepted inference rules",
+      "why": "This describes the research mechanism."
+     },
+     {
+      "t": "Correct proofs need not yield insight, making collaboration valuable.",
+      "type": "main",
+      "ok": true,
+      "para": 4,
+      "evidence": "Correctness and explanatory power are distinct qualities",
+      "why": "This is a central limitation."
+     },
+     {
+      "t": "The newspaper review appeared on December 29.",
+      "type": "detail",
+      "ok": false,
+      "para": 2,
+      "evidence": "On December 29, 2026",
+      "why": "This is the reporting date."
+     },
+     {
+      "t": "The AI system is now used in every school.",
+      "type": "not",
+      "ok": false,
+      "para": 0,
+      "evidence": "",
+      "why": "No adoption in schools is stated."
+     },
+     {
+      "t": "Successful demonstrations establish that AI can solve any open problem.",
+      "type": "contra",
+      "ok": false,
+      "para": 2,
+      "evidence": "not evidence that AI can solve arbitrary mathematical problems",
+      "why": "The claim goes beyond the evidence."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Should a student use AI to help find mathematical proofs? Explain the benefits and risks.",
+    "hint": "AI can suggest … / A learner still needs to …",
+    "sec": 60
+   },
+   "write": {
+    "p": "Discuss how AI might change mathematics research without replacing human understanding.",
+    "steps": [
+     "Distinguish proof from repeated observation.",
+     "Explain AI search and formal verification.",
+     "Discuss incorrect formalization and lack of insight.",
+     "Propose an effective collaborative model."
+    ],
+    "minWords": 120
+   },
+   "voice": "af_bella"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Practise the language of evidence, optical science and proof.",
+  "parts": [
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's three stories",
+    "task": "Use the word in capitals to form a word that fits the gap.",
+    "text": "Researchers studying tropical forests found that certain fungal remains were surprisingly {1}. The {2} of organic matter may differ according to height, yet a causal explanation requires experimental evidence. An {3} of old remains may distort estimates of new infections. In a different field, fish-cell structures inspired an optical experiment. A dye contributed to light {4}, while the researchers considered how the specimens could be used in future designs. Before such devices become practical, experiments must produce {5} results. The same demand for rigorous evidence applies to mathematics. A formal proof is {6} by a checking mechanism, but a machine can still address the wrong statement if the initial formulation remains {7}. Human mathematicians can {8} conclusions from evidence and assess their significance. Claims about unrestricted AI discovery remain {9}.",
+    "items": [
+     {
+      "n": 1,
+      "stem": "PERSISTENCE",
+      "ans": [
+       "persistent"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "persist (v) · persistence (n) · persistent (adj)",
+      "why": "Word family: persist (v) · persistence (n) · persistent (adj). An adjective follows were surprisingly."
+     },
+     {
+      "n": 2,
+      "stem": "DECOMPOSE",
+      "ans": [
+       "decomposition"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "decompose (v) · decomposition (n)",
+      "why": "Word family: decompose (v) · decomposition (n). The noun names the process."
+     },
+     {
+      "n": 3,
+      "stem": "ABUNDANT",
+      "ans": [
+       "abundance"
+      ],
+      "focus": "Adjective → noun · CAE & TOEFL",
+      "family": "abundant (adj) · abundance (n) · abundantly (adv)",
+      "why": "Word family: abundant (adj) · abundance (n) · abundantly (adv). The article an requires a noun."
+     },
+     {
+      "n": 4,
+      "stem": "AMPLIFY",
+      "ans": [
+       "amplification"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "amplify (v) · amplification (n) · amplifier (n)",
+      "why": "Word family: amplify (v) · amplification (n) · amplifier (n). Light amplification is the increase of light intensity."
+     },
+     {
+      "n": 5,
+      "stem": "REPRODUCE",
+      "ans": [
+       "reproducible"
+      ],
+      "focus": "Verb → adjective · CAE & TOEFL",
+      "family": "reproduce (v) · reproducible (adj) · reproducibility (n)",
+      "why": "Word family: reproduce (v) · reproducible (adj) · reproducibility (n). An adjective describes the results."
+     },
+     {
+      "n": 6,
+      "stem": "VERIFICATION",
+      "ans": [
+       "verified"
+      ],
+      "focus": "Noun → past participle · CAE & TOEFL",
+      "family": "verify (v) · verification (n) · verifiable (adj) · verified (adj)",
+      "why": "Word family: verify (v) · verification (n) · verifiable (adj) · verified (adj). Use the past participle after is."
+     },
+     {
+      "n": 7,
+      "stem": "VERIFY",
+      "ans": [
+       "unverified"
+      ],
+      "focus": "Verb → negative adjective · CAE & TOEFL",
+      "family": "verify (v) · verification (n) · verified (adj) · unverified (adj)",
+      "why": "Word family: verify (v) · verification (n) · verified (adj) · unverified (adj). The prefix un- means that the formulation has not been checked."
+     },
+     {
+      "n": 8,
+      "stem": "INFERENCE",
+      "ans": [
+       "infer"
+      ],
+      "focus": "Noun → verb · CAE & TOEFL",
+      "family": "infer (v) · inference (n) · inferential (adj)",
+      "why": "Word family: infer (v) · inference (n) · inferential (adj). A modal can takes the bare verb."
+     },
+     {
+      "n": 9,
+      "stem": "SPECULATION",
+      "ans": [
+       "speculative"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "speculate (v) · speculation (n) · speculative (adj)",
+      "why": "Word family: speculate (v) · speculation (n) · speculative (adj). An adjective follows remain."
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "type": "kwt",
+    "title": "Key word transformation",
+    "topic": "All three stories",
+    "task": "Complete the second sentence using the key word. Use two to six words and do not change the key word.",
+    "items": [
+     {
+      "n": 10,
+      "s1": "The study did not show that height caused persistence.",
+      "key": "PROVE",
+      "pre": "The study did not",
+      "post": "persistence.",
+      "ans": [
+       "prove that height caused",
+       "prove height caused",
+       "prove any effect of height on"
+      ],
+      "focus": "Verb transformation",
+      "why": "Prove that introduces the unestablished causal claim."
+     },
+     {
+      "n": 11,
+      "s1": "Some cadavers were still present ten months later.",
+      "key": "REMAINED",
+      "pre": "Some cadavers",
+      "post": "ten months.",
+      "ans": [
+       "remained in place for",
+       "remained attached for",
+       "remained there for"
+      ],
+      "focus": "Paraphrase",
+      "why": "Remain expresses continued presence."
+     },
+     {
+      "n": 12,
+      "s1": "The dye makes it possible to amplify light.",
+      "key": "ENABLES",
+      "pre": "The dye",
+      "post": "light.",
+      "ans": [
+       "enables the amplification of",
+       "enables researchers to amplify",
+       "enables scientists to amplify"
+      ],
+      "focus": "Verb pattern",
+      "why": "Enable takes an object followed by a to-infinitive or a noun phrase."
+     },
+     {
+      "n": 13,
+      "s1": "The results are promising, although further experiments are necessary.",
+      "key": "DESPITE",
+      "pre": "Further experiments are necessary",
+      "post": "results.",
+      "ans": [
+       "despite the promising",
+       "despite these promising",
+       "despite such promising"
+      ],
+      "focus": "Concession",
+      "why": "Despite is followed by a noun phrase."
+     },
+     {
+      "n": 14,
+      "s1": "A correct proof does not necessarily explain a result.",
+      "key": "MEAN",
+      "pre": "A correct proof does not",
+      "post": "a result.",
+      "ans": [
+       "mean it explains",
+       "mean that it explains",
+       "mean it necessarily explains"
+      ],
+      "focus": "Meaning transformation",
+      "why": "Mean introduces the claim that is not guaranteed."
+     },
+     {
+      "n": 15,
+      "s1": "Researchers must check the formal statement carefully before trusting the result.",
+      "key": "NEEDS",
+      "pre": "The formal statement",
+      "post": "before researchers trust the result.",
+      "ans": [
+       "needs careful checking",
+       "needs to be checked carefully",
+       "needs to be carefully checked"
+      ],
+      "focus": "Passive and gerund",
+      "why": "Need can be followed by a gerund or passive infinitive."
+     }
+    ]
+   },
+   {
+    "part": 5,
+    "type": "ctw",
+    "title": "Complete the Words",
+    "topic": "All three stories",
+    "task": "Fill in the missing letters to complete the words in the paragraph.",
+    "text": "Scientific and mathematical investigations demand careful interpretation. The persi{16} of infected ants may distort estimates of current disease. Researchers observed an assoc{17} with height, not proof of caus{18}. Fish cells contain ordered crystals that affect light propa{19}; experimentally supplied dye makes it possible to amp{20} light. Further work must establish reprodu{21}. In mathematics, a conje{22} requires logical proof rather than observations alone. A formal system checks infe{23} rules, but the broader meaning may require human understanding.",
+    "items": [
+     {
+      "n": 16,
+      "word": "persistence",
+      "ans": [
+       "stence",
+       "persistence"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "Persistence means continued presence."
+     },
+     {
+      "n": 17,
+      "word": "association",
+      "ans": [
+       "iation",
+       "association"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "An association is an observed relationship."
+     },
+     {
+      "n": 18,
+      "word": "causation",
+      "ans": [
+       "ation",
+       "causation"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "Causation requires evidence of an effect produced by a factor."
+     },
+     {
+      "n": 19,
+      "word": "propagation",
+      "ans": [
+       "gation",
+       "propagation"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "Propagation is movement of a wave."
+     },
+     {
+      "n": 20,
+      "word": "amplify",
+      "ans": [
+       "lify",
+       "amplify"
+      ],
+      "focus": "Verb · spelling in context",
+      "why": "Amplify means increase its strength."
+     },
+     {
+      "n": 21,
+      "word": "reproducibility",
+      "ans": [
+       "cibility",
+       "reproducibility"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "Reproducibility concerns consistency."
+     },
+     {
+      "n": 22,
+      "word": "conjecture",
+      "ans": [
+       "cture",
+       "conjecture"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "A conjecture has not yet been proved."
+     },
+     {
+      "n": 23,
+      "word": "inference",
+      "ans": [
+       "rence",
+       "inference"
+      ],
+      "focus": "Noun · spelling in context",
+      "why": "Inference rules govern logical deductions."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "In tropical forests, certain parasitic fungi can manipulate the behaviour of their insect hosts. The best-known examples infect ants, inducing them to attach themselves to vegetation before dying. A fungal structure subsequently develops from the cadaver and may release spores capable of infecting suitable hosts. Although this phenomenon has inspired fictional epidemics, its ecological significance lies in the interaction between parasites, insects and their surroundings.": "audio/2026-12-30/a1-p1.mp3",
+  "On December 28, 2026, a study published in PeerJ reported observations from a lowland tropical rainforest in Borneo. Researchers repeatedly surveyed three plots, each covering 25 square metres, examining vegetation up to 2.2 metres above the ground. Seven surveys conducted over ten months enabled them to follow individual fungus-infected arthropod cadavers instead of merely recording their abundance on a single occasion.": "audio/2026-12-30/a1-p2.mp3",
+  "Some infected ant cadavers remained in place for at least ten months, considerably longer than many other infected arthropods. Cadavers situated higher on vegetation tended to persist longer. One possible explanation is that fungi and other organisms responsible for decomposition are more active near the forest floor. However, the researchers did not experimentally manipulate height or measure decomposition mechanisms, so this association cannot establish causation.": "audio/2026-12-30/a1-p3.mp3",
+  "The findings have methodological implications. Suppose a researcher discovers twenty infected ants during a survey. Some may have died recently, whereas others may have remained attached for months. Consequently, the number of visible cadavers reflects both the occurrence of infections and the longevity of their remains. Treating this accumulated evidence as a direct measure of new infections could produce misleading estimates of disease dynamics.": "audio/2026-12-30/a1-p4.mp3",
+  "The researchers also observed spatial clustering, but the precise mechanisms generating these patterns remain uncertain. Long persistence does not demonstrate that a cadaver continuously releases infectious spores, nor does the study establish a threat to humans. Its contribution is more specific: it demonstrates that the physical traces of parasitism may substantially outlast the events that produced them. Understanding such persistence is essential when reconstructing ecological processes from field observations.": "audio/2026-12-30/a1-p5.mp3",
+  "parasitism": "audio/2026-12-30/a1-w-parasitism.mp3",
+  "Parasitism can alter the balance of an ecosystem.": "audio/2026-12-30/a1-ex-parasitism.mp3",
+  "cadaver": "audio/2026-12-30/a1-w-cadaver.mp3",
+  "The cadaver was still attached to the stem.": "audio/2026-12-30/a1-ex-cadaver.mp3",
+  "persistence": "audio/2026-12-30/a1-w-persistence.mp3",
+  "The persistence of ice affected the survey.": "audio/2026-12-30/a1-ex-persistence.mp3",
+  "decomposition": "audio/2026-12-30/a1-w-decomposition.mp3",
+  "Decomposition returns nutrients to the soil.": "audio/2026-12-30/a1-ex-decomposition.mp3",
+  "causation": "audio/2026-12-30/a1-w-causation.mp3",
+  "Correlation alone cannot demonstrate causation.": "audio/2026-12-30/a1-ex-causation.mp3",
+  "arthropod": "audio/2026-12-30/a1-w-arthropod.mp3",
+  "A spider is an arthropod.": "audio/2026-12-30/a1-ex-arthropod.mp3",
+  "abundance": "audio/2026-12-30/a1-w-abundance.mp3",
+  "Bird abundance changed across seasons.": "audio/2026-12-30/a1-ex-abundance.mp3",
+  "longevity": "audio/2026-12-30/a1-w-longevity.mp3",
+  "The material’s longevity depends on its environment.": "audio/2026-12-30/a1-ex-longevity.mp3",
+  "spore": "audio/2026-12-30/a1-w-spore.mp3",
+  "A spore can travel through the air.": "audio/2026-12-30/a1-ex-spore.mp3",
+  "In tropical forests, certain parasitic fungi can manipulate the behaviour of their insect hosts.": "audio/2026-12-30/a1-ks1.mp3",
+  "Seven surveys conducted over ten months enabled them to follow individual fungus-infected arthropod cadavers instead of merely recording their abundance on a single occasion.": "audio/2026-12-30/a1-ks2.mp3",
+  "However, the researchers did not experimentally manipulate height or measure decomposition mechanisms, so this association cannot establish causation.": "audio/2026-12-30/a1-ks3.mp3",
+  "Consequently, the number of visible cadavers reflects both the occurrence of infections and the longevity of their remains.": "audio/2026-12-30/a1-ks4.mp3",
+  "Long persistence does not demonstrate that a cadaver continuously releases infectious spores, nor does the study establish a threat to humans.": "audio/2026-12-30/a1-ks5.mp3",
+  "The brilliant blue stripe of a neon tetra, Paracheirodon innesi, does not owe its appearance solely to coloured pigments. Its skin contains specialized reflective cells called iridophores. Within these cells, layers of microscopic guanine crystals interact with light. Their orderly arrangement selectively reflects certain wavelengths, producing structural colour, a phenomenon also found in butterfly wings and other biological materials.": "audio/2026-12-30/a2-p1.mp3",
+  "In research published online on December 22, 2026, in APL Photonics, scientists investigated whether these naturally occurring optical structures could support laser emission. Their approach exploited the ability of the guanine layers to influence the propagation of light. Instead of constructing an entirely artificial optical architecture, the researchers used the existing organization of the fish cells as a component of their experimental system.": "audio/2026-12-30/a2-p2.mp3",
+  "A laser requires an energy source, a gain medium that amplifies light and sufficient optical feedback. In this experiment, researchers introduced a fluorescent dye into samples containing iridophores and illuminated them with an external light source. The dye served as the gain medium. When the excitation exceeded a threshold, the system produced emission with characteristics of lasing. The output exhibited directionality and a preference for particular polarization orientations.": "audio/2026-12-30/a2-p3.mp3",
+  "The distinction between natural reflection and induced laser emission is fundamental. Ordinary iridescence involves the selective reflection of incident light, whereas stimulated emission amplifies light under appropriate conditions. The experimental result therefore does not imply that freely swimming neon tetras generate lasers spontaneously. Moreover, differences in the organization of the biological structures can influence the optical behaviour of individual samples.": "audio/2026-12-30/a2-p4.mp3",
+  "The research suggests that biological materials may provide templates for designing miniature photonic devices. Such structures could potentially reduce the complexity of fabricating some optical components, and biological lasers might inspire future sensing technologies. Nevertheless, demonstrating lasing under controlled conditions is not equivalent to establishing a practical or medically useful device. Further work would need to evaluate reproducibility, stability and performance. The achievement illustrates how evolution can generate structures with physical properties that become useful in contexts entirely different from their original biological function.": "audio/2026-12-30/a2-p5.mp3",
+  "iridophore": "audio/2026-12-30/a2-w-iridophore.mp3",
+  "An iridophore reflects light in a fish’s skin.": "audio/2026-12-30/a2-ex-iridophore.mp3",
+  "propagation": "audio/2026-12-30/a2-w-propagation.mp3",
+  "Sound propagation depends on the surrounding material.": "audio/2026-12-30/a2-ex-propagation.mp3",
+  "amplify": "audio/2026-12-30/a2-w-amplify.mp3",
+  "A microphone can amplify a quiet voice.": "audio/2026-12-30/a2-ex-amplify.mp3",
+  "threshold": "audio/2026-12-30/a2-w-threshold.mp3",
+  "The temperature crossed a critical threshold.": "audio/2026-12-30/a2-ex-threshold.mp3",
+  "reproducibility": "audio/2026-12-30/a2-w-reproducibility.mp3",
+  "Reproducibility is crucial in experimental science.": "audio/2026-12-30/a2-ex-reproducibility.mp3",
+  "guanine": "audio/2026-12-30/a2-w-guanine.mp3",
+  "Guanine crystals contribute to shiny fish scales.": "audio/2026-12-30/a2-ex-guanine.mp3",
+  "fluorescent": "audio/2026-12-30/a2-w-fluorescent.mp3",
+  "A fluorescent marker glowed under the lamp.": "audio/2026-12-30/a2-ex-fluorescent.mp3",
+  "polarization": "audio/2026-12-30/a2-w-polarization.mp3",
+  "The filter changes the polarization of transmitted light.": "audio/2026-12-30/a2-ex-polarization.mp3",
+  "iridescence": "audio/2026-12-30/a2-w-iridescence.mp3",
+  "Iridescence makes the shell appear to change colours.": "audio/2026-12-30/a2-ex-iridescence.mp3",
+  "Their orderly arrangement selectively reflects certain wavelengths, producing structural colour, a phenomenon also found in butterfly wings and other biological materials.": "audio/2026-12-30/a2-ks1.mp3",
+  "Instead of constructing an entirely artificial optical architecture, the researchers used the existing organization of the fish cells as a component of their experimental system.": "audio/2026-12-30/a2-ks2.mp3",
+  "The dye served as the gain medium.": "audio/2026-12-30/a2-ks3.mp3",
+  "The experimental result therefore does not imply that freely swimming neon tetras generate lasers spontaneously.": "audio/2026-12-30/a2-ks4.mp3",
+  "Nevertheless, demonstrating lasing under controlled conditions is not equivalent to establishing a practical or medically useful device.": "audio/2026-12-30/a2-ks5.mp3",
+  "Mathematics differs from many empirical sciences in its standard of justification. Repeated observations may suggest that a proposition is true, but a mathematical proof must demonstrate that it follows logically from specified assumptions. A pattern that holds for thousands of examples can still fail in an untested case. This distinction explains why artificial intelligence offers mathematicians both an extraordinary opportunity and a considerable verification challenge.": "audio/2026-12-30/a3-p1.mp3",
+  "On December 29, 2026, The Washington Post reviewed the growing influence of AI on mathematical research during the year. One concrete illustration comes from a research preprint released on May 21, 2026, entitled Advancing Mathematics Research with AI-Driven Formal Proof Search. Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set. This is a reported research result from a preprint, not evidence that AI can solve arbitrary mathematical problems or that every claim has undergone peer review.": "audio/2026-12-30/a3-p2.mp3",
+  "Formal proof assistants provide an important safeguard. In systems such as Lean, statements and proofs are expressed in a precise language. A checking mechanism verifies whether the proof follows accepted inference rules. An AI system may generate candidate arguments, explore alternative approaches or fill gaps in a proof. A formal checker can reject an invalid argument even if its natural-language presentation appears highly convincing.": "audio/2026-12-30/a3-p3.mp3",
+  "However, formal verification does not remove every difficulty. If researchers translate a mathematical conjecture incorrectly, a machine might prove a statement that is different from the intended one. Furthermore, a valid proof may be lengthy and difficult for humans to interpret. Correctness and explanatory power are distinct qualities: a proof can establish a proposition without offering an elegant account of why the result is significant or how it relates to other mathematical ideas.": "audio/2026-12-30/a3-p4.mp3",
+  "The emerging research model is therefore collaborative rather than simply autonomous. AI may accelerate the exploration of possible arguments, while mathematicians formulate meaningful questions, inspect assumptions and evaluate the broader conceptual implications of results. Predictions that AI will independently transform every field of mathematics remain speculative. What current demonstrations do establish is that computational systems can contribute to some genuine mathematical investigations, provided their conclusions are subjected to appropriate verification.": "audio/2026-12-30/a3-p5.mp3",
+  "proposition": "audio/2026-12-30/a3-w-proposition.mp3",
+  "The proposition follows from the assumptions.": "audio/2026-12-30/a3-ex-proposition.mp3",
+  "conjecture": "audio/2026-12-30/a3-w-conjecture.mp3",
+  "The conjecture remains open.": "audio/2026-12-30/a3-ex-conjecture.mp3",
+  "inference": "audio/2026-12-30/a3-w-inference.mp3",
+  "The inference follows from two established facts.": "audio/2026-12-30/a3-ex-inference.mp3",
+  "verification": "audio/2026-12-30/a3-w-verification.mp3",
+  "Independent verification is important.": "audio/2026-12-30/a3-ex-verification.mp3",
+  "autonomous": "audio/2026-12-30/a3-w-autonomous.mp3",
+  "The autonomous system completed the search.": "audio/2026-12-30/a3-ex-autonomous.mp3",
+  "empirical": "audio/2026-12-30/a3-w-empirical.mp3",
+  "The theory needs empirical support.": "audio/2026-12-30/a3-ex-empirical.mp3",
+  "assumption": "audio/2026-12-30/a3-w-assumption.mp3",
+  "The calculation depends on one assumption.": "audio/2026-12-30/a3-ex-assumption.mp3",
+  "preprint": "audio/2026-12-30/a3-w-preprint.mp3",
+  "The researchers posted a preprint online.": "audio/2026-12-30/a3-ex-preprint.mp3",
+  "speculative": "audio/2026-12-30/a3-w-speculative.mp3",
+  "The long-term forecast remains speculative.": "audio/2026-12-30/a3-ex-speculative.mp3",
+  "Repeated observations may suggest that a proposition is true, but a mathematical proof must demonstrate that it follows logically from specified assumptions.": "audio/2026-12-30/a3-ks1.mp3",
+  "Its authors reported solving nine of 353 open Erdős problems in their selected evaluation set.": "audio/2026-12-30/a3-ks2.mp3",
+  "A checking mechanism verifies whether the proof follows accepted inference rules.": "audio/2026-12-30/a3-ks3.mp3",
+  "Correctness and explanatory power are distinct qualities: a proof can establish a proposition without offering an elegant account of why the result is significant or how it relates to other mathematical ideas.": "audio/2026-12-30/a3-ks4.mp3",
+  "The emerging research model is therefore collaborative rather than simply autonomous.": "audio/2026-12-30/a3-ks5.mp3"
+ }
+}
