@@ -1,0 +1,2000 @@
+{
+ "date": "2026-12-31",
+ "headline": "Frost, a town walk and a scarf mystery",
+ "teaser": "Why does grass turn white, where does a map lead, and whose scarf is missing?",
+ "articles": [
+  {
+   "title": "Why Does Frost Form?",
+   "topic": "Weather",
+   "genre": "Article",
+   "dek": "A white winter morning can have a surprising story.",
+   "sources": [
+    {
+     "name": "National Weather Service: Dew and frost development",
+     "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm"
+    },
+    {
+     "name": "National Weather Service: Frost and freeze",
+     "url": "https://www.weather.gov/oax/freeze"
+    }
+   ],
+   "paras": [
+    "Have you seen white grass on a winter morning? At first, you may think that snow fell in the night. But no snow fell from the sky. The white layer is frost. Look closely at a leaf. You may see many little pieces of ice with beautiful shapes.",
+    "Water is in the air around us, even when we cannot see it. We call this invisible water water vapour. At night, the ground loses heat. If a leaf becomes cold enough, water vapour can turn straight into ice on it. The little pieces of ice grow there.",
+    "Frost often appears on clear, quiet nights. In the daytime, the sun warms the ground. After sunset, the ground starts to cool. Clouds can slow this loss of heat. Without clouds, the ground can cool more quickly. A strong wind can also bring warmer air near the ground.",
+    "Sometimes the weather report says the air is three degrees above zero. Why is there still frost? The temperature in a weather report is usually measured above the ground. The grass itself can be below zero. This is why a garden can turn white even when the air is warmer.",
+    "Frost can hurt some plants. On cold nights, gardeners sometimes cover their plants to keep them warmer. In the morning, the sun can melt the ice. Wet leaves may then look just like they did the day before.",
+    "Next time you see frost, look at it before school. Compare a leaf in the open with one under a roof. Take a picture instead of touching the ice. You can see how the shape of each frozen piece is different."
+   ],
+   "words": [
+    {
+     "w": "frost",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/frɒst/",
+     "syl": [
+      "frost"
+     ],
+     "def": "a thin white layer of ice",
+     "ex": "Frost covered the car."
+    },
+    {
+     "w": "layer",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈleɪ.ər/",
+     "syl": [
+      "lay",
+      "er"
+     ],
+     "def": "a thin amount over a surface",
+     "ex": "A layer of snow covered our roof."
+    },
+    {
+     "w": "invisible",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ɪnˈvɪz.ə.bəl/",
+     "syl": [
+      "in",
+      "vis",
+      "i",
+      "ble"
+     ],
+     "def": "not possible to see",
+     "ex": "The gas is invisible."
+    },
+    {
+     "w": "vapour",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈveɪ.pər/",
+     "syl": [
+      "va",
+      "pour"
+     ],
+     "def": "water in the form of a gas",
+     "ex": "Water vapour rose from the hot cup."
+    },
+    {
+     "w": "heat",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/hiːt/",
+     "syl": [
+      "heat"
+     ],
+     "def": "warmth",
+     "ex": "The wall holds heat."
+    },
+    {
+     "w": "sunset",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈsʌn.set/",
+     "syl": [
+      "sun",
+      "set"
+     ],
+     "def": "the time when the sun goes down",
+     "ex": "We watched the sunset."
+    },
+    {
+     "w": "temperature",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈtem.pər.ə.tʃər/",
+     "syl": [
+      "tem",
+      "per",
+      "a",
+      "ture"
+     ],
+     "def": "how hot or cold something is",
+     "ex": "The temperature fell at night."
+    },
+    {
+     "w": "melt",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/melt/",
+     "syl": [
+      "melt"
+     ],
+     "def": "change from ice to water",
+     "ex": "The ice will melt in the sun."
+    },
+    {
+     "w": "frozen",
+     "level": "Topic word",
+     "pos": "adj",
+     "ipa": "/ˈfroʊ.zən/",
+     "syl": [
+      "fro",
+      "zen"
+     ],
+     "def": "turned into ice",
+     "ex": "A frozen pond is not always safe."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "If a leaf becomes cold enough, water vapour can turn straight into ice on it.",
+     "kind": "Cause → effect",
+     "note": "Cold leaves can collect ice."
+    },
+    {
+     "para": 3,
+     "text": "Frost often appears on clear, quiet nights.",
+     "kind": "Key details",
+     "note": "The kind of night matters."
+    },
+    {
+     "para": 4,
+     "text": "The grass itself can be below zero.",
+     "kind": "Key details",
+     "note": "Grass can be colder than the air above it."
+    },
+    {
+     "para": 5,
+     "text": "Frost can hurt some plants.",
+     "kind": "Main idea",
+     "note": "Cold can harm plants."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "How can ice first appear on a cold leaf?",
+     "opts": [
+      "Water vapour turns directly into ice.",
+      "Snow falls onto the leaf.",
+      "The leaf makes water from sunlight."
+     ],
+     "a": 0,
+     "evidence": "If a leaf becomes cold enough, water vapour can turn straight into ice on it.",
+     "why": "原文 turn straight into ice = turns directly into ice。",
+     "optWhy": [
+      "正确。原文 turn straight into ice = turns directly into ice。",
+      "原文是 water vapour 变成冰，不是雪落下。",
+      "原文没有说叶子利用阳光制造水。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 water vapour。"
+      },
+      {
+       "h": "换词",
+       "t": "straight into = directly into。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 3,
+     "q": "What does “cool” mean here?",
+     "opts": [
+      "Become wet.",
+      "Become colder.",
+      "Become brighter."
+     ],
+     "a": 1,
+     "evidence": "After sunset, the ground starts to cool.",
+     "why": "原文 sunset 后地面失去热量，cool = become colder。",
+     "optWhy": [
+      "原文谈热量，并非变湿。",
+      "正确。原文 sunset 后地面失去热量，cool = become colder。",
+      "sunset 后不再变亮。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "读语境",
+       "t": "看 sunset 和 loss of heat。"
+      },
+      {
+       "h": "代回",
+       "t": "ground becomes colder 符合语境。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Gardeners in the article cover their plants with paper.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "evidence": "On cold nights, gardeners sometimes cover their plants to keep them warmer.",
+     "why": "原文只说 cover their plants，没有说明覆盖材料。",
+     "optWhy": [
+      "原文没有说用 paper。",
+      "原文也没有说不用 paper。",
+      "正确。原文只说 cover their plants，没有说明覆盖材料。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 cover their plants。"
+      },
+      {
+       "h": "分清",
+       "t": "材料未提到，选 Doesn't say。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "Why can frost appear when the weather report says 3°C?",
+     "opts": [
+      "Grass may be colder than the air above it.",
+      "The report is always from another town.",
+      "Grass is warmer than the air."
+     ],
+     "a": 0,
+     "evidence": "The grass itself can be below zero.",
+     "why": "原文 grass itself can be below zero，地面可能比测量的空气更冷。",
+     "optWhy": [
+      "正确。原文 grass itself can be below zero，地面可能比测量的空气更冷。",
+      "原文没有提到其他城镇。",
+      "草本身可能低于零度。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 three degrees above zero。"
+      },
+      {
+       "h": "找解释",
+       "t": "看 grass itself can be below zero。"
+      }
+     ]
+    },
+    {
+     "type": "Writer's purpose",
+     "para": 6,
+     "q": "Why does the writer ask readers to take a picture?",
+     "opts": [
+      "To make the ice melt faster.",
+      "To study the frost without touching it.",
+      "To send the weather report to gardeners."
+     ],
+     "a": 1,
+     "evidence": "Take a picture instead of touching the ice.",
+     "why": "原文 instead of touching the ice，鼓励不触碰地观察。",
+     "optWhy": [
+      "拍照不会让冰更快融化。",
+      "正确。原文 instead of touching the ice，鼓励不触碰地观察。",
+      "没有要求发送天气报告。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 take a picture。"
+      },
+      {
+       "h": "看目的",
+       "t": "instead of touching 指观察方式。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mainly about?",
+     "opts": [
+      "How clouds make snow.",
+      "How to grow plants indoors.",
+      "How frost forms and why it appears."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "全文解释 frost 形成、天气条件和影响。",
+     "optWhy": [
+      "文章重点是霜，不是云如何形成雪。",
+      "植物只是影响之一。",
+      "正确。全文解释 frost 形成、天气条件和影响。"
+     ],
+     "traps": [
+      "细节偷换",
+      "以偏概全",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看标题",
+       "t": "Why Does Frost Form?"
+      },
+      {
+       "h": "概括",
+       "t": "形成条件和生活中的霜。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Prepositions of time: in/on/at",
+    "rule": "Use in for months, seasons and parts of the day. Use on for days and dates. Use at for clock times and night.",
+    "table": [
+     [
+      "in",
+      "in winter"
+     ],
+     [
+      "on",
+      "on Monday"
+     ],
+     [
+      "at",
+      "at night"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Have you seen white grass on a winter morning?",
+      "mark": "on a winter morning"
+     },
+     {
+      "para": 2,
+      "text": "At night, the ground loses heat.",
+      "mark": "At night"
+     },
+     {
+      "para": 3,
+      "text": "In the daytime, the sun warms the ground.",
+      "mark": "In the daytime"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "We check the garden ___ seven o'clock.",
+      "opts": [
+       "at",
+       "on",
+       "in"
+      ],
+      "a": 0,
+      "why": "Use at for a clock time."
+     },
+     {
+      "type": "mc",
+      "q": "It often snows ___ January.",
+      "opts": [
+       "on",
+       "in",
+       "at"
+      ],
+      "a": 1,
+      "why": "Use in with months."
+     },
+     {
+      "type": "mc",
+      "q": "We saw frost ___ Tuesday.",
+      "opts": [
+       "in",
+       "at",
+       "on"
+      ],
+      "a": 2,
+      "why": "Use on with days."
+     },
+     {
+      "type": "fill",
+      "q": "The sky was clear ___ night.",
+      "hint": "(in / on / at)",
+      "a": "at",
+      "why": "At night is a fixed phrase."
+     },
+     {
+      "type": "fill",
+      "q": "We went for a walk ___ a cold Friday morning.",
+      "hint": "(in / on / at)",
+      "a": "on",
+      "why": "Use on with a particular morning."
+     },
+     {
+      "type": "fill",
+      "q": "Leaves grow again ___ spring.",
+      "hint": "(in / on / at)",
+      "a": "in",
+      "why": "Use in with seasons."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "tag": "Ice",
+     "fact": "Frost is a layer of tiny ice pieces.",
+     "q": "What is frost made of?",
+     "opts": [
+      "Ice",
+      "Sand",
+      "Salt"
+     ],
+     "a": 0,
+     "id": "k20261231-1-k1"
+    },
+    {
+     "tag": "Formation",
+     "fact": "Cold leaves can collect ice directly from water vapour.",
+     "q": "Where can ice form?",
+     "opts": [
+      "Inside the sun",
+      "On a cold leaf",
+      "Only in a cloud"
+     ],
+     "a": 1,
+     "id": "k20261231-1-k2"
+    },
+    {
+     "tag": "Weather",
+     "fact": "Clear, calm nights help frost form.",
+     "q": "Which night helps frost?",
+     "opts": [
+      "Hot and windy",
+      "Rainy and warm",
+      "Clear and quiet"
+     ],
+     "a": 2,
+     "id": "k20261231-1-k3"
+    },
+    {
+     "tag": "Temperature",
+     "fact": "Grass can be colder than the air above it.",
+     "q": "Which may be colder?",
+     "opts": [
+      "The grass",
+      "The sun",
+      "The clouds"
+     ],
+     "a": 0,
+     "id": "k20261231-1-k4"
+    },
+    {
+     "tag": "Plants",
+     "fact": "Frost can hurt some plants.",
+     "q": "What can gardeners do?",
+     "opts": [
+      "Heat the sky",
+      "Cover plants",
+      "Paint leaves"
+     ],
+     "a": 1,
+     "id": "k20261231-1-k5"
+    }
+   ],
+   "mindmap": {
+    "center": "Frost",
+    "question": "How does frost form?",
+    "branches": [
+     {
+      "title": "Ice",
+      "paras": "1–2",
+      "blanks": [
+       "water vapour",
+       "cold leaf"
+      ],
+      "kps": [
+       "k20261231-1-k1",
+       "k20261231-1-k2"
+      ]
+     },
+     {
+      "title": "Weather",
+      "paras": "3",
+      "blanks": [
+       "clear quiet nights"
+      ],
+      "kps": [
+       "k20261231-1-k3"
+      ]
+     },
+     {
+      "title": "Temperature",
+      "paras": "4",
+      "blanks": [
+       "grass below zero"
+      ],
+      "kps": [
+       "k20261231-1-k4"
+      ]
+     },
+     {
+      "title": "Plants",
+      "paras": "5–6",
+      "blanks": [
+       "cover plants"
+      ],
+      "kps": [
+       "k20261231-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "falling snow",
+     "hot ground"
+    ]
+   },
+   "summary": {
+    "intro": "Frost can appear on a cold morning.",
+    "model": "Water vapour becomes ice on cold surfaces, and clear nights help the ground cool. Frost can form even when the reported air temperature is above zero.",
+    "options": [
+     {
+      "type": "main",
+      "para": 2,
+      "t": "Water vapour can turn directly into ice on a cold leaf.",
+      "evidence": "If a leaf becomes cold enough, water vapour can turn straight into ice on it.",
+      "why": "This explains formation.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 3,
+      "t": "Clear, quiet nights often help frost form.",
+      "evidence": "Frost often appears on clear, quiet nights.",
+      "why": "This explains the weather.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 4,
+      "t": "Grass can be below zero when reported air is warmer.",
+      "evidence": "The grass itself can be below zero.",
+      "why": "This explains the surprising temperature.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 6,
+      "t": "The writer suggests taking a picture of frost.",
+      "evidence": "Take a picture instead of touching the ice.",
+      "why": "This is a small suggestion.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "Frost forms only in December.",
+      "evidence": "",
+      "why": "No month is given.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 5,
+      "t": "Frost never hurts plants.",
+      "evidence": "Frost can hurt some plants.",
+      "why": "The text says the opposite.",
+      "ok": false
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you seen frost? Where and when did you see it?",
+    "hint": "I saw it on … / It was at …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a message to a friend about a cold morning.",
+    "steps": [
+     "Say when you went outside.",
+     "Describe what you saw.",
+     "Ask your friend about their morning."
+    ],
+    "minWords": 30
+   },
+   "id": "k20261231-1",
+   "voice": "American English · male"
+  },
+  {
+   "title": "A Walk Through a New Town",
+   "topic": "Travel & holidays",
+   "genre": "Blog post",
+   "dek": "A family learns to enjoy getting a little lost.",
+   "sources": [],
+   "paras": [
+    "Hi everyone! Last weekend, my parents and I visited a small town by the sea. We stayed in a hotel near the station. Dad wanted to use his phone to find everything. Mum suggested something different. We would spend our first morning walking with a paper map.",
+    "First, we walked along a narrow street towards the harbour. It was full of little shops with blue doors. We stopped at a bakery next to a bookshop. I bought a warm roll, and Dad bought a small cake. We ate them on a bench outside.",
+    "Then we crossed a bridge over a river. According to the map, the town museum was on the other side. But the museum was closed for the holidays. I felt a little disappointed. Mum noticed a sign for a public garden behind the museum.",
+    "We followed a path through the garden. At the far end, there was a hill. We climbed up the hill and found a beautiful view. Dad took photos of the boats below. We could even see our hotel's red roof from there.",
+    "On the way back, we wanted to find the harbour again. I turned left at a fountain, but we reached a quiet square instead. A friendly woman told us to walk past the church and turn right. Her directions worked.",
+    "We arrived back at the hotel tired but happy. Dad admitted that the paper map had made the day more fun. On a faster route, we could miss these places. I think our next holiday will include another walk like this one."
+   ],
+   "words": [
+    {
+     "w": "station",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈsteɪ.ʃən/",
+     "syl": [
+      "sta",
+      "tion"
+     ],
+     "def": "a place where trains stop",
+     "ex": "The station is near my school."
+    },
+    {
+     "w": "suggest",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/səˈdʒest/",
+     "syl": [
+      "sug",
+      "gest"
+     ],
+     "def": "give an idea to someone",
+     "ex": "I suggest a short walk."
+    },
+    {
+     "w": "narrow",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ˈnær.oʊ/",
+     "syl": [
+      "nar",
+      "row"
+     ],
+     "def": "not wide",
+     "ex": "We found a narrow path."
+    },
+    {
+     "w": "harbour",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈhɑːr.bər/",
+     "syl": [
+      "har",
+      "bour"
+     ],
+     "def": "a place where boats can stay safely",
+     "ex": "The ship entered the harbour."
+    },
+    {
+     "w": "bakery",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈbeɪ.kər.i/",
+     "syl": [
+      "bak",
+      "er",
+      "y"
+     ],
+     "def": "a shop that sells bread",
+     "ex": "The bakery opens early."
+    },
+    {
+     "w": "disappointed",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ˌdɪs.əˈpɔɪn.tɪd/",
+     "syl": [
+      "dis",
+      "ap",
+      "point",
+      "ed"
+     ],
+     "def": "sad because something did not happen",
+     "ex": "She felt disappointed after the game."
+    },
+    {
+     "w": "fountain",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈfaʊn.tən/",
+     "syl": [
+      "foun",
+      "tain"
+     ],
+     "def": "a place where water is sent upwards",
+     "ex": "We met beside the fountain."
+    },
+    {
+     "w": "directions",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/dəˈrek.ʃənz/",
+     "syl": [
+      "di",
+      "rec",
+      "tions"
+     ],
+     "def": "instructions for finding a place",
+     "ex": "Ask for directions at the desk."
+    },
+    {
+     "w": "route",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ruːt/",
+     "syl": [
+      "route"
+     ],
+     "def": "a way from one place to another",
+     "ex": "Our route passed the park."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "We would spend our first morning walking with a paper map.",
+     "kind": "Main idea",
+     "note": "They planned a different kind of trip."
+    },
+    {
+     "para": 3,
+     "text": "But the museum was closed for the holidays.",
+     "kind": "Time order",
+     "note": "The plan changed at the museum."
+    },
+    {
+     "para": 4,
+     "text": "We climbed up the hill and found a beautiful view.",
+     "kind": "Key details",
+     "note": "The change led to a new discovery."
+    },
+    {
+     "para": 6,
+     "text": "On a faster route, we could miss these places.",
+     "kind": "Opinion",
+     "note": "The writer learned to enjoy a slower trip."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 1,
+     "q": "What did Mum suggest for their first morning?",
+     "opts": [
+      "Taking a bus.",
+      "Walking with a paper map.",
+      "Staying inside the hotel."
+     ],
+     "a": 1,
+     "evidence": "We would spend our first morning walking with a paper map.",
+     "why": "原文 walking with a paper map = 用纸地图步行。",
+     "optWhy": [
+      "没有说乘公交。",
+      "正确。原文 walking with a paper map = 用纸地图步行。",
+      "他们计划外出步行。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 first morning。"
+      },
+      {
+       "h": "找细节",
+       "t": "walking with a paper map。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 2,
+     "q": "What does “them” (We ate them) refer to?",
+     "opts": [
+      "The blue doors.",
+      "The shops.",
+      "The roll and cake."
+     ],
+     "a": 2,
+     "evidence": "I bought a warm roll, and Dad bought a small cake. We ate them on a bench outside.",
+     "why": "原文 them 指前一句 a warm roll 和 a small cake。",
+     "optWhy": [
+      "doors 是门，不是吃的东西。",
+      "shops 是商店，不是食物。",
+      "正确。原文 them 指前一句 a warm roll 和 a small cake。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "阅读 them 前一句。"
+      },
+      {
+       "h": "代回验证",
+       "t": "ate the roll and cake 通顺。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "The museum was closed when the family arrived.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "evidence": "But the museum was closed for the holidays.",
+     "why": "原文 museum was closed 与陈述一致。",
+     "optWhy": [
+      "正确。原文 museum was closed 与陈述一致。",
+      "原文明确说 closed。",
+      "原文直接给出信息。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 museum。"
+      },
+      {
+       "h": "核对",
+       "t": "was closed 与题干一致。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 4,
+     "q": "How did the family probably feel at the top of the hill?",
+     "opts": [
+      "Angry about Dad's phone.",
+      "Pleased by the view.",
+      "Afraid of the boats."
+     ],
+     "a": 1,
+     "evidence": "We climbed up the hill and found a beautiful view.",
+     "why": "原文 beautiful view 和拍照表明他们很满意。",
+     "optWhy": [
+      "原文没说对手机生气。",
+      "正确。原文 beautiful view 和拍照表明他们很满意。",
+      "原文没有害怕船只。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "找线索",
+       "t": "看 beautiful view。"
+      },
+      {
+       "h": "推断",
+       "t": "拍照说明喜欢这景色。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 5,
+     "q": "Who helped the family after they reached the square?",
+     "opts": [
+      "A museum guide.",
+      "The hotel manager.",
+      "A woman in the town."
+     ],
+     "a": 2,
+     "evidence": "A friendly woman told us to walk past the church and turn right.",
+     "why": "原文 A friendly woman gave directions，选 town woman。",
+     "optWhy": [
+      "博物馆已关门。",
+      "没有说酒店经理帮忙。",
+      "正确。原文 A friendly woman gave directions，选 town woman。"
+     ],
+     "traps": [
+      "细节偷换",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 quiet square。"
+      },
+      {
+       "h": "核对人物",
+       "t": "A friendly woman。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What did the writer learn from the day?",
+     "opts": [
+      "A slower walk can lead to nice discoveries.",
+      "A phone is needed on every holiday.",
+      "All museums are closed at weekends."
+     ],
+     "a": 0,
+     "evidence": "",
+     "why": "原文 On a faster route, we could miss these places 表明慢行能发现更多。",
+     "optWhy": [
+      "正确。原文 seen things that we might have missed on a faster route 表明慢行能发现更多。",
+      "他们用纸地图度过愉快一天。",
+      "只有当地博物馆假期关门。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "以偏概全"
+     ],
+     "steps": [
+      {
+       "h": "看结尾",
+       "t": "找到 faster route。"
+      },
+      {
+       "h": "概括",
+       "t": "看到了匆忙时可能错过的东西。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Prepositions of place and movement",
+    "rule": "Use in, on, next to and behind to describe where things are. Use along, across, through, towards and past to describe movement.",
+    "table": [
+     [
+      "place",
+      "next to the shop"
+     ],
+     [
+      "movement",
+      "through the garden"
+     ],
+     [
+      "direction",
+      "towards the sea"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "First, we walked along a narrow street towards the harbour.",
+      "mark": "along a narrow street towards the harbour"
+     },
+     {
+      "para": 3,
+      "text": "Mum noticed a sign for a public garden behind the museum.",
+      "mark": "behind the museum"
+     },
+     {
+      "para": 4,
+      "text": "We followed a path through the garden.",
+      "mark": "through the garden"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "The café is ___ the bank and the station.",
+      "opts": [
+       "between",
+       "through",
+       "across"
+      ],
+      "a": 0,
+      "why": "Between shows a place with two things on either side."
+     },
+     {
+      "type": "mc",
+      "q": "Walk ___ the bridge to the other side.",
+      "opts": [
+       "behind",
+       "across",
+       "under"
+      ],
+      "a": 1,
+      "why": "Across means from one side to the other."
+     },
+     {
+      "type": "mc",
+      "q": "The keys are ___ the table, beside a book.",
+      "opts": [
+       "along",
+       "through",
+       "on"
+      ],
+      "a": 2,
+      "why": "On shows that the keys are on the surface."
+     },
+     {
+      "type": "fill",
+      "q": "They walked ___ the road until the sea appeared.",
+      "hint": "(along / inside)",
+      "a": "along",
+      "why": "Along means following the road."
+     },
+     {
+      "type": "fill",
+      "q": "The post office is ___ to the library.",
+      "hint": "(next / past)",
+      "a": "next",
+      "why": "Next to means beside."
+     },
+     {
+      "type": "fill",
+      "q": "We walked ___ the tunnel to reach the other side.",
+      "hint": "(through / between)",
+      "a": "through",
+      "why": "Through means going inside and out the other end."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "tag": "Plan",
+     "fact": "The family decided to walk with a paper map.",
+     "q": "What did they use?",
+     "opts": [
+      "A map",
+      "A taxi",
+      "A train ticket"
+     ],
+     "a": 0,
+     "id": "k20261231-2-k1"
+    },
+    {
+     "tag": "Breakfast",
+     "fact": "They bought food at a bakery.",
+     "q": "Where did they buy food?",
+     "opts": [
+      "Museum",
+      "Bakery",
+      "Harbour"
+     ],
+     "a": 1,
+     "id": "k20261231-2-k2"
+    },
+    {
+     "tag": "Change",
+     "fact": "The museum was closed.",
+     "q": "Why did they change plans?",
+     "opts": [
+      "It was raining",
+      "The garden was closed",
+      "The museum was closed"
+     ],
+     "a": 2,
+     "id": "k20261231-2-k3"
+    },
+    {
+     "tag": "View",
+     "fact": "They found a good view at the top of a hill.",
+     "q": "Where was the view?",
+     "opts": [
+      "On the hill",
+      "Under a bridge",
+      "At the station"
+     ],
+     "a": 0,
+     "id": "k20261231-2-k4"
+    },
+    {
+     "tag": "Help",
+     "fact": "A woman gave directions near the square.",
+     "q": "What did she give them?",
+     "opts": [
+      "Cake",
+      "Directions",
+      "Tickets"
+     ],
+     "a": 1,
+     "id": "k20261231-2-k5"
+    }
+   ],
+   "mindmap": {
+    "center": "Town walk",
+    "question": "How did the family's walk change?",
+    "branches": [
+     {
+      "title": "Start",
+      "paras": "1–2",
+      "blanks": [
+       "paper map",
+       "bakery"
+      ],
+      "kps": [
+       "k20261231-2-k1",
+       "k20261231-2-k2"
+      ]
+     },
+     {
+      "title": "Change",
+      "paras": "3",
+      "blanks": [
+       "museum closed"
+      ],
+      "kps": [
+       "k20261231-2-k3"
+      ]
+     },
+     {
+      "title": "Discovery",
+      "paras": "4",
+      "blanks": [
+       "hill view"
+      ],
+      "kps": [
+       "k20261231-2-k4"
+      ]
+     },
+     {
+      "title": "Return",
+      "paras": "5–6",
+      "blanks": [
+       "woman's directions"
+      ],
+      "kps": [
+       "k20261231-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "boat tour",
+     "museum open"
+    ]
+   },
+   "summary": {
+    "intro": "The family explored a town on foot.",
+    "model": "They walked with a paper map, but found the museum closed. A garden view and help from a local woman made their slower walk enjoyable.",
+    "options": [
+     {
+      "type": "main",
+      "para": 1,
+      "t": "The family decided to use a paper map.",
+      "evidence": "We would spend our first morning walking with a paper map.",
+      "why": "This starts the trip.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 3,
+      "t": "A closed museum led them to a garden.",
+      "evidence": "Mum noticed a sign for a public garden behind the museum.",
+      "why": "This changes their plans.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 6,
+      "t": "They enjoyed seeing things on a slower walk.",
+      "evidence": "On a faster route, we could miss these places.",
+      "why": "This explains what they learned.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 2,
+      "t": "Dad bought a small cake.",
+      "evidence": "I bought a warm roll, and Dad bought a small cake.",
+      "why": "This is a small detail.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "They took a boat tour around the harbour.",
+      "evidence": "",
+      "why": "The blog never mentions a boat trip.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 3,
+      "t": "The museum was open when they arrived.",
+      "evidence": "But the museum was closed for the holidays.",
+      "why": "The story says it was closed.",
+      "ok": false
+     }
+    ]
+   },
+   "speak": {
+    "p": "How do you like to explore a new town? Why?",
+    "hint": "I like walking along … / I prefer … because …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a message to a friend about a short trip.",
+    "steps": [
+     "Say where you went.",
+     "Describe one place you found.",
+     "Say how you felt."
+    ],
+    "minWords": 30
+   },
+   "id": "k20261231-2",
+   "voice": "British English · female"
+  },
+  {
+   "title": "Whose Scarf Is It?",
+   "topic": "People & family",
+   "genre": "Story",
+   "dek": "A missing scarf helps a family solve a small mystery.",
+   "sources": [],
+   "paras": [
+    "On the last day of December, Sara's family met at her grandmother's house for lunch. Sara and her cousin Ben were both wearing dark blue scarves. Sara put hers on a chair in the hall. Ben left his next to it. Then they went into the kitchen to help.",
+    "After lunch, everyone was ready to go home. Sara found only one scarf on the chair. She picked it up and looked closely. There was a small hole near the end. 'This isn't mine,' she said. 'Whose scarf is it?' Ben came to look. It wasn't his either.",
+    "Grandmother checked her coat pocket. She did not have the missing scarves. Sara's little brother Leo was playing with a toy train under the table. His hands were cold, but he said that he knew nothing about the scarves. Sara began to worry.",
+    "Ben noticed a blue piece of wool on the floor near the stairs. He followed it to the sitting room. There, their uncle had made a soft bed for the family's small dog, Pip. Two blue scarves lay under the dog. Pip was sleeping soundly.",
+    "Uncle Dan laughed when he saw the children. He took the scarves from the chair by mistake. He thought they were his old blankets. The scarf with the hole belonged to Grandfather, who left it there that morning. Uncle Dan said sorry and brought a real dog blanket.",
+    "Ben took his scarf, and Sara found hers. They didn't want Pip to get cold, so they helped move him onto the blanket. Before leaving, Sara tied a small yellow ribbon around her scarf. Next time, she hoped, it would be easy to tell hers from Ben's."
+   ],
+   "words": [
+    {
+     "w": "cousin",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈkʌz.ən/",
+     "syl": [
+      "cous",
+      "in"
+     ],
+     "def": "a child of your aunt or uncle",
+     "ex": "My cousin lives nearby."
+    },
+    {
+     "w": "scarf",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/skɑːrf/",
+     "syl": [
+      "scarf"
+     ],
+     "def": "clothing worn around the neck",
+     "ex": "She bought a red scarf."
+    },
+    {
+     "w": "hall",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/hɔːl/",
+     "syl": [
+      "hall"
+     ],
+     "def": "a space near the entrance of a home",
+     "ex": "Leave your shoes in the hall."
+    },
+    {
+     "w": "pocket",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈpɒk.ɪt/",
+     "syl": [
+      "pock",
+      "et"
+     ],
+     "def": "a small bag in clothing",
+     "ex": "My key is in my pocket."
+    },
+    {
+     "w": "wool",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/wʊl/",
+     "syl": [
+      "wool"
+     ],
+     "def": "soft hair from sheep used for clothes",
+     "ex": "This hat is made of wool."
+    },
+    {
+     "w": "soundly",
+     "level": "Topic word",
+     "pos": "adv",
+     "ipa": "/ˈsaʊnd.li/",
+     "syl": [
+      "sound",
+      "ly"
+     ],
+     "def": "deeply and peacefully",
+     "ex": "The baby slept soundly."
+    },
+    {
+     "w": "blanket",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈblæŋ.kɪt/",
+     "syl": [
+      "blan",
+      "ket"
+     ],
+     "def": "a warm cover for a bed",
+     "ex": "Take a blanket for the trip."
+    },
+    {
+     "w": "belong",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/bɪˈlɒŋ/",
+     "syl": [
+      "be",
+      "long"
+     ],
+     "def": "be owned by someone",
+     "ex": "These books belong to Maya."
+    },
+    {
+     "w": "ribbon",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈrɪb.ən/",
+     "syl": [
+      "rib",
+      "bon"
+     ],
+     "def": "a narrow piece of cloth for decoration",
+     "ex": "I tied a ribbon around the gift."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 2,
+     "text": "It wasn't his either.",
+     "kind": "Key details",
+     "note": "Neither child owned the scarf with a hole."
+    },
+    {
+     "para": 4,
+     "text": "Two blue scarves lay under the dog.",
+     "kind": "Time order",
+     "note": "They found both missing scarves."
+    },
+    {
+     "para": 5,
+     "text": "He took the scarves from the chair by mistake.",
+     "kind": "Cause → effect",
+     "note": "Uncle Dan mistook the scarves for blankets."
+    },
+    {
+     "para": 6,
+     "text": "Before leaving, Sara tied a small yellow ribbon around her scarf.",
+     "kind": "Key details",
+     "note": "Sara made her scarf easier to identify."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What was unusual about the scarf Sara found?",
+     "opts": [
+      "It was yellow.",
+      "It was wet.",
+      "It had a small hole."
+     ],
+     "a": 2,
+     "evidence": "There was a small hole near the end.",
+     "why": "原文 a small hole 与选项一致。",
+     "optWhy": [
+      "围巾是蓝色，黄色丝带在后来出现。",
+      "原文没说围巾湿了。",
+      "正确。原文 a small hole 与选项一致。"
+     ],
+     "traps": [
+      "细节偷换",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 found only one scarf。"
+      },
+      {
+       "h": "核对",
+       "t": "a small hole near the end。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 1,
+     "q": "What does “hers” mean in 'Sara put hers on a chair'?",
+     "opts": [
+      "Sara's scarf.",
+      "Grandmother's chair.",
+      "Ben's scarf."
+     ],
+     "a": 0,
+     "evidence": "Sara and her cousin Ben were both wearing dark blue scarves. Sara put hers on a chair in the hall.",
+     "why": "原文 hers 指 Sara's scarf。",
+     "optWhy": [
+      "正确。原文 hers 指 Sara's scarf。",
+      "chair 是放东西的地方。",
+      "Ben 的围巾是 his。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "前一句 dark blue scarves。"
+      },
+      {
+       "h": "代回验证",
+       "t": "Sara put her scarf on a chair。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "Leo told Sara that he had found the scarves.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "His hands were cold, but he said that he knew nothing about the scarves.",
+     "why": "原文 knew nothing 与 had found 相反。",
+     "optWhy": [
+      "Leo 说自己不知道。",
+      "正确。原文 knew nothing 与 had found 相反。",
+      "原文直接交代 Leo 的说法。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 Leo。"
+      },
+      {
+       "h": "看转折",
+       "t": "but 后面说 knew nothing。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "Where were the two missing scarves?",
+     "opts": [
+      "In Grandmother's coat.",
+      "Under the toy train.",
+      "Under the sleeping dog."
+     ],
+     "a": 2,
+     "evidence": "Two blue scarves lay under the dog.",
+     "why": "原文 under the dog = under the sleeping dog。",
+     "optWhy": [
+      "Grandmother checked her coat pocket，没有找到。",
+      "Leo 在玩 toy train，但围巾不在那里。",
+      "正确。原文 under the dog = under the sleeping dog。"
+     ],
+     "traps": [
+      "与原文相反",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 Two blue scarves。"
+      },
+      {
+       "h": "找地点",
+       "t": "under the dog。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 5,
+     "q": "What does “by mistake” mean here?",
+     "opts": [
+      "Without meaning to.",
+      "To play a joke.",
+      "With the children's help."
+     ],
+     "a": 0,
+     "evidence": "He took the scarves from the chair by mistake. He thought they were his old blankets.",
+     "why": "原文 thought they were his old blankets，说明不是故意拿错。",
+     "optWhy": [
+      "正确。原文 thought they were his old blankets，说明不是故意拿错。",
+      "原文没有说他故意开玩笑。",
+      "孩子并没有帮助拿围巾。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "读语境",
+       "t": "看 thought they were his old blankets。"
+      },
+      {
+       "h": "换词",
+       "t": "by mistake = without meaning to。"
+      }
+     ]
+    },
+    {
+     "type": "Writer's purpose",
+     "para": 6,
+     "q": "Why did Sara add a yellow ribbon?",
+     "opts": [
+      "To help Pip stay warm.",
+      "To recognise her scarf next time.",
+      "To give the scarf to Ben."
+     ],
+     "a": 1,
+     "evidence": "Next time, she hoped, it would be easy to tell hers from Ben's.",
+     "why": "原文 tell hers from Ben's = recognise her own scarf。",
+     "optWhy": [
+      "狗用 blanket 保暖，不是丝带。",
+      "正确。原文 tell hers from Ben's = recognise her own scarf。",
+      "她要区分自己的围巾，不是送给 Ben。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 yellow ribbon 后一句。"
+      },
+      {
+       "h": "找目的",
+       "t": "tell hers from Ben's 意为区分。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Possessives: my/mine, 's, whose",
+    "rule": "Use my, your, his, her or their before a noun. Use mine, yours, his, hers or theirs without a noun. Use whose to ask about the owner, and 's after a name.",
+    "table": [
+     [
+      "my scarf",
+      "mine"
+     ],
+     [
+      "her scarf",
+      "hers"
+     ],
+     [
+      "their scarves",
+      "theirs"
+     ],
+     [
+      "Sara's scarf",
+      "her scarf"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Sara put hers on a chair in the hall.",
+      "mark": "hers"
+     },
+     {
+      "para": 2,
+      "text": "'This isn't mine,' she said.",
+      "mark": "mine"
+     },
+     {
+      "para": 1,
+      "text": "Ben left his next to it.",
+      "mark": "his"
+     },
+     {
+      "para": 6,
+      "text": "Next time, she hoped, it would be easy to tell hers from Ben's.",
+      "mark": "hers from Ben's"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "This bag is not my bag. It is ___.",
+      "opts": [
+       "hers",
+       "her",
+       "she"
+      ],
+      "a": 0,
+      "why": "Hers replaces her bag."
+     },
+     {
+      "type": "mc",
+      "q": "___ shoes are these?",
+      "opts": [
+       "Who",
+       "Whose",
+       "Which's"
+      ],
+      "a": 1,
+      "why": "Whose asks who owns them."
+     },
+     {
+      "type": "mc",
+      "q": "That is ___ coat. She wears it every day.",
+      "opts": [
+       "Anna",
+       "Annas",
+       "Anna's"
+      ],
+      "a": 2,
+      "why": "Add 's to Anna to show ownership."
+     },
+     {
+      "type": "fill",
+      "q": "Is that your book? No, ___ is green.",
+      "hint": "(my / mine)",
+      "a": "mine",
+      "why": "Mine replaces my book."
+     },
+     {
+      "type": "fill",
+      "q": "The boys have bikes. These bikes are ___.",
+      "hint": "(their / theirs)",
+      "a": "theirs",
+      "why": "Theirs replaces their bikes."
+     },
+     {
+      "type": "fill",
+      "q": "We are visiting ___ parents today.",
+      "hint": "(our / ours)",
+      "a": "our",
+      "why": "Use our before a noun."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "tag": "Scarves",
+     "fact": "Sara and Ben left their blue scarves on a chair.",
+     "q": "Where did they leave them?",
+     "opts": [
+      "On a chair",
+      "In a bag",
+      "On the stairs"
+     ],
+     "a": 0,
+     "id": "k20261231-3-k1"
+    },
+    {
+     "tag": "Mystery",
+     "fact": "The scarf with a hole was not theirs.",
+     "q": "What did the scarf have?",
+     "opts": [
+      "A ribbon",
+      "A hole",
+      "A name"
+     ],
+     "a": 1,
+     "id": "k20261231-3-k2"
+    },
+    {
+     "tag": "Discovery",
+     "fact": "The dog was sleeping on the missing scarves.",
+     "q": "Who was on the scarves?",
+     "opts": [
+      "Leo",
+      "Ben",
+      "Pip"
+     ],
+     "a": 2,
+     "id": "k20261231-3-k3"
+    },
+    {
+     "tag": "Mistake",
+     "fact": "Uncle Dan thought their scarves were blankets.",
+     "q": "What did Dan think they were?",
+     "opts": [
+      "Old blankets",
+      "Coats",
+      "Towels"
+     ],
+     "a": 0,
+     "id": "k20261231-3-k4"
+    },
+    {
+     "tag": "Solution",
+     "fact": "Sara tied a ribbon on her own scarf.",
+     "q": "What helped her identify it?",
+     "opts": [
+      "A new hole",
+      "A yellow ribbon",
+      "A pocket"
+     ],
+     "a": 1,
+     "id": "k20261231-3-k5"
+    }
+   ],
+   "mindmap": {
+    "center": "Missing scarves",
+    "question": "How did Sara solve the mystery?",
+    "branches": [
+     {
+      "title": "Start",
+      "paras": "1–2",
+      "blanks": [
+       "blue scarves",
+       "one small hole"
+      ],
+      "kps": [
+       "k20261231-3-k1",
+       "k20261231-3-k2"
+      ]
+     },
+     {
+      "title": "Search",
+      "paras": "3–4",
+      "blanks": [
+       "sleeping dog"
+      ],
+      "kps": [
+       "k20261231-3-k3"
+      ]
+     },
+     {
+      "title": "Mistake",
+      "paras": "5",
+      "blanks": [
+       "old blankets"
+      ],
+      "kps": [
+       "k20261231-3-k4"
+      ]
+     },
+     {
+      "title": "Solution",
+      "paras": "6",
+      "blanks": [
+       "yellow ribbon"
+      ],
+      "kps": [
+       "k20261231-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "red hat",
+     "Leo took scarves"
+    ]
+   },
+   "summary": {
+    "intro": "Sara and Ben could not find their scarves.",
+    "model": "Uncle Dan mistook the two scarves for blankets, so Pip slept on them. The cousins found them, and Sara added a ribbon to recognise hers.",
+    "options": [
+     {
+      "type": "main",
+      "para": 2,
+      "t": "Sara and Ben found that their scarves were missing.",
+      "evidence": "Sara found only one scarf on the chair.",
+      "why": "The mystery starts here.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 4,
+      "t": "They found both scarves under Pip.",
+      "evidence": "Two blue scarves lay under the dog.",
+      "why": "This solves the mystery.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 6,
+      "t": "Sara added a ribbon to help recognise her scarf.",
+      "evidence": "Before leaving, Sara tied a small yellow ribbon around her scarf.",
+      "why": "This is the solution for next time.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 3,
+      "t": "Leo was playing with a toy train.",
+      "evidence": "Sara's little brother Leo was playing with a toy train under the table.",
+      "why": "This is a small detail.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "Sara bought another scarf at a shop.",
+      "evidence": "",
+      "why": "No trip to a shop is mentioned.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 5,
+      "t": "Uncle Dan took the scarves to trick the children.",
+      "evidence": "He took the scarves from the chair by mistake.",
+      "why": "He did not mean to take them.",
+      "ok": false
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever mixed up your things with someone else's?",
+    "hint": "I thought it was mine. / It was really …",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a short story about something you lost and found.",
+    "steps": [
+     "Say what went missing.",
+     "Describe where you looked.",
+     "Explain how you found it."
+    ],
+    "minWords": 35
+   },
+   "id": "k20261231-3",
+   "voice": "British English · male"
+  }
+ ],
+ "audio": {
+  "Have you seen white grass on a winter morning? At first, you may think that snow fell in the night. But no snow fell from the sky. The white layer is frost. Look closely at a leaf. You may see many little pieces of ice with beautiful shapes.": "audio/2026-12-31/a1-p1.mp3",
+  "Water is in the air around us, even when we cannot see it. We call this invisible water water vapour. At night, the ground loses heat. If a leaf becomes cold enough, water vapour can turn straight into ice on it. The little pieces of ice grow there.": "audio/2026-12-31/a1-p2.mp3",
+  "Frost often appears on clear, quiet nights. In the daytime, the sun warms the ground. After sunset, the ground starts to cool. Clouds can slow this loss of heat. Without clouds, the ground can cool more quickly. A strong wind can also bring warmer air near the ground.": "audio/2026-12-31/a1-p3.mp3",
+  "Sometimes the weather report says the air is three degrees above zero. Why is there still frost? The temperature in a weather report is usually measured above the ground. The grass itself can be below zero. This is why a garden can turn white even when the air is warmer.": "audio/2026-12-31/a1-p4.mp3",
+  "Frost can hurt some plants. On cold nights, gardeners sometimes cover their plants to keep them warmer. In the morning, the sun can melt the ice. Wet leaves may then look just like they did the day before.": "audio/2026-12-31/a1-p5.mp3",
+  "Next time you see frost, look at it before school. Compare a leaf in the open with one under a roof. Take a picture instead of touching the ice. You can see how the shape of each frozen piece is different.": "audio/2026-12-31/a1-p6.mp3",
+  "frost": "audio/2026-12-31/a1-w-frost.mp3",
+  "Frost covered the car.": "audio/2026-12-31/a1-ex-frost.mp3",
+  "layer": "audio/2026-12-31/a1-w-layer.mp3",
+  "A layer of snow covered our roof.": "audio/2026-12-31/a1-ex-layer.mp3",
+  "invisible": "audio/2026-12-31/a1-w-invisible.mp3",
+  "The gas is invisible.": "audio/2026-12-31/a1-ex-invisible.mp3",
+  "vapour": "audio/2026-12-31/a1-w-vapour.mp3",
+  "Water vapour rose from the hot cup.": "audio/2026-12-31/a1-ex-vapour.mp3",
+  "heat": "audio/2026-12-31/a1-w-heat.mp3",
+  "The wall holds heat.": "audio/2026-12-31/a1-ex-heat.mp3",
+  "sunset": "audio/2026-12-31/a1-w-sunset.mp3",
+  "We watched the sunset.": "audio/2026-12-31/a1-ex-sunset.mp3",
+  "temperature": "audio/2026-12-31/a1-w-temperature.mp3",
+  "The temperature fell at night.": "audio/2026-12-31/a1-ex-temperature.mp3",
+  "melt": "audio/2026-12-31/a1-w-melt.mp3",
+  "The ice will melt in the sun.": "audio/2026-12-31/a1-ex-melt.mp3",
+  "frozen": "audio/2026-12-31/a1-w-frozen.mp3",
+  "A frozen pond is not always safe.": "audio/2026-12-31/a1-ex-frozen.mp3",
+  "If a leaf becomes cold enough, water vapour can turn straight into ice on it.": "audio/2026-12-31/a1-ks1.mp3",
+  "Frost often appears on clear, quiet nights.": "audio/2026-12-31/a1-ks2.mp3",
+  "The grass itself can be below zero.": "audio/2026-12-31/a1-ks3.mp3",
+  "Frost can hurt some plants.": "audio/2026-12-31/a1-ks4.mp3",
+  "Have you seen white grass on a winter morning?": "audio/2026-12-31/a1-g1.mp3",
+  "At night, the ground loses heat.": "audio/2026-12-31/a1-g2.mp3",
+  "In the daytime, the sun warms the ground.": "audio/2026-12-31/a1-g3.mp3",
+  "Hi everyone! Last weekend, my parents and I visited a small town by the sea. We stayed in a hotel near the station. Dad wanted to use his phone to find everything. Mum suggested something different. We would spend our first morning walking with a paper map.": "audio/2026-12-31/a2-p1.mp3",
+  "First, we walked along a narrow street towards the harbour. It was full of little shops with blue doors. We stopped at a bakery next to a bookshop. I bought a warm roll, and Dad bought a small cake. We ate them on a bench outside.": "audio/2026-12-31/a2-p2.mp3",
+  "Then we crossed a bridge over a river. According to the map, the town museum was on the other side. But the museum was closed for the holidays. I felt a little disappointed. Mum noticed a sign for a public garden behind the museum.": "audio/2026-12-31/a2-p3.mp3",
+  "We followed a path through the garden. At the far end, there was a hill. We climbed up the hill and found a beautiful view. Dad took photos of the boats below. We could even see our hotel's red roof from there.": "audio/2026-12-31/a2-p4.mp3",
+  "On the way back, we wanted to find the harbour again. I turned left at a fountain, but we reached a quiet square instead. A friendly woman told us to walk past the church and turn right. Her directions worked.": "audio/2026-12-31/a2-p5.mp3",
+  "We arrived back at the hotel tired but happy. Dad admitted that the paper map had made the day more fun. On a faster route, we could miss these places. I think our next holiday will include another walk like this one.": "audio/2026-12-31/a2-p6.mp3",
+  "station": "audio/2026-12-31/a2-w-station.mp3",
+  "The station is near my school.": "audio/2026-12-31/a2-ex-station.mp3",
+  "suggest": "audio/2026-12-31/a2-w-suggest.mp3",
+  "I suggest a short walk.": "audio/2026-12-31/a2-ex-suggest.mp3",
+  "narrow": "audio/2026-12-31/a2-w-narrow.mp3",
+  "We found a narrow path.": "audio/2026-12-31/a2-ex-narrow.mp3",
+  "harbour": "audio/2026-12-31/a2-w-harbour.mp3",
+  "The ship entered the harbour.": "audio/2026-12-31/a2-ex-harbour.mp3",
+  "bakery": "audio/2026-12-31/a2-w-bakery.mp3",
+  "The bakery opens early.": "audio/2026-12-31/a2-ex-bakery.mp3",
+  "disappointed": "audio/2026-12-31/a2-w-disappointed.mp3",
+  "She felt disappointed after the game.": "audio/2026-12-31/a2-ex-disappointed.mp3",
+  "fountain": "audio/2026-12-31/a2-w-fountain.mp3",
+  "We met beside the fountain.": "audio/2026-12-31/a2-ex-fountain.mp3",
+  "directions": "audio/2026-12-31/a2-w-directions.mp3",
+  "Ask for directions at the desk.": "audio/2026-12-31/a2-ex-directions.mp3",
+  "route": "audio/2026-12-31/a2-w-route.mp3",
+  "Our route passed the park.": "audio/2026-12-31/a2-ex-route.mp3",
+  "We would spend our first morning walking with a paper map.": "audio/2026-12-31/a2-ks1.mp3",
+  "But the museum was closed for the holidays.": "audio/2026-12-31/a2-ks2.mp3",
+  "We climbed up the hill and found a beautiful view.": "audio/2026-12-31/a2-ks3.mp3",
+  "On a faster route, we could miss these places.": "audio/2026-12-31/a2-ks4.mp3",
+  "First, we walked along a narrow street towards the harbour.": "audio/2026-12-31/a2-g1.mp3",
+  "Mum noticed a sign for a public garden behind the museum.": "audio/2026-12-31/a2-g2.mp3",
+  "We followed a path through the garden.": "audio/2026-12-31/a2-g3.mp3",
+  "On the last day of December, Sara's family met at her grandmother's house for lunch. Sara and her cousin Ben were both wearing dark blue scarves. Sara put hers on a chair in the hall. Ben left his next to it. Then they went into the kitchen to help.": "audio/2026-12-31/a3-p1.mp3",
+  "After lunch, everyone was ready to go home. Sara found only one scarf on the chair. She picked it up and looked closely. There was a small hole near the end. 'This isn't mine,' she said. 'Whose scarf is it?' Ben came to look. It wasn't his either.": "audio/2026-12-31/a3-p2.mp3",
+  "Grandmother checked her coat pocket. She did not have the missing scarves. Sara's little brother Leo was playing with a toy train under the table. His hands were cold, but he said that he knew nothing about the scarves. Sara began to worry.": "audio/2026-12-31/a3-p3.mp3",
+  "Ben noticed a blue piece of wool on the floor near the stairs. He followed it to the sitting room. There, their uncle had made a soft bed for the family's small dog, Pip. Two blue scarves lay under the dog. Pip was sleeping soundly.": "audio/2026-12-31/a3-p4.mp3",
+  "Uncle Dan laughed when he saw the children. He took the scarves from the chair by mistake. He thought they were his old blankets. The scarf with the hole belonged to Grandfather, who left it there that morning. Uncle Dan said sorry and brought a real dog blanket.": "audio/2026-12-31/a3-p5.mp3",
+  "Ben took his scarf, and Sara found hers. They didn't want Pip to get cold, so they helped move him onto the blanket. Before leaving, Sara tied a small yellow ribbon around her scarf. Next time, she hoped, it would be easy to tell hers from Ben's.": "audio/2026-12-31/a3-p6.mp3",
+  "cousin": "audio/2026-12-31/a3-w-cousin.mp3",
+  "My cousin lives nearby.": "audio/2026-12-31/a3-ex-cousin.mp3",
+  "scarf": "audio/2026-12-31/a3-w-scarf.mp3",
+  "She bought a red scarf.": "audio/2026-12-31/a3-ex-scarf.mp3",
+  "hall": "audio/2026-12-31/a3-w-hall.mp3",
+  "Leave your shoes in the hall.": "audio/2026-12-31/a3-ex-hall.mp3",
+  "pocket": "audio/2026-12-31/a3-w-pocket.mp3",
+  "My key is in my pocket.": "audio/2026-12-31/a3-ex-pocket.mp3",
+  "wool": "audio/2026-12-31/a3-w-wool.mp3",
+  "This hat is made of wool.": "audio/2026-12-31/a3-ex-wool.mp3",
+  "soundly": "audio/2026-12-31/a3-w-soundly.mp3",
+  "The baby slept soundly.": "audio/2026-12-31/a3-ex-soundly.mp3",
+  "blanket": "audio/2026-12-31/a3-w-blanket.mp3",
+  "Take a blanket for the trip.": "audio/2026-12-31/a3-ex-blanket.mp3",
+  "belong": "audio/2026-12-31/a3-w-belong.mp3",
+  "These books belong to Maya.": "audio/2026-12-31/a3-ex-belong.mp3",
+  "ribbon": "audio/2026-12-31/a3-w-ribbon.mp3",
+  "I tied a ribbon around the gift.": "audio/2026-12-31/a3-ex-ribbon.mp3",
+  "It wasn't his either.": "audio/2026-12-31/a3-ks1.mp3",
+  "Two blue scarves lay under the dog.": "audio/2026-12-31/a3-ks2.mp3",
+  "He took the scarves from the chair by mistake.": "audio/2026-12-31/a3-ks3.mp3",
+  "Before leaving, Sara tied a small yellow ribbon around her scarf.": "audio/2026-12-31/a3-ks4.mp3",
+  "Sara put hers on a chair in the hall.": "audio/2026-12-31/a3-g1.mp3",
+  "'This isn't mine,' she said.": "audio/2026-12-31/a3-g2.mp3",
+  "Ben left his next to it.": "audio/2026-12-31/a3-g3.mp3",
+  "Next time, she hoped, it would be easy to tell hers from Ben's.": "audio/2026-12-31/a3-g4.mp3"
+ }
+}
