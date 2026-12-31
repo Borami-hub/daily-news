@@ -1,0 +1,2036 @@
+{
+ "date": "2027-01-01",
+ "headline": "Bread, books and a brave speech",
+ "teaser": "Why does bread grow, how can a library help, and what makes a speaker brave?",
+ "articles": [
+  {
+   "title": "Why Does Bread Rise?",
+   "topic": "Food & drink",
+   "genre": "Article",
+   "dek": "Tiny living things do a big job in your bread.",
+   "sources": [
+    {
+     "name": "Exploratorium: Yeast-air Balloons",
+     "url": "https://www.exploratorium.edu/explore/cooking/activity/yeast-air-balloons"
+    },
+    {
+     "name": "Kansas State University: Homemade bread",
+     "url": "https://www.k-state.edu/news/wild-west-district/articles/2024/01/tips-and-trick-for-homemade-bread.html"
+    }
+   ],
+   "paras": [
+    "Have you ever cut a fresh loaf of bread? Look inside it and you can see many little holes. They make the bread feel light. Before it goes into the oven, bread starts as a small ball of dough. What makes this ball grow so much?",
+    "The answer often comes in a small packet. It contains yeast. Yeast is a tiny living thing that is too small to see well. When bakers add warm water and flour, the yeast becomes active. The flour gives it food. The yeast uses sugar from the flour and makes a gas.",
+    "The gas has a name: carbon dioxide. You breathe it out every day. In bread dough, the gas forms tiny bubbles. When they escape, the dough stays small. But the dough has a special way to hold them inside.",
+    "When you mix wheat flour with water, a stretchy material called gluten forms. It holds the bubbles like the skin of a balloon. Bakers press and fold the dough to make it stronger. As the yeast makes more gas, the bubbles grow and push the dough up.",
+    "Yeast needs time to do its job. Cold dough grows slowly, and very hot water can kill the yeast. So bakers often leave the dough in a warm place. They do not need to touch it while it rests. They let the yeast work by itself.",
+    "During baking, the heat makes the bubbles bigger at first. Later, the yeast stops working and the bread becomes firm. The holes stay inside the loaf after it cools. The next time you enjoy fresh bread, look at those holes. Each one tells you a little story about gas."
+   ],
+   "words": [
+    {
+     "w": "loaf",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ləʊf/",
+     "syl": [
+      "loaf"
+     ],
+     "def": "one whole piece of bread",
+     "ex": "I bought a loaf at the shop."
+    },
+    {
+     "w": "dough",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/dəʊ/",
+     "syl": [
+      "dough"
+     ],
+     "def": "a soft mix of flour and water",
+     "ex": "Put the dough in a bowl."
+    },
+    {
+     "w": "yeast",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/jiːst/",
+     "syl": [
+      "yeast"
+     ],
+     "def": "a tiny living thing used to make bread",
+     "ex": "The baker added yeast."
+    },
+    {
+     "w": "active",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ˈæk.tɪv/",
+     "syl": [
+      "ac",
+      "tive"
+     ],
+     "def": "doing something or working",
+     "ex": "The children were active all morning."
+    },
+    {
+     "w": "bubble",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈbʌ.bəl/",
+     "syl": [
+      "bub",
+      "ble"
+     ],
+     "def": "a ball of gas inside a liquid",
+     "ex": "A bubble floated above the water."
+    },
+    {
+     "w": "escape",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ɪˈskeɪp/",
+     "syl": [
+      "es",
+      "cape"
+     ],
+     "def": "get out of a place",
+     "ex": "The mouse can escape through the hole."
+    },
+    {
+     "w": "stretchy",
+     "level": "Topic word",
+     "pos": "adj",
+     "ipa": "/ˈstretʃ.i/",
+     "syl": [
+      "stretch",
+      "y"
+     ],
+     "def": "able to get longer without breaking",
+     "ex": "This band is stretchy."
+    },
+    {
+     "w": "gluten",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈɡluː.tən/",
+     "syl": [
+      "glu",
+      "ten"
+     ],
+     "def": "a material in wheat that helps dough stretch",
+     "ex": "Gluten helps hold bread together."
+    },
+    {
+     "w": "firm",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/fɜːm/",
+     "syl": [
+      "firm"
+     ],
+     "def": "not soft or easy to bend",
+     "ex": "The apple is firm."
+    }
+   ],
+   "grammar": {
+    "point": "Object and reflexive pronouns",
+    "rule": "Use me, you, him, her, it, us and them after verbs or prepositions. Use myself, yourself, itself and the other reflexive pronouns when the subject and object are the same. By itself means alone.",
+    "table": [
+     [
+      "I",
+      "me / myself"
+     ],
+     [
+      "he",
+      "him / himself"
+     ],
+     [
+      "she",
+      "her / herself"
+     ],
+     [
+      "it",
+      "it / itself"
+     ],
+     [
+      "we",
+      "us / ourselves"
+     ],
+     [
+      "they",
+      "them / themselves"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "The flour gives it food.",
+      "mark": "it"
+     },
+     {
+      "para": 3,
+      "text": "But the dough has a special way to hold them inside.",
+      "mark": "them"
+     },
+     {
+      "para": 5,
+      "text": "They let the yeast work by itself.",
+      "mark": "itself"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "My sister made this cake by ___.",
+      "opts": [
+       "her",
+       "herself",
+       "she"
+      ],
+      "a": 1,
+      "why": "The subject and the maker are the same person."
+     },
+     {
+      "type": "mc",
+      "q": "The rolls are ready. Put ___ on the table.",
+      "opts": [
+       "them",
+       "they",
+       "themselves"
+      ],
+      "a": 0,
+      "why": "Use them as the object."
+     },
+     {
+      "type": "mc",
+      "q": "The baker showed ___ how to make bread.",
+      "opts": [
+       "we",
+       "ourselves",
+       "us"
+      ],
+      "a": 2,
+      "why": "Use us after showed."
+     },
+     {
+      "type": "fill",
+      "q": "I cut the bread by ___.",
+      "hint": "(I)",
+      "a": "myself",
+      "why": "By myself means alone."
+     },
+     {
+      "type": "fill",
+      "q": "We washed ___ after cooking.",
+      "hint": "(we)",
+      "a": "ourselves",
+      "why": "The subject and object are the same."
+     },
+     {
+      "type": "fill",
+      "q": "The cat saw ___ in the mirror.",
+      "hint": "(it)",
+      "a": "itself",
+      "why": "The cat saw its own picture."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Have you ever made food by yourself? What did you make?",
+    "hint": "I made … / I did it by myself.",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a message to a friend about making bread.",
+    "steps": [
+     "Say what you made.",
+     "Describe what happened to the dough.",
+     "Ask your friend to try it."
+    ],
+    "minWords": 30
+   },
+   "id": "k20270101-1",
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "They make the bread feel light.",
+     "kind": "Key details",
+     "note": "Holes change the bread's texture."
+    },
+    {
+     "para": 2,
+     "text": "The yeast uses sugar from the flour and makes a gas.",
+     "kind": "Cause → effect",
+     "note": "Yeast makes gas from sugar."
+    },
+    {
+     "para": 4,
+     "text": "It holds the bubbles like the skin of a balloon.",
+     "kind": "Key details",
+     "note": "Gluten keeps gas in the dough."
+    },
+    {
+     "para": 5,
+     "text": "They let the yeast work by itself.",
+     "kind": "Grammar to notice",
+     "note": "By itself means alone."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What does yeast do with sugar?",
+     "opts": [
+      "Makes a gas.",
+      "Changes it into flour.",
+      "Makes the water cold."
+     ],
+     "a": 0,
+     "evidence": "The yeast uses sugar from the flour and makes a gas.",
+     "why": "原文 makes a gas = 产生气体。",
+     "optWhy": [
+      "正确。原文 makes a gas = 选项 Makes a gas.",
+      "原文是从面粉获取糖，不是变成面粉。",
+      "原文没说让水变冷。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 sugar。"
+      },
+      {
+       "h": "验证",
+       "t": "看动词 makes。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "What does “them” mean in the last sentence?",
+     "opts": [
+      "Bakers.",
+      "Bubbles.",
+      "Packets."
+     ],
+     "a": 1,
+     "evidence": "But the dough has a special way to hold them inside.",
+     "why": "原文前文 the gas forms tiny bubbles，them 指 bubbles。",
+     "optWhy": [
+      "前句说气泡，并非烘焙师。",
+      "正确。them = 前文 tiny bubbles。",
+      "packet 在第二段，指代不符。"
+     ],
+     "traps": [
+      "指代错误",
+      null,
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "往前找 tiny bubbles。"
+      },
+      {
+       "h": "验证",
+       "t": "代入 hold bubbles inside。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "The article says bakers leave the dough for exactly one hour.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "evidence": "So bakers often leave the dough in a warm place.",
+     "why": "原文只说 warm place，未给固定小时数。",
+     "optWhy": [
+      "没有 exactly one hour。",
+      "也没有说不到或超过一小时。",
+      "正确。原文未给时间长度。"
+     ],
+     "traps": [
+      "无中生有",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找时间信息。"
+      },
+      {
+       "h": "验证",
+       "t": "分清没提和反对。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "Why is gluten useful?",
+     "opts": [
+      "It keeps gas bubbles inside the dough.",
+      "It cools water quickly.",
+      "It makes yeast too hot."
+     ],
+     "a": 0,
+     "evidence": "It holds the bubbles like the skin of a balloon.",
+     "why": "原文 holds the bubbles = keeps gas bubbles inside。",
+     "optWhy": [
+      "正确。原文 holds the bubbles = 选项 keeps gas bubbles inside。",
+      "原文不是降温。",
+      "原文没有说 gluten 加热酵母。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "定位 gluten。"
+      },
+      {
+       "h": "验证",
+       "t": "看 holds。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 6,
+     "q": "What does “firm” mean here?",
+     "opts": [
+      "Very wet.",
+      "Not soft.",
+      "Very sweet."
+     ],
+     "a": 1,
+     "evidence": "Later, the yeast stops working and the bread becomes firm.",
+     "why": "原文烘烤后 bread becomes firm，表示不再软。",
+     "optWhy": [
+      "文中不是湿度。",
+      "正确。firm = not soft。",
+      "没说甜度。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "望文生义"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "看 baking。"
+      },
+      {
+       "h": "验证",
+       "t": "用 not soft 代回。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mainly about?",
+     "opts": [
+      "Different sorts of flour.",
+      "How bread shops sell food.",
+      "How yeast and dough make bread rise."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "全文解释 yeast、gas、gluten 如何令面包膨胀。",
+     "optWhy": [
+      "面粉只是过程一部分。",
+      "文章不谈售卖。",
+      "正确。概括了酵母产气和面团留住气体。"
+     ],
+     "traps": [
+      "以偏概全",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "结合标题和段落。"
+      },
+      {
+       "h": "验证",
+       "t": "概括共同主题。"
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "k20270101-1-k1",
+     "tag": "Yeast",
+     "fact": "Yeast makes gas from sugar.",
+     "q": "What does yeast make?",
+     "opts": [
+      "Ice",
+      "Gas",
+      "Salt"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20270101-1-k2",
+     "tag": "Gas",
+     "fact": "Carbon dioxide forms bubbles.",
+     "q": "What makes the bubbles?",
+     "opts": [
+      "Carbon dioxide",
+      "Paper",
+      "Cold water"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270101-1-k3",
+     "tag": "Gluten",
+     "fact": "Gluten holds gas in dough.",
+     "q": "What holds bubbles?",
+     "opts": [
+      "The oven door",
+      "Sugar alone",
+      "Gluten"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20270101-1-k4",
+     "tag": "Rest",
+     "fact": "Yeast works while the dough rests.",
+     "q": "Where can dough rest?",
+     "opts": [
+      "A warm place",
+      "An ice box",
+      "A hot oven"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270101-1-k5",
+     "tag": "Baking",
+     "fact": "Holes stay inside cooked bread.",
+     "q": "What stays after baking?",
+     "opts": [
+      "Raw flour",
+      "Holes",
+      "A packet"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Bread rising",
+    "question": "Why does bread grow?",
+    "branches": [
+     {
+      "title": "Yeast",
+      "paras": "1–2",
+      "blanks": [
+       "yeast makes gas"
+      ],
+      "kps": [
+       "k20270101-1-k1"
+      ]
+     },
+     {
+      "title": "Bubbles",
+      "paras": "3",
+      "blanks": [
+       "carbon dioxide"
+      ],
+      "kps": [
+       "k20270101-1-k2"
+      ]
+     },
+     {
+      "title": "Gluten",
+      "paras": "4",
+      "blanks": [
+       "holds bubbles"
+      ],
+      "kps": [
+       "k20270101-1-k3"
+      ]
+     },
+     {
+      "title": "Rest and bake",
+      "paras": "5–6",
+      "blanks": [
+       "warm place",
+       "holes stay"
+      ],
+      "kps": [
+       "k20270101-1-k4",
+       "k20270101-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "ice blocks",
+     "gas escapes"
+    ]
+   },
+   "summary": {
+    "intro": "Bread grows before and during baking.",
+    "model": "Yeast makes gas from sugar, and gluten holds the gas in dough. Heat makes bubbles bigger, so the baked loaf has many holes.",
+    "options": [
+     {
+      "type": "main",
+      "para": 2,
+      "t": "Yeast makes gas from sugar.",
+      "evidence": "The yeast uses sugar from the flour and makes a gas.",
+      "why": "This explains the gas.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 4,
+      "t": "Gluten holds gas in the dough.",
+      "evidence": "It holds the bubbles like the skin of a balloon.",
+      "why": "This explains the bubbles.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 6,
+      "t": "Heat makes bubbles grow before the bread becomes firm.",
+      "evidence": "During baking, the heat makes the bubbles bigger at first.",
+      "why": "This explains baking.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 1,
+      "t": "The bread starts as a small ball.",
+      "evidence": "Before it goes into the oven, bread starts as a small ball of dough.",
+      "why": "This is an opening detail.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "Bakers must use a blue bowl.",
+      "evidence": "",
+      "why": "No bowl colour is given.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 5,
+      "t": "Very hot water helps all yeast live.",
+      "evidence": "Cold dough grows slowly, and very hot water can kill the yeast.",
+      "why": "The text says the opposite.",
+      "ok": false
+     }
+    ]
+   },
+   "voice": "American English · female"
+  },
+  {
+   "title": "A Library After School",
+   "topic": "Services",
+   "genre": "Interview",
+   "dek": "A student asks how a small library helps young readers.",
+   "sources": [],
+   "paras": [
+    "Who works here in the afternoons? My name is Leo, and I work at the Green Road Library. I am there from two until seven. A group of students usually comes in after school. Some come to read, and others want a quiet place to finish their homework.",
+    "Which books do students like most? Many students choose stories about animals and adventures. Some enjoy books with pictures. Last month, we put a small table near the door. Every week a different student chooses four books for it. Other students can look at them before they decide what to borrow.",
+    "How long can students keep a book? They can keep it for three weeks. They need a library card, but the card is free. They can bring the book back earlier or ask for more time. We have a box outside the library for books when the doors are closed.",
+    "What happens if the library does not have a book? I can look for it on our computer. Sometimes another library has the book. I ask that library to send it here. The student gets a message when the book arrives. Usually it takes a few days.",
+    "How often do you hold an activity? On Wednesdays we have a reading club at four. Students tell each other about books they like. They do not have to read the same book. On the last Friday of each month, we also have a short talk by a local writer.",
+    "Why do you enjoy your job? I love watching students find the right book. One boy used to come only to use the computer. Last week he borrowed his first book about space. He came back on Tuesday to tell me all about it. That was a lovely surprise."
+   ],
+   "words": [
+    {
+     "w": "adventure",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ədˈven.tʃər/",
+     "syl": [
+      "ad",
+      "ven",
+      "ture"
+     ],
+     "def": "an exciting experience",
+     "ex": "We had an adventure in the forest."
+    },
+    {
+     "w": "borrow",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈbɒr.əʊ/",
+     "syl": [
+      "bor",
+      "row"
+     ],
+     "def": "take something and give it back later",
+     "ex": "Can I borrow your pen?"
+    },
+    {
+     "w": "decide",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/dɪˈsaɪd/",
+     "syl": [
+      "de",
+      "cide"
+     ],
+     "def": "choose what to do",
+     "ex": "We must decide today."
+    },
+    {
+     "w": "card",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/kɑːd/",
+     "syl": [
+      "card"
+     ],
+     "def": "a small flat piece with information",
+     "ex": "Show your card at the door."
+    },
+    {
+     "w": "library",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈlaɪ.brər.i/",
+     "syl": [
+      "li",
+      "brar",
+      "y"
+     ],
+     "def": "a place where people borrow books",
+     "ex": "Our library opens at nine."
+    },
+    {
+     "w": "arrive",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/əˈraɪv/",
+     "syl": [
+      "ar",
+      "rive"
+     ],
+     "def": "get to a place",
+     "ex": "We arrive at school early."
+    },
+    {
+     "w": "activity",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ækˈtɪv.ə.ti/",
+     "syl": [
+      "ac",
+      "tiv",
+      "i",
+      "ty"
+     ],
+     "def": "something that people do",
+     "ex": "The next activity starts at ten."
+    },
+    {
+     "w": "local",
+     "level": "Topic word",
+     "pos": "adj",
+     "ipa": "/ˈləʊ.kəl/",
+     "syl": [
+      "lo",
+      "cal"
+     ],
+     "def": "from the area nearby",
+     "ex": "A local artist painted the wall."
+    },
+    {
+     "w": "surprise",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/səˈpraɪz/",
+     "syl": [
+      "sur",
+      "prise"
+     ],
+     "def": "something that you did not expect",
+     "ex": "The party was a surprise."
+    }
+   ],
+   "grammar": {
+    "point": "Question words",
+    "rule": "Use who for people, which for a choice, and what for things. Use how long for time and how often for frequency. Use why to ask for a reason.",
+    "table": [
+     [
+      "who",
+      "a person"
+     ],
+     [
+      "which",
+      "a choice"
+     ],
+     [
+      "what",
+      "a thing"
+     ],
+     [
+      "how long",
+      "time"
+     ],
+     [
+      "how often",
+      "frequency"
+     ],
+     [
+      "why",
+      "a reason"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 1,
+      "text": "Who works here in the afternoons?",
+      "mark": "Who"
+     },
+     {
+      "para": 2,
+      "text": "Which books do students like most?",
+      "mark": "Which"
+     },
+     {
+      "para": 3,
+      "text": "How long can students keep a book?",
+      "mark": "How long"
+     },
+     {
+      "para": 5,
+      "text": "How often do you hold an activity?",
+      "mark": "How often"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "___ do you borrow books? — Every week.",
+      "opts": [
+       "How long",
+       "How often",
+       "Which"
+      ],
+      "a": 1,
+      "why": "Every week tells us the frequency."
+     },
+     {
+      "type": "mc",
+      "q": "___ helped you find the book? — Leo.",
+      "opts": [
+       "Who",
+       "Why",
+       "Where"
+      ],
+      "a": 0,
+      "why": "Leo is a person."
+     },
+     {
+      "type": "mc",
+      "q": "___ can I keep this card? — For a year.",
+      "opts": [
+       "How often",
+       "How many",
+       "How long"
+      ],
+      "a": 2,
+      "why": "For a year is a length of time."
+     },
+     {
+      "type": "fill",
+      "q": "___ do you read here? — Because it is quiet.",
+      "hint": "(reason)",
+      "a": "Why",
+      "why": "Because gives the reason."
+     },
+     {
+      "type": "fill",
+      "q": "___ book do you want, the red one or the blue one?",
+      "hint": "(choice)",
+      "a": "Which",
+      "why": "Which asks us to choose."
+     },
+     {
+      "type": "fill",
+      "q": "___ time does the library open? — At nine.",
+      "hint": "(time)",
+      "a": "What",
+      "why": "What time asks for a clock time."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What do you like to do in a library? How often do you go?",
+    "hint": "I like to … / I go once a week.",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write an email asking a library about its services.",
+    "steps": [
+     "Introduce yourself.",
+     "Ask two questions about books.",
+     "Thank the librarian."
+    ],
+    "minWords": 30
+   },
+   "id": "k20270101-2",
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Some come to read, and others want a quiet place to finish their homework.",
+     "kind": "Key details",
+     "note": "Students use the library in different ways."
+    },
+    {
+     "para": 3,
+     "text": "They can keep it for three weeks.",
+     "kind": "Key details",
+     "note": "Books can stay with students for three weeks."
+    },
+    {
+     "para": 4,
+     "text": "Sometimes another library has the book.",
+     "kind": "Cause → effect",
+     "note": "Leo can ask another library."
+    },
+    {
+     "para": 5,
+     "text": "On Wednesdays we have a reading club at four.",
+     "kind": "Key details",
+     "note": "The club meets weekly."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "Who chooses the four books for the table?",
+     "opts": [
+      "Leo every day.",
+      "A different student each week.",
+      "A local writer each month."
+     ],
+     "a": 1,
+     "evidence": "Every week a different student chooses four books for it.",
+     "why": "原文 a different student = 每周不同的学生。",
+     "optWhy": [
+      "原文不是 Leo 每天选。",
+      "正确。原文 Every week a different student = 选项 A different student each week。",
+      "作家每月来讲座，不是选书。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 small table。"
+      },
+      {
+       "h": "验证",
+       "t": "看 every week。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 3,
+     "q": "Students must pay for a library card.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "They need a library card, but the card is free.",
+     "why": "原文 the card is free，与 must pay 相反。",
+     "optWhy": [
+      "free 不是付费。",
+      "正确。原文 free = 不用付费。",
+      "原文明确说免费。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "定位 card。"
+      },
+      {
+       "h": "验证",
+       "t": "注意转折 but。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 4,
+     "q": "What does Leo do if a book is not in his library?",
+     "opts": [
+      "He asks the student to buy it.",
+      "He gives the student a different card.",
+      "He asks another library to send it."
+     ],
+     "a": 2,
+     "evidence": "I ask that library to send it here.",
+     "why": "原文 ask that library to send it here 对应找其他图书馆送来。",
+     "optWhy": [
+      "原文没说购买。",
+      "原文没说另发卡。",
+      "正确。原文 ask that library to send it here = 选项 asks another library to send it。"
+     ],
+     "traps": [
+      "无中生有",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "定位 another library。"
+      },
+      {
+       "h": "验证",
+       "t": "找 send it here。"
+      }
+     ]
+    },
+    {
+     "type": "Writer's purpose",
+     "para": 5,
+     "q": "Why does Leo mention Wednesday and the last Friday?",
+     "opts": [
+      "To explain when library events happen.",
+      "To say the library closes on both days.",
+      "To tell students when to return all books."
+     ],
+     "a": 0,
+     "evidence": "On Wednesdays we have a reading club at four.",
+     "why": "原文 reading club 和 local writer 两个活动及日期。",
+     "optWhy": [
+      "正确。原文 reading club 的时间及 writer 讲座日期说明活动安排。",
+      "原文不说这两天关门。",
+      "不是固定还书日。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找两个日期。"
+      },
+      {
+       "h": "验证",
+       "t": "概括为活动时间。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 6,
+     "q": "How did Leo feel about the boy's first book?",
+     "opts": [
+      "Pleased.",
+      "Angry.",
+      "Worried."
+     ],
+     "a": 0,
+     "evidence": "That was a lovely surprise.",
+     "why": "原文 lovely surprise 表示高兴。",
+     "optWhy": [
+      "正确。lovely surprise = pleased。",
+      "没有生气。",
+      "没有担忧。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "定位 lovely surprise。"
+      },
+      {
+       "h": "验证",
+       "t": "判断感情色彩。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the interview mainly about?",
+     "opts": [
+      "Why students should buy new books.",
+      "How to become a writer.",
+      "How a local library helps students."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "全文介绍 library 服务、借书和活动。",
+     "optWhy": [
+      "不是鼓励购买。",
+      "写作讲座只是细节。",
+      "正确。概括了图书馆怎样帮助学生。"
+     ],
+     "traps": [
+      "无中生有",
+      "以偏概全",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "看每段问题。"
+      },
+      {
+       "h": "验证",
+       "t": "归纳服务主题。"
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "k20270101-2-k1",
+     "tag": "Reading",
+     "fact": "Students come to read or study.",
+     "q": "Why do some students visit?",
+     "opts": [
+      "To swim",
+      "To do homework",
+      "To buy shoes"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20270101-2-k2",
+     "tag": "Choice",
+     "fact": "A different student chooses four books weekly.",
+     "q": "How many books are chosen?",
+     "opts": [
+      "Four",
+      "Ten",
+      "Two"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270101-2-k3",
+     "tag": "Borrowing",
+     "fact": "Cards are free and books can stay for three weeks.",
+     "q": "How long can books stay?",
+     "opts": [
+      "One day",
+      "Two months",
+      "Three weeks"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20270101-2-k4",
+     "tag": "Finding",
+     "fact": "Leo can ask another library for books.",
+     "q": "Where can a missing book come from?",
+     "opts": [
+      "Another library",
+      "A sports club",
+      "A police station"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270101-2-k5",
+     "tag": "Activities",
+     "fact": "The reading club meets on Wednesdays.",
+     "q": "When is reading club?",
+     "opts": [
+      "Mondays",
+      "Wednesdays",
+      "Sundays"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Library",
+    "question": "How does the library help?",
+    "branches": [
+     {
+      "title": "Study",
+      "paras": "1–2",
+      "blanks": [
+       "quiet place",
+       "four books"
+      ],
+      "kps": [
+       "k20270101-2-k1",
+       "k20270101-2-k2"
+      ]
+     },
+     {
+      "title": "Borrow",
+      "paras": "3",
+      "blanks": [
+       "free card"
+      ],
+      "kps": [
+       "k20270101-2-k3"
+      ]
+     },
+     {
+      "title": "Find",
+      "paras": "4",
+      "blanks": [
+       "another library"
+      ],
+      "kps": [
+       "k20270101-2-k4"
+      ]
+     },
+     {
+      "title": "Activities",
+      "paras": "5–6",
+      "blanks": [
+       "reading club"
+      ],
+      "kps": [
+       "k20270101-2-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "swimming lessons",
+     "paid card"
+    ]
+   },
+   "summary": {
+    "intro": "Leo explains the services at a library.",
+    "model": "The library offers students a quiet place and free cards, and Leo can find books from other libraries. Students also meet for reading activities.",
+    "options": [
+     {
+      "type": "main",
+      "para": 1,
+      "t": "Students read or finish homework at the library.",
+      "evidence": "Some come to read, and others want a quiet place to finish their homework.",
+      "why": "This shows how students use it.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 3,
+      "t": "Students can borrow books with a free card.",
+      "evidence": "They need a library card, but the card is free.",
+      "why": "This describes borrowing.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 5,
+      "t": "The library offers regular activities.",
+      "evidence": "On Wednesdays we have a reading club at four.",
+      "why": "This explains events.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 2,
+      "t": "The book table is near the door.",
+      "evidence": "Last month, we put a small table near the door.",
+      "why": "This is a small detail.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "The library has exactly five computers.",
+      "evidence": "",
+      "why": "The number is not given.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 5,
+      "t": "All reading club students must read the same book.",
+      "evidence": "They do not have to read the same book.",
+      "why": "This contradicts the text.",
+      "ok": false
+     }
+    ]
+   },
+   "voice": "American English · male"
+  },
+  {
+   "title": "The Two-Minute Speech",
+   "topic": "Personal feelings & experiences",
+   "genre": "Story",
+   "dek": "A nervous student faces a small but important challenge.",
+   "sources": [],
+   "paras": [
+    "Maya stood outside the classroom with a piece of paper in her hand. Her class had a speaking lesson that morning. Each student had to speak for two minutes about something important. Maya wanted to talk about her first drawing book, but she was afraid of speaking in front of others.",
+    "She sat next to her friend Rosa and read her speech quietly. Rosa listened carefully. She noticed that Maya was reading every word too quickly. Rosa said, 'You know this story well. Look at three key words on your paper, not every word.' Maya tried again and felt a little better.",
+    "When the lesson began, Maya watched the other students. One talked about a football match and another spoke about her grandmother. Maya's hands were cold. She looked at the clock and breathed slowly. Her teacher smiled and told her that she could take her time.",
+    "Then Maya walked to the front of the room. She looked down at her three words: gift, pictures, and future. She started to talk about the drawing book from her aunt. Suddenly, she forgot what she wanted to say next. For a moment, the classroom was very quiet.",
+    "Maya looked at her paper again and remembered her second idea. She spoke clearly about drawing animals when she was young. She explained how drawing helped her feel calm after a difficult day. The teacher nodded. Maya finished her speech with a smile, and everyone clapped loudly.",
+    "At lunch, Maya showed Rosa her drawing book. She said she was still nervous, but she was proud of herself. Rosa told her that their teacher liked the story. Maya decided to practise for two minutes each evening. She wanted to become more confident, not a perfect speaker."
+   ],
+   "words": [
+    {
+     "w": "speech",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/spiːtʃ/",
+     "syl": [
+      "speech"
+     ],
+     "def": "a talk to a group of people",
+     "ex": "Her speech was about music."
+    },
+    {
+     "w": "afraid",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/əˈfreɪd/",
+     "syl": [
+      "a",
+      "fraid"
+     ],
+     "def": "feeling fear",
+     "ex": "He is afraid of storms."
+    },
+    {
+     "w": "notice",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈnəʊ.tɪs/",
+     "syl": [
+      "no",
+      "tice"
+     ],
+     "def": "see or become aware of something",
+     "ex": "Did you notice the small sign?"
+    },
+    {
+     "w": "quietly",
+     "level": "A2 word",
+     "pos": "adv",
+     "ipa": "/ˈkwaɪ.ət.li/",
+     "syl": [
+      "qui",
+      "et",
+      "ly"
+     ],
+     "def": "with little or no noise",
+     "ex": "Please speak quietly in the room."
+    },
+    {
+     "w": "clearly",
+     "level": "A2 word",
+     "pos": "adv",
+     "ipa": "/ˈklɪə.li/",
+     "syl": [
+      "clear",
+      "ly"
+     ],
+     "def": "in a way people can understand",
+     "ex": "She explained the game clearly."
+    },
+    {
+     "w": "suddenly",
+     "level": "Topic word",
+     "pos": "adv",
+     "ipa": "/ˈsʌd.ən.li/",
+     "syl": [
+      "sud",
+      "den",
+      "ly"
+     ],
+     "def": "quickly and without warning",
+     "ex": "Suddenly, it began to rain."
+    },
+    {
+     "w": "proud",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/praʊd/",
+     "syl": [
+      "proud"
+     ],
+     "def": "pleased about something you did",
+     "ex": "I am proud of my team."
+    },
+    {
+     "w": "nervous",
+     "level": "Topic word",
+     "pos": "adj",
+     "ipa": "/ˈnɜː.vəs/",
+     "syl": [
+      "ner",
+      "vous"
+     ],
+     "def": "worried about what may happen",
+     "ex": "We felt nervous before the race."
+    },
+    {
+     "w": "confident",
+     "level": "Topic word",
+     "pos": "adj",
+     "ipa": "/ˈkɒn.fɪ.dənt/",
+     "syl": [
+      "con",
+      "fi",
+      "dent"
+     ],
+     "def": "sure you can do something well",
+     "ex": "Practice makes me feel confident."
+    }
+   ],
+   "grammar": {
+    "point": "Adverbs of manner",
+    "rule": "An adverb of manner tells us how someone does something. We often add -ly to an adjective, but good becomes well. Put the adverb after the verb or its object.",
+    "table": [
+     [
+      "quiet",
+      "quietly"
+     ],
+     [
+      "careful",
+      "carefully"
+     ],
+     [
+      "clear",
+      "clearly"
+     ],
+     [
+      "slow",
+      "slowly"
+     ],
+     [
+      "good",
+      "well"
+     ],
+     [
+      "fast",
+      "fast"
+     ]
+    ],
+    "examples": [
+     {
+      "para": 2,
+      "text": "Rosa listened carefully.",
+      "mark": "carefully"
+     },
+     {
+      "para": 3,
+      "text": "She looked at the clock and breathed slowly.",
+      "mark": "slowly"
+     },
+     {
+      "para": 5,
+      "text": "She spoke clearly about drawing animals when she was young.",
+      "mark": "clearly"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "The students listened ___.",
+      "opts": [
+       "careful",
+       "carefully",
+       "care"
+      ],
+      "a": 1,
+      "why": "Carefully tells us how they listened."
+     },
+     {
+      "type": "mc",
+      "q": "Rosa sings very ___.",
+      "opts": [
+       "well",
+       "good",
+       "goodly"
+      ],
+      "a": 0,
+      "why": "Good becomes well as an adverb."
+     },
+     {
+      "type": "mc",
+      "q": "Please walk ___ on the wet floor.",
+      "opts": [
+       "slow",
+       "slowness",
+       "slowly"
+      ],
+      "a": 2,
+      "why": "Slowly tells us how to walk."
+     },
+     {
+      "type": "fill",
+      "q": "He explained his idea ___.",
+      "hint": "(clear)",
+      "a": "clearly",
+      "why": "Add -ly to clear."
+     },
+     {
+      "type": "fill",
+      "q": "They talked ___ in the library.",
+      "hint": "(quiet)",
+      "a": "quietly",
+      "why": "Quietly describes the way they talked."
+     },
+     {
+      "type": "fill",
+      "q": "She ran very ___ to catch the bus.",
+      "hint": "(fast)",
+      "a": "fast",
+      "why": "Fast is both an adjective and an adverb."
+     }
+    ]
+   },
+   "speak": {
+    "p": "When did you feel nervous but do something well?",
+    "hint": "I felt nervous because … / I did it carefully.",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a short story about a time you tried something difficult.",
+    "steps": [
+     "Say what you tried.",
+     "Explain the problem.",
+     "Describe how you felt at the end."
+    ],
+    "minWords": 35
+   },
+   "id": "k20270101-3",
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Maya wanted to talk about her first drawing book, but she was afraid of speaking in front of others.",
+     "kind": "Main idea",
+     "note": "Maya has a story but feels afraid."
+    },
+    {
+     "para": 2,
+     "text": "Look at three key words on your paper, not every word.",
+     "kind": "Key details",
+     "note": "Rosa gives a useful tip."
+    },
+    {
+     "para": 4,
+     "text": "Suddenly, she forgot what she wanted to say next.",
+     "kind": "Time order",
+     "note": "Maya has a problem during the speech."
+    },
+    {
+     "para": 5,
+     "text": "She spoke clearly about drawing animals when she was young.",
+     "kind": "Grammar to notice",
+     "note": "Clearly describes how she spoke."
+    },
+    {
+     "para": 6,
+     "text": "She wanted to become more confident, not a perfect speaker.",
+     "kind": "Opinion",
+     "note": "She aims for confidence."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What did Rosa tell Maya to do?",
+     "opts": [
+      "Read every word faster.",
+      "Change the story to football.",
+      "Look at three key words."
+     ],
+     "a": 2,
+     "evidence": "Look at three key words on your paper, not every word.",
+     "why": "原文 three key words 对应第三个选项。",
+     "optWhy": [
+      "原文 not every word。",
+      "没让她换话题。",
+      "正确。原文 Look at three key words = 选项 Look at three key words。"
+     ],
+     "traps": [
+      "与原文相反",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 Rosa said。"
+      },
+      {
+       "h": "验证",
+       "t": "看 not every word。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 3,
+     "q": "How did Maya feel before it was her turn?",
+     "opts": [
+      "Worried.",
+      "Bored.",
+      "Angry."
+     ],
+     "a": 0,
+     "evidence": "Maya's hands were cold.",
+     "why": "原文手冷、慢慢呼吸，结合第一段说明紧张。",
+     "optWhy": [
+      "正确。手冷、breathed slowly 说明她紧张。",
+      "她在认真观察其他同学。",
+      "没说生气。"
+     ],
+     "traps": [
+      null,
+      "无中生有",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "定位她的动作。"
+      },
+      {
+       "h": "验证",
+       "t": "联系第一段 afraid。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 4,
+     "q": "What does “Suddenly” tell us?",
+     "opts": [
+      "It happened every morning.",
+      "It happened without warning.",
+      "It happened very slowly."
+     ],
+     "a": 1,
+     "evidence": "Suddenly, she forgot what she wanted to say next.",
+     "why": "原文 Suddenly 表示忘词来得突然。",
+     "optWhy": [
+      "不是频率。",
+      "正确。Suddenly = without warning。",
+      "不是慢慢发生。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "定位 forgot。"
+      },
+      {
+       "h": "验证",
+       "t": "代入 without warning。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "Maya finished her speech.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "evidence": "Maya finished her speech with a smile, and everyone clapped loudly.",
+     "why": "原文明确 finished her speech。",
+     "optWhy": [
+      "正确。原文 finished her speech 与陈述一致。",
+      "原文说完成。",
+      "原文明确提到。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 finished。"
+      },
+      {
+       "h": "验证",
+       "t": "判断是否吻合。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 6,
+     "q": "What did Maya decide to do after the lesson?",
+     "opts": [
+      "Buy a new drawing book.",
+      "Practise speaking every evening.",
+      "Stop speaking in class."
+     ],
+     "a": 1,
+     "evidence": "Maya decided to practise for two minutes each evening.",
+     "why": "原文 practise for two minutes each evening = 每晚练习。",
+     "optWhy": [
+      "没说买书。",
+      "正确。each evening = every evening。",
+      "原文决定练习，不是停止。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "与原文相反"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找到 decided。"
+      },
+      {
+       "h": "验证",
+       "t": "看 each evening。"
+      }
+     ]
+    },
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the best message of the story?",
+     "opts": [
+      "Students should never look at notes.",
+      "Every student must become a perfect speaker.",
+      "Small steps can help people feel more confident."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "全文体现 Maya 借助提示完成演讲并坚持练习。",
+     "optWhy": [
+      "她用了关键字笔记。",
+      "原文 not a perfect speaker。",
+      "正确。用小步骤提高信心概括全文。"
+     ],
+     "traps": [
+      "与原文相反",
+      "与原文相反",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "看开头和结尾。"
+      },
+      {
+       "h": "验证",
+       "t": "概括她的变化。"
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "id": "k20270101-3-k1",
+     "tag": "Challenge",
+     "fact": "Maya has to speak for two minutes.",
+     "q": "What is the challenge?",
+     "opts": [
+      "A speech",
+      "A test on spelling",
+      "A tennis match"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270101-3-k2",
+     "tag": "Advice",
+     "fact": "Rosa suggests three key words.",
+     "q": "How many key words?",
+     "opts": [
+      "Six",
+      "Three",
+      "Ten"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20270101-3-k3",
+     "tag": "Problem",
+     "fact": "Maya forgets her next idea.",
+     "q": "What happens at the front?",
+     "opts": [
+      "She loses her book",
+      "She leaves the room",
+      "She forgets an idea"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20270101-3-k4",
+     "tag": "Success",
+     "fact": "Maya remembers and finishes the speech.",
+     "q": "What does the class do?",
+     "opts": [
+      "Claps",
+      "Goes home",
+      "Leaves quietly"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270101-3-k5",
+     "tag": "Practice",
+     "fact": "Maya plans to practise each evening.",
+     "q": "What is Maya's goal?",
+     "opts": [
+      "A perfect speech every time",
+      "More confidence",
+      "To stop speaking"
+     ],
+     "a": 1
+    }
+   ],
+   "mindmap": {
+    "center": "Maya's speech",
+    "question": "How does Maya gain confidence?",
+    "branches": [
+     {
+      "title": "Challenge",
+      "paras": "1",
+      "blanks": [
+       "two-minute speech"
+      ],
+      "kps": [
+       "k20270101-3-k1"
+      ]
+     },
+     {
+      "title": "Advice",
+      "paras": "2–3",
+      "blanks": [
+       "three key words"
+      ],
+      "kps": [
+       "k20270101-3-k2"
+      ]
+     },
+     {
+      "title": "Speaking",
+      "paras": "4–5",
+      "blanks": [
+       "forgot an idea",
+       "finished speech"
+      ],
+      "kps": [
+       "k20270101-3-k3",
+       "k20270101-3-k4"
+      ]
+     },
+     {
+      "title": "Next step",
+      "paras": "6",
+      "blanks": [
+       "practise each evening"
+      ],
+      "kps": [
+       "k20270101-3-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "dance contest",
+     "stops speaking"
+    ]
+   },
+   "summary": {
+    "intro": "Maya has to speak in front of her class.",
+    "model": "Maya is nervous, but Rosa helps her use key words. She finishes the speech and decides to practise, so she can feel more confident.",
+    "options": [
+     {
+      "type": "main",
+      "para": 1,
+      "t": "Maya feels afraid before her classroom speech.",
+      "evidence": "Maya wanted to talk about her first drawing book, but she was afraid of speaking in front of others.",
+      "why": "This introduces the challenge.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 2,
+      "t": "Rosa advises Maya to use three key words.",
+      "evidence": "Look at three key words on your paper, not every word.",
+      "why": "This explains the solution.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 6,
+      "t": "Maya finishes and decides to practise more.",
+      "evidence": "Maya decided to practise for two minutes each evening.",
+      "why": "This explains her next step.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 4,
+      "t": "One key word is gift.",
+      "evidence": "She looked down at her three words: gift, pictures, and future.",
+      "why": "This is a small detail.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "Maya receives a prize for her speech.",
+      "evidence": "",
+      "why": "No prize is mentioned.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 5,
+      "t": "Maya does not finish her speech.",
+      "evidence": "Maya finished her speech with a smile, and everyone clapped loudly.",
+      "why": "The text says the opposite.",
+      "ok": false
+     }
+    ]
+   },
+   "voice": "British English · female"
+  }
+ ],
+ "audio": {
+  "Have you ever cut a fresh loaf of bread? Look inside it and you can see many little holes. They make the bread feel light. Before it goes into the oven, bread starts as a small ball of dough. What makes this ball grow so much?": "audio/2027-01-01/a1-p1.mp3",
+  "The answer often comes in a small packet. It contains yeast. Yeast is a tiny living thing that is too small to see well. When bakers add warm water and flour, the yeast becomes active. The flour gives it food. The yeast uses sugar from the flour and makes a gas.": "audio/2027-01-01/a1-p2.mp3",
+  "The gas has a name: carbon dioxide. You breathe it out every day. In bread dough, the gas forms tiny bubbles. When they escape, the dough stays small. But the dough has a special way to hold them inside.": "audio/2027-01-01/a1-p3.mp3",
+  "When you mix wheat flour with water, a stretchy material called gluten forms. It holds the bubbles like the skin of a balloon. Bakers press and fold the dough to make it stronger. As the yeast makes more gas, the bubbles grow and push the dough up.": "audio/2027-01-01/a1-p4.mp3",
+  "Yeast needs time to do its job. Cold dough grows slowly, and very hot water can kill the yeast. So bakers often leave the dough in a warm place. They do not need to touch it while it rests. They let the yeast work by itself.": "audio/2027-01-01/a1-p5.mp3",
+  "During baking, the heat makes the bubbles bigger at first. Later, the yeast stops working and the bread becomes firm. The holes stay inside the loaf after it cools. The next time you enjoy fresh bread, look at those holes. Each one tells you a little story about gas.": "audio/2027-01-01/a1-p6.mp3",
+  "loaf": "audio/2027-01-01/a1-w-loaf.mp3",
+  "I bought a loaf at the shop.": "audio/2027-01-01/a1-ex-loaf.mp3",
+  "dough": "audio/2027-01-01/a1-w-dough.mp3",
+  "Put the dough in a bowl.": "audio/2027-01-01/a1-ex-dough.mp3",
+  "yeast": "audio/2027-01-01/a1-w-yeast.mp3",
+  "The baker added yeast.": "audio/2027-01-01/a1-ex-yeast.mp3",
+  "active": "audio/2027-01-01/a1-w-active.mp3",
+  "The children were active all morning.": "audio/2027-01-01/a1-ex-active.mp3",
+  "bubble": "audio/2027-01-01/a1-w-bubble.mp3",
+  "A bubble floated above the water.": "audio/2027-01-01/a1-ex-bubble.mp3",
+  "escape": "audio/2027-01-01/a1-w-escape.mp3",
+  "The mouse can escape through the hole.": "audio/2027-01-01/a1-ex-escape.mp3",
+  "stretchy": "audio/2027-01-01/a1-w-stretchy.mp3",
+  "This band is stretchy.": "audio/2027-01-01/a1-ex-stretchy.mp3",
+  "gluten": "audio/2027-01-01/a1-w-gluten.mp3",
+  "Gluten helps hold bread together.": "audio/2027-01-01/a1-ex-gluten.mp3",
+  "firm": "audio/2027-01-01/a1-w-firm.mp3",
+  "The apple is firm.": "audio/2027-01-01/a1-ex-firm.mp3",
+  "They make the bread feel light.": "audio/2027-01-01/a1-ks1.mp3",
+  "The yeast uses sugar from the flour and makes a gas.": "audio/2027-01-01/a1-ks2.mp3",
+  "It holds the bubbles like the skin of a balloon.": "audio/2027-01-01/a1-ks3.mp3",
+  "They let the yeast work by itself.": "audio/2027-01-01/a1-ks4.mp3",
+  "The flour gives it food.": "audio/2027-01-01/a1-g1.mp3",
+  "But the dough has a special way to hold them inside.": "audio/2027-01-01/a1-g2.mp3",
+  "Who works here in the afternoons? My name is Leo, and I work at the Green Road Library. I am there from two until seven. A group of students usually comes in after school. Some come to read, and others want a quiet place to finish their homework.": "audio/2027-01-01/a2-p1.mp3",
+  "Which books do students like most? Many students choose stories about animals and adventures. Some enjoy books with pictures. Last month, we put a small table near the door. Every week a different student chooses four books for it. Other students can look at them before they decide what to borrow.": "audio/2027-01-01/a2-p2.mp3",
+  "How long can students keep a book? They can keep it for three weeks. They need a library card, but the card is free. They can bring the book back earlier or ask for more time. We have a box outside the library for books when the doors are closed.": "audio/2027-01-01/a2-p3.mp3",
+  "What happens if the library does not have a book? I can look for it on our computer. Sometimes another library has the book. I ask that library to send it here. The student gets a message when the book arrives. Usually it takes a few days.": "audio/2027-01-01/a2-p4.mp3",
+  "How often do you hold an activity? On Wednesdays we have a reading club at four. Students tell each other about books they like. They do not have to read the same book. On the last Friday of each month, we also have a short talk by a local writer.": "audio/2027-01-01/a2-p5.mp3",
+  "Why do you enjoy your job? I love watching students find the right book. One boy used to come only to use the computer. Last week he borrowed his first book about space. He came back on Tuesday to tell me all about it. That was a lovely surprise.": "audio/2027-01-01/a2-p6.mp3",
+  "adventure": "audio/2027-01-01/a2-w-adventure.mp3",
+  "We had an adventure in the forest.": "audio/2027-01-01/a2-ex-adventure.mp3",
+  "borrow": "audio/2027-01-01/a2-w-borrow.mp3",
+  "Can I borrow your pen?": "audio/2027-01-01/a2-ex-borrow.mp3",
+  "decide": "audio/2027-01-01/a2-w-decide.mp3",
+  "We must decide today.": "audio/2027-01-01/a2-ex-decide.mp3",
+  "card": "audio/2027-01-01/a2-w-card.mp3",
+  "Show your card at the door.": "audio/2027-01-01/a2-ex-card.mp3",
+  "library": "audio/2027-01-01/a2-w-library.mp3",
+  "Our library opens at nine.": "audio/2027-01-01/a2-ex-library.mp3",
+  "arrive": "audio/2027-01-01/a2-w-arrive.mp3",
+  "We arrive at school early.": "audio/2027-01-01/a2-ex-arrive.mp3",
+  "activity": "audio/2027-01-01/a2-w-activity.mp3",
+  "The next activity starts at ten.": "audio/2027-01-01/a2-ex-activity.mp3",
+  "local": "audio/2027-01-01/a2-w-local.mp3",
+  "A local artist painted the wall.": "audio/2027-01-01/a2-ex-local.mp3",
+  "surprise": "audio/2027-01-01/a2-w-surprise.mp3",
+  "The party was a surprise.": "audio/2027-01-01/a2-ex-surprise.mp3",
+  "Some come to read, and others want a quiet place to finish their homework.": "audio/2027-01-01/a2-ks1.mp3",
+  "They can keep it for three weeks.": "audio/2027-01-01/a2-ks2.mp3",
+  "Sometimes another library has the book.": "audio/2027-01-01/a2-ks3.mp3",
+  "On Wednesdays we have a reading club at four.": "audio/2027-01-01/a2-ks4.mp3",
+  "Who works here in the afternoons?": "audio/2027-01-01/a2-g1.mp3",
+  "Which books do students like most?": "audio/2027-01-01/a2-g2.mp3",
+  "How long can students keep a book?": "audio/2027-01-01/a2-g3.mp3",
+  "How often do you hold an activity?": "audio/2027-01-01/a2-g4.mp3",
+  "Maya stood outside the classroom with a piece of paper in her hand. Her class had a speaking lesson that morning. Each student had to speak for two minutes about something important. Maya wanted to talk about her first drawing book, but she was afraid of speaking in front of others.": "audio/2027-01-01/a3-p1.mp3",
+  "She sat next to her friend Rosa and read her speech quietly. Rosa listened carefully. She noticed that Maya was reading every word too quickly. Rosa said, 'You know this story well. Look at three key words on your paper, not every word.' Maya tried again and felt a little better.": "audio/2027-01-01/a3-p2.mp3",
+  "When the lesson began, Maya watched the other students. One talked about a football match and another spoke about her grandmother. Maya's hands were cold. She looked at the clock and breathed slowly. Her teacher smiled and told her that she could take her time.": "audio/2027-01-01/a3-p3.mp3",
+  "Then Maya walked to the front of the room. She looked down at her three words: gift, pictures, and future. She started to talk about the drawing book from her aunt. Suddenly, she forgot what she wanted to say next. For a moment, the classroom was very quiet.": "audio/2027-01-01/a3-p4.mp3",
+  "Maya looked at her paper again and remembered her second idea. She spoke clearly about drawing animals when she was young. She explained how drawing helped her feel calm after a difficult day. The teacher nodded. Maya finished her speech with a smile, and everyone clapped loudly.": "audio/2027-01-01/a3-p5.mp3",
+  "At lunch, Maya showed Rosa her drawing book. She said she was still nervous, but she was proud of herself. Rosa told her that their teacher liked the story. Maya decided to practise for two minutes each evening. She wanted to become more confident, not a perfect speaker.": "audio/2027-01-01/a3-p6.mp3",
+  "speech": "audio/2027-01-01/a3-w-speech.mp3",
+  "Her speech was about music.": "audio/2027-01-01/a3-ex-speech.mp3",
+  "afraid": "audio/2027-01-01/a3-w-afraid.mp3",
+  "He is afraid of storms.": "audio/2027-01-01/a3-ex-afraid.mp3",
+  "notice": "audio/2027-01-01/a3-w-notice.mp3",
+  "Did you notice the small sign?": "audio/2027-01-01/a3-ex-notice.mp3",
+  "quietly": "audio/2027-01-01/a3-w-quietly.mp3",
+  "Please speak quietly in the room.": "audio/2027-01-01/a3-ex-quietly.mp3",
+  "clearly": "audio/2027-01-01/a3-w-clearly.mp3",
+  "She explained the game clearly.": "audio/2027-01-01/a3-ex-clearly.mp3",
+  "suddenly": "audio/2027-01-01/a3-w-suddenly.mp3",
+  "Suddenly, it began to rain.": "audio/2027-01-01/a3-ex-suddenly.mp3",
+  "proud": "audio/2027-01-01/a3-w-proud.mp3",
+  "I am proud of my team.": "audio/2027-01-01/a3-ex-proud.mp3",
+  "nervous": "audio/2027-01-01/a3-w-nervous.mp3",
+  "We felt nervous before the race.": "audio/2027-01-01/a3-ex-nervous.mp3",
+  "confident": "audio/2027-01-01/a3-w-confident.mp3",
+  "Practice makes me feel confident.": "audio/2027-01-01/a3-ex-confident.mp3",
+  "Maya wanted to talk about her first drawing book, but she was afraid of speaking in front of others.": "audio/2027-01-01/a3-ks1.mp3",
+  "Look at three key words on your paper, not every word.": "audio/2027-01-01/a3-ks2.mp3",
+  "Suddenly, she forgot what she wanted to say next.": "audio/2027-01-01/a3-ks3.mp3",
+  "She spoke clearly about drawing animals when she was young.": "audio/2027-01-01/a3-ks4.mp3",
+  "She wanted to become more confident, not a perfect speaker.": "audio/2027-01-01/a3-ks5.mp3",
+  "Rosa listened carefully.": "audio/2027-01-01/a3-g1.mp3",
+  "She looked at the clock and breathed slowly.": "audio/2027-01-01/a3-g2.mp3"
+ }
+}
