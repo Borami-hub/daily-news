@@ -1,0 +1,2613 @@
+{
+ "date": "2026-12-31",
+ "headline": "New dinosaur identities, wave power and the meaning of broken glass",
+ "teaser": "How can fossil labels change, can wave power protect beaches, and how can damaged glass express resilience?",
+ "articles": [
+  {
+   "topic": "Science",
+   "dek": "A rethink of familiar dinosaur fossils shows why identifying species is far more than counting bones.",
+   "sources": [
+    {
+     "name": "American Museum of Natural History, December 7, 2026",
+     "url": "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis"
+    },
+    {
+     "name": "Stony Brook University, December 7, 2026",
+     "url": "https://news.stonybrook.edu/newsroom/press-release/medical/multiple-species-of-the-fearsome-velociraptor-existed/"
+    }
+   ],
+   "words": [
+    {
+     "w": "immutable",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/ɪˈmjuː.tə.bəl/",
+     "syl": [
+      "im",
+      "mu",
+      "ta",
+      "ble"
+     ],
+     "def": "not able to be changed",
+     "ex": "A historical interpretation is not immutable.",
+     "forms": [
+      {
+       "w": "mutable",
+       "pos": "adj",
+       "ex": "Language is mutable."
+      },
+      {
+       "w": "immutability",
+       "pos": "noun",
+       "ex": "The rule's immutability was disputed."
+      }
+     ]
+    },
+    {
+     "w": "conspicuous",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/kənˈspɪk.ju.əs/",
+     "syl": [
+      "con",
+      "spic",
+      "u",
+      "ous"
+     ],
+     "def": "easily seen or noticed",
+     "ex": "The conspicuous mark attracted attention.",
+     "forms": [
+      {
+       "w": "conspicuously",
+       "pos": "adv",
+       "ex": "The bird was conspicuously absent."
+      },
+      {
+       "w": "inconspicuous",
+       "pos": "adj",
+       "ex": "The insect was inconspicuous."
+      }
+     ]
+    },
+    {
+     "w": "lineage",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈlɪn.i.ɪdʒ/",
+     "syl": [
+      "lin",
+      "e",
+      "age"
+     ],
+     "def": "a sequence of descendants from a common ancestor",
+     "ex": "The fossil belongs to an ancient lineage.",
+     "forms": []
+    },
+    {
+     "w": "taxonomic",
+     "level": "Topic term",
+     "pos": "adj",
+     "ipa": "/ˌtæk.səˈnɑː.mɪk/",
+     "syl": [
+      "tax",
+      "o",
+      "nom",
+      "ic"
+     ],
+     "def": "related to the scientific classification of organisms",
+     "ex": "Taxonomic evidence can revise a species name.",
+     "forms": [
+      {
+       "w": "taxonomy",
+       "pos": "noun",
+       "ex": "Taxonomy organizes living species."
+      }
+     ]
+    },
+    {
+     "w": "inference",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˈɪn.fər.əns/",
+     "syl": [
+      "in",
+      "fer",
+      "ence"
+     ],
+     "def": "a conclusion based on evidence and reasoning",
+     "ex": "The inference was supported by several observations.",
+     "forms": [
+      {
+       "w": "infer",
+       "pos": "verb",
+       "ex": "We can infer age from growth rings."
+      },
+      {
+       "w": "inferential",
+       "pos": "adj",
+       "ex": "The study used inferential statistics."
+      }
+     ]
+    },
+    {
+     "w": "specimen",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈspes.ɪ.mən/",
+     "syl": [
+      "spec",
+      "i",
+      "men"
+     ],
+     "def": "an individual sample studied by scientists",
+     "ex": "A specimen was kept in the museum.",
+     "forms": []
+    },
+    {
+     "w": "variation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌver.iˈeɪ.ʃən/",
+     "syl": [
+      "var",
+      "i",
+      "a",
+      "tion"
+     ],
+     "def": "differences among members or examples of a group",
+     "ex": "Variation in height is common.",
+     "forms": [
+      {
+       "w": "vary",
+       "pos": "verb",
+       "ex": "Patterns vary across regions."
+      },
+      {
+       "w": "variable",
+       "pos": "adj",
+       "ex": "The results were variable."
+      }
+     ]
+    },
+    {
+     "w": "biodiversity",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌbaɪ.oʊ.daɪˈvɜːr.sə.ti/",
+     "syl": [
+      "bi",
+      "o",
+      "di",
+      "ver",
+      "si",
+      "ty"
+     ],
+     "def": "the variety of living organisms",
+     "ex": "Wetlands support biodiversity.",
+     "forms": [
+      {
+       "w": "diverse",
+       "pos": "adj",
+       "ex": "The forest contains diverse habitats."
+      },
+      {
+       "w": "diversity",
+       "pos": "noun",
+       "ex": "The garden has considerable diversity."
+      }
+     ]
+    },
+    {
+     "w": "fossilization",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˌfɑː.səl.ɪˈzeɪ.ʃən/",
+     "syl": [
+      "fos",
+      "sil",
+      "i",
+      "za",
+      "tion"
+     ],
+     "def": "the natural process by which remains become fossils",
+     "ex": "Fossilization occurs under particular conditions.",
+     "forms": [
+      {
+       "w": "fossil",
+       "pos": "noun",
+       "ex": "A fossil preserves evidence of ancient life."
+      },
+      {
+       "w": "fossilize",
+       "pos": "verb",
+       "ex": "Hard parts are more likely to fossilize."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "A fossil that has already been catalogued may seem to have yielded all its secrets, yet the label attached to it is a scientific hypothesis rather than an immutable fact.",
+     "kind": "Main idea",
+     "note": "The contrast distinguishes a provisional scientific interpretation from a fixed fact."
+    },
+    {
+     "para": 2,
+     "text": "Conversely, if every difference were attributed to ordinary variation, genuinely distinct evolutionary lineages might disappear from the scientific record.",
+     "kind": "Critical thinking",
+     "note": "This presents the opposite risk to excessive splitting."
+    },
+    {
+     "para": 3,
+     "text": "The revised classification retains the original species, recognizes two additional species within Velociraptor, and assigns another to a different genus.",
+     "kind": "Key details",
+     "note": "This states the exact new classification."
+    },
+    {
+     "para": 4,
+     "text": "However, classification alone cannot establish whether those animals hunted the same prey or lived alongside one another at precisely the same time.",
+     "kind": "Hedging",
+     "note": "This separates anatomical classification from ecological claims."
+    },
+    {
+     "para": 5,
+     "text": "Moreover, a statistical boundary is an inference, not direct observation of reproduction among extinct animals.",
+     "kind": "Interpretation",
+     "note": "Statistical support is indirect evidence."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the central purpose of the passage?",
+     "opts": [
+      "To explain a revised classification and its scientific significance",
+      "To describe the excavation of a complete dinosaur skeleton",
+      "To argue that museums should replace fossil collections",
+      "To establish the hunting habits of Velociraptor"
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 0,
+     "evidence": "",
+     "why": "The article explains the reclassification of familiar specimens and the wider methodological implications.",
+     "optWhy": [
+      "Correct. Revised classification in paragraph 3 plus methodological significance in paragraph 5.",
+      "Not mentioned: paragraph 3 concerns re-examined specimens, not a complete new skeleton.",
+      "Not mentioned: the collection is a source of evidence rather than something to replace.",
+      "Too narrow and contradicted: paragraph 4 says hunting habits require separate evidence."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The revised classification retains the original species, recognizes two additional species within Velociraptor, and assigns another to a different genus.",
+       "hl": "revised classification"
+      },
+      {
+       "para": 5,
+       "text": "Its broader significance is methodological: a more consistent way of examining familiar specimens may reveal patterns that earlier investigators overlooked.",
+       "hl": "broader significance is methodological"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the introduction",
+       "x": "Identify why the fossil label can change."
+      },
+      {
+       "t": "Connect the result",
+       "x": "Paragraph 3 specifies the new grouping."
+      },
+      {
+       "t": "Check the conclusion",
+       "x": "Paragraph 5 explains why the method matters."
+      }
+     ]
+    },
+    {
+     "q": "Why does the author mention young animals?",
+     "opts": [
+      "To show why fossils are usually juvenile",
+      "To illustrate variation that need not indicate a different species",
+      "To demonstrate that skulls cannot be compared",
+      "To explain why adults rarely fossilize"
+     ],
+     "type": "Rhetorical purpose",
+     "para": 2,
+     "a": 1,
+     "evidence": "A young animal may possess a differently proportioned skull from an adult.",
+     "why": "Growth can create differences within a single species.",
+     "optWhy": [
+      "Not mentioned: the author does not say fossils are usually young.",
+      "Correct. Differently proportioned skulls illustrate variation without a species boundary.",
+      "Too extreme: paragraph 3 describes a method of comparing specimens.",
+      "Not mentioned: there is no claim about rare adult preservation."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "The difficulty is that members of a species are not identical.",
+       "hl": "members of a species are not identical"
+      },
+      {
+       "para": 2,
+       "text": "A young animal may possess a differently proportioned skull from an adult.",
+       "hl": "differently proportioned skull"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the example",
+       "x": "Find young animal in paragraph 2."
+      },
+      {
+       "t": "Read the claim",
+       "x": "Members of one species can differ."
+      },
+      {
+       "t": "Test the purpose",
+       "x": "The example illustrates age-related variation."
+      }
+     ]
+    },
+    {
+     "q": "The word immutable is closest in meaning to:",
+     "opts": [
+      "temporary",
+      "ambiguous",
+      "unchangeable",
+      "unfamiliar"
+     ],
+     "type": "Vocabulary",
+     "para": 1,
+     "a": 2,
+     "evidence": "a scientific hypothesis rather than an immutable fact",
+     "why": "The contrast with hypothesis indicates that immutable means unchangeable.",
+     "optWhy": [
+      "Opposite: a temporary fact would not be fixed.",
+      "Another meaning: ambiguous refers to unclear meaning, not changeability.",
+      "Correct. An immutable fact is an unchangeable fact.",
+      "Another meaning: unfamiliar concerns recognition, not whether a claim can change."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "A fossil that has already been catalogued may seem to have yielded all its secrets, yet the label attached to it is a scientific hypothesis rather than an immutable fact.",
+       "hl": "hypothesis rather than an immutable fact"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the contrast",
+       "x": "Notice rather than."
+      },
+      {
+       "t": "Use context",
+       "x": "A hypothesis can be revised."
+      },
+      {
+       "t": "Substitute",
+       "x": "Unchangeable preserves the contrast."
+      }
+     ]
+    },
+    {
+     "q": "What problem arises from treating every difference as ordinary variation?",
+     "opts": [
+      "Fossils become physically damaged",
+      "Researchers overestimate the number of genera",
+      "Living animals become harder to observe",
+      "Distinct species may remain unrecognized"
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 3,
+     "evidence": "genuinely distinct evolutionary lineages might disappear from the scientific record",
+     "why": "Lumping differences together can hide distinct species.",
+     "optWhy": [
+      "Not mentioned: classification does not physically damage fossils.",
+      "Cause reversed: treating every difference as a species can exaggerate diversity, not ordinary variation.",
+      "Not mentioned: the difficulty involves fossil interpretation, not observing living animals.",
+      "Correct. Lineages disappearing from the record means genuine species may remain unrecognized."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "If every unusual feature were treated as evidence of a separate species, scientists would exaggerate biodiversity.",
+       "hl": "exaggerate biodiversity"
+      },
+      {
+       "para": 2,
+       "text": "Conversely, if every difference were attributed to ordinary variation, genuinely distinct evolutionary lineages might disappear from the scientific record.",
+       "hl": "distinct evolutionary lineages might disappear"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify the condition",
+       "x": "Locate every difference attributed to ordinary variation."
+      },
+      {
+       "t": "Follow the consequence",
+       "x": "Distinct lineages disappear from the record."
+      },
+      {
+       "t": "Avoid reversal",
+       "x": "Overestimating is the opposite scenario."
+      }
+     ]
+    },
+    {
+     "q": "Which statement accurately describes the revised grouping?",
+     "opts": [
+      "All four species belong to a newly named genus",
+      "The original species was discarded",
+      "One of the four belongs to a different genus",
+      "Only one additional species was recognized"
+     ],
+     "type": "Detail",
+     "para": 3,
+     "a": 2,
+     "evidence": "assigns another to a different genus",
+     "why": "The fourth species is placed in another genus.",
+     "optWhy": [
+      "Detail swapped: two additional species are within Velociraptor.",
+      "Contradiction: the original species is retained.",
+      "Correct. Assigns another to a different genus = one of the four belongs to another genus.",
+      "Numerical error: three newly recognized species, not one, are described."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The revised classification retains the original species, recognizes two additional species within Velociraptor, and assigns another to a different genus.",
+       "hl": "assigns another to a different genus"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Count the groups",
+       "x": "One original plus two additional Velociraptor species."
+      },
+      {
+       "t": "Identify the fourth",
+       "x": "Another belongs to a different genus."
+      },
+      {
+       "t": "Check the options",
+       "x": "Only C preserves the four-part result."
+      }
+     ]
+    },
+    {
+     "q": "Which conclusion is NOT supported by classification alone?",
+     "opts": [
+      "Some specimens may represent distinct species",
+      "A previous grouping may require revision",
+      "Taxonomic diversity may have been underestimated",
+      "The animals hunted identical prey at the same time"
+     ],
+     "type": "Negative factual",
+     "para": 4,
+     "a": 3,
+     "evidence": "classification alone cannot establish whether those animals hunted the same prey or lived alongside one another at precisely the same time",
+     "why": "The text expressly rules out inferring identical prey and co-occurrence from classification alone.",
+     "optWhy": [
+      "Supported: paragraph 1 reports four species.",
+      "Supported: paragraph 3 states the grouping was revised.",
+      "Supported: paragraph 2 says distinct lineages can be missed.",
+      "Correct. The text explicitly says neither shared prey nor simultaneous occupation can be established."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "However, classification alone cannot establish whether those animals hunted the same prey or lived alongside one another at precisely the same time.",
+       "hl": "cannot establish"
+      },
+      {
+       "para": 4,
+       "text": "Such questions require independent evidence.",
+       "hl": "independent evidence"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Notice NOT",
+       "x": "Find the claim not supported by the method."
+      },
+      {
+       "t": "Locate the limit",
+       "x": "Paragraph 4 identifies ecological unknowns."
+      },
+      {
+       "t": "Eliminate supported claims",
+       "x": "A, B and C describe the reclassification."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "tag": "Reclassification",
+     "fact": "Four species were recognized in material previously assigned to one species.",
+     "q": "How many species? ",
+     "opts": [
+      "Two",
+      "Four",
+      "Six"
+     ],
+     "a": 1,
+     "id": "n20261231-1-k1"
+    },
+    {
+     "tag": "Variation",
+     "fact": "Age and individual differences complicate classification.",
+     "q": "What may differ within one species?",
+     "opts": [
+      "Growth-related skull shape",
+      "The laws of physics",
+      "The date of discovery only"
+     ],
+     "a": 0,
+     "id": "n20261231-1-k2"
+    },
+    {
+     "tag": "Method",
+     "fact": "Variation in living animals informed statistical comparisons.",
+     "q": "What served as the basis?",
+     "opts": [
+      "Direct DNA from all fossils",
+      "Living animal variation",
+      "Ancient written records"
+     ],
+     "a": 1,
+     "id": "n20261231-1-k3"
+    },
+    {
+     "tag": "Grouping",
+     "fact": "The original species and two further Velociraptor species were retained within one genus; the fourth belongs elsewhere.",
+     "q": "Where is the fourth placed?",
+     "opts": [
+      "Another genus",
+      "Another museum only",
+      "The original species"
+     ],
+     "a": 0,
+     "id": "n20261231-1-k4"
+    },
+    {
+     "tag": "Limit",
+     "fact": "Classification alone does not prove ecological relationships or remove uncertainty.",
+     "q": "What requires independent evidence?",
+     "opts": [
+      "Shared prey and co-occurrence",
+      "That the museum exists",
+      "The title of the study"
+     ],
+     "a": 0,
+     "id": "n20261231-1-k5"
+    }
+   ],
+   "mindmap": {
+    "center": "Dinosaur classification",
+    "question": "How did the researchers revise a familiar group?",
+    "branches": [
+     {
+      "title": "Problem",
+      "paras": "1–2",
+      "blanks": [
+       "age-related variation",
+       "missed species"
+      ],
+      "kps": [
+       "n20261231-1-k1",
+       "n20261231-1-k2"
+      ]
+     },
+     {
+      "title": "Method",
+      "paras": "3",
+      "blanks": [
+       "living animal comparisons"
+      ],
+      "kps": [
+       "n20261231-1-k3"
+      ]
+     },
+     {
+      "title": "Result",
+      "paras": "3",
+      "blanks": [
+       "four species",
+       "different genus"
+      ],
+      "kps": [
+       "n20261231-1-k4"
+      ]
+     },
+     {
+      "title": "Limits",
+      "paras": "4–5",
+      "blanks": [
+       "ecological uncertainty",
+       "incomplete specimens"
+      ],
+      "kps": [
+       "n20261231-1-k5"
+      ]
+     }
+    ],
+    "distractors": [
+     "complete fossil record",
+     "all four one species"
+    ]
+   },
+   "summary": {
+    "intro": "A familiar dinosaur classification has been revised.",
+    "model": "A statistical comparison of fossil anatomy with variation in living animals revealed four species where one had been assumed. Although the revision may improve ecological interpretation, incomplete fossils and indirect evidence mean that behaviour and relationships remain uncertain.",
+    "options": [
+     {
+      "type": "main",
+      "para": 3,
+      "t": "Living-animal variation informed a statistical method for identifying fossil species.",
+      "evidence": "drawing on patterns of variation in living animals",
+      "why": "This describes the method.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 3,
+      "t": "The revised grouping contains four species, including one in a different genus.",
+      "evidence": "assigns another to a different genus",
+      "why": "This is the key result.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 5,
+      "t": "Anatomical reclassification improves interpretation but cannot eliminate uncertainty.",
+      "evidence": "The new method does not eliminate uncertainty.",
+      "why": "This preserves the limitation.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 3,
+      "t": "Some specimens were collected during Mongolia expeditions in the 1990s.",
+      "evidence": "specimens collected in Mongolia during expeditions in the 1990s",
+      "why": "This is collection history.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "The researchers obtained complete DNA sequences from the four species.",
+      "evidence": "",
+      "why": "No DNA recovery is described.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 4,
+      "t": "Classification proves identical prey and simultaneous occupation.",
+      "evidence": "classification alone cannot establish whether those animals hunted the same prey",
+      "why": "The article rejects this.",
+      "ok": false
+     }
+    ]
+   },
+   "speak": {
+    "p": "Should museums change their labels when new evidence challenges earlier classifications? Explain your reasoning.",
+    "hint": "Scientific knowledge is provisional … / A revised interpretation …",
+    "sec": 55
+   },
+   "write": {
+    "p": "Explain why a systematic method of classifying fossils can improve knowledge without eliminating uncertainty.",
+    "steps": [
+     "Describe the variation problem.",
+     "Explain the revised grouping.",
+     "Discuss the evidence limits.",
+     "Draw a balanced conclusion."
+    ],
+    "minWords": 120
+   },
+   "id": "n20261231-1",
+   "title": "When One Dinosaur Becomes Four",
+   "paras": [
+    "A museum collection can conceal discoveries for decades. A fossil that has already been catalogued may seem to have yielded all its secrets, yet the label attached to it is a scientific hypothesis rather than an immutable fact. This distinction lies at the heart of research announced on December 7, 2026, by Stony Brook University and the American Museum of Natural History. The researchers concluded that specimens previously assigned to Velociraptor mongoliensis represented four species, including three newly recognized ones.",
+    "The difficulty is that members of a species are not identical. A young animal may possess a differently proportioned skull from an adult. Individual variation can also produce conspicuous differences. If every unusual feature were treated as evidence of a separate species, scientists would exaggerate biodiversity. Conversely, if every difference were attributed to ordinary variation, genuinely distinct evolutionary lineages might disappear from the scientific record.",
+    "The team approached this dilemma statistically, drawing on patterns of variation in living animals to establish a more systematic basis for distinguishing fossil species. The material examined included specimens collected in Mongolia during expeditions in the 1990s. The revised classification retains the original species, recognizes two additional species within Velociraptor, and assigns another to a different genus. This last distinction matters: a genus is a broader taxonomic category than a species, and the result suggests that the earlier grouping obscured more than minor differences.",
+    "Why should anyone care about the number of dinosaur species? Estimates of diversity influence explanations of ancient ecosystems. Imagine an ecosystem reconstructed from a collection of predators that are all assigned to one species. If several distinct predators actually occupied that environment, researchers may need to reconsider their ecological relationships. However, classification alone cannot establish whether those animals hunted the same prey or lived alongside one another at precisely the same time. Such questions require independent evidence.",
+    "The new method does not eliminate uncertainty. Fossilization preserves only a fraction of past life, and incomplete specimens can limit comparisons. Moreover, a statistical boundary is an inference, not direct observation of reproduction among extinct animals. The study, published in PNAS, therefore provides a revised interpretation supported by anatomical evidence rather than a final inventory of dinosaur diversity. Its broader significance is methodological: a more consistent way of examining familiar specimens may reveal patterns that earlier investigators overlooked."
+   ],
+   "voice": "af_bella"
+  },
+  {
+   "topic": "Environment",
+   "dek": "Wave-energy technology could do two jobs, but the best design depends on the changing coast.",
+   "sources": [
+    {
+     "name": "Richard Manasseh, Phys.org / The Conversation, December 29, 2026",
+     "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html"
+    },
+    {
+     "name": "Cui et al., Renewable Energy 224, 120109 (2024)",
+     "url": "https://doi.org/10.1016/j.renene.2024.120109"
+    },
+    {
+     "name": "University of Adelaide research repository, 2024 paper",
+     "url": "https://digital.library.adelaide.edu.au/items/d228e8be-8e11-40bf-b2aa-577c9840c550"
+    }
+   ],
+   "words": [
+    {
+     "w": "sediment",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈsed.ɪ.mənt/",
+     "syl": [
+      "sed",
+      "i",
+      "ment"
+     ],
+     "def": "particles deposited or moved by water, wind or ice",
+     "ex": "Sediment settled at the bottom of the lake.",
+     "forms": [
+      {
+       "w": "sedimentation",
+       "pos": "noun",
+       "ex": "Sedimentation gradually fills shallow channels."
+      },
+      {
+       "w": "sedimentary",
+       "pos": "adj",
+       "ex": "Sedimentary rocks preserve layers."
+      }
+     ]
+    },
+    {
+     "w": "oscillatory",
+     "level": "Topic term",
+     "pos": "adj",
+     "ipa": "/ˈɑː.sə.lə.tɔːr.i/",
+     "syl": [
+      "os",
+      "cil",
+      "la",
+      "to",
+      "ry"
+     ],
+     "def": "moving repeatedly back and forth",
+     "ex": "An oscillatory motion drives the mechanism.",
+     "forms": [
+      {
+       "w": "oscillate",
+       "pos": "verb",
+       "ex": "The pendulum can oscillate for minutes."
+      },
+      {
+       "w": "oscillation",
+       "pos": "noun",
+       "ex": "The sensor measures oscillation."
+      }
+     ]
+    },
+    {
+     "w": "indiscriminately",
+     "level": "Academic",
+     "pos": "adv",
+     "ipa": "/ˌɪn.dɪˈskrɪm.ɪ.nət.li/",
+     "syl": [
+      "in",
+      "dis",
+      "crim",
+      "i",
+      "nate",
+      "ly"
+     ],
+     "def": "without distinguishing relevant differences",
+     "ex": "The new rule should not be applied indiscriminately.",
+     "forms": [
+      {
+       "w": "indiscriminate",
+       "pos": "adj",
+       "ex": "Indiscriminate fishing may damage habitats."
+      },
+      {
+       "w": "discriminate",
+       "pos": "verb",
+       "ex": "The instrument can discriminate between signals."
+      }
+     ]
+    },
+    {
+     "w": "converter",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/kənˈvɜːr.tər/",
+     "syl": [
+      "con",
+      "vert",
+      "er"
+     ],
+     "def": "a device that changes one form of energy into another",
+     "ex": "The converter sends power to the network.",
+     "forms": [
+      {
+       "w": "convert",
+       "pos": "verb",
+       "ex": "Panels convert light into electricity."
+      },
+      {
+       "w": "conversion",
+       "pos": "noun",
+       "ex": "Energy conversion involves losses."
+      }
+     ]
+    },
+    {
+     "w": "accumulation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/əˌkjuː.mjəˈleɪ.ʃən/",
+     "syl": [
+      "ac",
+      "cu",
+      "mu",
+      "la",
+      "tion"
+     ],
+     "def": "the process of gathering or building up material",
+     "ex": "The accumulation of snow blocked the road.",
+     "forms": [
+      {
+       "w": "accumulate",
+       "pos": "verb",
+       "ex": "Dust can accumulate on windows."
+      },
+      {
+       "w": "accumulative",
+       "pos": "adj",
+       "ex": "The effects may be accumulative."
+      }
+     ]
+    },
+    {
+     "w": "accommodate",
+     "level": "Academic",
+     "pos": "verb",
+     "ipa": "/əˈkɑː.mə.deɪt/",
+     "syl": [
+      "ac",
+      "com",
+      "mo",
+      "date"
+     ],
+     "def": "adapt to or provide room for something",
+     "ex": "The system must accommodate changing demand.",
+     "forms": [
+      {
+       "w": "accommodation",
+       "pos": "noun",
+       "ex": "The school made an accommodation for the student."
+      }
+     ]
+    },
+    {
+     "w": "friction",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈfrɪk.ʃən/",
+     "syl": [
+      "fric",
+      "tion"
+     ],
+     "def": "resistance when surfaces move against one another",
+     "ex": "Friction produces heat.",
+     "forms": []
+    },
+    {
+     "w": "flexibility",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+     "syl": [
+      "flex",
+      "i",
+      "bil",
+      "i",
+      "ty"
+     ],
+     "def": "the ability to adapt to changes",
+     "ex": "Flexibility is essential in a changing environment.",
+     "forms": [
+      {
+       "w": "flexible",
+       "pos": "adj",
+       "ex": "The design is flexible."
+      },
+      {
+       "w": "inflexible",
+       "pos": "adj",
+       "ex": "An inflexible schedule can cause difficulties."
+      }
+     ]
+    },
+    {
+     "w": "erosion",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ɪˈroʊ.ʒən/",
+     "syl": [
+      "e",
+      "ro",
+      "sion"
+     ],
+     "def": "the gradual wearing away of soil or rock",
+     "ex": "Coastal erosion threatens the path.",
+     "forms": [
+      {
+       "w": "erode",
+       "pos": "verb",
+       "ex": "Waves erode exposed cliffs."
+      },
+      {
+       "w": "erosive",
+       "pos": "adj",
+       "ex": "Strong currents have an erosive effect."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "A December 29, 2026, article by fluid dynamics researcher Richard Manasseh revisited an engineering possibility: extracting energy from waves while moderating the processes that remove sand.",
+     "kind": "Topic sentence",
+     "note": "The two potential benefits establish the article's focus and date."
+    },
+    {
+     "para": 2,
+     "text": "Unlike a river, which generally flows in one direction, waves generate oscillatory motion.",
+     "kind": "Key details",
+     "note": "The contrast explains the challenge of wave power."
+    },
+    {
+     "para": 3,
+     "text": "Indiscriminately suppressing waves could therefore interfere with natural recovery.",
+     "kind": "Cause → effect",
+     "note": "Not every reduction in wave energy benefits a beach."
+    },
+    {
+     "para": 4,
+     "text": "This is an engineering proposal informed by research, not evidence that every beach can already be protected by a commercially successful installation.",
+     "kind": "Hedging",
+     "note": "The proposal is grounded in earlier research, not universal proof."
+    },
+    {
+     "para": 5,
+     "text": "A device positioned to maximize electricity production might not be optimally located to protect a particular stretch of coast.",
+     "kind": "Critical thinking",
+     "note": "This expresses the central design trade-off."
+    },
+    {
+     "para": 6,
+     "text": "Long-term observations, comparisons with unprotected sites and economic assessments would help determine whether the approach delivers a genuine net benefit.",
+     "kind": "Interpretation",
+     "note": "These are the proposed tests of real effectiveness."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the main idea?",
+     "opts": [
+      "Wave energy may offer coastal benefits but requires careful evaluation",
+      "All beaches should be protected by fixed barriers",
+      "Ocean waves are unsuitable for electricity generation",
+      "A new experiment has eliminated coastal erosion"
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 0,
+     "evidence": "",
+     "why": "The article considers wave power's potential coastal benefits and explains why careful evaluation is needed.",
+     "optWhy": [
+      "Correct. Potential dual benefit plus trade-offs and long-term tests.",
+      "Too extreme: paragraph 6 contrasts adjustable systems with fixed barriers rather than prescribing barriers.",
+      "Contradiction: paragraph 2 explains how wave converters produce power.",
+      "Overstatement: paragraph 6 calls the recent article a promising application of earlier research."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "A December 29, 2026, article by fluid dynamics researcher Richard Manasseh revisited an engineering possibility: extracting energy from waves while moderating the processes that remove sand.",
+       "hl": "extracting energy from waves while moderating the processes that remove sand"
+      },
+      {
+       "para": 6,
+       "text": "The recent article thus highlights a promising application of earlier research rather than announcing a universal solution to coastal erosion.",
+       "hl": "rather than announcing a universal solution"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the dual goal",
+       "x": "Energy plus protection of sand."
+      },
+      {
+       "t": "Read the qualifications",
+       "x": "Paragraphs 3–6 describe conditions and costs."
+      },
+      {
+       "t": "Choose the broad claim",
+       "x": "The answer must include both promise and evaluation."
+      }
+     ]
+    },
+    {
+     "q": "Why is a beach described as dynamic?",
+     "opts": [
+      "Its sand is continuously redistributed",
+      "Its boundaries are determined by electricity prices",
+      "Its sediment never moves offshore",
+      "Its shape is independent of storms"
+     ],
+     "type": "Detail",
+     "para": 1,
+     "a": 0,
+     "evidence": "whose shape changes as waves, currents and storms redistribute material",
+     "why": "Sediment moves, changing the beach's shape.",
+     "optWhy": [
+      "Correct. Redistributed sediment explains why the boundary changes.",
+      "Not mentioned: prices do not determine the physical boundary.",
+      "Opposite: paragraph 3 says waves may move sand away.",
+      "Contradiction: storms are explicitly listed among factors changing its shape."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "It is a dynamic accumulation of sediment whose shape changes as waves, currents and storms redistribute material.",
+       "hl": "redistribute material"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find dynamic",
+       "x": "Read the sentence defining the beach."
+      },
+      {
+       "t": "Identify the process",
+       "x": "Waves, currents and storms redistribute sediment."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Sand redistribution explains change."
+      }
+     ]
+    },
+    {
+     "q": "Why is wave motion challenging for engineers?",
+     "opts": [
+      "It is always slower than river flow",
+      "It contains no usable energy",
+      "It repeatedly changes direction",
+      "It can be predicted perfectly"
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 2,
+     "evidence": "waves generate oscillatory motion",
+     "why": "Oscillations mean repeated changes in direction.",
+     "optWhy": [
+      "Not mentioned: speed is not compared.",
+      "Contradiction: the mechanism produces useful power.",
+      "Correct. Oscillatory motion and repeated reversals mean changes in direction.",
+      "Opposite: the paragraph describes irregular conditions."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Unlike a river, which generally flows in one direction, waves generate oscillatory motion.",
+       "hl": "oscillatory motion"
+      },
+      {
+       "para": 2,
+       "text": "Engineers must therefore design systems that can accommodate repeated reversals and irregular conditions.",
+       "hl": "repeated reversals"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Compare flows",
+       "x": "The river generally moves one way."
+      },
+      {
+       "t": "Find the challenge",
+       "x": "Waves reverse repeatedly."
+      },
+      {
+       "t": "Check the paraphrase",
+       "x": "Repeated direction changes match the text."
+      }
+     ]
+    },
+    {
+     "q": "What does indiscriminately mean in context?",
+     "opts": [
+      "With exceptional precision",
+      "Without considering differences",
+      "At a steadily increasing rate",
+      "Using renewable resources"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 1,
+     "evidence": "Indiscriminately suppressing waves could therefore interfere with natural recovery.",
+     "why": "The contrast with distinguishing between conditions means without considering relevant differences.",
+     "optWhy": [
+      "Opposite: exceptional precision implies discrimination.",
+      "Correct. Without considering differences matches the following need to distinguish conditions.",
+      "Unrelated: no increasing rate is specified.",
+      "Unrelated: the word modifies how waves are suppressed, not the energy source."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "Indiscriminately suppressing waves could therefore interfere with natural recovery.",
+       "hl": "Indiscriminately suppressing waves"
+      },
+      {
+       "para": 3,
+       "text": "A successful system would need to distinguish between conditions in which reducing wave energy is desirable and those in which allowing waves to pass is preferable.",
+       "hl": "distinguish between conditions"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read the next sentence",
+       "x": "Notice distinguish between conditions."
+      },
+      {
+       "t": "Infer the contrast",
+       "x": "Indiscriminately means failing to make that distinction."
+      },
+      {
+       "t": "Substitute",
+       "x": "Without considering differences fits."
+      }
+     ]
+    },
+    {
+     "q": "Which trade-off is discussed?",
+     "opts": [
+      "Maximizing electricity may conflict with coastal protection",
+      "Generating electricity always eliminates maintenance costs",
+      "Recreational waves prevent sediment movement",
+      "Fixed barriers are more adjustable than converters"
+     ],
+     "type": "Detail",
+     "para": 5,
+     "a": 0,
+     "evidence": "A device positioned to maximize electricity production might not be optimally located to protect a particular stretch of coast.",
+     "why": "The best location for power production may differ from the best location for erosion protection.",
+     "optWhy": [
+      "Correct. Maximize production may conflict with coastal protection, exactly the competing objectives.",
+      "Contradiction: maintenance can be expensive.",
+      "Not mentioned: waves can redistribute sand; recreation is a separate local value.",
+      "Opposite: paragraph 6 says some energy systems may adjust unlike fixed barriers."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "A device positioned to maximize electricity production might not be optimally located to protect a particular stretch of coast.",
+       "hl": "might not be optimally located"
+      },
+      {
+       "para": 5,
+       "text": "Equipment must withstand harsh marine conditions, and maintenance can be expensive.",
+       "hl": "maintenance can be expensive"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate competing objectives",
+       "x": "Paragraph 5 names two goals."
+      },
+      {
+       "t": "Compare locations",
+       "x": "The best energy location need not be best for protection."
+      },
+      {
+       "t": "Reject absolutes",
+       "x": "Maintenance is not eliminated."
+      }
+     ]
+    },
+    {
+     "q": "Which evidence would most directly test long-term coastal benefits?",
+     "opts": [
+      "A survey of device colors",
+      "A comparison of sand movement at protected and unprotected sites",
+      "A list of historical inventions",
+      "A single measurement of electricity output"
+     ],
+     "type": "Inference",
+     "para": 6,
+     "a": 1,
+     "evidence": "comparisons with unprotected sites",
+     "why": "Comparing sediment changes between protected and unprotected beaches directly tests the coastal effect.",
+     "optWhy": [
+      "Irrelevant: colors do not measure coastal protection.",
+      "Correct. Comparisons with unprotected sites and long-term observations would reveal relative effects.",
+      "Irrelevant: a historical list does not measure the shore.",
+      "Insufficient: electricity output alone cannot establish sediment protection."
+     ],
+     "ctx": [
+      {
+       "para": 6,
+       "text": "Long-term observations, comparisons with unprotected sites and economic assessments would help determine whether the approach delivers a genuine net benefit.",
+       "hl": "comparisons with unprotected sites"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify the outcome",
+       "x": "The question concerns long-term beach benefits."
+      },
+      {
+       "t": "Locate the suggested evaluation",
+       "x": "Compare with unprotected sites."
+      },
+      {
+       "t": "Reject indirect measures",
+       "x": "Electricity output alone does not test sand movement."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "tag": "Dynamic coast",
+     "fact": "Waves, currents and storms reshape beaches.",
+     "q": "What moves sediment?",
+     "opts": [
+      "Waves and currents",
+      "Electricity prices",
+      "Museum labels"
+     ],
+     "a": 0,
+     "id": "n20261231-2-k1"
+    },
+    {
+     "tag": "Energy",
+     "fact": "Converters use oscillatory wave motion to generate power.",
+     "q": "How do waves move?",
+     "opts": [
+      "One way only",
+      "Back and forth",
+      "Never"
+     ],
+     "a": 1,
+     "id": "n20261231-2-k2"
+    },
+    {
+     "tag": "Recovery",
+     "fact": "Some waves replenish beach sand.",
+     "q": "Why not eliminate waves?",
+     "opts": [
+      "They may rebuild beaches",
+      "None remove sand",
+      "They never affect shores"
+     ],
+     "a": 0,
+     "id": "n20261231-2-k3"
+    },
+    {
+     "tag": "Research",
+     "fact": "The 2026 article discusses a 2024 study of device arrangements.",
+     "q": "What is the 2026 article?",
+     "opts": [
+      "A new universal trial",
+      "A review of earlier research",
+      "A proof of profitability"
+     ],
+     "a": 1,
+     "id": "n20261231-2-k4"
+    },
+    {
+     "tag": "Trade-off",
+     "fact": "The locations that maximize power and coastal protection may differ.",
+     "q": "What can conflict?",
+     "opts": [
+      "Two scientific fields",
+      "Power and protection",
+      "The time of day"
+     ],
+     "a": 1,
+     "id": "n20261231-2-k5"
+    },
+    {
+     "tag": "Evaluation",
+     "fact": "Long-term comparisons and cost assessments are needed.",
+     "q": "What can test effectiveness?",
+     "opts": [
+      "A single device photograph",
+      "Protected versus unprotected sites",
+      "A list of inventors"
+     ],
+     "a": 1,
+     "id": "n20261231-2-k6"
+    }
+   ],
+   "mindmap": {
+    "center": "Wave energy",
+    "question": "How could wave power support beaches?",
+    "branches": [
+     {
+      "title": "Mechanism",
+      "paras": "1–2",
+      "blanks": [
+       "oscillatory motion",
+       "power generation"
+      ],
+      "kps": [
+       "n20261231-2-k1",
+       "n20261231-2-k2"
+      ]
+     },
+     {
+      "title": "Coast",
+      "paras": "3",
+      "blanks": [
+       "natural recovery"
+      ],
+      "kps": [
+       "n20261231-2-k3"
+      ]
+     },
+     {
+      "title": "Proposal",
+      "paras": "4–5",
+      "blanks": [
+       "device gaps",
+       "competing goals"
+      ],
+      "kps": [
+       "n20261231-2-k4",
+       "n20261231-2-k5"
+      ]
+     },
+     {
+      "title": "Evaluation",
+      "paras": "6",
+      "blanks": [
+       "long-term comparisons"
+      ],
+      "kps": [
+       "n20261231-2-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "remove every wave",
+     "guaranteed profits"
+    ]
+   },
+   "summary": {
+    "intro": "Wave-energy devices may generate electricity while changing coastal conditions.",
+    "model": "Wave converters may reduce damaging wave energy, while careful design can allow beneficial sediment movement to continue. However, balancing power against protection, maintenance and environmental effects requires long-term evidence rather than assuming universal success.",
+    "options": [
+     {
+      "type": "main",
+      "para": 2,
+      "t": "Wave-energy converters exploit oscillatory movement to produce power.",
+      "evidence": "Wave-energy converters exploit the motion of seawater.",
+      "why": "This is the energy mechanism.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 3,
+      "t": "Reducing damaging waves must be balanced against natural beach recovery.",
+      "evidence": "Indiscriminately suppressing waves could therefore interfere with natural recovery.",
+      "why": "This explains the coastal design challenge.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 6,
+      "t": "Evidence must test local coastal benefits alongside costs and monitoring.",
+      "evidence": "Long-term observations, comparisons with unprotected sites and economic assessments",
+      "why": "This establishes the evidence needed.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 2,
+      "t": "Friction accounts for some energy loss.",
+      "evidence": "some energy is lost through friction",
+      "why": "This is a particular energy-loss mechanism.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "The devices were tested on every Australian beach.",
+      "evidence": "",
+      "why": "No such field trial is described.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 3,
+      "t": "All waves remove sand from beaches.",
+      "evidence": "under other circumstances they help rebuild beaches",
+      "why": "Some waves help rebuild beaches.",
+      "ok": false
+     }
+    ]
+   },
+   "speak": {
+    "p": "If a town considers a wave farm, should it prioritize clean electricity or protecting its beaches?",
+    "hint": "There is a trade-off between … / Long-term evidence would …",
+    "sec": 55
+   },
+   "write": {
+    "p": "Discuss how an engineering design could provide two benefits, yet fail if local conditions are ignored.",
+    "steps": [
+     "Explain the two benefits.",
+     "Describe the trade-off.",
+     "Specify evidence and monitoring.",
+     "Make a qualified recommendation."
+    ],
+    "minWords": 120
+   },
+   "id": "n20261231-2",
+   "title": "Can Ocean Energy Help Beaches Survive?",
+   "paras": [
+    "A beach is not a permanent boundary between land and sea. It is a dynamic accumulation of sediment whose shape changes as waves, currents and storms redistribute material. Protecting it is consequently more complicated than preventing water from reaching the shore. A December 29, 2026, article by fluid dynamics researcher Richard Manasseh revisited an engineering possibility: extracting energy from waves while moderating the processes that remove sand.",
+    "Wave-energy converters exploit the motion of seawater. In a simplified example, a floating component rises and falls relative to another structure. A mechanism converts that relative movement into useful power. Unlike a river, which generally flows in one direction, waves generate oscillatory motion. Engineers must therefore design systems that can accommodate repeated reversals and irregular conditions. The resulting electricity is only one part of the energy balance: some energy is lost through friction and other processes, while some continues towards the coast.",
+    "This balance suggests a potential secondary benefit. A collection of converters offshore could alter the wave conditions reaching a beach. Yet the relationship between wave energy and sediment transport is not straightforward. Waves can move sand away from the shore, but under other circumstances they help rebuild beaches. Indiscriminately suppressing waves could therefore interfere with natural recovery. A successful system would need to distinguish between conditions in which reducing wave energy is desirable and those in which allowing waves to pass is preferable.",
+    "The article draws on research by Lidong Cui and colleagues published in Renewable Energy in 2024 (DOI: 10.1016/j.renene.2024.120109). Their work concerns the arrangement of offshore wave farms. The researcher explains that gaps between devices may allow beneficial coastal processes to continue. This is an engineering proposal informed by research, not evidence that every beach can already be protected by a commercially successful installation.",
+    "There are competing objectives. A device positioned to maximize electricity production might not be optimally located to protect a particular stretch of coast. Equipment must withstand harsh marine conditions, and maintenance can be expensive. Local communities may also value uninterrupted views and recreational waves. Engineers must evaluate these considerations alongside environmental effects, including changes in sediment movement beyond the protected area.",
+    "The appeal of the concept is its flexibility. Unlike a fixed barrier, some energy systems could potentially adjust their operation as conditions change. But flexibility is valuable only if monitoring and control are reliable. Long-term observations, comparisons with unprotected sites and economic assessments would help determine whether the approach delivers a genuine net benefit. The recent article thus highlights a promising application of earlier research rather than announcing a universal solution to coastal erosion."
+   ],
+   "voice": "bf_emma"
+  },
+  {
+   "topic": "Culture",
+   "dek": "A Kyiv installation explores the meaning of familiar objects, ordinary routines and shared resilience.",
+   "sources": [
+    {
+     "name": "Reuters, December 30, 2026",
+     "url": "https://www.reuters.com/world/kyivs-broken-panes-make-christmas-tree-windows-that-never-go-dark-2026-12-30/"
+    }
+   ],
+   "words": [
+    {
+     "w": "solidarity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌsɑː.lɪˈdær.ə.ti/",
+     "syl": [
+      "sol",
+      "i",
+      "dar",
+      "i",
+      "ty"
+     ],
+     "def": "mutual support among people with shared concerns",
+     "ex": "The volunteers showed solidarity with their neighbours.",
+     "forms": []
+    },
+    {
+     "w": "continuity",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌkɑːn.təˈnuː.ə.ti/",
+     "syl": [
+      "con",
+      "ti",
+      "nu",
+      "i",
+      "ty"
+     ],
+     "def": "the persistence of something over time",
+     "ex": "A daily routine provides continuity.",
+     "forms": [
+      {
+       "w": "continuous",
+       "pos": "adj",
+       "ex": "A continuous path connects the villages."
+      },
+      {
+       "w": "continue",
+       "pos": "verb",
+       "ex": "The meetings continue throughout the year."
+      }
+     ]
+    },
+    {
+     "w": "resilience",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/rɪˈzɪl.i.əns/",
+     "syl": [
+      "re",
+      "sil",
+      "i",
+      "ence"
+     ],
+     "def": "the ability to withstand or recover from difficulty",
+     "ex": "Community resilience depends on reliable services.",
+     "forms": [
+      {
+       "w": "resilient",
+       "pos": "adj",
+       "ex": "A resilient community adapts to change."
+      }
+     ]
+    },
+    {
+     "w": "evocative",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/ɪˈvɑː.kə.tɪv/",
+     "syl": [
+      "e",
+      "voc",
+      "a",
+      "tive"
+     ],
+     "def": "bringing strong images, memories or feelings to mind",
+     "ex": "The painting is evocative of childhood.",
+     "forms": [
+      {
+       "w": "evoke",
+       "pos": "verb",
+       "ex": "Old photographs evoke powerful memories."
+      },
+      {
+       "w": "evocation",
+       "pos": "noun",
+       "ex": "The poem is an evocation of spring."
+      }
+     ]
+    },
+    {
+     "w": "tangible",
+     "level": "Academic",
+     "pos": "adj",
+     "ipa": "/ˈtæn.dʒə.bəl/",
+     "syl": [
+      "tan",
+      "gi",
+      "ble"
+     ],
+     "def": "concrete and capable of being experienced or measured",
+     "ex": "The project produced tangible improvements.",
+     "forms": [
+      {
+       "w": "intangible",
+       "pos": "adj",
+       "ex": "Trust is an intangible resource."
+      }
+     ]
+    },
+    {
+     "w": "endurance",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ɪnˈdʊr.əns/",
+     "syl": [
+      "en",
+      "dur",
+      "ance"
+     ],
+     "def": "the ability to withstand difficulty over time",
+     "ex": "Completing the journey required endurance.",
+     "forms": [
+      {
+       "w": "endure",
+       "pos": "verb",
+       "ex": "The team can endure difficult conditions."
+      },
+      {
+       "w": "enduring",
+       "pos": "adj",
+       "ex": "The building has enduring cultural importance."
+      }
+     ]
+    },
+    {
+     "w": "infrastructure",
+     "level": "Topic term",
+     "pos": "noun",
+     "ipa": "/ˈɪn.frəˌstrʌk.tʃər/",
+     "syl": [
+      "in",
+      "fra",
+      "struc",
+      "ture"
+     ],
+     "def": "basic systems and facilities needed for a society or service",
+     "ex": "Reliable infrastructure supports daily life.",
+     "forms": []
+    },
+    {
+     "w": "disruption",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/dɪsˈrʌp.ʃən/",
+     "syl": [
+      "dis",
+      "rup",
+      "tion"
+     ],
+     "def": "an interruption to a usual activity or system",
+     "ex": "The storm caused disruption to transport.",
+     "forms": [
+      {
+       "w": "disrupt",
+       "pos": "verb",
+       "ex": "Heavy rain can disrupt traffic."
+      },
+      {
+       "w": "disruptive",
+       "pos": "adj",
+       "ex": "A disruptive event changed the schedule."
+      }
+     ]
+    },
+    {
+     "w": "transformation",
+     "level": "Academic",
+     "pos": "noun",
+     "ipa": "/ˌtræns.fərˈmeɪ.ʃən/",
+     "syl": [
+      "trans",
+      "for",
+      "ma",
+      "tion"
+     ],
+     "def": "a substantial change in form, appearance or purpose",
+     "ex": "The park's transformation attracted visitors.",
+     "forms": [
+      {
+       "w": "transform",
+       "pos": "verb",
+       "ex": "Artists transform ordinary materials."
+      },
+      {
+       "w": "transformative",
+       "pos": "adj",
+       "ex": "Education can have a transformative effect."
+      }
+     ]
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "Illuminated from within, the structure transformed a material associated with destruction into a public expression of solidarity.",
+     "kind": "Main idea",
+     "note": "The contrast introduces the artwork's symbolic function."
+    },
+    {
+     "para": 2,
+     "text": "Unlike a painting in a private collection, an artwork placed in a shared urban space can become part of an ordinary journey.",
+     "kind": "Key details",
+     "note": "The contrast shows why public art reaches ordinary passers-by."
+    },
+    {
+     "para": 3,
+     "text": "Such continuity does not mean that life has returned to normal; rather, it demonstrates that ordinary activities retain their value even amid disruption.",
+     "kind": "Critical thinking",
+     "note": "Continuity is distinguished from complete recovery."
+    },
+    {
+     "para": 4,
+     "text": "A public tribute can make these interdependencies more visible, although an artistic gesture cannot substitute for practical assistance, secure housing or reliable infrastructure.",
+     "kind": "Hedging",
+     "note": "Symbolic gestures have value without replacing material support."
+    },
+    {
+     "para": 5,
+     "text": "A damaged window is evidence of a disruption to everyday life; incorporating it into a new structure changes its purpose without erasing that history.",
+     "kind": "Interpretation",
+     "note": "This explains material memory and transformation."
+    },
+    {
+     "para": 6,
+     "text": "It would be misleading, however, to interpret one installation as proof of how every resident feels.",
+     "kind": "Hedging",
+     "note": "One artwork cannot represent an entire population."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the passage primarily about?",
+     "opts": [
+      "How a public artwork expresses community resilience",
+      "How to manufacture decorative glass",
+      "The history of Christmas trees in Europe",
+      "The financial performance of a bakery"
+     ],
+     "type": "Main idea",
+     "para": 0,
+     "a": 0,
+     "evidence": "",
+     "why": "The article links a public installation to collective resilience and explains its limitations.",
+     "optWhy": [
+      "Correct. The artwork expresses solidarity and prompts reflection on collective resilience.",
+      "Not mentioned: the article does not give manufacturing instructions.",
+      "Too broad and unrelated: this particular installation is the focus, not European holiday history.",
+      "Not mentioned: the bakery's financial performance is not analyzed."
+     ],
+     "ctx": [
+      {
+       "para": 1,
+       "text": "Illuminated from within, the structure transformed a material associated with destruction into a public expression of solidarity.",
+       "hl": "public expression of solidarity"
+      },
+      {
+       "para": 6,
+       "text": "As the year ends, it offers an opportunity to consider how communities preserve shared meaning and why the restoration of ordinary life requires both tangible resources and social connections.",
+       "hl": "preserve shared meaning"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Identify the subject",
+       "x": "The damaged-window installation."
+      },
+      {
+       "t": "Find the wider idea",
+       "x": "Community resources, routines and relationships."
+      },
+      {
+       "t": "Check scope",
+       "x": "Choose its significance, not unrelated history or manufacturing."
+      }
+     ]
+    },
+    {
+     "q": "Why is the damaged glass significant?",
+     "opts": [
+      "It is more expensive than new glass",
+      "Its history contributes to the meaning of the artwork",
+      "It prevents all future damage",
+      "It is unfamiliar to city residents"
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 1,
+     "evidence": "the damaged glass carries a meaning that an entirely new sheet of glass would not possess",
+     "why": "The glass's history helps create its symbolic meaning.",
+     "optWhy": [
+      "Not mentioned: no comparison of glass prices.",
+      "Correct. History contributes meaning, which a new sheet would lack.",
+      "Too extreme: the artwork cannot prevent all damage.",
+      "Opposite: the text says the material is familiar to people."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "They do not need specialist knowledge to recognize the significance of a familiar material used in an unfamiliar way.",
+       "hl": "familiar material used in an unfamiliar way"
+      },
+      {
+       "para": 2,
+       "text": "In this case, the damaged glass carries a meaning that an entirely new sheet of glass would not possess.",
+       "hl": "carries a meaning"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Locate the comparison",
+       "x": "Damaged glass versus a new sheet."
+      },
+      {
+       "t": "Interpret the difference",
+       "x": "History contributes meaning."
+      },
+      {
+       "t": "Rule out physical claims",
+       "x": "No protective function is claimed."
+      }
+     ]
+    },
+    {
+     "q": "What contrast is made in paragraph two?",
+     "opts": [
+      "Urban and rural economies",
+      "Old and new methods of glass production",
+      "Private collections and art in shared spaces",
+      "Professional and amateur emergency workers"
+     ],
+     "type": "Detail",
+     "para": 2,
+     "a": 2,
+     "evidence": "Unlike a painting in a private collection, an artwork placed in a shared urban space can become part of an ordinary journey.",
+     "why": "Private art and art in shared spaces are contrasted.",
+     "optWhy": [
+      "Not mentioned: no rural economy is compared.",
+      "Not mentioned: glass production methods are not compared.",
+      "Correct. Private collection versus shared urban space is the explicit contrast.",
+      "Detail swapped: emergency workers appear elsewhere, not in this contrast."
+     ],
+     "ctx": [
+      {
+       "para": 2,
+       "text": "Unlike a painting in a private collection, an artwork placed in a shared urban space can become part of an ordinary journey.",
+       "hl": "Unlike a painting in a private collection"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Spot unlike",
+       "x": "This signals a comparison."
+      },
+      {
+       "t": "Identify both sides",
+       "x": "Private collection and shared urban space."
+      },
+      {
+       "t": "Match the option",
+       "x": "C preserves the same two settings."
+      }
+     ]
+    },
+    {
+     "q": "The word continuity most nearly means:",
+     "opts": [
+      "competition",
+      "interruption",
+      "uncertainty",
+      "persistence"
+     ],
+     "type": "Vocabulary",
+     "para": 3,
+     "a": 3,
+     "evidence": "a sense of continuity when circumstances are unpredictable",
+     "why": "Continuity means a sense that ordinary activities persist despite disruption.",
+     "optWhy": [
+      "Unrelated: competition means rivalry.",
+      "Opposite: interruption breaks continuity.",
+      "Opposite: uncertainty describes unpredictable circumstances, not what persists.",
+      "Correct. Persistence captures continuing activity over time."
+     ],
+     "ctx": [
+      {
+       "para": 3,
+       "text": "The availability of familiar services can contribute to a sense of continuity when circumstances are unpredictable.",
+       "hl": "familiar services"
+      },
+      {
+       "para": 3,
+       "text": "Such continuity does not mean that life has returned to normal; rather, it demonstrates that ordinary activities retain their value even amid disruption.",
+       "hl": "ordinary activities retain their value"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Read surrounding context",
+       "x": "Familiar services remain available."
+      },
+      {
+       "t": "Use the contrast",
+       "x": "Ordinary routines persist amid disruption."
+      },
+      {
+       "t": "Substitute",
+       "x": "Persistence fits the meaning."
+      }
+     ]
+    },
+    {
+     "q": "How does collective resilience differ from individual endurance?",
+     "opts": [
+      "It requires no personal effort",
+      "It depends partly on shared systems and relationships",
+      "It is exclusively a financial concept",
+      "It can be measured by the size of an artwork"
+     ],
+     "type": "Detail",
+     "para": 4,
+     "a": 1,
+     "evidence": "the latter depends partly on relationships, institutions and shared resources",
+     "why": "Collective resilience depends on relationships and shared support, unlike individual endurance.",
+     "optWhy": [
+      "Too extreme: the text does not exclude personal effort.",
+      "Correct. Shared systems and relationships paraphrases institutions and shared resources.",
+      "Too narrow: it includes support from residents, services and institutions.",
+      "Not mentioned: artwork size is not a resilience measure."
+     ],
+     "ctx": [
+      {
+       "para": 4,
+       "text": "The former concerns a person's ability to withstand difficulty, while the latter depends partly on relationships, institutions and shared resources.",
+       "hl": "depends partly on relationships, institutions and shared resources"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find former and latter",
+       "x": "Former = individual endurance, latter = collective resilience."
+      },
+      {
+       "t": "Read the distinction",
+       "x": "The latter depends on shared support."
+      },
+      {
+       "t": "Match the paraphrase",
+       "x": "Shared systems and relationships matches."
+      }
+     ]
+    },
+    {
+     "q": "What does material memory refer to in the passage?",
+     "opts": [
+      "The ability of glass to recover its shape",
+      "The storage of digital information",
+      "The replacement of old objects with identical copies",
+      "The significance objects acquire through their histories"
+     ],
+     "type": "Vocabulary",
+     "para": 5,
+     "a": 3,
+     "evidence": "Objects often acquire significance through their histories.",
+     "why": "Material memory concerns the meaning of objects shaped by their past.",
+     "optWhy": [
+      "Another meaning: the text describes symbolic meaning rather than material shape recovery.",
+      "Wrong context: this is not about digital data.",
+      "Opposite: the original object's history matters; it is not replaced by an identical copy.",
+      "Correct. Significance through histories is precisely the idea of material memory."
+     ],
+     "ctx": [
+      {
+       "para": 5,
+       "text": "Objects often acquire significance through their histories.",
+       "hl": "significance through their histories"
+      },
+      {
+       "para": 5,
+       "text": "A damaged window is evidence of a disruption to everyday life; incorporating it into a new structure changes its purpose without erasing that history.",
+       "hl": "without erasing that history"
+      }
+     ],
+     "steps": [
+      {
+       "t": "Find the definition",
+       "x": "The next sentence explains material memory."
+      },
+      {
+       "t": "Connect the example",
+       "x": "The window's past remains meaningful."
+      },
+      {
+       "t": "Reject technical meanings",
+       "x": "Memory here is cultural, not digital or mechanical."
+      }
+     ]
+    }
+   ],
+   "kps": [
+    {
+     "tag": "Material",
+     "fact": "Damaged glass becomes an expression of solidarity.",
+     "q": "What is transformed into artwork?",
+     "opts": [
+      "New metal",
+      "Damaged windows",
+      "Old maps"
+     ],
+     "a": 1,
+     "id": "n20261231-3-k1"
+    },
+    {
+     "tag": "Public space",
+     "fact": "Public artworks can reach people during ordinary journeys.",
+     "q": "Who may encounter the installation?",
+     "opts": [
+      "Only museum members",
+      "Ordinary passers-by",
+      "Only artists"
+     ],
+     "a": 1,
+     "id": "n20261231-3-k2"
+    },
+    {
+     "tag": "Routine",
+     "fact": "Familiar services can support a sense of continuity.",
+     "q": "What can continue amid disruption?",
+     "opts": [
+      "Ordinary activities",
+      "Complete normality",
+      "Only private art"
+     ],
+     "a": 0,
+     "id": "n20261231-3-k3"
+    },
+    {
+     "tag": "Collective resilience",
+     "fact": "Interdependent relationships and resources help communities endure hardship.",
+     "q": "What helps collective resilience?",
+     "opts": [
+      "Individual isolation",
+      "Shared institutions and relationships",
+      "Art alone"
+     ],
+     "a": 1,
+     "id": "n20261231-3-k4"
+    },
+    {
+     "tag": "Material memory",
+     "fact": "Historical objects can gain new significance without losing their past.",
+     "q": "What gives glass meaning?",
+     "opts": [
+      "Its price",
+      "Its history",
+      "Its newness"
+     ],
+     "a": 1,
+     "id": "n20261231-3-k5"
+    },
+    {
+     "tag": "Limits",
+     "fact": "A public artwork cannot replace assistance or represent everyone's feelings.",
+     "q": "What remains essential?",
+     "opts": [
+      "A single symbolic display",
+      "Practical resources and support",
+      "Uniform opinions"
+     ],
+     "a": 1,
+     "id": "n20261231-3-k6"
+    }
+   ],
+   "mindmap": {
+    "center": "Public art",
+    "question": "How does the installation express resilience?",
+    "branches": [
+     {
+      "title": "Symbol",
+      "paras": "1–2",
+      "blanks": [
+       "damaged window glass",
+       "shared public space"
+      ],
+      "kps": [
+       "n20261231-3-k1",
+       "n20261231-3-k2"
+      ]
+     },
+     {
+      "title": "Routine",
+      "paras": "3",
+      "blanks": [
+       "continuity amid disruption"
+      ],
+      "kps": [
+       "n20261231-3-k3"
+      ]
+     },
+     {
+      "title": "Relationships",
+      "paras": "4–5",
+      "blanks": [
+       "collective resilience",
+       "material memory"
+      ],
+      "kps": [
+       "n20261231-3-k4",
+       "n20261231-3-k5"
+      ]
+     },
+     {
+      "title": "Limits",
+      "paras": "6",
+      "blanks": [
+       "practical support",
+       "different experiences"
+      ],
+      "kps": [
+       "n20261231-3-k6"
+      ]
+     }
+    ],
+    "distractors": [
+     "universal public opinion",
+     "art replaces infrastructure"
+    ]
+   },
+   "summary": {
+    "intro": "The Kyiv installation transforms recovered material into a public symbol.",
+    "model": "The damaged windows gain shared meaning as an artwork woven into daily routines, highlighting collective resilience and material memory. However, one installation cannot reflect everyone's experience or replace the practical resources and social connections needed for recovery.",
+    "options": [
+     {
+      "type": "main",
+      "para": 1,
+      "t": "The damaged glass becomes a public expression of solidarity.",
+      "evidence": "a public expression of solidarity",
+      "why": "This states the symbolic function.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 4,
+      "t": "Ordinary relationships, institutions and resources help sustain collective resilience.",
+      "evidence": "the latter depends partly on relationships, institutions and shared resources",
+      "why": "This explains community resilience.",
+      "ok": true
+     },
+     {
+      "type": "main",
+      "para": 6,
+      "t": "Art preserves meaning but cannot replace practical support or represent everyone.",
+      "evidence": "one installation as proof of how every resident feels",
+      "why": "This captures its limits.",
+      "ok": true
+     },
+     {
+      "type": "detail",
+      "para": 1,
+      "t": "The artwork is illuminated from within.",
+      "evidence": "Illuminated from within",
+      "why": "This is a visual detail.",
+      "ok": false
+     },
+     {
+      "type": "not",
+      "para": 0,
+      "t": "A museum purchased the tree for its collection.",
+      "evidence": "",
+      "why": "No museum purchase is mentioned.",
+      "ok": false
+     },
+     {
+      "type": "contra",
+      "para": 4,
+      "t": "Artistic gestures can substitute for secure housing and infrastructure.",
+      "evidence": "an artistic gesture cannot substitute for practical assistance, secure housing or reliable infrastructure",
+      "why": "The text explicitly rejects this.",
+      "ok": false
+     }
+    ]
+   },
+   "speak": {
+    "p": "Can public art strengthen a community during difficult times? What can art not achieve on its own?",
+    "hint": "It can make shared experiences visible … / Practical assistance is still essential …",
+    "sec": 55
+   },
+   "write": {
+    "p": "Discuss how ordinary objects can gain symbolic meaning and influence community relationships without replacing practical support.",
+    "steps": [
+     "Explain the example of damaged windows.",
+     "Discuss material memory and routines.",
+     "Distinguish symbolic and practical support.",
+     "Make a balanced conclusion."
+    ],
+    "minWords": 120
+   },
+   "id": "n20261231-3",
+   "title": "A Tree Made of Broken Windows",
+   "paras": [
+    "In Kyiv, a festive installation outside a bakery offered a striking contrast to conventional seasonal decorations. Reuters reported on December 30, 2026, that the display incorporated damaged window glass collected from buildings affected by Russian attacks. Illuminated from within, the structure transformed a material associated with destruction into a public expression of solidarity. It also acknowledged the people whose work sustains daily life during the war.",
+    "The installation illustrates a broader function of public art. Unlike a painting in a private collection, an artwork placed in a shared urban space can become part of an ordinary journey. People may encounter it while buying food, going to work or meeting friends. They do not need specialist knowledge to recognize the significance of a familiar material used in an unfamiliar way. In this case, the damaged glass carries a meaning that an entirely new sheet of glass would not possess.",
+    "The symbolism also invites reflection on the importance of routine. A bakery is a commercial enterprise, but it can simultaneously serve as a place where neighbors encounter one another. The availability of familiar services can contribute to a sense of continuity when circumstances are unpredictable. Such continuity does not mean that life has returned to normal; rather, it demonstrates that ordinary activities retain their value even amid disruption.",
+    "There is a distinction between individual endurance and collective resilience. The former concerns a person's ability to withstand difficulty, while the latter depends partly on relationships, institutions and shared resources. Emergency services, businesses and residents contribute in different ways to the functioning of a city. A public tribute can make these interdependencies more visible, although an artistic gesture cannot substitute for practical assistance, secure housing or reliable infrastructure.",
+    "The tree can also be understood as a form of material memory. Objects often acquire significance through their histories. A damaged window is evidence of a disruption to everyday life; incorporating it into a new structure changes its purpose without erasing that history. This tension between remembrance and transformation helps explain why public artworks made from recovered materials can be especially evocative.",
+    "It would be misleading, however, to interpret one installation as proof of how every resident feels. People respond to hardship differently, and a news report about a particular community cannot represent an entire population. The significance of the Kyiv display lies in the specific act of creative expression it documents. As the year ends, it offers an opportunity to consider how communities preserve shared meaning and why the restoration of ordinary life requires both tangible resources and social connections."
+   ],
+   "voice": "am_fenrir"
+  }
+ ],
+ "uoe": {
+  "title": "Use of English · CAE & TOEFL",
+  "intro": "Develop the vocabulary and reasoning used across today's three stories.",
+  "parts": [
+   {
+    "part": 1,
+    "type": "mc",
+    "title": "Multiple-choice cloze",
+    "topic": "Evidence and interpretation",
+    "task": "Choose the word that best fits each gap.",
+    "text": "In research, careful interpretation is just as important as collecting data. Even familiar evidence may give {1} to new conclusions when researchers reconsider their assumptions. A fossil label, for example, should not be taken for {2}; it may conceal differences that earlier methods failed to recognize. A similar caution applies to engineering. A device designed with one objective in mind may have an unintended {3} on the surrounding environment. Scientists must therefore strike a {4} between competing goals rather than assume all effects are beneficial. The social meaning of public art also depends on context. Familiar objects can take {5} new significance when their histories are made visible. Yet it would be misleading to {6} far-reaching conclusions from one installation. In each field, promising interpretations should be {7} to scrutiny. Evidence rarely eliminates every uncertainty, but it can provide a firmer {8} for future decisions.",
+    "items": [
+     {
+      "n": 1,
+      "opts": [
+       "rise",
+       "height",
+       "growth",
+       "ascent"
+      ],
+      "a": 0,
+      "focus": "Collocation",
+      "why": "Give rise to means cause or lead to."
+     },
+     {
+      "n": 2,
+      "opts": [
+       "assumed",
+       "granted",
+       "settled",
+       "accepted"
+      ],
+      "a": 1,
+      "focus": "Fixed expression",
+      "why": "Take something for granted means accept it without questioning."
+     },
+     {
+      "n": 3,
+      "opts": [
+       "impression",
+       "occasion",
+       "impact",
+       "outcome"
+      ],
+      "a": 2,
+      "focus": "Collocation",
+      "why": "An impact on the environment is an effect on it."
+     },
+     {
+      "n": 4,
+      "opts": [
+       "weight",
+       "scale",
+       "level",
+       "balance"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "Strike a balance between competing aims is the established expression."
+     },
+     {
+      "n": 5,
+      "opts": [
+       "on",
+       "over",
+       "off",
+       "up"
+      ],
+      "a": 0,
+      "focus": "Phrasal verb",
+      "why": "Take on significance means acquire meaning or importance."
+     },
+     {
+      "n": 6,
+      "opts": [
+       "extract",
+       "draw",
+       "sketch",
+       "pull"
+      ],
+      "a": 1,
+      "focus": "Collocation",
+      "why": "Draw conclusions from evidence is the natural academic collocation."
+     },
+     {
+      "n": 7,
+      "opts": [
+       "submissive",
+       "susceptible",
+       "subjected",
+       "substituted"
+      ],
+      "a": 2,
+      "focus": "Verb + preposition",
+      "why": "Subject an idea to scrutiny means examine it critically."
+     },
+     {
+      "n": 8,
+      "opts": [
+       "grounding",
+       "platform",
+       "floor",
+       "basis"
+      ],
+      "a": 3,
+      "focus": "Collocation",
+      "why": "A basis for decisions means the foundation of their reasoning."
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "type": "wf",
+    "title": "Word families",
+    "topic": "Today's key words",
+    "task": "Change the word in capitals to complete each gap.",
+    "text": "A fossil classification may appear fixed, but assumptions about its {9} are risky. Some anatomical differences are so {10} that investigators initially overlook them, while others demand closer comparison. A statistical method makes the process of making an {11} more consistent. In marine engineering, the {12} of wave motion into electricity is only part of the challenge. A successful design must be {13} enough to adapt to changing coastal conditions, since the {14} effects of currents can differ greatly. Social recovery poses further challenges. Communities can be remarkably {15}, but art alone cannot solve practical problems. A damaged object can {16} memories of an event, and its artistic transformation may give the past an enduring presence. Although a disruption may be visible, some important resources, such as trust, are {17}.",
+    "items": [
+     {
+      "n": 9,
+      "stem": "IMMUTABLE",
+      "ans": [
+       "immutability"
+      ],
+      "focus": "Adjective → noun · CAE & TOEFL",
+      "family": "immutable (adj) · mutable (adj) · immutability (n)",
+      "why": "Word family: immutable (adj) · mutable (adj) · immutability (n). A possessive adjective precedes the noun immutability."
+     },
+     {
+      "n": 10,
+      "stem": "CONSPICUOUS",
+      "ans": [
+       "inconspicuous"
+      ],
+      "focus": "Adjective → negative adjective · CAE & TOEFL",
+      "family": "conspicuous (adj) · inconspicuous (adj) · conspicuously (adv)",
+      "why": "Word family: conspicuous (adj) · inconspicuous (adj) · conspicuously (adv). Overlook them indicates that the differences are not easily noticed."
+     },
+     {
+      "n": 11,
+      "stem": "INFER",
+      "ans": [
+       "inference"
+      ],
+      "focus": "Verb → noun · CAE & TOEFL",
+      "family": "infer (v) · inference (n) · inferential (adj)",
+      "why": "Word family: infer (v) · inference (n) · inferential (adj). The article an signals the singular count noun."
+     },
+     {
+      "n": 12,
+      "stem": "CONVERTER",
+      "ans": [
+       "conversion"
+      ],
+      "focus": "Noun → noun · CAE & TOEFL",
+      "family": "convert (v) · converter (n) · conversion (n)",
+      "why": "Word family: convert (v) · converter (n) · conversion (n). The conversion of motion into electricity describes a process, not a device."
+     },
+     {
+      "n": 13,
+      "stem": "FLEXIBILITY",
+      "ans": [
+       "flexible"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "flexibility (n) · flexible (adj) · inflexible (adj)",
+      "why": "Word family: flexibility (n) · flexible (adj) · inflexible (adj). An adjective follows be and precedes enough."
+     },
+     {
+      "n": 14,
+      "stem": "EROSION",
+      "ans": [
+       "erosive"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "erode (v) · erosion (n) · erosive (adj)",
+      "why": "Word family: erode (v) · erosion (n) · erosive (adj). An adjective modifies effects; erosive means causing erosion."
+     },
+     {
+      "n": 15,
+      "stem": "RESILIENCE",
+      "ans": [
+       "resilient"
+      ],
+      "focus": "Noun → adjective · CAE & TOEFL",
+      "family": "resilience (n) · resilient (adj)",
+      "why": "Word family: resilience (n) · resilient (adj). An adjective follows be remarkably."
+     },
+     {
+      "n": 16,
+      "stem": "EVOCATIVE",
+      "ans": [
+       "evoke"
+      ],
+      "focus": "Adjective → verb · CAE & TOEFL",
+      "family": "evoke (v) · evocative (adj) · evocation (n)",
+      "why": "Word family: evoke (v) · evocative (adj) · evocation (n). The modal can takes the base verb."
+     },
+     {
+      "n": 17,
+      "stem": "TANGIBLE",
+      "ans": [
+       "intangible"
+      ],
+      "focus": "Adjective → negative adjective · CAE & TOEFL",
+      "family": "tangible (adj) · intangible (adj)",
+      "why": "Word family: tangible (adj) · intangible (adj). Trust cannot be physically touched, so intangible is appropriate."
+     }
+    ]
+   },
+   {
+    "part": 6,
+    "type": "mc",
+    "title": "Vocabulary in context",
+    "topic": "All three stories",
+    "task": "Choose the meaning closest to the word in capitals, as it is used in the text.",
+    "text": "Museum collections can CONCEAL {18} important differences among fossils, and a species label is not IMMUTABLE {19}. Researchers use patterns of variation to INFER {20} whether specimens represent distinct species. Wave-energy systems EXPLOIT {21} the movement of water, but devices must ACCOMMODATE {22} irregular waves. Coastal interventions should not suppress waves INDISCRIMINATELY {23}. In Kyiv, damaged windows acquired symbolic meaning, illustrating how a community may sustain CONTINUITY {24} through familiar services. However, symbolic gestures cannot replace TANGIBLE {25} resources such as secure housing.",
+    "items": [
+     {
+      "n": 18,
+      "opts": [
+       "hide",
+       "announce",
+       "manufacture",
+       "classify"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Conceal means keep evidence from being seen or recognized."
+     },
+     {
+      "n": 19,
+      "opts": [
+       "unfamiliar",
+       "unchangeable",
+       "unmeasurable",
+       "temporary"
+      ],
+      "a": 1,
+      "focus": "Meaning in context · TOEFL vocabulary",
+      "why": "Immutable describes something that cannot change."
+     },
+     {
+      "n": 20,
+      "opts": [
+       "observe directly",
+       "prevent",
+       "deduce",
+       "misplace"
+      ],
+      "a": 2,
+      "focus": "Academic vocabulary",
+      "why": "Infer means arrive at a conclusion from evidence."
+     },
+     {
+      "n": 21,
+      "opts": [
+       "mistreat workers",
+       "identify",
+       "avoid",
+       "make use of"
+      ],
+      "a": 3,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Exploit can mean use a resource for a practical benefit, not mistreat a person."
+     },
+     {
+      "n": 22,
+      "opts": [
+       "adapt to",
+       "provide a hotel for",
+       "ignore",
+       "resist completely"
+      ],
+      "a": 0,
+      "focus": "Polysemy · TOEFL vocabulary",
+      "why": "Accommodate means adjust to or handle changing conditions."
+     },
+     {
+      "n": 23,
+      "opts": [
+       "with precision",
+       "without distinction",
+       "at great speed",
+       "for free"
+      ],
+      "a": 1,
+      "focus": "Meaning in context",
+      "why": "Indiscriminately means without distinguishing important cases."
+     },
+     {
+      "n": 24,
+      "opts": [
+       "competition",
+       "cancellation",
+       "persistence",
+       "separation"
+      ],
+      "a": 2,
+      "focus": "Meaning in context",
+      "why": "Continuity describes something carrying on over time."
+     },
+     {
+      "n": 25,
+      "opts": [
+       "theoretical",
+       "unrelated",
+       "invisible",
+       "concrete"
+      ],
+      "a": 3,
+      "focus": "Meaning in context",
+      "why": "Tangible describes concrete or material resources."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "A museum collection can conceal discoveries for decades. A fossil that has already been catalogued may seem to have yielded all its secrets, yet the label attached to it is a scientific hypothesis rather than an immutable fact. This distinction lies at the heart of research announced on December 7, 2026, by Stony Brook University and the American Museum of Natural History. The researchers concluded that specimens previously assigned to Velociraptor mongoliensis represented four species, including three newly recognized ones.": "audio/2026-12-31/a1-p1.mp3",
+  "The difficulty is that members of a species are not identical. A young animal may possess a differently proportioned skull from an adult. Individual variation can also produce conspicuous differences. If every unusual feature were treated as evidence of a separate species, scientists would exaggerate biodiversity. Conversely, if every difference were attributed to ordinary variation, genuinely distinct evolutionary lineages might disappear from the scientific record.": "audio/2026-12-31/a1-p2.mp3",
+  "The team approached this dilemma statistically, drawing on patterns of variation in living animals to establish a more systematic basis for distinguishing fossil species. The material examined included specimens collected in Mongolia during expeditions in the 1990s. The revised classification retains the original species, recognizes two additional species within Velociraptor, and assigns another to a different genus. This last distinction matters: a genus is a broader taxonomic category than a species, and the result suggests that the earlier grouping obscured more than minor differences.": "audio/2026-12-31/a1-p3.mp3",
+  "Why should anyone care about the number of dinosaur species? Estimates of diversity influence explanations of ancient ecosystems. Imagine an ecosystem reconstructed from a collection of predators that are all assigned to one species. If several distinct predators actually occupied that environment, researchers may need to reconsider their ecological relationships. However, classification alone cannot establish whether those animals hunted the same prey or lived alongside one another at precisely the same time. Such questions require independent evidence.": "audio/2026-12-31/a1-p4.mp3",
+  "The new method does not eliminate uncertainty. Fossilization preserves only a fraction of past life, and incomplete specimens can limit comparisons. Moreover, a statistical boundary is an inference, not direct observation of reproduction among extinct animals. The study, published in PNAS, therefore provides a revised interpretation supported by anatomical evidence rather than a final inventory of dinosaur diversity. Its broader significance is methodological: a more consistent way of examining familiar specimens may reveal patterns that earlier investigators overlooked.": "audio/2026-12-31/a1-p5.mp3",
+  "immutable": "audio/2026-12-31/a1-w-immutable.mp3",
+  "A historical interpretation is not immutable.": "audio/2026-12-31/a1-ex-immutable.mp3",
+  "conspicuous": "audio/2026-12-31/a1-w-conspicuous.mp3",
+  "The conspicuous mark attracted attention.": "audio/2026-12-31/a1-ex-conspicuous.mp3",
+  "lineage": "audio/2026-12-31/a1-w-lineage.mp3",
+  "The fossil belongs to an ancient lineage.": "audio/2026-12-31/a1-ex-lineage.mp3",
+  "taxonomic": "audio/2026-12-31/a1-w-taxonomic.mp3",
+  "Taxonomic evidence can revise a species name.": "audio/2026-12-31/a1-ex-taxonomic.mp3",
+  "inference": "audio/2026-12-31/a1-w-inference.mp3",
+  "The inference was supported by several observations.": "audio/2026-12-31/a1-ex-inference.mp3",
+  "specimen": "audio/2026-12-31/a1-w-specimen.mp3",
+  "A specimen was kept in the museum.": "audio/2026-12-31/a1-ex-specimen.mp3",
+  "variation": "audio/2026-12-31/a1-w-variation.mp3",
+  "Variation in height is common.": "audio/2026-12-31/a1-ex-variation.mp3",
+  "biodiversity": "audio/2026-12-31/a1-w-biodiversity.mp3",
+  "Wetlands support biodiversity.": "audio/2026-12-31/a1-ex-biodiversity.mp3",
+  "fossilization": "audio/2026-12-31/a1-w-fossilization.mp3",
+  "Fossilization occurs under particular conditions.": "audio/2026-12-31/a1-ex-fossilization.mp3",
+  "A fossil that has already been catalogued may seem to have yielded all its secrets, yet the label attached to it is a scientific hypothesis rather than an immutable fact.": "audio/2026-12-31/a1-ks1.mp3",
+  "Conversely, if every difference were attributed to ordinary variation, genuinely distinct evolutionary lineages might disappear from the scientific record.": "audio/2026-12-31/a1-ks2.mp3",
+  "The revised classification retains the original species, recognizes two additional species within Velociraptor, and assigns another to a different genus.": "audio/2026-12-31/a1-ks3.mp3",
+  "However, classification alone cannot establish whether those animals hunted the same prey or lived alongside one another at precisely the same time.": "audio/2026-12-31/a1-ks4.mp3",
+  "Moreover, a statistical boundary is an inference, not direct observation of reproduction among extinct animals.": "audio/2026-12-31/a1-ks5.mp3",
+  "A beach is not a permanent boundary between land and sea. It is a dynamic accumulation of sediment whose shape changes as waves, currents and storms redistribute material. Protecting it is consequently more complicated than preventing water from reaching the shore. A December 29, 2026, article by fluid dynamics researcher Richard Manasseh revisited an engineering possibility: extracting energy from waves while moderating the processes that remove sand.": "audio/2026-12-31/a2-p1.mp3",
+  "Wave-energy converters exploit the motion of seawater. In a simplified example, a floating component rises and falls relative to another structure. A mechanism converts that relative movement into useful power. Unlike a river, which generally flows in one direction, waves generate oscillatory motion. Engineers must therefore design systems that can accommodate repeated reversals and irregular conditions. The resulting electricity is only one part of the energy balance: some energy is lost through friction and other processes, while some continues towards the coast.": "audio/2026-12-31/a2-p2.mp3",
+  "This balance suggests a potential secondary benefit. A collection of converters offshore could alter the wave conditions reaching a beach. Yet the relationship between wave energy and sediment transport is not straightforward. Waves can move sand away from the shore, but under other circumstances they help rebuild beaches. Indiscriminately suppressing waves could therefore interfere with natural recovery. A successful system would need to distinguish between conditions in which reducing wave energy is desirable and those in which allowing waves to pass is preferable.": "audio/2026-12-31/a2-p3.mp3",
+  "The article draws on research by Lidong Cui and colleagues published in Renewable Energy in 2024 (DOI: 10.1016/j.renene.2024.120109). Their work concerns the arrangement of offshore wave farms. The researcher explains that gaps between devices may allow beneficial coastal processes to continue. This is an engineering proposal informed by research, not evidence that every beach can already be protected by a commercially successful installation.": "audio/2026-12-31/a2-p4.mp3",
+  "There are competing objectives. A device positioned to maximize electricity production might not be optimally located to protect a particular stretch of coast. Equipment must withstand harsh marine conditions, and maintenance can be expensive. Local communities may also value uninterrupted views and recreational waves. Engineers must evaluate these considerations alongside environmental effects, including changes in sediment movement beyond the protected area.": "audio/2026-12-31/a2-p5.mp3",
+  "The appeal of the concept is its flexibility. Unlike a fixed barrier, some energy systems could potentially adjust their operation as conditions change. But flexibility is valuable only if monitoring and control are reliable. Long-term observations, comparisons with unprotected sites and economic assessments would help determine whether the approach delivers a genuine net benefit. The recent article thus highlights a promising application of earlier research rather than announcing a universal solution to coastal erosion.": "audio/2026-12-31/a2-p6.mp3",
+  "sediment": "audio/2026-12-31/a2-w-sediment.mp3",
+  "Sediment settled at the bottom of the lake.": "audio/2026-12-31/a2-ex-sediment.mp3",
+  "oscillatory": "audio/2026-12-31/a2-w-oscillatory.mp3",
+  "An oscillatory motion drives the mechanism.": "audio/2026-12-31/a2-ex-oscillatory.mp3",
+  "indiscriminately": "audio/2026-12-31/a2-w-indiscriminately.mp3",
+  "The new rule should not be applied indiscriminately.": "audio/2026-12-31/a2-ex-indiscriminately.mp3",
+  "converter": "audio/2026-12-31/a2-w-converter.mp3",
+  "The converter sends power to the network.": "audio/2026-12-31/a2-ex-converter.mp3",
+  "accumulation": "audio/2026-12-31/a2-w-accumulation.mp3",
+  "The accumulation of snow blocked the road.": "audio/2026-12-31/a2-ex-accumulation.mp3",
+  "accommodate": "audio/2026-12-31/a2-w-accommodate.mp3",
+  "The system must accommodate changing demand.": "audio/2026-12-31/a2-ex-accommodate.mp3",
+  "friction": "audio/2026-12-31/a2-w-friction.mp3",
+  "Friction produces heat.": "audio/2026-12-31/a2-ex-friction.mp3",
+  "flexibility": "audio/2026-12-31/a2-w-flexibility.mp3",
+  "Flexibility is essential in a changing environment.": "audio/2026-12-31/a2-ex-flexibility.mp3",
+  "erosion": "audio/2026-12-31/a2-w-erosion.mp3",
+  "Coastal erosion threatens the path.": "audio/2026-12-31/a2-ex-erosion.mp3",
+  "A December 29, 2026, article by fluid dynamics researcher Richard Manasseh revisited an engineering possibility: extracting energy from waves while moderating the processes that remove sand.": "audio/2026-12-31/a2-ks1.mp3",
+  "Unlike a river, which generally flows in one direction, waves generate oscillatory motion.": "audio/2026-12-31/a2-ks2.mp3",
+  "Indiscriminately suppressing waves could therefore interfere with natural recovery.": "audio/2026-12-31/a2-ks3.mp3",
+  "This is an engineering proposal informed by research, not evidence that every beach can already be protected by a commercially successful installation.": "audio/2026-12-31/a2-ks4.mp3",
+  "A device positioned to maximize electricity production might not be optimally located to protect a particular stretch of coast.": "audio/2026-12-31/a2-ks5.mp3",
+  "Long-term observations, comparisons with unprotected sites and economic assessments would help determine whether the approach delivers a genuine net benefit.": "audio/2026-12-31/a2-ks6.mp3",
+  "In Kyiv, a festive installation outside a bakery offered a striking contrast to conventional seasonal decorations. Reuters reported on December 30, 2026, that the display incorporated damaged window glass collected from buildings affected by Russian attacks. Illuminated from within, the structure transformed a material associated with destruction into a public expression of solidarity. It also acknowledged the people whose work sustains daily life during the war.": "audio/2026-12-31/a3-p1.mp3",
+  "The installation illustrates a broader function of public art. Unlike a painting in a private collection, an artwork placed in a shared urban space can become part of an ordinary journey. People may encounter it while buying food, going to work or meeting friends. They do not need specialist knowledge to recognize the significance of a familiar material used in an unfamiliar way. In this case, the damaged glass carries a meaning that an entirely new sheet of glass would not possess.": "audio/2026-12-31/a3-p2.mp3",
+  "The symbolism also invites reflection on the importance of routine. A bakery is a commercial enterprise, but it can simultaneously serve as a place where neighbors encounter one another. The availability of familiar services can contribute to a sense of continuity when circumstances are unpredictable. Such continuity does not mean that life has returned to normal; rather, it demonstrates that ordinary activities retain their value even amid disruption.": "audio/2026-12-31/a3-p3.mp3",
+  "There is a distinction between individual endurance and collective resilience. The former concerns a person's ability to withstand difficulty, while the latter depends partly on relationships, institutions and shared resources. Emergency services, businesses and residents contribute in different ways to the functioning of a city. A public tribute can make these interdependencies more visible, although an artistic gesture cannot substitute for practical assistance, secure housing or reliable infrastructure.": "audio/2026-12-31/a3-p4.mp3",
+  "The tree can also be understood as a form of material memory. Objects often acquire significance through their histories. A damaged window is evidence of a disruption to everyday life; incorporating it into a new structure changes its purpose without erasing that history. This tension between remembrance and transformation helps explain why public artworks made from recovered materials can be especially evocative.": "audio/2026-12-31/a3-p5.mp3",
+  "It would be misleading, however, to interpret one installation as proof of how every resident feels. People respond to hardship differently, and a news report about a particular community cannot represent an entire population. The significance of the Kyiv display lies in the specific act of creative expression it documents. As the year ends, it offers an opportunity to consider how communities preserve shared meaning and why the restoration of ordinary life requires both tangible resources and social connections.": "audio/2026-12-31/a3-p6.mp3",
+  "solidarity": "audio/2026-12-31/a3-w-solidarity.mp3",
+  "The volunteers showed solidarity with their neighbours.": "audio/2026-12-31/a3-ex-solidarity.mp3",
+  "continuity": "audio/2026-12-31/a3-w-continuity.mp3",
+  "A daily routine provides continuity.": "audio/2026-12-31/a3-ex-continuity.mp3",
+  "resilience": "audio/2026-12-31/a3-w-resilience.mp3",
+  "Community resilience depends on reliable services.": "audio/2026-12-31/a3-ex-resilience.mp3",
+  "evocative": "audio/2026-12-31/a3-w-evocative.mp3",
+  "The painting is evocative of childhood.": "audio/2026-12-31/a3-ex-evocative.mp3",
+  "tangible": "audio/2026-12-31/a3-w-tangible.mp3",
+  "The project produced tangible improvements.": "audio/2026-12-31/a3-ex-tangible.mp3",
+  "endurance": "audio/2026-12-31/a3-w-endurance.mp3",
+  "Completing the journey required endurance.": "audio/2026-12-31/a3-ex-endurance.mp3",
+  "infrastructure": "audio/2026-12-31/a3-w-infrastructure.mp3",
+  "Reliable infrastructure supports daily life.": "audio/2026-12-31/a3-ex-infrastructure.mp3",
+  "disruption": "audio/2026-12-31/a3-w-disruption.mp3",
+  "The storm caused disruption to transport.": "audio/2026-12-31/a3-ex-disruption.mp3",
+  "transformation": "audio/2026-12-31/a3-w-transformation.mp3",
+  "The park's transformation attracted visitors.": "audio/2026-12-31/a3-ex-transformation.mp3",
+  "Illuminated from within, the structure transformed a material associated with destruction into a public expression of solidarity.": "audio/2026-12-31/a3-ks1.mp3",
+  "Unlike a painting in a private collection, an artwork placed in a shared urban space can become part of an ordinary journey.": "audio/2026-12-31/a3-ks2.mp3",
+  "Such continuity does not mean that life has returned to normal; rather, it demonstrates that ordinary activities retain their value even amid disruption.": "audio/2026-12-31/a3-ks3.mp3",
+  "A public tribute can make these interdependencies more visible, although an artistic gesture cannot substitute for practical assistance, secure housing or reliable infrastructure.": "audio/2026-12-31/a3-ks4.mp3",
+  "A damaged window is evidence of a disruption to everyday life; incorporating it into a new structure changes its purpose without erasing that history.": "audio/2026-12-31/a3-ks5.mp3",
+  "It would be misleading, however, to interpret one installation as proof of how every resident feels.": "audio/2026-12-31/a3-ks6.mp3"
+ }
+}
