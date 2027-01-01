@@ -1,0 +1,1923 @@
+{
+ "date": "2027-01-02",
+ "headline": "Blinking, flowers and a new hobby",
+ "teaser": "Why do we blink, what happens in a flower shop, and can wool become a new hobby?",
+ "articles": [
+  {
+   "topic": "Health & exercise",
+   "genre": "Article",
+   "title": "Why Do We Blink?",
+   "dek": "Find out how a tiny movement helps your eyes.",
+   "sources": [
+    {
+     "name": "National Eye Institute: How Tears Work",
+     "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work"
+    },
+    {
+     "name": "Cleveland Clinic: Blinking",
+     "url": "https://my.clevelandclinic.org/health/articles/blinking"
+    }
+   ],
+   "paras": [
+    "Do you enjoy reading a book or playing a game on a screen? Your eyes are busy while you do these things. But they also need to stay wet and clean. Your body does a little job many times a minute to help them. It closes and opens your eyes very quickly. We call this movement a blink.",
+    "To understand a blink, think about a window. It is easier to see through a clean window than a dirty one. Your eyes have a thin layer of liquid on their surface. The liquid comes from tears. When you blink, your eyelids spread it across the front of each eye.",
+    "Tears are not just something you make when you cry. They help keep the surface of your eyes smooth. They also help protect your eyes from dust and dirt. Each time you blink, you make a new, even layer. This helps light enter your eyes clearly.",
+    "Most of the time, blinking happens without a plan. You do not need to remember to blink every few seconds. Your body often does it for you. This is an automatic action. However, you can choose to blink when you want to. Try closing and opening your eyes slowly once.",
+    "People often blink less when they look at a screen. They may forget to look away because a game or video is interesting. Your eyes may feel dry or tired after a long time. Remember to take a short break from the screen sometimes. You can enjoy playing again after your eyes have rested.",
+    "Next time you watch someone blink, think about those tiny movements. They are not just quick movements of the eyelids. They help spread tears and protect your eyes. A small action can do a very important job."
+   ],
+   "id": "k20270102-1",
+   "words": [
+    {
+     "w": "blink",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/blɪŋk/",
+     "syl": [
+      "blink"
+     ],
+     "def": "close and open your eyes quickly",
+     "ex": "I blink when the light is bright."
+    },
+    {
+     "w": "movement",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈmuːv.mənt/",
+     "syl": [
+      "move",
+      "ment"
+     ],
+     "def": "a change of position",
+     "ex": "I saw a movement in the tree."
+    },
+    {
+     "w": "layer",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈleɪ.ər/",
+     "syl": [
+      "lay",
+      "er"
+     ],
+     "def": "a thin amount covering something",
+     "ex": "Put a layer of cream on the cake."
+    },
+    {
+     "w": "liquid",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈlɪk.wɪd/",
+     "syl": [
+      "liq",
+      "uid"
+     ],
+     "def": "something that flows like water",
+     "ex": "Pour the liquid into a cup."
+    },
+    {
+     "w": "surface",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈsɜːr.fəs/",
+     "syl": [
+      "sur",
+      "face"
+     ],
+     "def": "the outside or top of something",
+     "ex": "The table has a smooth surface."
+    },
+    {
+     "w": "eyelid",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈaɪ.lɪd/",
+     "syl": [
+      "eye",
+      "lid"
+     ],
+     "def": "the skin that covers an eye",
+     "ex": "My eyelid moves when I wink."
+    },
+    {
+     "w": "tear",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/tɪr/",
+     "syl": [
+      "tear"
+     ],
+     "def": "a drop of water from your eye",
+     "ex": "A tear ran down her cheek."
+    },
+    {
+     "w": "automatic",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ˌɔː.təˈmæ.tɪk/",
+     "syl": [
+      "au",
+      "to",
+      "mat",
+      "ic"
+     ],
+     "def": "happening without someone planning it",
+     "ex": "The door has an automatic lock."
+    },
+    {
+     "w": "protect",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/prəˈtekt/",
+     "syl": [
+      "pro",
+      "tect"
+     ],
+     "def": "keep something safe",
+     "ex": "A hat can protect your head."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "We call this movement a blink.",
+     "kind": "Main idea",
+     "note": "This names the movement."
+    },
+    {
+     "para": 2,
+     "text": "When you blink, your eyelids spread it across the front of each eye.",
+     "kind": "Key details",
+     "note": "This tells us how tears move."
+    },
+    {
+     "para": 3,
+     "text": "They also help protect your eyes from dust and dirt.",
+     "kind": "Cause → effect",
+     "note": "Tears help keep the eye safe."
+    },
+    {
+     "para": 4,
+     "text": "This is an automatic action.",
+     "kind": "Grammar to notice",
+     "note": "The body does it without planning."
+    },
+    {
+     "para": 5,
+     "text": "People often blink less when they look at a screen.",
+     "kind": "Key details",
+     "note": "This connects blinking with screen use."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the article mainly about?",
+     "opts": [
+      "How blinking helps our eyes.",
+      "How to clean a window.",
+      "How people learn to play games."
+     ],
+     "a": 0,
+     "evidence": "",
+     "why": "文章第2至5段解释眨眼如何保护眼睛。",
+     "optWhy": [
+      "正确。原文 spread tears and protect your eyes 概括眨眼作用。",
+      "第2段只是用窗户作比喻，并非清洁窗户的方法。",
+      "第1和5段提到游戏只是例子，不是主题。"
+     ],
+     "traps": [
+      null,
+      "以偏概全",
+      "以偏概全"
+     ],
+     "steps": [
+      {
+       "h": "找主题",
+       "t": "看标题 Why Do We Blink?"
+      },
+      {
+       "h": "看结尾",
+       "t": "找到 spread tears and protect your eyes。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What spreads the liquid across the eye?",
+     "opts": [
+      "The window.",
+      "The eyelids.",
+      "The light."
+     ],
+     "a": 1,
+     "evidence": "When you blink, your eyelids spread it across the front of each eye.",
+     "why": "原文 your eyelids spread it = 眼皮把液体铺开。",
+     "optWhy": [
+      "窗户只是比喻。",
+      "正确。原文 your eyelids spread it = The eyelids.",
+      "原文说 eyelids，而不是 light。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 spread it。"
+      },
+      {
+       "h": "找主语",
+       "t": "看动作由谁完成：your eyelids。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 4,
+     "q": "What does automatic mean here?",
+     "opts": [
+      "Very slow.",
+      "Very difficult.",
+      "Happening without a plan."
+     ],
+     "a": 2,
+     "evidence": "Most of the time, blinking happens without a plan.",
+     "why": "原文 without a plan 说明 automatic 无需有意控制。",
+     "optWhy": [
+      "原文说很快，不是很慢。",
+      "原文说不必记得做，不是很困难。",
+      "正确。原文 without a plan = happening without a plan."
+     ],
+     "traps": [
+      "与原文相反",
+      "望文生义",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "看 automatic 前面的 without a plan。"
+      },
+      {
+       "h": "代回",
+       "t": "不需计划的动作符合语境。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "What does 'They' in 'They also help protect your eyes' refer to?",
+     "opts": [
+      "Tears.",
+      "Windows.",
+      "Games."
+     ],
+     "a": 0,
+     "evidence": "They also help protect your eyes from dust and dirt.",
+     "why": "往前找，主语是 Tears。",
+     "optWhy": [
+      "正确。原文 Tears are not just something you make when you cry. 后面 They 指 tears。",
+      "第2段才出现 window，且本段主语是 tears。",
+      "Games 不是本段讨论对象。"
+     ],
+     "traps": [
+      null,
+      "指代错误",
+      "指代错误"
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "上文 Tears are not just something..."
+      },
+      {
+       "h": "验证",
+       "t": "用 Tears 替换 They。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "People often blink more when they look at a screen.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 1,
+     "evidence": "People often blink less when they look at a screen.",
+     "why": "原文 blink less 与 more 相反。",
+     "optWhy": [
+      "原文 less 不是 more。",
+      "正确。原文 blink less 与题干 blink more 相反。",
+      "有明确描述，不是未提及。"
+     ],
+     "traps": [
+      "与原文相反",
+      null,
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "找关键词",
+       "t": "比较 more 和 less。"
+      },
+      {
+       "h": "判定",
+       "t": "原文直接否定题干，选 Wrong。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 5,
+     "q": "Why may people forget to look away?",
+     "opts": [
+      "Their eyes are already closed.",
+      "Their eyelids cannot move.",
+      "They find the game or video interesting."
+     ],
+     "a": 2,
+     "evidence": "They may forget to look away because a game or video is interesting.",
+     "why": "原文 because a game or video is interesting 直接说明原因。",
+     "optWhy": [
+      "原文没说之前闭着眼。",
+      "原文没说眼皮无法活动。",
+      "正确。原文 a game or video is interesting = game or video interesting."
+     ],
+     "traps": [
+      "无中生有",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 forget to look away。"
+      },
+      {
+       "h": "找原因",
+       "t": "because 后面的内容是原因。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Verb + -ing or to-infinitive",
+    "rule": "After enjoy and finish, use verb + -ing. After want, choose and need, use to + verb. Remember to do something means do not forget to do it.",
+    "examples": [
+     {
+      "para": 1,
+      "text": "Do you enjoy reading a book or playing a game on a screen?",
+      "mark": "enjoy reading"
+     },
+     {
+      "para": 4,
+      "text": "You do not need to remember to blink every few seconds.",
+      "mark": "need to remember"
+     },
+     {
+      "para": 4,
+      "text": "However, you can choose to blink when you want to.",
+      "mark": "choose to blink"
+     },
+     {
+      "para": 5,
+      "text": "Remember to take a short break from the screen sometimes.",
+      "mark": "Remember to take"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "Mia enjoys ___ pictures.",
+      "opts": [
+       "draw",
+       "drawing",
+       "to drawing"
+      ],
+      "a": 1,
+      "why": "Use -ing after enjoy."
+     },
+     {
+      "type": "mc",
+      "q": "I want ___ my book today.",
+      "opts": [
+       "read",
+       "reading",
+       "to read"
+      ],
+      "a": 2,
+      "why": "Want is followed by to + verb."
+     },
+     {
+      "type": "mc",
+      "q": "Please remember ___ your eyes a rest.",
+      "opts": [
+       "to give",
+       "giving",
+       "give"
+      ],
+      "a": 0,
+      "why": "Remember to give means do not forget to give."
+     },
+     {
+      "type": "fill",
+      "q": "Tom finishes ___ his schoolbag at eight.",
+      "hint": "(pack)",
+      "a": "packing",
+      "why": "Finish takes -ing."
+     },
+     {
+      "type": "fill",
+      "q": "We choose ___ outside today.",
+      "hint": "(play)",
+      "a": "to play",
+      "why": "Choose takes to + verb."
+     },
+     {
+      "type": "fill",
+      "q": "They need ___ the window.",
+      "hint": "(clean)",
+      "a": "to clean",
+      "why": "Need takes to + verb."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20270102-1-k1",
+     "tag": "Blink",
+     "fact": "A blink closes and opens the eyes quickly.",
+     "q": "What is a blink?",
+     "opts": [
+      "A long sleep",
+      "A quick eye movement",
+      "A kind of tear"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20270102-1-k2",
+     "tag": "Tears",
+     "fact": "Eyelids spread tears across the eye.",
+     "q": "What do eyelids spread?",
+     "opts": [
+      "Tears",
+      "Dust",
+      "Paper"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270102-1-k3",
+     "tag": "Protection",
+     "fact": "Tears keep the eye surface smooth and help protect it.",
+     "q": "What do tears help do?",
+     "opts": [
+      "Make the screen bigger",
+      "Change eye colour",
+      "Protect eyes"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20270102-1-k4",
+     "tag": "Screens",
+     "fact": "People often blink less when using screens.",
+     "q": "When may people blink less?",
+     "opts": [
+      "When they look at screens",
+      "When they sleep",
+      "When they wash dishes"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Blinking",
+    "question": "How does blinking help?",
+    "branches": [
+     {
+      "title": "Movement",
+      "paras": "1",
+      "blanks": [
+       "close and open"
+      ],
+      "kps": [
+       "k20270102-1-k1"
+      ]
+     },
+     {
+      "title": "Tear layer",
+      "paras": "2",
+      "blanks": [
+       "spread liquid"
+      ],
+      "kps": [
+       "k20270102-1-k2"
+      ]
+     },
+     {
+      "title": "Protection",
+      "paras": "3–4",
+      "blanks": [
+       "keep eyes smooth"
+      ],
+      "kps": [
+       "k20270102-1-k3"
+      ]
+     },
+     {
+      "title": "Screen time",
+      "paras": "5–6",
+      "blanks": [
+       "blink less"
+      ],
+      "kps": [
+       "k20270102-1-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "eye colour changes",
+     "tears are dry"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the THREE main ideas.",
+    "model": "Blinking spreads tears and helps keep eyes clean and smooth. People may blink less at screens, so it is useful to take breaks.",
+    "options": [
+     {
+      "t": "Blinking moves tears across the eye.",
+      "type": "main",
+      "para": 2,
+      "evidence": "When you blink, your eyelids spread it across the front of each eye.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "A window is easier to see through when clean.",
+      "type": "detail",
+      "para": 2,
+      "evidence": "It is easier to see through a clean window than a dirty one.",
+      "ok": false,
+      "why": "This is a small detail."
+     },
+     {
+      "t": "Tears help protect the eyes.",
+      "type": "main",
+      "para": 3,
+      "evidence": "They also help protect your eyes from dust and dirt.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "Blue eyes blink more than brown eyes.",
+      "type": "not",
+      "para": 0,
+      "evidence": "",
+      "ok": false,
+      "why": "The text does not say this."
+     },
+     {
+      "t": "Screen use can reduce blinking, so breaks are useful.",
+      "type": "main",
+      "para": 5,
+      "evidence": "People often blink less when they look at a screen.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "People must always plan when to blink.",
+      "type": "contra",
+      "para": 4,
+      "evidence": "Your body often does it for you.",
+      "ok": false,
+      "why": "The text says the opposite."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What do you enjoy doing away from a screen?",
+    "hint": "I enjoy ...; I want to ...",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a short message to a friend about taking a break from a screen.",
+    "steps": [
+     "Say what you are doing.",
+     "Explain why you want a break.",
+     "Suggest something fun to do."
+    ],
+    "minWords": 25
+   },
+   "voice": "British English · male"
+  },
+  {
+   "topic": "Work & jobs",
+   "genre": "Interview",
+   "title": "A Saturday at the Flower Shop",
+   "dek": "Meet a teenager who helps customers choose flowers.",
+   "sources": [],
+   "paras": [
+    "What made you want to work here? I'm Leo, and my aunt owns a small flower shop. On Saturday mornings, I help her for two hours. I always liked the smell of fresh flowers. I also wanted to learn how a shop works. My aunt teaches me a different job each week.",
+    "What is your first job in the morning? I check the buckets and fill them with fresh water. If a flower looks old, I'll show it to my aunt. She knows which flowers we can still sell. Then I put the price cards in front of the right buckets. This helps customers find things.",
+    "Do you talk to people who come into the shop? Yes, but I was rather shy at first. Now I start by asking what the flowers are for. If a customer wants a gift, I'll ask how much they want to spend. Some people need help choosing colours.",
+    "What is the hardest part of your job? Sometimes three or four people arrive together. I have to stay calm and listen to everyone. If I need help, I'll call my aunt. Last Saturday I gave a customer the wrong bag. She smiled and waited while I changed it.",
+    "How do you get better at the job? I write down one thing I learned each week. My aunt showed me how to wrap flowers with paper and a ribbon. At home I practised with old paper. Now my flowers look much neater than before.",
+    "Do you want to own a flower shop one day? I'm not sure yet. I might want a very different job when I leave school. But I like helping people find a good gift. If I work in another shop in the future, I'll use the things I'm learning now."
+   ],
+   "id": "k20270102-2",
+   "words": [
+    {
+     "w": "bucket",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈbʌk.ɪt/",
+     "syl": [
+      "buck",
+      "et"
+     ],
+     "def": "a container with a handle",
+     "ex": "Fill the bucket with water."
+    },
+    {
+     "w": "customer",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈkʌs.tə.mər/",
+     "syl": [
+      "cus",
+      "tom",
+      "er"
+     ],
+     "def": "someone who buys something",
+     "ex": "A customer asked for a ticket."
+    },
+    {
+     "w": "price",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/praɪs/",
+     "syl": [
+      "price"
+     ],
+     "def": "the money you pay for something",
+     "ex": "The price is five dollars."
+    },
+    {
+     "w": "fresh",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/freʃ/",
+     "syl": [
+      "fresh"
+     ],
+     "def": "new and not old",
+     "ex": "We bought fresh fruit."
+    },
+    {
+     "w": "gift",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ɡɪft/",
+     "syl": [
+      "gift"
+     ],
+     "def": "something you give to someone",
+     "ex": "Her gift was a book."
+    },
+    {
+     "w": "shy",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/ʃaɪ/",
+     "syl": [
+      "shy"
+     ],
+     "def": "not comfortable talking to new people",
+     "ex": "The shy boy smiled."
+    },
+    {
+     "w": "calm",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/kɑːm/",
+     "syl": [
+      "calm"
+     ],
+     "def": "not angry or worried",
+     "ex": "Please stay calm."
+    },
+    {
+     "w": "wrap",
+     "level": "Topic word",
+     "pos": "verb",
+     "ipa": "/ræp/",
+     "syl": [
+      "wrap"
+     ],
+     "def": "cover something with paper",
+     "ex": "Can you wrap this present?"
+    },
+    {
+     "w": "ribbon",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈrɪb.ən/",
+     "syl": [
+      "rib",
+      "bon"
+     ],
+     "def": "a long narrow piece of cloth",
+     "ex": "Tie a ribbon around the box."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "On Saturday mornings, I help her for two hours.",
+     "kind": "Key details",
+     "note": "Leo helps his aunt."
+    },
+    {
+     "para": 2,
+     "text": "If a flower looks old, I'll show it to my aunt.",
+     "kind": "Grammar to notice",
+     "note": "This gives a possible future action."
+    },
+    {
+     "para": 3,
+     "text": "If a customer wants a gift, I'll ask how much they want to spend.",
+     "kind": "Grammar to notice",
+     "note": "This describes a possible situation."
+    },
+    {
+     "para": 4,
+     "text": "I have to stay calm and listen to everyone.",
+     "kind": "Key details",
+     "note": "Leo learns to manage busy times."
+    },
+    {
+     "para": 6,
+     "text": "If I work in another shop in the future, I'll use the things I'm learning now.",
+     "kind": "Main idea",
+     "note": "He can use these skills in other jobs."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the interview mainly about?",
+     "opts": [
+      "How to grow flowers at home.",
+      "What Leo learns at a flower shop.",
+      "How to open a shop with a friend."
+     ],
+     "a": 1,
+     "evidence": "",
+     "why": "六段讲 Leo 在花店的工作和学习。",
+     "optWhy": [
+      "原文没有教种花。",
+      "正确。原文 My aunt teaches me a different job each week 概括学习经历。",
+      "他不确定未来是否开店，也没有提到和朋友开店。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "Leo 想了解 how a shop works。"
+      },
+      {
+       "h": "看结尾",
+       "t": "他表示可以在未来工作中使用所学。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What does Leo do after checking the flowers?",
+     "opts": [
+      "Calls a customer.",
+      "Makes a paper ribbon.",
+      "Puts the price cards near the buckets."
+     ],
+     "a": 2,
+     "evidence": "Then I put the price cards in front of the right buckets.",
+     "why": "原文 Then I put the price cards ... = 放价格牌。",
+     "optWhy": [
+      "原文没说给顾客打电话。",
+      "第5段提到包花，不是此处的工作顺序。",
+      "正确。原文 put the price cards in front of the right buckets = near the buckets."
+     ],
+     "traps": [
+      "无中生有",
+      "细节偷换",
+      null
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 first job in the morning。"
+      },
+      {
+       "h": "看顺序",
+       "t": "Then 后面是 price cards。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 4,
+     "q": "What does 'calm' mean?",
+     "opts": [
+      "Not worried.",
+      "Very fast.",
+      "Very loud."
+     ],
+     "a": 0,
+     "evidence": "I have to stay calm and listen to everyone.",
+     "why": "忙的时候要认真听、保持不慌张。",
+     "optWhy": [
+      "正确。原文 stay calm and listen = 不慌张。",
+      "原文没有强调动作速度。",
+      "原文 listen to everyone 不是大声说话。"
+     ],
+     "traps": [
+      null,
+      "望文生义",
+      "望文生义"
+     ],
+     "steps": [
+      {
+       "h": "看情境",
+       "t": "几位顾客同时到达。"
+      },
+      {
+       "h": "理解",
+       "t": "需要保持不慌张并听他们说话。"
+      }
+     ]
+    },
+    {
+     "type": "Feelings",
+     "para": 3,
+     "q": "How did Leo feel about talking to customers at first?",
+     "opts": [
+      "Very angry.",
+      "A little shy.",
+      "Very bored."
+     ],
+     "a": 1,
+     "evidence": "Yes, but I was rather shy at first.",
+     "why": "原文 rather shy at first = 起初有点害羞。",
+     "optWhy": [
+      "没有生气的描述。",
+      "正确。原文 rather shy = a little shy.",
+      "没有无聊的描述。"
+     ],
+     "traps": [
+      "无中生有",
+      null,
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 at first。"
+      },
+      {
+       "h": "看形容词",
+       "t": "rather shy 是正确描述。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 1,
+     "q": "Leo gets money for helping in the shop.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 2,
+     "evidence": "On Saturday mornings, I help her for two hours.",
+     "why": "原文只说帮忙两小时，没说是否有报酬。",
+     "optWhy": [
+      "没有证据表明工资。",
+      "也没有说明不支付工资。",
+      "正确。原文只写 help her for two hours，未提报酬。"
+     ],
+     "traps": [
+      "混淆 Wrong / Doesn't say",
+      "混淆 Wrong / Doesn't say",
+      null
+     ],
+     "steps": [
+      {
+       "h": "找工作细节",
+       "t": "help her for two hours。"
+      },
+      {
+       "h": "分清",
+       "t": "没有说 paid 或 not paid，选 Doesn't say。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 5,
+     "q": "How did Leo practise wrapping flowers?",
+     "opts": [
+      "With old paper at home.",
+      "With new paper at school.",
+      "With flowers in the street."
+     ],
+     "a": 0,
+     "evidence": "At home I practised with old paper.",
+     "why": "原文 At home ... with old paper = 在家用旧纸。",
+     "optWhy": [
+      "正确。原文 At home I practised with old paper = with old paper at home.",
+      "原文是 at home 和 old paper。",
+      "原文没有提街道。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "无中生有"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 practised。"
+      },
+      {
+       "h": "核对",
+       "t": "比较地点 at home 和材料 old paper。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "First conditional: if + present",
+    "rule": "Use if + present simple for a possible future situation. Use will + verb for its result. We can also put the if part at the end.",
+    "examples": [
+     {
+      "para": 2,
+      "text": "If a flower looks old, I'll show it to my aunt.",
+      "mark": "If a flower looks old, I'll show"
+     },
+     {
+      "para": 3,
+      "text": "If a customer wants a gift, I'll ask how much they want to spend.",
+      "mark": "If a customer wants a gift, I'll ask"
+     },
+     {
+      "para": 4,
+      "text": "If I need help, I'll call my aunt.",
+      "mark": "If I need help, I'll call"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "If it rains, we ___ inside.",
+      "opts": [
+       "stay yesterday",
+       "will stay",
+       "staying"
+      ],
+      "a": 1,
+      "why": "Use will + verb for the future result."
+     },
+     {
+      "type": "mc",
+      "q": "If a customer ___, I'll help.",
+      "opts": [
+       "will ask",
+       "asking",
+       "asks"
+      ],
+      "a": 2,
+      "why": "Use present simple after if."
+     },
+     {
+      "type": "mc",
+      "q": "I'll call you if I ___ early.",
+      "opts": [
+       "finish",
+       "will finish",
+       "finished"
+      ],
+      "a": 0,
+      "why": "The if clause uses present simple."
+     },
+     {
+      "type": "fill",
+      "q": "If Sam ___ a mistake, he'll try again.",
+      "hint": "(make)",
+      "a": "makes",
+      "why": "Use the third-person present form after if."
+     },
+     {
+      "type": "fill",
+      "q": "If you need a bag, I ___ you one.",
+      "hint": "(give)",
+      "a": "will give / 'll give",
+      "why": "Use will + verb for the result."
+     },
+     {
+      "type": "fill",
+      "q": "If the flowers ___ fresh, we'll buy them.",
+      "hint": "(be)",
+      "a": "are",
+      "why": "Use present simple, are, after if."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20270102-2-k1",
+     "tag": "Job",
+     "fact": "Leo helps his aunt on Saturdays.",
+     "q": "When does he help?",
+     "opts": [
+      "Sunday night",
+      "Saturday morning",
+      "Monday afternoon"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20270102-2-k2",
+     "tag": "First task",
+     "fact": "He fills buckets with fresh water.",
+     "q": "What does he put in buckets?",
+     "opts": [
+      "Water",
+      "Price cards",
+      "Ribbon"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270102-2-k3",
+     "tag": "Customers",
+     "fact": "He asks what flowers are for and how much customers want to spend.",
+     "q": "What does he ask about gifts?",
+     "opts": [
+      "Their homework",
+      "Their favourite game",
+      "Their price range"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20270102-2-k4",
+     "tag": "Learning",
+     "fact": "He practises wrapping flowers with old paper at home.",
+     "q": "What helps him improve?",
+     "opts": [
+      "Practice at home",
+      "Buying a new shop",
+      "Leaving early"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Flower shop",
+    "question": "What does Leo learn?",
+    "branches": [
+     {
+      "title": "Work time",
+      "paras": "1",
+      "blanks": [
+       "Saturday mornings"
+      ],
+      "kps": [
+       "k20270102-2-k1"
+      ]
+     },
+     {
+      "title": "Morning jobs",
+      "paras": "2",
+      "blanks": [
+       "fresh water"
+      ],
+      "kps": [
+       "k20270102-2-k2"
+      ]
+     },
+     {
+      "title": "Customer help",
+      "paras": "3–4",
+      "blanks": [
+       "ask about gifts"
+      ],
+      "kps": [
+       "k20270102-2-k3"
+      ]
+     },
+     {
+      "title": "New skills",
+      "paras": "5–6",
+      "blanks": [
+       "practise wrapping"
+      ],
+      "kps": [
+       "k20270102-2-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "Monday nights",
+     "never talks"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the THREE main ideas.",
+    "model": "Leo learns different shop jobs and helps customers choose flowers. He practises new skills, so he can use them in future jobs.",
+    "options": [
+     {
+      "t": "Leo helps his aunt and learns shop jobs.",
+      "type": "main",
+      "para": 1,
+      "evidence": "My aunt teaches me a different job each week.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "He gave a customer the wrong bag last Saturday.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "Last Saturday I gave a customer the wrong bag.",
+      "ok": false,
+      "why": "This is a small detail."
+     },
+     {
+      "t": "Leo listens to customers and helps them choose gifts.",
+      "type": "main",
+      "para": 3,
+      "evidence": "If a customer wants a gift, I'll ask how much they want to spend.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "The shop sells chocolate cakes.",
+      "type": "not",
+      "para": 0,
+      "evidence": "",
+      "ok": false,
+      "why": "The text does not say this."
+     },
+     {
+      "t": "He practises useful skills and can use them later.",
+      "type": "main",
+      "para": 6,
+      "evidence": "If I work in another shop in the future, I'll use the things I'm learning now.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "Leo refuses to talk to customers.",
+      "type": "contra",
+      "para": 3,
+      "evidence": "Now I start by asking what the flowers are for.",
+      "ok": false,
+      "why": "The text says the opposite."
+     }
+    ]
+   },
+   "speak": {
+    "p": "What kind of shop would you like to work in? Why?",
+    "hint": "I'd like to ...; If I work there, I'll ...",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write an email to your friend about a Saturday job.",
+    "steps": [
+     "Describe where the job is.",
+     "Explain what you do.",
+     "Say what you will learn."
+    ],
+    "minWords": 25
+   },
+   "voice": "American English · female"
+  },
+  {
+   "topic": "Hobbies & leisure",
+   "genre": "Blog post",
+   "title": "My First Knitting Club",
+   "dek": "A small ball of wool becomes a new hobby.",
+   "sources": [],
+   "paras": [
+    "On Wednesday I went to the knitting club at our school. I had never tried knitting before. I was curious but a little worried about making mistakes. My friend Hana, who has a blue scarf, invited me. She said I could borrow some things for the first lesson.",
+    "The club meets in a quiet room near the art room. There is a big basket which holds balls of wool. Some are bright red and others are soft green. I chose a yellow ball. Our teacher, Mr Brown, gave me two wooden needles. He showed me how to hold them.",
+    "I thought the first line would be easy. But my wool kept getting caught between the needles. I made a knot that I could not open. A student who sat beside me helped me take it apart. Then she showed me how to move the wool. I tried again and made five stitches.",
+    "During the next ten minutes I got a little faster. It was fun to see a short line of yellow wool grow. Hana was making a hat which she planned to give to her brother. I wanted to make a big scarf, but Mr Brown suggested a smaller project.",
+    "At the end of the club, I had a tiny square. One side was longer than the other. It didn't look perfect, but I felt proud. I decided to use it as a place for my cup. I took a photo of my little square before putting it in my bag.",
+    "Next Wednesday I'm going back. This time I want to make a square with two colours. The club is a place where I can learn from other people. I enjoy the quiet time too. When I start again, I will remember not to worry about making mistakes."
+   ],
+   "id": "k20270102-3",
+   "words": [
+    {
+     "w": "knitting",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈnɪt.ɪŋ/",
+     "syl": [
+      "knit",
+      "ting"
+     ],
+     "def": "making clothes with wool and needles",
+     "ex": "Knitting is a hobby I enjoy."
+    },
+    {
+     "w": "scarf",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/skɑːrf/",
+     "syl": [
+      "scarf"
+     ],
+     "def": "cloth worn around your neck",
+     "ex": "Wear a scarf in winter."
+    },
+    {
+     "w": "borrow",
+     "level": "A2 word",
+     "pos": "verb",
+     "ipa": "/ˈbɑːr.oʊ/",
+     "syl": [
+      "bor",
+      "row"
+     ],
+     "def": "use something and give it back later",
+     "ex": "Can I borrow your pen?"
+    },
+    {
+     "w": "wool",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/wʊl/",
+     "syl": [
+      "wool"
+     ],
+     "def": "soft thread from sheep used for clothes",
+     "ex": "The hat is made of wool."
+    },
+    {
+     "w": "needle",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/ˈniː.dəl/",
+     "syl": [
+      "nee",
+      "dle"
+     ],
+     "def": "a long thin tool for sewing or knitting",
+     "ex": "I lost my knitting needle."
+    },
+    {
+     "w": "knot",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/nɑːt/",
+     "syl": [
+      "knot"
+     ],
+     "def": "a place where string is tied together",
+     "ex": "There is a knot in the rope."
+    },
+    {
+     "w": "stitch",
+     "level": "Topic word",
+     "pos": "noun",
+     "ipa": "/stɪtʃ/",
+     "syl": [
+      "stitch"
+     ],
+     "def": "one loop of thread in sewing or knitting",
+     "ex": "I made a stitch with blue thread."
+    },
+    {
+     "w": "project",
+     "level": "A2 word",
+     "pos": "noun",
+     "ipa": "/ˈprɑː.dʒekt/",
+     "syl": [
+      "proj",
+      "ect"
+     ],
+     "def": "a piece of work you plan to finish",
+     "ex": "Our art project is nearly done."
+    },
+    {
+     "w": "proud",
+     "level": "A2 word",
+     "pos": "adj",
+     "ipa": "/praʊd/",
+     "syl": [
+      "proud"
+     ],
+     "def": "happy about something you have done",
+     "ex": "I was proud of my picture."
+    }
+   ],
+   "keySentences": [
+    {
+     "para": 1,
+     "text": "My friend Hana, who has a blue scarf, invited me.",
+     "kind": "Grammar to notice",
+     "note": "Who adds information about Hana."
+    },
+    {
+     "para": 2,
+     "text": "There is a big basket which holds balls of wool.",
+     "kind": "Grammar to notice",
+     "note": "Which describes the basket."
+    },
+    {
+     "para": 3,
+     "text": "A student who sat beside me helped me take it apart.",
+     "kind": "Key details",
+     "note": "Another student helps solve the problem."
+    },
+    {
+     "para": 4,
+     "text": "Hana was making a hat which she planned to give to her brother.",
+     "kind": "Grammar to notice",
+     "note": "Which tells us more about the hat."
+    },
+    {
+     "para": 5,
+     "text": "It didn't look perfect, but I felt proud.",
+     "kind": "Feelings",
+     "note": "The writer is happy despite a mistake."
+    }
+   ],
+   "questions": [
+    {
+     "type": "Main idea",
+     "para": 0,
+     "q": "What is the blog mainly about?",
+     "opts": [
+      "A perfect scarf the writer made.",
+      "A trip to buy new clothes.",
+      "The writer's first experience of a knitting club."
+     ],
+     "a": 2,
+     "evidence": "",
+     "why": "从第一次进俱乐部到学习做小方块，是初次编织经历。",
+     "optWhy": [
+      "原文没完成围巾。",
+      "没有购物旅行。",
+      "正确。原文 I had never tried knitting before，讲第一次编织体验。"
+     ],
+     "traps": [
+      "与原文相反",
+      "无中生有",
+      null
+     ],
+     "steps": [
+      {
+       "h": "看开头",
+       "t": "I had never tried knitting before。"
+      },
+      {
+       "h": "看结尾",
+       "t": "Next Wednesday I'm going back。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 2,
+     "q": "What colour of wool did the writer choose?",
+     "opts": [
+      "Yellow.",
+      "Red.",
+      "Green."
+     ],
+     "a": 0,
+     "evidence": "I chose a yellow ball.",
+     "why": "原文 chose a yellow ball = 选择黄色毛线。",
+     "optWhy": [
+      "正确。原文 a yellow ball = Yellow.",
+      "Red 是篮子里有的颜色，但没有选择红色。",
+      "Green 是篮子里有的颜色，但没有选择绿色。"
+     ],
+     "traps": [
+      null,
+      "细节偷换",
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 chose。"
+      },
+      {
+       "h": "核对",
+       "t": "chose 后是 yellow，不是其它颜色。"
+      }
+     ]
+    },
+    {
+     "type": "Word in context",
+     "para": 3,
+     "q": "What does a 'knot' mean here?",
+     "opts": [
+      "A new kind of needle.",
+      "A place where wool is tied up.",
+      "A type of hat."
+     ],
+     "a": 1,
+     "evidence": "I made a knot that I could not open.",
+     "why": "打不开并要拆掉，说明毛线打了结。",
+     "optWhy": [
+      "针是用来编织的工具，不是打不开的东西。",
+      "正确。原文 could not open 和 take it apart 表明毛线打结。",
+      "帽子在第4段，不是打结的毛线。"
+     ],
+     "traps": [
+      "望文生义",
+      null,
+      "望文生义"
+     ],
+     "steps": [
+      {
+       "h": "看上下文",
+       "t": "wool kept getting caught。"
+      },
+      {
+       "h": "找动作",
+       "t": "could not open，后来 take it apart。"
+      }
+     ]
+    },
+    {
+     "type": "Who / what does it mean?",
+     "para": 3,
+     "q": "What does 'it' in 'helped me take it apart' refer to?",
+     "opts": [
+      "The basket.",
+      "The yellow scarf.",
+      "The knot."
+     ],
+     "a": 2,
+     "evidence": "A student who sat beside me helped me take it apart.",
+     "why": "往前一句是 I made a knot，因此 it 指结。",
+     "optWhy": [
+      "basket 在第2段。",
+      "没有编织完成黄色围巾。",
+      "正确。原文 I made a knot ... 后的 it 指 knot。"
+     ],
+     "traps": [
+      "指代错误",
+      "指代错误",
+      null
+     ],
+     "steps": [
+      {
+       "h": "往前找",
+       "t": "I made a knot that I could not open。"
+      },
+      {
+       "h": "验证",
+       "t": "take the knot apart 合乎语境。"
+      }
+     ]
+    },
+    {
+     "type": "Right / Wrong / Doesn't say",
+     "para": 5,
+     "q": "The writer was proud of the first small square.",
+     "opts": [
+      "Right",
+      "Wrong",
+      "Doesn't say"
+     ],
+     "a": 0,
+     "evidence": "It didn't look perfect, but I felt proud.",
+     "why": "原文 felt proud 与题干完全对应。",
+     "optWhy": [
+      "正确。原文 I felt proud = was proud.",
+      "原文明确说 proud，不是相反。",
+      "明确有情感描述，不是未提及。"
+     ],
+     "traps": [
+      null,
+      "与原文相反",
+      "混淆 Wrong / Doesn't say"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找小方块做成后的感受。"
+      },
+      {
+       "h": "比较",
+       "t": "felt proud = was proud。"
+      }
+     ]
+    },
+    {
+     "type": "Detail",
+     "para": 6,
+     "q": "What does the writer want to try next time?",
+     "opts": [
+      "Making a hat for Hana.",
+      "Making a square with two colours.",
+      "Buying a blue scarf."
+     ],
+     "a": 1,
+     "evidence": "This time I want to make a square with two colours.",
+     "why": "原文 a square with two colours 是下次目标。",
+     "optWhy": [
+      "Hana 的帽子是给弟弟的。",
+      "正确。原文 make a square with two colours = 同义选项。",
+      "蓝围巾属于 Hana，不是下次计划。"
+     ],
+     "traps": [
+      "细节偷换",
+      null,
+      "细节偷换"
+     ],
+     "steps": [
+      {
+       "h": "定位",
+       "t": "找 Next Wednesday。"
+      },
+      {
+       "h": "核对",
+       "t": "want to 后面是新目标。"
+      }
+     ]
+    }
+   ],
+   "grammar": {
+    "point": "Relative clauses: who, which, that",
+    "rule": "Use who or that to describe people. Use which or that to describe things. A relative clause gives more information about the noun before it.",
+    "examples": [
+     {
+      "para": 1,
+      "text": "My friend Hana, who has a blue scarf, invited me.",
+      "mark": "who has a blue scarf"
+     },
+     {
+      "para": 2,
+      "text": "There is a big basket which holds balls of wool.",
+      "mark": "which holds balls of wool"
+     },
+     {
+      "para": 3,
+      "text": "I made a knot that I could not open.",
+      "mark": "that I could not open"
+     },
+     {
+      "para": 3,
+      "text": "A student who sat beside me helped me take it apart.",
+      "mark": "who sat beside me"
+     }
+    ],
+    "items": [
+     {
+      "type": "mc",
+      "q": "The girl ___ sits near me likes knitting.",
+      "opts": [
+       "which",
+       "who",
+       "where"
+      ],
+      "a": 1,
+      "why": "Who describes a person."
+     },
+     {
+      "type": "mc",
+      "q": "I found a book ___ has pictures of flowers.",
+      "opts": [
+       "who",
+       "where",
+       "which"
+      ],
+      "a": 2,
+      "why": "Which describes a thing."
+     },
+     {
+      "type": "mc",
+      "q": "This is a scarf ___ my aunt made.",
+      "opts": [
+       "that",
+       "who",
+       "when"
+      ],
+      "a": 0,
+      "why": "That describes the scarf."
+     },
+     {
+      "type": "fill",
+      "q": "A person ___ helps others is kind.",
+      "hint": "(who / which)",
+      "a": "who",
+      "why": "Who describes a person."
+     },
+     {
+      "type": "fill",
+      "q": "The bag ___ holds my books is red.",
+      "hint": "(which / who)",
+      "a": "which",
+      "why": "Which describes a thing."
+     },
+     {
+      "type": "fill",
+      "q": "I have a friend ___ enjoys making hats.",
+      "hint": "(who or that)",
+      "a": "who / that",
+      "why": "Who and that both describe people here."
+     }
+    ]
+   },
+   "kps": [
+    {
+     "id": "k20270102-3-k1",
+     "tag": "Invitation",
+     "fact": "Hana invited the writer to the club.",
+     "q": "Who invited the writer?",
+     "opts": [
+      "Hana",
+      "Leo",
+      "Mr Brown's brother"
+     ],
+     "a": 0
+    },
+    {
+     "id": "k20270102-3-k2",
+     "tag": "Materials",
+     "fact": "The writer chose yellow wool.",
+     "q": "What colour was the wool?",
+     "opts": [
+      "Blue",
+      "Yellow",
+      "Green"
+     ],
+     "a": 1
+    },
+    {
+     "id": "k20270102-3-k3",
+     "tag": "Help",
+     "fact": "Another student helped untie a knot.",
+     "q": "Who helped with the knot?",
+     "opts": [
+      "A shop customer",
+      "The writer's aunt",
+      "A nearby student"
+     ],
+     "a": 2
+    },
+    {
+     "id": "k20270102-3-k4",
+     "tag": "Result",
+     "fact": "The writer made a small square and felt proud.",
+     "q": "What did the writer make?",
+     "opts": [
+      "A square",
+      "A scarf",
+      "A whole hat"
+     ],
+     "a": 0
+    }
+   ],
+   "mindmap": {
+    "center": "Knitting club",
+    "question": "What happens at the club?",
+    "branches": [
+     {
+      "title": "First visit",
+      "paras": "1",
+      "blanks": [
+       "Hana invited me"
+      ],
+      "kps": [
+       "k20270102-3-k1"
+      ]
+     },
+     {
+      "title": "Materials",
+      "paras": "2",
+      "blanks": [
+       "yellow wool"
+      ],
+      "kps": [
+       "k20270102-3-k2"
+      ]
+     },
+     {
+      "title": "Problem",
+      "paras": "3–4",
+      "blanks": [
+       "a difficult knot"
+      ],
+      "kps": [
+       "k20270102-3-k3"
+      ]
+     },
+     {
+      "title": "Result",
+      "paras": "5–6",
+      "blanks": [
+       "a little square"
+      ],
+      "kps": [
+       "k20270102-3-k4"
+      ]
+     }
+    ],
+    "distractors": [
+     "bought a car",
+     "finished a scarf"
+    ]
+   },
+   "summary": {
+    "intro": "Choose the THREE main ideas.",
+    "model": "The writer tries knitting and gets help with a knot. The first square is not perfect, but the writer feels proud and wants to return.",
+    "options": [
+     {
+      "t": "The writer joins a knitting club for the first time.",
+      "type": "main",
+      "para": 1,
+      "evidence": "I had never tried knitting before.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "Hana's hat is for her brother.",
+      "type": "detail",
+      "para": 4,
+      "evidence": "Hana was making a hat which she planned to give to her brother.",
+      "ok": false,
+      "why": "This is a small detail."
+     },
+     {
+      "t": "Another student helps when the wool gets caught.",
+      "type": "main",
+      "para": 3,
+      "evidence": "A student who sat beside me helped me take it apart.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "The teacher gives everyone a new bag.",
+      "type": "not",
+      "para": 0,
+      "evidence": "",
+      "ok": false,
+      "why": "The text does not say this."
+     },
+     {
+      "t": "The writer enjoys the result and plans to return.",
+      "type": "main",
+      "para": 6,
+      "evidence": "Next Wednesday I'm going back.",
+      "ok": true,
+      "why": "This is a main point."
+     },
+     {
+      "t": "The first square looks perfect.",
+      "type": "contra",
+      "para": 5,
+      "evidence": "It didn't look perfect, but I felt proud.",
+      "ok": false,
+      "why": "The text says the opposite."
+     }
+    ]
+   },
+   "speak": {
+    "p": "Which hobby would you like to learn with a friend?",
+    "hint": "I'd like to learn ...; a friend who ...",
+    "sec": 40
+   },
+   "write": {
+    "p": "Write a short blog post about trying a new hobby.",
+    "steps": [
+     "Say where you tried it.",
+     "Describe a problem or surprise.",
+     "Explain how you felt."
+    ],
+    "minWords": 35
+   },
+   "voice": "American English · male"
+  }
+ ],
+ "audio": {
+  "Do you enjoy reading a book or playing a game on a screen? Your eyes are busy while you do these things. But they also need to stay wet and clean. Your body does a little job many times a minute to help them. It closes and opens your eyes very quickly. We call this movement a blink.": "audio/2027-01-02/a1-p1.mp3",
+  "To understand a blink, think about a window. It is easier to see through a clean window than a dirty one. Your eyes have a thin layer of liquid on their surface. The liquid comes from tears. When you blink, your eyelids spread it across the front of each eye.": "audio/2027-01-02/a1-p2.mp3",
+  "Tears are not just something you make when you cry. They help keep the surface of your eyes smooth. They also help protect your eyes from dust and dirt. Each time you blink, you make a new, even layer. This helps light enter your eyes clearly.": "audio/2027-01-02/a1-p3.mp3",
+  "Most of the time, blinking happens without a plan. You do not need to remember to blink every few seconds. Your body often does it for you. This is an automatic action. However, you can choose to blink when you want to. Try closing and opening your eyes slowly once.": "audio/2027-01-02/a1-p4.mp3",
+  "People often blink less when they look at a screen. They may forget to look away because a game or video is interesting. Your eyes may feel dry or tired after a long time. Remember to take a short break from the screen sometimes. You can enjoy playing again after your eyes have rested.": "audio/2027-01-02/a1-p5.mp3",
+  "Next time you watch someone blink, think about those tiny movements. They are not just quick movements of the eyelids. They help spread tears and protect your eyes. A small action can do a very important job.": "audio/2027-01-02/a1-p6.mp3",
+  "blink": "audio/2027-01-02/a1-w-blink.mp3",
+  "I blink when the light is bright.": "audio/2027-01-02/a1-ex-blink.mp3",
+  "movement": "audio/2027-01-02/a1-w-movement.mp3",
+  "I saw a movement in the tree.": "audio/2027-01-02/a1-ex-movement.mp3",
+  "layer": "audio/2027-01-02/a1-w-layer.mp3",
+  "Put a layer of cream on the cake.": "audio/2027-01-02/a1-ex-layer.mp3",
+  "liquid": "audio/2027-01-02/a1-w-liquid.mp3",
+  "Pour the liquid into a cup.": "audio/2027-01-02/a1-ex-liquid.mp3",
+  "surface": "audio/2027-01-02/a1-w-surface.mp3",
+  "The table has a smooth surface.": "audio/2027-01-02/a1-ex-surface.mp3",
+  "eyelid": "audio/2027-01-02/a1-w-eyelid.mp3",
+  "My eyelid moves when I wink.": "audio/2027-01-02/a1-ex-eyelid.mp3",
+  "tear": "audio/2027-01-02/a1-w-tear.mp3",
+  "A tear ran down her cheek.": "audio/2027-01-02/a1-ex-tear.mp3",
+  "automatic": "audio/2027-01-02/a1-w-automatic.mp3",
+  "The door has an automatic lock.": "audio/2027-01-02/a1-ex-automatic.mp3",
+  "protect": "audio/2027-01-02/a1-w-protect.mp3",
+  "A hat can protect your head.": "audio/2027-01-02/a1-ex-protect.mp3",
+  "We call this movement a blink.": "audio/2027-01-02/a1-ks1.mp3",
+  "When you blink, your eyelids spread it across the front of each eye.": "audio/2027-01-02/a1-ks2.mp3",
+  "They also help protect your eyes from dust and dirt.": "audio/2027-01-02/a1-ks3.mp3",
+  "This is an automatic action.": "audio/2027-01-02/a1-ks4.mp3",
+  "People often blink less when they look at a screen.": "audio/2027-01-02/a1-ks5.mp3",
+  "Do you enjoy reading a book or playing a game on a screen?": "audio/2027-01-02/a1-g1.mp3",
+  "You do not need to remember to blink every few seconds.": "audio/2027-01-02/a1-g2.mp3",
+  "However, you can choose to blink when you want to.": "audio/2027-01-02/a1-g3.mp3",
+  "Remember to take a short break from the screen sometimes.": "audio/2027-01-02/a1-g4.mp3",
+  "What made you want to work here? I'm Leo, and my aunt owns a small flower shop. On Saturday mornings, I help her for two hours. I always liked the smell of fresh flowers. I also wanted to learn how a shop works. My aunt teaches me a different job each week.": "audio/2027-01-02/a2-p1.mp3",
+  "What is your first job in the morning? I check the buckets and fill them with fresh water. If a flower looks old, I'll show it to my aunt. She knows which flowers we can still sell. Then I put the price cards in front of the right buckets. This helps customers find things.": "audio/2027-01-02/a2-p2.mp3",
+  "Do you talk to people who come into the shop? Yes, but I was rather shy at first. Now I start by asking what the flowers are for. If a customer wants a gift, I'll ask how much they want to spend. Some people need help choosing colours.": "audio/2027-01-02/a2-p3.mp3",
+  "What is the hardest part of your job? Sometimes three or four people arrive together. I have to stay calm and listen to everyone. If I need help, I'll call my aunt. Last Saturday I gave a customer the wrong bag. She smiled and waited while I changed it.": "audio/2027-01-02/a2-p4.mp3",
+  "How do you get better at the job? I write down one thing I learned each week. My aunt showed me how to wrap flowers with paper and a ribbon. At home I practised with old paper. Now my flowers look much neater than before.": "audio/2027-01-02/a2-p5.mp3",
+  "Do you want to own a flower shop one day? I'm not sure yet. I might want a very different job when I leave school. But I like helping people find a good gift. If I work in another shop in the future, I'll use the things I'm learning now.": "audio/2027-01-02/a2-p6.mp3",
+  "bucket": "audio/2027-01-02/a2-w-bucket.mp3",
+  "Fill the bucket with water.": "audio/2027-01-02/a2-ex-bucket.mp3",
+  "customer": "audio/2027-01-02/a2-w-customer.mp3",
+  "A customer asked for a ticket.": "audio/2027-01-02/a2-ex-customer.mp3",
+  "price": "audio/2027-01-02/a2-w-price.mp3",
+  "The price is five dollars.": "audio/2027-01-02/a2-ex-price.mp3",
+  "fresh": "audio/2027-01-02/a2-w-fresh.mp3",
+  "We bought fresh fruit.": "audio/2027-01-02/a2-ex-fresh.mp3",
+  "gift": "audio/2027-01-02/a2-w-gift.mp3",
+  "Her gift was a book.": "audio/2027-01-02/a2-ex-gift.mp3",
+  "shy": "audio/2027-01-02/a2-w-shy.mp3",
+  "The shy boy smiled.": "audio/2027-01-02/a2-ex-shy.mp3",
+  "calm": "audio/2027-01-02/a2-w-calm.mp3",
+  "Please stay calm.": "audio/2027-01-02/a2-ex-calm.mp3",
+  "wrap": "audio/2027-01-02/a2-w-wrap.mp3",
+  "Can you wrap this present?": "audio/2027-01-02/a2-ex-wrap.mp3",
+  "ribbon": "audio/2027-01-02/a2-w-ribbon.mp3",
+  "Tie a ribbon around the box.": "audio/2027-01-02/a2-ex-ribbon.mp3",
+  "On Saturday mornings, I help her for two hours.": "audio/2027-01-02/a2-ks1.mp3",
+  "If a flower looks old, I'll show it to my aunt.": "audio/2027-01-02/a2-ks2.mp3",
+  "If a customer wants a gift, I'll ask how much they want to spend.": "audio/2027-01-02/a2-ks3.mp3",
+  "I have to stay calm and listen to everyone.": "audio/2027-01-02/a2-ks4.mp3",
+  "If I work in another shop in the future, I'll use the things I'm learning now.": "audio/2027-01-02/a2-ks5.mp3",
+  "If I need help, I'll call my aunt.": "audio/2027-01-02/a2-g3.mp3",
+  "On Wednesday I went to the knitting club at our school. I had never tried knitting before. I was curious but a little worried about making mistakes. My friend Hana, who has a blue scarf, invited me. She said I could borrow some things for the first lesson.": "audio/2027-01-02/a3-p1.mp3",
+  "The club meets in a quiet room near the art room. There is a big basket which holds balls of wool. Some are bright red and others are soft green. I chose a yellow ball. Our teacher, Mr Brown, gave me two wooden needles. He showed me how to hold them.": "audio/2027-01-02/a3-p2.mp3",
+  "I thought the first line would be easy. But my wool kept getting caught between the needles. I made a knot that I could not open. A student who sat beside me helped me take it apart. Then she showed me how to move the wool. I tried again and made five stitches.": "audio/2027-01-02/a3-p3.mp3",
+  "During the next ten minutes I got a little faster. It was fun to see a short line of yellow wool grow. Hana was making a hat which she planned to give to her brother. I wanted to make a big scarf, but Mr Brown suggested a smaller project.": "audio/2027-01-02/a3-p4.mp3",
+  "At the end of the club, I had a tiny square. One side was longer than the other. It didn't look perfect, but I felt proud. I decided to use it as a place for my cup. I took a photo of my little square before putting it in my bag.": "audio/2027-01-02/a3-p5.mp3",
+  "Next Wednesday I'm going back. This time I want to make a square with two colours. The club is a place where I can learn from other people. I enjoy the quiet time too. When I start again, I will remember not to worry about making mistakes.": "audio/2027-01-02/a3-p6.mp3",
+  "knitting": "audio/2027-01-02/a3-w-knitting.mp3",
+  "Knitting is a hobby I enjoy.": "audio/2027-01-02/a3-ex-knitting.mp3",
+  "scarf": "audio/2027-01-02/a3-w-scarf.mp3",
+  "Wear a scarf in winter.": "audio/2027-01-02/a3-ex-scarf.mp3",
+  "borrow": "audio/2027-01-02/a3-w-borrow.mp3",
+  "Can I borrow your pen?": "audio/2027-01-02/a3-ex-borrow.mp3",
+  "wool": "audio/2027-01-02/a3-w-wool.mp3",
+  "The hat is made of wool.": "audio/2027-01-02/a3-ex-wool.mp3",
+  "needle": "audio/2027-01-02/a3-w-needle.mp3",
+  "I lost my knitting needle.": "audio/2027-01-02/a3-ex-needle.mp3",
+  "knot": "audio/2027-01-02/a3-w-knot.mp3",
+  "There is a knot in the rope.": "audio/2027-01-02/a3-ex-knot.mp3",
+  "stitch": "audio/2027-01-02/a3-w-stitch.mp3",
+  "I made a stitch with blue thread.": "audio/2027-01-02/a3-ex-stitch.mp3",
+  "project": "audio/2027-01-02/a3-w-project.mp3",
+  "Our art project is nearly done.": "audio/2027-01-02/a3-ex-project.mp3",
+  "proud": "audio/2027-01-02/a3-w-proud.mp3",
+  "I was proud of my picture.": "audio/2027-01-02/a3-ex-proud.mp3",
+  "My friend Hana, who has a blue scarf, invited me.": "audio/2027-01-02/a3-ks1.mp3",
+  "There is a big basket which holds balls of wool.": "audio/2027-01-02/a3-ks2.mp3",
+  "A student who sat beside me helped me take it apart.": "audio/2027-01-02/a3-ks3.mp3",
+  "Hana was making a hat which she planned to give to her brother.": "audio/2027-01-02/a3-ks4.mp3",
+  "It didn't look perfect, but I felt proud.": "audio/2027-01-02/a3-ks5.mp3",
+  "I made a knot that I could not open.": "audio/2027-01-02/a3-g3.mp3"
+ }
+}
