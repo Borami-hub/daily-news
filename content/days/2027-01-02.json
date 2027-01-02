@@ -1,0 +1,2405 @@
+{
+  "date": "2027-01-02",
+  "headline": "Tsunami risk, quantum fields and social media age limits",
+  "teaser": "Why do some earthquakes cause tsunamis, what can particle collisions reveal, and how should societies protect young users online?",
+  "articles": [
+    {
+      "id": "n20270102-1",
+      "topic": "Geography",
+      "title": "When the Seafloor Shakes: Why Not Every Earthquake Creates a Tsunami",
+      "dek": "How physical mechanisms and revised evidence shape tsunami risk assessments.",
+      "sources": [
+        {
+          "name": "BMKG, December 31, 2026",
+          "url": "https://www.bmkg.go.id/siaran-pers/english-gempa-bumi-tektonik-m68-di-selatan-jawa-trenggalek-jawa-timur-tidak-berpotensi-tsunami"
+        },
+        {
+          "name": "Initial regional bulletin, December 31, 2026",
+          "url": "https://rtsp.bmkg.go.id/publicdetail.php?eventid=20261231022200"
+        }
+      ],
+      "paras": [
+        "On December 31, 2026, an earthquake struck beneath the Indian Ocean south of Java, Indonesia. The country's meteorological and geophysical agency, BMKG, initially reported a magnitude of 6.8 and a depth of 10 kilometres. A subsequent analysis revised these estimates to magnitude 6.4 and a depth of 71 kilometres. Although the event occurred offshore, the agency's updated tsunami modelling indicated no tsunami threat. The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.",
+        "Java lies near a convergent plate boundary, where the oceanic plate descends beneath another tectonic plate. This process, known as subduction, generates enormous stresses. Earthquakes can occur along the interface between plates or within the descending plate itself. BMKG classified the December event as an intraslab earthquake, meaning that deformation occurred inside the descending plate rather than necessarily along its boundary.",
+        "A tsunami requires the displacement of a substantial volume of water. When a shallow earthquake abruptly raises or lowers a large area of seabed, the overlying water is disturbed. Gravity then drives waves away from the source. In deep water, these waves can travel rapidly while remaining relatively low; as they approach shallower coastal waters, their speed decreases and their height may increase. However, seismic shaking alone does not establish that such displacement has occurred.",
+        "Depth is therefore relevant, but it is not an absolute predictor. A deeper earthquake generally has less direct influence on the seabed than a comparable shallow rupture. The geometry of the fault, the extent of rupture and the direction of movement also matter. Even a relatively modest earthquake can sometimes trigger a submarine landslide that displaces water. Conversely, a powerful earthquake dominated by horizontal movement may produce comparatively little vertical displacement.",
+        "Monitoring agencies must balance speed against precision. Seismic instruments record waves from which analysts infer the location, depth and magnitude of an earthquake. As more observations become available, estimates can be refined. Tsunami models incorporate information about the source and ocean depth, while sea-level instruments can help determine whether a wave has actually formed. The initial regional bulletin treated the event as potentially capable of generating a tsunami; the updated national assessment indicated no threat.",
+        "The Java event demonstrates why responsible hazard communication should distinguish a preliminary alert from a revised assessment. Scientific uncertainty does not mean that monitoring is ineffective. Rather, updating a conclusion when better evidence arrives is a fundamental part of reliable public safety decisions."
+      ],
+      "words": [
+        {
+          "w": "provisional",
+          "level": "Academic",
+          "pos": "adj",
+          "ipa": "/prəˈvɪʒənəl/",
+          "syl": [
+            "pro",
+            "vi",
+            "sion",
+            "al"
+          ],
+          "def": "temporary and subject to revision",
+          "ex": "The council issued a provisional timetable.",
+          "forms": [
+            {
+              "w": "provisionally",
+              "pos": "adv",
+              "ex": "The date was provisionally agreed."
+            }
+          ]
+        },
+        {
+          "w": "subduction",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/səbˈdʌkʃən/",
+          "syl": [
+            "sub",
+            "duc",
+            "tion"
+          ],
+          "def": "movement of one tectonic plate beneath another",
+          "ex": "Subduction can generate volcanic activity.",
+          "forms": []
+        },
+        {
+          "w": "displacement",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/dɪsˈpleɪsmənt/",
+          "syl": [
+            "dis",
+            "place",
+            "ment"
+          ],
+          "def": "movement away from an original position",
+          "ex": "The displacement of water made the buoy rise.",
+          "forms": [
+            {
+              "w": "displace",
+              "pos": "verb",
+              "ex": "A large rock can displace water."
+            }
+          ]
+        },
+        {
+          "w": "rupture",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/ˈrʌptʃər/",
+          "syl": [
+            "rup",
+            "ture"
+          ],
+          "def": "a sudden break or geological fault movement",
+          "ex": "The rupture occurred deep underground.",
+          "forms": [
+            {
+              "w": "ruptured",
+              "pos": "adj",
+              "ex": "The ruptured pipe flooded the room."
+            }
+          ]
+        },
+        {
+          "w": "infer",
+          "level": "Academic",
+          "pos": "verb",
+          "ipa": "/ɪnˈfɜːr/",
+          "syl": [
+            "in",
+            "fer"
+          ],
+          "def": "reach a conclusion from evidence",
+          "ex": "We can infer the season from the photograph.",
+          "forms": [
+            {
+              "w": "inference",
+              "pos": "noun",
+              "ex": "The inference was supported by several observations."
+            }
+          ]
+        },
+        {
+          "w": "definitive",
+          "level": "Academic",
+          "pos": "adj",
+          "ipa": "/dɪˈfɪnətɪv/",
+          "syl": [
+            "de",
+            "fin",
+            "i",
+            "tive"
+          ],
+          "def": "final and authoritative",
+          "ex": "The test did not provide a definitive answer.",
+          "forms": [
+            {
+              "w": "definitively",
+              "pos": "adv",
+              "ex": "The cause has not been definitively identified."
+            }
+          ]
+        },
+        {
+          "w": "convergent",
+          "level": "Topic term",
+          "pos": "adj",
+          "ipa": "/kənˈvɜːrdʒənt/",
+          "syl": [
+            "con",
+            "ver",
+            "gent"
+          ],
+          "def": "moving towards a common point",
+          "ex": "A convergent boundary may form mountains.",
+          "forms": [
+            {
+              "w": "convergence",
+              "pos": "noun",
+              "ex": "The convergence of the plates creates pressure."
+            }
+          ]
+        },
+        {
+          "w": "precision",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/prɪˈsɪʒən/",
+          "syl": [
+            "pre",
+            "ci",
+            "sion"
+          ],
+          "def": "exactness in measurement or expression",
+          "ex": "The instrument measures distance with precision.",
+          "forms": [
+            {
+              "w": "precise",
+              "pos": "adj",
+              "ex": "The precise location was unclear."
+            },
+            {
+              "w": "precisely",
+              "pos": "adv",
+              "ex": "The clock was precisely adjusted."
+            }
+          ]
+        },
+        {
+          "w": "seismic",
+          "level": "Topic term",
+          "pos": "adj",
+          "ipa": "/ˈsaɪzmɪk/",
+          "syl": [
+            "seis",
+            "mic"
+          ],
+          "def": "relating to earthquakes or vibrations of the Earth",
+          "ex": "Seismic sensors detected the vibration.",
+          "forms": []
+        }
+      ],
+      "keySentences": [
+        {
+          "para": 1,
+          "text": "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.",
+          "kind": "Main idea",
+          "note": "Shows why an early estimate can change."
+        },
+        {
+          "para": 2,
+          "text": "BMKG classified the December event as an intraslab earthquake, meaning that deformation occurred inside the descending plate rather than necessarily along its boundary.",
+          "kind": "Key details",
+          "note": "Defines the earthquake's mechanism."
+        },
+        {
+          "para": 3,
+          "text": "However, seismic shaking alone does not establish that such displacement has occurred.",
+          "kind": "Critical thinking",
+          "note": "Separates shaking from water displacement."
+        },
+        {
+          "para": 4,
+          "text": "The geometry of the fault, the extent of rupture and the direction of movement also matter.",
+          "kind": "Cause → effect",
+          "note": "Identifies additional determinants of risk."
+        },
+        {
+          "para": 5,
+          "text": "Monitoring agencies must balance speed against precision.",
+          "kind": "Topic sentence",
+          "note": "Introduces the speed-precision trade-off."
+        },
+        {
+          "para": 6,
+          "text": "Rather, updating a conclusion when better evidence arrives is a fundamental part of reliable public safety decisions.",
+          "kind": "Author's view",
+          "note": "Explains why revision is responsible science."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Rhetorical purpose",
+          "para": 1,
+          "q": "Why does the author contrast the initial and revised estimates?",
+          "opts": [
+            "To illustrate how hazard assessments evolve",
+            "To suggest earthquakes cannot be measured",
+            "To prove the first bulletin was deliberately false",
+            "To argue magnitude never matters"
+          ],
+          "a": 0,
+          "why": "The contrast demonstrates that assessments are updated when evidence improves.",
+          "evidence": "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.",
+          "optWhy": [
+            "Correct. Provisional rather than definitive means assessments can evolve.",
+            "Too extreme: estimates are refined, not impossible to measure.",
+            "Unsupported intent: the text describes revision, not deception.",
+            "Too extreme: magnitude is one of the measured variables."
+          ],
+          "ctx": [
+            {
+              "para": 1,
+              "text": "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.",
+              "hl": "provisional rather than definitive"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 1, especially \"provisional rather than definitive\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The contrast demonstrates that assessments are updated when evidence improves."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Provisional rather than definitive means assessments can evolve."
+            }
+          ]
+        },
+        {
+          "type": "Detail",
+          "para": 3,
+          "q": "Which condition most directly generates a tectonic tsunami?",
+          "opts": [
+            "Rapid horizontal wind",
+            "High atmospheric pressure",
+            "Abrupt displacement of a large volume of water",
+            "A long period of rainfall"
+          ],
+          "a": 2,
+          "why": "Tsunami formation requires substantial water displacement.",
+          "evidence": "A tsunami requires the displacement of a substantial volume of water.",
+          "optWhy": [
+            "Unrelated cause: the paragraph describes seabed movement, not wind.",
+            "Not mentioned: atmospheric pressure is not the stated tectonic trigger.",
+            "Correct. Substantial water displacement is the direct requirement.",
+            "Not mentioned: rainfall is not identified as the trigger."
+          ],
+          "ctx": [
+            {
+              "para": 3,
+              "text": "A tsunami requires the displacement of a substantial volume of water.",
+              "hl": "displacement of a substantial volume of water"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 3, especially \"displacement of a substantial volume of water\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Tsunami formation requires substantial water displacement."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Substantial water displacement is the direct requirement."
+            }
+          ]
+        },
+        {
+          "type": "Detail",
+          "para": 3,
+          "q": "What happens to tsunami waves as they enter shallow water?",
+          "opts": [
+            "They always disappear",
+            "They become seismic waves",
+            "They accelerate indefinitely",
+            "They may slow and grow taller"
+          ],
+          "a": 3,
+          "why": "Shallower water can slow waves and increase their height.",
+          "evidence": "In deep water, these waves can travel rapidly while remaining relatively low; as they approach shallower coastal waters, their speed decreases and their height may increase.",
+          "optWhy": [
+            "Too extreme: the passage says height may increase, not disappear.",
+            "Wrong wave type: these remain tsunami waves.",
+            "Contradicted: their speed decreases.",
+            "Correct. Slow and grow taller paraphrases decreases in speed and increases in height."
+          ],
+          "ctx": [
+            {
+              "para": 3,
+              "text": "In deep water, these waves can travel rapidly while remaining relatively low; as they approach shallower coastal waters, their speed decreases and their height may increase.",
+              "hl": "their speed decreases and their height may increase"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 3, especially \"their speed decreases and their height may increase\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Shallower water can slow waves and increase their height."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Slow and grow taller paraphrases decreases in speed and increases in height."
+            }
+          ]
+        },
+        {
+          "type": "Inference",
+          "para": 4,
+          "q": "Why is depth not an absolute predictor?",
+          "opts": [
+            "Fault geometry and other mechanisms also matter",
+            "All earthquakes have identical depths",
+            "Ocean depth is never measured",
+            "Deep earthquakes always generate landslides"
+          ],
+          "a": 0,
+          "why": "Other physical factors affect displacement, so depth alone is insufficient.",
+          "evidence": "The geometry of the fault, the extent of rupture and the direction of movement also matter.",
+          "optWhy": [
+            "Correct. Fault geometry, rupture extent and movement direction also matter.",
+            "Contradicted: paragraph 1 gives different depth estimates.",
+            "Contradicted: paragraph 5 says models incorporate ocean depth.",
+            "Too extreme: landslides are only a possible additional mechanism."
+          ],
+          "ctx": [
+            {
+              "para": 4,
+              "text": "The geometry of the fault, the extent of rupture and the direction of movement also matter.",
+              "hl": "geometry of the fault"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 4, especially \"geometry of the fault\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Other physical factors affect displacement, so depth alone is insufficient."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Fault geometry, rupture extent and movement direction also matter."
+            }
+          ]
+        },
+        {
+          "type": "Vocabulary",
+          "para": 1,
+          "q": "The word provisional is closest in meaning to:",
+          "opts": [
+            "Permanent",
+            "Tentative",
+            "Invisible",
+            "Unrelated"
+          ],
+          "a": 1,
+          "why": "The contrast with definitive shows that provisional means tentative.",
+          "evidence": "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.",
+          "optWhy": [
+            "Opposite: definitive rather than provisional would mean final.",
+            "Correct. Tentative means open to revision.",
+            "Wrong dimension: visibility is not being discussed.",
+            "Wrong meaning: an estimate can be relevant while provisional."
+          ],
+          "ctx": [
+            {
+              "para": 1,
+              "text": "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.",
+              "hl": "provisional rather than definitive"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 1, especially \"provisional rather than definitive\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The contrast with definitive shows that provisional means tentative."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Tentative means open to revision."
+            }
+          ]
+        },
+        {
+          "type": "Detail",
+          "para": 5,
+          "q": "Why are sea-level instruments useful?",
+          "opts": [
+            "They prevent plate movement",
+            "They determine the age of rocks",
+            "They replace all seismic instruments",
+            "They can help verify whether waves formed"
+          ],
+          "a": 3,
+          "why": "Sea-level instruments can verify actual wave formation.",
+          "evidence": "Tsunami models incorporate information about the source and ocean depth, while sea-level instruments can help determine whether a wave has actually formed.",
+          "optWhy": [
+            "Unsupported: monitoring instruments do not stop tectonic movement.",
+            "Wrong purpose: the instruments measure sea level, not rock age.",
+            "Too extreme: the text also describes seismic instruments.",
+            "Correct. Determine whether a wave formed matches the verification function."
+          ],
+          "ctx": [
+            {
+              "para": 5,
+              "text": "Tsunami models incorporate information about the source and ocean depth, while sea-level instruments can help determine whether a wave has actually formed.",
+              "hl": "determine whether a wave has actually formed"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 5, especially \"determine whether a wave has actually formed\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Sea-level instruments can verify actual wave formation."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Determine whether a wave formed matches the verification function."
+            }
+          ]
+        }
+      ],
+      "kps": [
+        {
+          "id": "n20270102-1-k1",
+          "tag": "Revisions",
+          "fact": "BMKG updated the initial magnitude and depth estimates.",
+          "q": "What happened to the first estimates?",
+          "opts": [
+            "They were revised",
+            "They could never change"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-1-k2",
+          "tag": "Subduction",
+          "fact": "Intraslab earthquakes occur inside a descending plate.",
+          "q": "Where did the deformation occur?",
+          "opts": [
+            "In the descending plate",
+            "In the atmosphere"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-1-k3",
+          "tag": "Displacement",
+          "fact": "A tsunami requires substantial water displacement.",
+          "q": "What is essential?",
+          "opts": [
+            "Heavy rainfall",
+            "Water displacement"
+          ],
+          "a": 1
+        },
+        {
+          "id": "n20270102-1-k4",
+          "tag": "Risk factors",
+          "fact": "Depth, fault geometry and movement direction influence risk.",
+          "q": "Does depth alone predict risk?",
+          "opts": [
+            "Yes",
+            "No"
+          ],
+          "a": 1
+        },
+        {
+          "id": "n20270102-1-k5",
+          "tag": "Monitoring",
+          "fact": "Models and sea-level data help assess whether a tsunami has formed.",
+          "q": "What helps check wave formation?",
+          "opts": [
+            "Sea-level instruments",
+            "Rock colour"
+          ],
+          "a": 0
+        }
+      ],
+      "mindmap": {
+        "center": "Tsunami risk",
+        "question": "Why did the offshore quake not necessarily create a tsunami?",
+        "branches": [
+          {
+            "title": "Early estimates",
+            "paras": "1",
+            "blanks": [
+              "revised assessment"
+            ],
+            "kps": [
+              "n20270102-1-k1"
+            ]
+          },
+          {
+            "title": "Plate mechanism",
+            "paras": "2",
+            "blanks": [
+              "intraslab deformation"
+            ],
+            "kps": [
+              "n20270102-1-k2"
+            ]
+          },
+          {
+            "title": "Physical conditions",
+            "paras": "3–4",
+            "blanks": [
+              "water displacement",
+              "fault geometry"
+            ],
+            "kps": [
+              "n20270102-1-k3",
+              "n20270102-1-k4"
+            ]
+          },
+          {
+            "title": "Hazard decisions",
+            "paras": "5–6",
+            "blanks": [
+              "monitoring evidence"
+            ],
+            "kps": [
+              "n20270102-1-k5"
+            ]
+          }
+        ],
+        "distractors": [
+          "atmospheric tides",
+          "every offshore quake creates a tsunami"
+        ]
+      },
+      "summary": {
+        "intro": "Choose the three statements that best express the passage's main ideas.",
+        "model": "Tsunami risk depends on water displacement rather than earthquake magnitude alone; depth, rupture and fault motion matter. Monitoring agencies refine their assessments as more evidence arrives, so revision contributes to reliable hazard communication.",
+        "options": [
+          {
+            "t": "The initial Java earthquake estimates were revised as monitoring evidence improved.",
+            "ok": true,
+            "why": "Establishes the case and evolution of the assessment.",
+            "type": "main",
+            "para": 1,
+            "evidence": "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive."
+          },
+          {
+            "t": "Earthquake magnitude alone cannot establish tsunami risk because multiple factors influence displacement.",
+            "ok": true,
+            "why": "Explains the main physical principle.",
+            "type": "main",
+            "para": 4,
+            "evidence": "The geometry of the fault, the extent of rupture and the direction of movement also matter."
+          },
+          {
+            "t": "BMKG classified the event as intraslab.",
+            "ok": false,
+            "why": "Specific classification, not the whole argument.",
+            "type": "detail",
+            "para": 2,
+            "evidence": "BMKG classified the December event as an intraslab earthquake, meaning that deformation occurred inside the descending plate rather than necessarily along its boundary."
+          },
+          {
+            "t": "All offshore earthquakes necessarily trigger tsunamis.",
+            "ok": false,
+            "why": "Shaking does not establish displacement.",
+            "type": "contra",
+            "para": 3,
+            "evidence": "However, seismic shaking alone does not establish that such displacement has occurred."
+          },
+          {
+            "t": "Monitoring tools combine different observations to improve public safety decisions.",
+            "ok": true,
+            "why": "Captures the role of models and observations.",
+            "type": "main",
+            "para": 5,
+            "evidence": "Tsunami models incorporate information about the source and ocean depth, while sea-level instruments can help determine whether a wave has actually formed."
+          },
+          {
+            "t": "The government built a new tsunami barrier that week.",
+            "ok": false,
+            "why": "No barrier project is mentioned.",
+            "type": "not",
+            "para": 0,
+            "evidence": ""
+          }
+        ]
+      },
+      "speak": {
+        "p": "Should authorities issue preliminary hazard alerts before their estimates are fully refined?",
+        "hint": "Consider speed, uncertainty and public safety.",
+        "sec": 60
+      },
+      "write": {
+        "p": "Discuss how hazard warnings can remain trustworthy when scientists revise early estimates.",
+        "steps": [
+          "Describe provisional data",
+          "Explain water displacement",
+          "Evaluate communication trade-offs",
+          "Conclude with responsible updating"
+        ],
+        "minWords": 120
+      },
+      "voice": "af_heart"
+    },
+    {
+      "id": "n20270102-2",
+      "topic": "Science",
+      "title": "The Hidden Structure of Empty Space",
+      "dek": "An excess of unusual particle-collision events offers a clue, not a confirmed discovery.",
+      "sources": [
+        {
+          "name": "ATLAS Collaboration, preprint, November 17, 2026",
+          "url": "https://arxiv.org/abs/2611.22092"
+        },
+        {
+          "name": "University of Bonn report via ScienceDaily, January 1, 2027",
+          "url": "https://sciencedaily.com/releases/2026/12/261215010435.htm"
+        }
+      ],
+      "paras": [
+        "In everyday language, a vacuum is a region containing little or no matter. Modern physics, however, describes even an apparently empty region in terms of quantum fields. A recent analysis by the ATLAS collaboration at CERN investigates whether unusual proton collisions might reveal a particular aspect of those fields. The study was released as a preprint on November 17, 2026, and was discussed in a University of Bonn research report republished on January 1, 2027. Its interpretation remains tentative.",
+        "Protons are not elementary particles. They contain quarks and gluons, whose interactions are described by quantum chromodynamics, or QCD. Gluons are associated with the strong interaction that binds quarks into composite particles. The mathematical description of this interaction permits different configurations of the underlying field, even when no ordinary particles are present. The configurations can differ in topology, a property concerning their overall mathematical structure rather than their precise shape.",
+        "Quantum theory permits transitions that would be forbidden by a purely classical description. Tunnelling is a familiar example: a quantum system can have a nonzero probability of passing through a barrier that classical mechanics would not allow it to cross. In QCD, certain transitions between field configurations are associated with theoretical objects called instantons. Physicists have investigated these ideas for decades, but identifying their experimental signatures is difficult.",
+        "The Large Hadron Collider provides an opportunity to test such predictions. When protons collide at high energy, detectors register the resulting particles. Researchers cannot simply photograph an instanton. Instead, they compare the distributions of particles with predictions. A proposed instanton signature involves many relatively low-energy particles travelling in a nearly uniform range of directions. Such a distribution is called isotropic.",
+        "The challenge is that ordinary strong-interaction processes can produce similar patterns. ATLAS researchers used a neural network to help distinguish expected conventional events from unusual ones using information from charged-particle tracks. They reported more events with the relevant characteristics than anticipated. An excess of this kind is interesting, but it is not sufficient on its own to establish the physical mechanism responsible. Imperfect background modelling or other processes could contribute to the discrepancy.",
+        "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions. Confirmation would provide a way to investigate field topology experimentally. Related theoretical mechanisms may also be relevant to questions about the early universe, including the imbalance between matter and antimatter. However, QCD instantons themselves do not directly explain that imbalance. The distinction between a promising clue and a demonstrated explanation is central to the scientific significance of this work."
+      ],
+      "words": [
+        {
+          "w": "topology",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/təˈpɑːlədʒi/",
+          "syl": [
+            "to",
+            "pol",
+            "o",
+            "gy"
+          ],
+          "def": "structural properties preserved under continuous deformation",
+          "ex": "Topology can distinguish a ring from a sphere.",
+          "forms": [
+            {
+              "w": "topological",
+              "pos": "adj",
+              "ex": "The model describes topological properties."
+            }
+          ]
+        },
+        {
+          "w": "tunnelling",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/ˈtʌnəlɪŋ/",
+          "syl": [
+            "tun",
+            "nel",
+            "ling"
+          ],
+          "def": "quantum passage through a classically forbidden barrier",
+          "ex": "Quantum tunnelling is important in microscopic systems.",
+          "forms": [
+            {
+              "w": "tunnel",
+              "pos": "verb",
+              "ex": "Particles may tunnel through a barrier."
+            }
+          ]
+        },
+        {
+          "w": "isotropic",
+          "level": "Topic term",
+          "pos": "adj",
+          "ipa": "/ˌaɪsoʊˈtrɑːpɪk/",
+          "syl": [
+            "i",
+            "so",
+            "trop",
+            "ic"
+          ],
+          "def": "having similar properties in every direction",
+          "ex": "The material has an isotropic structure.",
+          "forms": [
+            {
+              "w": "isotropy",
+              "pos": "noun",
+              "ex": "Isotropy is a symmetry of the model."
+            }
+          ]
+        },
+        {
+          "w": "discrepancy",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/dɪˈskrepənsi/",
+          "syl": [
+            "dis",
+            "crep",
+            "an",
+            "cy"
+          ],
+          "def": "a difference between observations and expectations",
+          "ex": "A discrepancy emerged between the results.",
+          "forms": [
+            {
+              "w": "discrepant",
+              "pos": "adj",
+              "ex": "The discrepant measurements required investigation."
+            }
+          ]
+        },
+        {
+          "w": "tentative",
+          "level": "Academic",
+          "pos": "adj",
+          "ipa": "/ˈtentətɪv/",
+          "syl": [
+            "ten",
+            "ta",
+            "tive"
+          ],
+          "def": "not yet established or certain",
+          "ex": "The researchers offered a tentative explanation.",
+          "forms": [
+            {
+              "w": "tentatively",
+              "pos": "adv",
+              "ex": "They tentatively accepted the hypothesis."
+            }
+          ]
+        },
+        {
+          "w": "composite",
+          "level": "Topic term",
+          "pos": "adj",
+          "ipa": "/kəmˈpɑːzət/",
+          "syl": [
+            "com",
+            "pos",
+            "ite"
+          ],
+          "def": "made of several parts",
+          "ex": "The engineer developed a composite material.",
+          "forms": [
+            {
+              "w": "composition",
+              "pos": "noun",
+              "ex": "The composition of the material affects its strength."
+            }
+          ]
+        },
+        {
+          "w": "configuration",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/kənˌfɪɡjəˈreɪʃən/",
+          "syl": [
+            "con",
+            "fig",
+            "u",
+            "ra",
+            "tion"
+          ],
+          "def": "an arrangement of components",
+          "ex": "The configuration of the equipment was changed.",
+          "forms": [
+            {
+              "w": "configure",
+              "pos": "verb",
+              "ex": "Technicians configure the instrument before use."
+            }
+          ]
+        },
+        {
+          "w": "mechanism",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/ˈmekənɪzəm/",
+          "syl": [
+            "mech",
+            "a",
+            "nism"
+          ],
+          "def": "the process by which something happens",
+          "ex": "The mechanism remains poorly understood.",
+          "forms": [
+            {
+              "w": "mechanistic",
+              "pos": "adj",
+              "ex": "The team sought a mechanistic explanation."
+            }
+          ]
+        },
+        {
+          "w": "preprint",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/ˈpriːprɪnt/",
+          "syl": [
+            "pre",
+            "print"
+          ],
+          "def": "a research manuscript shared before formal publication",
+          "ex": "The preprint invited discussion from other scientists.",
+          "forms": []
+        }
+      ],
+      "keySentences": [
+        {
+          "para": 1,
+          "text": "Its interpretation remains tentative.",
+          "kind": "Hedging",
+          "note": "The interpretation is preliminary, not a discovery."
+        },
+        {
+          "para": 2,
+          "text": "The configurations can differ in topology, a property concerning their overall mathematical structure rather than their precise shape.",
+          "kind": "Key details",
+          "note": "Defines topology independently of exact shape."
+        },
+        {
+          "para": 3,
+          "text": "In QCD, certain transitions between field configurations are associated with theoretical objects called instantons.",
+          "kind": "Topic sentence",
+          "note": "Connects field transitions with instantons."
+        },
+        {
+          "para": 4,
+          "text": "A proposed instanton signature involves many relatively low-energy particles travelling in a nearly uniform range of directions.",
+          "kind": "Key details",
+          "note": "Describes an indirect proposed signature."
+        },
+        {
+          "para": 5,
+          "text": "An excess of this kind is interesting, but it is not sufficient on its own to establish the physical mechanism responsible.",
+          "kind": "Critical thinking",
+          "note": "Distinguishes a statistical excess from its cause."
+        },
+        {
+          "para": 6,
+          "text": "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions.",
+          "kind": "Author's view",
+          "note": "Specifies how further work could strengthen evidence."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Main idea",
+          "para": 0,
+          "q": "What is the central purpose of the passage?",
+          "opts": [
+            "To explain why protons are elementary",
+            "To describe a tentative test of quantum field structure",
+            "To announce a proven explanation of antimatter",
+            "To show that vacuums contain ordinary air"
+          ],
+          "a": 1,
+          "why": "The article describes a possible signal and the importance of further tests.",
+          "evidence": "",
+          "optWhy": [
+            "Contradicted: paragraph 2 says protons are not elementary.",
+            "Correct. A tentative test of quantum field structure captures both aim and caveat.",
+            "Too extreme: the final paragraph says the imbalance is not explained directly.",
+            "Contradicted: the first paragraph distinguishes quantum fields from ordinary matter."
+          ],
+          "ctx": [
+            {
+              "para": 1,
+              "text": "Its interpretation remains tentative.",
+              "hl": "tentative"
+            },
+            {
+              "para": 5,
+              "text": "An excess of this kind is interesting, but it is not sufficient on its own to establish the physical mechanism responsible.",
+              "hl": "not sufficient on its own"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Identify the overall argument",
+              "x": "Compare the introductory claim with the final qualification."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The article describes a possible signal and the importance of further tests."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. A tentative test of quantum field structure captures both aim and caveat."
+            }
+          ]
+        },
+        {
+          "type": "Rhetorical purpose",
+          "para": 3,
+          "q": "Why does the author introduce tunnelling?",
+          "opts": [
+            "To illustrate a transition allowed by quantum theory",
+            "To describe construction of the collider tunnel",
+            "To prove classical mechanics explains all events",
+            "To explain how detectors are repaired"
+          ],
+          "a": 0,
+          "why": "Tunnelling makes a quantum-allowed but classically forbidden transition concrete.",
+          "evidence": "Tunnelling is a familiar example: a quantum system can have a nonzero probability of passing through a barrier that classical mechanics would not allow it to cross.",
+          "optWhy": [
+            "Correct. The example illustrates what quantum theory permits.",
+            "Literal trap: tunnelling here is a quantum effect, not construction.",
+            "Opposite: classical mechanics would not allow the crossing.",
+            "Not mentioned: no detector repair is discussed."
+          ],
+          "ctx": [
+            {
+              "para": 3,
+              "text": "Tunnelling is a familiar example: a quantum system can have a nonzero probability of passing through a barrier that classical mechanics would not allow it to cross.",
+              "hl": "nonzero probability"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 3, especially \"nonzero probability\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Tunnelling makes a quantum-allowed but classically forbidden transition concrete."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. The example illustrates what quantum theory permits."
+            }
+          ]
+        },
+        {
+          "type": "Vocabulary",
+          "para": 4,
+          "q": "An isotropic particle distribution is one in which particles:",
+          "opts": [
+            "Have identical masses",
+            "Remain inside protons",
+            "Travel exclusively upwards",
+            "Spread relatively evenly in different directions"
+          ],
+          "a": 3,
+          "why": "Isotropic describes relatively uniform distribution across directions.",
+          "evidence": "A proposed instanton signature involves many relatively low-energy particles travelling in a nearly uniform range of directions.",
+          "optWhy": [
+            "Wrong property: the passage describes directions, not masses.",
+            "Contradicted: detectors register particles resulting from collisions.",
+            "Opposite: one direction would not be nearly uniform.",
+            "Correct. Relatively even directions match the proposed signature."
+          ],
+          "ctx": [
+            {
+              "para": 4,
+              "text": "A proposed instanton signature involves many relatively low-energy particles travelling in a nearly uniform range of directions.",
+              "hl": "nearly uniform range of directions"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 4, especially \"nearly uniform range of directions\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Isotropic describes relatively uniform distribution across directions."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Relatively even directions match the proposed signature."
+            }
+          ]
+        },
+        {
+          "type": "Detail",
+          "para": 5,
+          "q": "Why is identifying instantons difficult?",
+          "opts": [
+            "Detectors cannot record charged particles",
+            "Conventional processes may resemble the predicted signal",
+            "Instantons are known to occur only in stars",
+            "Protons cannot collide"
+          ],
+          "a": 1,
+          "why": "Ordinary physical processes can imitate the hypothesised instanton signal.",
+          "evidence": "The challenge is that ordinary strong-interaction processes can produce similar patterns.",
+          "optWhy": [
+            "Contradicted: charged-particle tracks were used in the analysis.",
+            "Correct. Conventional events can resemble the predicted pattern.",
+            "Not mentioned: no restriction to stars is stated.",
+            "Contradicted: the study uses proton collisions."
+          ],
+          "ctx": [
+            {
+              "para": 5,
+              "text": "The challenge is that ordinary strong-interaction processes can produce similar patterns.",
+              "hl": "can produce similar patterns"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 5, especially \"can produce similar patterns\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Ordinary physical processes can imitate the hypothesised instanton signal."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Conventional events can resemble the predicted pattern."
+            }
+          ]
+        },
+        {
+          "type": "Detail",
+          "para": 5,
+          "q": "What role did the neural network play?",
+          "opts": [
+            "It created new quantum fields",
+            "It replaced the accelerator",
+            "It assisted in distinguishing event patterns",
+            "It proved the theoretical mechanism"
+          ],
+          "a": 2,
+          "why": "The network helped classify collision event patterns.",
+          "evidence": "ATLAS researchers used a neural network to help distinguish expected conventional events from unusual ones using information from charged-particle tracks.",
+          "optWhy": [
+            "Unsupported: it analysed events, not created fields.",
+            "Wrong role: it processed detector information, not accelerated protons.",
+            "Correct. Distinguishing conventional from unusual events is the stated role.",
+            "Too strong: the observed excess does not establish the mechanism."
+          ],
+          "ctx": [
+            {
+              "para": 5,
+              "text": "ATLAS researchers used a neural network to help distinguish expected conventional events from unusual ones using information from charged-particle tracks.",
+              "hl": "distinguish expected conventional events from unusual ones"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 5, especially \"distinguish expected conventional events from unusual ones\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The network helped classify collision event patterns."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Distinguishing conventional from unusual events is the stated role."
+            }
+          ]
+        },
+        {
+          "type": "Inference",
+          "para": 6,
+          "q": "Which conclusion is justified?",
+          "opts": [
+            "QCD instantons directly explain the cosmic imbalance",
+            "The study has no scientific value until confirmed",
+            "The evidence motivates further tests without establishing a discovery",
+            "The preprint proves that empty space contains ordinary matter"
+          ],
+          "a": 2,
+          "why": "Further evidence must test the interpretation under alternative assumptions.",
+          "evidence": "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions.",
+          "optWhy": [
+            "Contradicted: the final paragraph denies a direct explanation of the imbalance.",
+            "Too extreme: a promising clue has value despite uncertainty.",
+            "Correct. Independent analyses are needed before confirmation.",
+            "Wrong concept: quantum fields do not establish the presence of ordinary matter."
+          ],
+          "ctx": [
+            {
+              "para": 6,
+              "text": "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions.",
+              "hl": "independent samples"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 6, especially \"independent samples\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Further evidence must test the interpretation under alternative assumptions."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Independent analyses are needed before confirmation."
+            }
+          ]
+        }
+      ],
+      "kps": [
+        {
+          "id": "n20270102-2-k1",
+          "tag": "Fields",
+          "fact": "Even apparently empty space is described by quantum fields.",
+          "q": "What describes apparently empty space?",
+          "opts": [
+            "Quantum fields",
+            "Ordinary air"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-2-k2",
+          "tag": "Instantons",
+          "fact": "Instantons are associated with transitions between field configurations.",
+          "q": "What are instantons linked to?",
+          "opts": [
+            "Ocean waves",
+            "Field transitions"
+          ],
+          "a": 1
+        },
+        {
+          "id": "n20270102-2-k3",
+          "tag": "Signature",
+          "fact": "A proposed signal involves many low-energy particles moving in different directions.",
+          "q": "What kind of pattern is expected?",
+          "opts": [
+            "Nearly isotropic",
+            "Only upward"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-2-k4",
+          "tag": "Background",
+          "fact": "Conventional processes can mimic the predicted signal.",
+          "q": "What complicates interpretation?",
+          "opts": [
+            "Similar background patterns",
+            "No proton collisions"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-2-k5",
+          "tag": "Confirmation",
+          "fact": "Independent analyses are required before claiming discovery.",
+          "q": "What is needed next?",
+          "opts": [
+            "A dramatic headline",
+            "Independent analyses"
+          ],
+          "a": 1
+        }
+      ],
+      "mindmap": {
+        "center": "Quantum vacuum",
+        "question": "How can collision patterns provide clues about empty space?",
+        "branches": [
+          {
+            "title": "Field structure",
+            "paras": "1–2",
+            "blanks": [
+              "quantum fields",
+              "topology"
+            ],
+            "kps": [
+              "n20270102-2-k1"
+            ]
+          },
+          {
+            "title": "Quantum transitions",
+            "paras": "3",
+            "blanks": [
+              "instantons"
+            ],
+            "kps": [
+              "n20270102-2-k2"
+            ]
+          },
+          {
+            "title": "Experimental signal",
+            "paras": "4–5",
+            "blanks": [
+              "isotropic pattern",
+              "similar background"
+            ],
+            "kps": [
+              "n20270102-2-k3",
+              "n20270102-2-k4"
+            ]
+          },
+          {
+            "title": "Evidence limits",
+            "paras": "6",
+            "blanks": [
+              "independent tests"
+            ],
+            "kps": [
+              "n20270102-2-k5"
+            ]
+          }
+        ],
+        "distractors": [
+          "atmospheric pressure",
+          "confirmed antimatter explanation"
+        ]
+      },
+      "summary": {
+        "intro": "Choose the three statements that best express the passage's main ideas.",
+        "model": "Quantum fields can exhibit different configurations, and theoretical instantons may connect them through tunnelling. Although ATLAS found an excess of candidate-like collision events, conventional backgrounds can produce similar patterns, so independent tests are needed before confirming the interpretation.",
+        "options": [
+          {
+            "t": "Quantum theory permits transitions between field configurations that are associated with instantons.",
+            "ok": true,
+            "why": "Explains the theoretical prediction.",
+            "type": "main",
+            "para": 3,
+            "evidence": "In QCD, certain transitions between field configurations are associated with theoretical objects called instantons."
+          },
+          {
+            "t": "ATLAS compared collision patterns to predicted signatures amid similar conventional processes.",
+            "ok": true,
+            "why": "Explains the experimental challenge.",
+            "type": "main",
+            "para": 5,
+            "evidence": "The challenge is that ordinary strong-interaction processes can produce similar patterns."
+          },
+          {
+            "t": "The study appeared as a preprint in November 2026.",
+            "ok": false,
+            "why": "A publication detail rather than the central finding.",
+            "type": "detail",
+            "para": 1,
+            "evidence": "The study was released as a preprint on November 17, 2026, and was discussed in a University of Bonn research report republished on January 1, 2027."
+          },
+          {
+            "t": "The excess proves the mechanism responsible.",
+            "ok": false,
+            "why": "The excess is insufficient by itself.",
+            "type": "contra",
+            "para": 5,
+            "evidence": "An excess of this kind is interesting, but it is not sufficient on its own to establish the physical mechanism responsible."
+          },
+          {
+            "t": "Independent analyses would help distinguish a promising clue from a confirmed explanation.",
+            "ok": true,
+            "why": "Captures the evidence limitation.",
+            "type": "main",
+            "para": 6,
+            "evidence": "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions."
+          },
+          {
+            "t": "A new collider was built specifically to photograph instantons.",
+            "ok": false,
+            "why": "The article describes no new collider project.",
+            "type": "not",
+            "para": 0,
+            "evidence": ""
+          }
+        ]
+      },
+      "speak": {
+        "p": "Should scientists publicise tentative findings before independent confirmation?",
+        "hint": "Consider transparency, public understanding and overstatement.",
+        "sec": 60
+      },
+      "write": {
+        "p": "Explain why an unexpected experimental pattern is not necessarily proof of a proposed mechanism.",
+        "steps": [
+          "Introduce hypothesis",
+          "Describe the signature",
+          "Discuss alternative explanations",
+          "Propose further testing"
+        ],
+        "minWords": 120
+      },
+      "voice": "am_michael"
+    },
+    {
+      "id": "n20270102-3",
+      "topic": "Society",
+      "title": "Greece Draws an Age Boundary for Social Media",
+      "dek": "An age-based social media restriction raises questions about well-being, privacy and evidence.",
+      "sources": [
+        {
+          "name": "Greek government GEN·FREE official guide, Law 5350/2026",
+          "url": "https://genfree.gov.gr/"
+        },
+        {
+          "name": "Kathimerini, January 1, 2027",
+          "url": "https://www.ekathimerini.com/society/1326002/greeces-social-media-ban-for-under-15s-takes-effect/"
+        },
+        {
+          "name": "Kathimerini, December 29, 2026",
+          "url": "https://www.ekathimerini.com/society/1325767/government-unveils-measures-to-enforce-social-media-ban-for-under-15s/"
+        }
+      ],
+      "paras": [
+        "On January 1, 2027, Greece introduced a national restriction on access to certain social media services for children under fifteen. The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents. The implementation is based on birth year: those born in 2012 or earlier qualify for access in 2027, while younger cohorts do not. This administrative rule differs from checking each person's exact birthday.",
+        "The restriction targets services characterised by features such as public content sharing, algorithmically selected feeds and continuous scrolling. Private messaging applications are exempt, although the status of some services that combine messaging and short-form video remains uncertain. Existing accounts are also covered, but their removal is expected to occur in stages rather than simultaneously. The distinction matters because announcing a legal requirement is not the same as completing its technical implementation.",
+        "Supporters argue that adolescents deserve protection from systems designed to retain attention. Recommendation algorithms can make content discovery convenient, yet they can also encourage users to spend longer online than intended. Potential concerns include disrupted sleep, exposure to harmful content and pressure to compare oneself with others. These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.",
+        "Enforcement raises a separate challenge: how can a platform establish a user's age without collecting unnecessary personal information? Greece has offered a digital age-verification tool, but platforms may use other methods. A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity. Nevertheless, accuracy, security and accessibility remain important considerations. A system that wrongly excludes eligible users or admits ineligible ones would undermine confidence in the policy.",
+        "Critics also point to the benefits of online communities. Adolescents may use social platforms to explore creative interests, maintain friendships or find educational resources. A restriction could reduce some risks while also limiting access to these opportunities. Furthermore, young users might migrate to services outside the scope of the law, making the overall effect difficult to predict.",
+        "Evaluating the policy will require more than counting closed accounts. Researchers would need to examine changes in sleep, well-being, online behaviour and access to support, ideally comparing outcomes over time and considering other influences. The Greek experiment therefore raises a broader question: how should societies balance children's protection, privacy and participation in digital life? The law's introduction is a documented event; its effectiveness is a question for future evidence."
+      ],
+      "words": [
+        {
+          "w": "enforcement",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/ɪnˈfɔːrsmənt/",
+          "syl": [
+            "en",
+            "force",
+            "ment"
+          ],
+          "def": "ensuring that rules are obeyed",
+          "ex": "Enforcement requires clear responsibilities.",
+          "forms": [
+            {
+              "w": "enforce",
+              "pos": "verb",
+              "ex": "Officials must enforce the safety rule."
+            }
+          ]
+        },
+        {
+          "w": "cohort",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/ˈkoʊhɔːrt/",
+          "syl": [
+            "co",
+            "hort"
+          ],
+          "def": "a group sharing a characteristic or experience",
+          "ex": "The cohort began secondary school together.",
+          "forms": []
+        },
+        {
+          "w": "causation",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/kɔːˈzeɪʃən/",
+          "syl": [
+            "cau",
+            "sa",
+            "tion"
+          ],
+          "def": "a relationship in which one factor produces an effect",
+          "ex": "Correlation alone cannot demonstrate causation.",
+          "forms": [
+            {
+              "w": "causal",
+              "pos": "adj",
+              "ex": "The causal relationship needs further investigation."
+            }
+          ]
+        },
+        {
+          "w": "verification",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/ˌverɪfɪˈkeɪʃən/",
+          "syl": [
+            "ver",
+            "i",
+            "fi",
+            "ca",
+            "tion"
+          ],
+          "def": "confirming that information is accurate",
+          "ex": "Verification of the data took a week.",
+          "forms": [
+            {
+              "w": "verify",
+              "pos": "verb",
+              "ex": "Please verify the entry against the original."
+            }
+          ]
+        },
+        {
+          "w": "accessibility",
+          "level": "Academic",
+          "pos": "noun",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "syl": [
+            "ac",
+            "ces",
+            "si",
+            "bil",
+            "i",
+            "ty"
+          ],
+          "def": "how readily people with varied needs can use something",
+          "ex": "Accessibility matters when designing websites.",
+          "forms": [
+            {
+              "w": "accessible",
+              "pos": "adj",
+              "ex": "The entrance is accessible to wheelchair users."
+            },
+            {
+              "w": "inaccessible",
+              "pos": "adj",
+              "ex": "The remote archive was inaccessible."
+            }
+          ]
+        },
+        {
+          "w": "exempt",
+          "level": "Academic",
+          "pos": "adj",
+          "ipa": "/ɪɡˈzempt/",
+          "syl": [
+            "ex",
+            "empt"
+          ],
+          "def": "not subject to a rule or obligation",
+          "ex": "Small organisations are exempt from the charge.",
+          "forms": [
+            {
+              "w": "exemption",
+              "pos": "noun",
+              "ex": "The school received an exemption."
+            }
+          ]
+        },
+        {
+          "w": "algorithm",
+          "level": "Topic term",
+          "pos": "noun",
+          "ipa": "/ˈælɡərɪðəm/",
+          "syl": [
+            "al",
+            "go",
+            "rithm"
+          ],
+          "def": "a defined process for solving a problem or selecting information",
+          "ex": "The algorithm sorted books by title.",
+          "forms": [
+            {
+              "w": "algorithmic",
+              "pos": "adj",
+              "ex": "Algorithmic ranking influences search results."
+            }
+          ]
+        },
+        {
+          "w": "undermine",
+          "level": "Academic",
+          "pos": "verb",
+          "ipa": "/ˌʌndərˈmaɪn/",
+          "syl": [
+            "un",
+            "der",
+            "mine"
+          ],
+          "def": "gradually weaken confidence or effectiveness",
+          "ex": "Conflicting announcements may undermine trust.",
+          "forms": []
+        },
+        {
+          "w": "eligible",
+          "level": "Academic",
+          "pos": "adj",
+          "ipa": "/ˈelɪdʒəbəl/",
+          "syl": [
+            "el",
+            "i",
+            "gi",
+            "ble"
+          ],
+          "def": "meeting the necessary conditions",
+          "ex": "Students over a certain age are eligible.",
+          "forms": [
+            {
+              "w": "eligibility",
+              "pos": "noun",
+              "ex": "The form checks eligibility."
+            },
+            {
+              "w": "ineligible",
+              "pos": "adj",
+              "ex": "Late applicants were ineligible."
+            }
+          ]
+        }
+      ],
+      "keySentences": [
+        {
+          "para": 1,
+          "text": "The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents.",
+          "kind": "Key details",
+          "note": "Identifies who bears enforcement responsibility."
+        },
+        {
+          "para": 2,
+          "text": "The distinction matters because announcing a legal requirement is not the same as completing its technical implementation.",
+          "kind": "Critical thinking",
+          "note": "Distinguishes law from implementation."
+        },
+        {
+          "para": 3,
+          "text": "These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.",
+          "kind": "Hedging",
+          "note": "Distinguishes correlation from causation."
+        },
+        {
+          "para": 4,
+          "text": "A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity.",
+          "kind": "Cause → effect",
+          "note": "Illustrates privacy-preserving age confirmation."
+        },
+        {
+          "para": 5,
+          "text": "Furthermore, young users might migrate to services outside the scope of the law, making the overall effect difficult to predict.",
+          "kind": "Interpretation",
+          "note": "Identifies an unintended consequence."
+        },
+        {
+          "para": 6,
+          "text": "Researchers would need to examine changes in sleep, well-being, online behaviour and access to support, ideally comparing outcomes over time and considering other influences.",
+          "kind": "Author's view",
+          "note": "Sets out the evaluation criteria."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Detail",
+          "para": 1,
+          "q": "Who is responsible for enforcing the restriction?",
+          "opts": [
+            "Children alone",
+            "Schools",
+            "Platform operators",
+            "Parents alone"
+          ],
+          "a": 2,
+          "why": "The passage explicitly assigns enforcement to platform operators.",
+          "evidence": "The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents.",
+          "optWhy": [
+            "Contradicted: responsibility is not assigned to children.",
+            "Not mentioned: schools are not designated enforcers.",
+            "Correct. Operators, not families, bear responsibility.",
+            "Contradicted: the passage explicitly excludes parental responsibility for enforcement."
+          ],
+          "ctx": [
+            {
+              "para": 1,
+              "text": "The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents.",
+              "hl": "platform operators rather than on children or their parents"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 1, especially \"platform operators rather than on children or their parents\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The passage explicitly assigns enforcement to platform operators."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Operators, not families, bear responsibility."
+            }
+          ]
+        },
+        {
+          "type": "Rhetorical purpose",
+          "para": 2,
+          "q": "Why does the passage distinguish announcement from implementation?",
+          "opts": [
+            "The law applies only to new accounts",
+            "No technical work is required",
+            "All messaging apps are prohibited",
+            "Existing accounts are expected to be handled in stages"
+          ],
+          "a": 3,
+          "why": "Implementation takes time because existing accounts must be handled in stages.",
+          "evidence": "Existing accounts are also covered, but their removal is expected to occur in stages rather than simultaneously.",
+          "optWhy": [
+            "Contradicted: existing accounts are also covered.",
+            "Contradicted: phased removal requires technical implementation.",
+            "Contradicted: private messaging is exempt.",
+            "Correct. Staged account handling explains why announcement is not completion."
+          ],
+          "ctx": [
+            {
+              "para": 2,
+              "text": "Existing accounts are also covered, but their removal is expected to occur in stages rather than simultaneously.",
+              "hl": "in stages rather than simultaneously"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 2, especially \"in stages rather than simultaneously\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Implementation takes time because existing accounts must be handled in stages."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Staged account handling explains why announcement is not completion."
+            }
+          ]
+        },
+        {
+          "type": "Rhetorical purpose",
+          "para": 3,
+          "q": "Why does the author discuss causation?",
+          "opts": [
+            "To establish that all online activity is harmful",
+            "To deny any possible risk",
+            "To caution against interpreting associations as proof of cause",
+            "To show sleep is irrelevant"
+          ],
+          "a": 2,
+          "why": "The author cautions that an association alone does not prove a cause.",
+          "evidence": "These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.",
+          "optWhy": [
+            "Too extreme: the author avoids blanket harm claims.",
+            "Opposite: possible concerns are explicitly discussed.",
+            "Correct. Associations are not necessarily causal evidence.",
+            "Irrelevant: sleep disruption is one concern, not dismissed."
+          ],
+          "ctx": [
+            {
+              "para": 3,
+              "text": "These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.",
+              "hl": "do not necessarily demonstrate causation"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 3, especially \"do not necessarily demonstrate causation\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The author cautions that an association alone does not prove a cause."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Associations are not necessarily causal evidence."
+            }
+          ]
+        },
+        {
+          "type": "Detail",
+          "para": 4,
+          "q": "What is a potential advantage of privacy-preserving verification?",
+          "opts": [
+            "It can confirm eligibility without revealing full identity",
+            "It makes all accounts anonymous to everyone",
+            "It eliminates the need for security",
+            "It guarantees perfect accuracy"
+          ],
+          "a": 0,
+          "why": "A privacy-preserving tool can confirm age eligibility without exposing identity.",
+          "evidence": "A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity.",
+          "optWhy": [
+            "Correct. Communicating minimum age without a complete identity matches the benefit.",
+            "Too broad: the system would not guarantee total anonymity.",
+            "Contradicted: security remains important.",
+            "Too strong: accuracy is a stated concern, not guaranteed."
+          ],
+          "ctx": [
+            {
+              "para": 4,
+              "text": "A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity.",
+              "hl": "without revealing a complete identity"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 4, especially \"without revealing a complete identity\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "A privacy-preserving tool can confirm age eligibility without exposing identity."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Communicating minimum age without a complete identity matches the benefit."
+            }
+          ]
+        },
+        {
+          "type": "Inference",
+          "para": 5,
+          "q": "What does migration to other services imply?",
+          "opts": [
+            "The law has already failed",
+            "Effects may extend beyond the platforms directly regulated",
+            "Every service is covered",
+            "Young people will stop using the internet"
+          ],
+          "a": 1,
+          "why": "Moving to other services could broaden or alter the impact of the restriction.",
+          "evidence": "Furthermore, young users might migrate to services outside the scope of the law, making the overall effect difficult to predict.",
+          "optWhy": [
+            "Too strong: the author says effects are difficult to predict, not that it has failed.",
+            "Correct. Migration beyond regulated services means effects may extend beyond them.",
+            "Contradicted: the text explicitly refers to services outside the law's scope.",
+            "Too extreme: migration suggests continued internet use."
+          ],
+          "ctx": [
+            {
+              "para": 5,
+              "text": "Furthermore, young users might migrate to services outside the scope of the law, making the overall effect difficult to predict.",
+              "hl": "outside the scope of the law"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Locate the relevant evidence",
+              "x": "Read paragraph 5, especially \"outside the scope of the law\"."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "Moving to other services could broaden or alter the impact of the restriction."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. Migration beyond regulated services means effects may extend beyond them."
+            }
+          ]
+        },
+        {
+          "type": "Author's tone",
+          "para": 0,
+          "q": "What is the overall tone?",
+          "opts": [
+            "Balanced and analytical",
+            "Unconditionally supportive",
+            "Dismissive of all regulation",
+            "Certain that the policy will fail"
+          ],
+          "a": 0,
+          "why": "The author considers potential benefits, risks and evidence needed without endorsing a definite outcome.",
+          "evidence": "",
+          "optWhy": [
+            "Correct. The discussion is balanced because it presents both benefits and risks and calls for evidence.",
+            "Too strong: limitations and unintended consequences are discussed.",
+            "Too negative: possible benefits of regulation are acknowledged.",
+            "Too certain: effect is described as difficult to predict."
+          ],
+          "ctx": [
+            {
+              "para": 3,
+              "text": "These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.",
+              "hl": "do not necessarily demonstrate causation"
+            },
+            {
+              "para": 5,
+              "text": "A restriction could reduce some risks while also limiting access to these opportunities.",
+              "hl": "also limiting access"
+            },
+            {
+              "para": 6,
+              "text": "The law's introduction is a documented event; its effectiveness is a question for future evidence.",
+              "hl": "future evidence"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Identify the overall argument",
+              "x": "Compare the introductory claim with the final qualification."
+            },
+            {
+              "t": "Connect evidence and question",
+              "x": "The author considers potential benefits, risks and evidence needed without endorsing a definite outcome."
+            },
+            {
+              "t": "Eliminate competing options",
+              "x": "Correct. The discussion is balanced because it presents both benefits and risks and calls for evidence."
+            }
+          ]
+        }
+      ],
+      "kps": [
+        {
+          "id": "n20270102-3-k1",
+          "tag": "Responsibility",
+          "fact": "Platforms are responsible for enforcing the restriction.",
+          "q": "Who is responsible?",
+          "opts": [
+            "Platform operators",
+            "Children alone"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-3-k2",
+          "tag": "Implementation",
+          "fact": "Existing accounts are expected to be handled in stages.",
+          "q": "What does staged removal imply?",
+          "opts": [
+            "The law is limited to new accounts",
+            "Enforcement takes time"
+          ],
+          "a": 1
+        },
+        {
+          "id": "n20270102-3-k3",
+          "tag": "Evidence",
+          "fact": "Association with online activity does not establish causation.",
+          "q": "What cannot association alone prove?",
+          "opts": [
+            "Causation",
+            "A correlation"
+          ],
+          "a": 0
+        },
+        {
+          "id": "n20270102-3-k4",
+          "tag": "Privacy",
+          "fact": "Age verification could confirm eligibility without revealing full identity.",
+          "q": "Which is an important safeguard?",
+          "opts": [
+            "Collect all personal data",
+            "Limit unnecessary information"
+          ],
+          "a": 1
+        },
+        {
+          "id": "n20270102-3-k5",
+          "tag": "Evaluation",
+          "fact": "Long-term effects require measures beyond account closures.",
+          "q": "What should evaluation include?",
+          "opts": [
+            "Well-being and behaviour",
+            "Only account totals"
+          ],
+          "a": 0
+        }
+      ],
+      "mindmap": {
+        "center": "Social media age limits",
+        "question": "What does responsible evaluation of an age limit require?",
+        "branches": [
+          {
+            "title": "Policy rules",
+            "paras": "1–2",
+            "blanks": [
+              "platform enforcement",
+              "staged implementation"
+            ],
+            "kps": [
+              "n20270102-3-k1",
+              "n20270102-3-k2"
+            ]
+          },
+          {
+            "title": "Potential risks",
+            "paras": "3",
+            "blanks": [
+              "attention and well-being"
+            ],
+            "kps": [
+              "n20270102-3-k3"
+            ]
+          },
+          {
+            "title": "Privacy safeguards",
+            "paras": "4",
+            "blanks": [
+              "limited identity disclosure"
+            ],
+            "kps": [
+              "n20270102-3-k4"
+            ]
+          },
+          {
+            "title": "Long-term effects",
+            "paras": "5–6",
+            "blanks": [
+              "broader outcome measures"
+            ],
+            "kps": [
+              "n20270102-3-k5"
+            ]
+          }
+        ],
+        "distractors": [
+          "school examination scores only",
+          "all messaging apps banned"
+        ]
+      },
+      "summary": {
+        "intro": "Choose the three statements that best express the passage's main ideas.",
+        "model": "Greece's age-based restriction places enforcement on platforms while raising questions about technical implementation and privacy. Although regulating attention-retaining services may reduce some risks, effects on well-being, opportunities and online behaviour must be assessed rather than inferred from closed accounts.",
+        "options": [
+          {
+            "t": "The restriction assigns enforcement to platform operators and phases in implementation.",
+            "ok": true,
+            "why": "Identifies the core policy.",
+            "type": "main",
+            "para": 1,
+            "evidence": "The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents."
+          },
+          {
+            "t": "Birth year rather than exact birthday determines eligibility.",
+            "ok": false,
+            "why": "An administrative detail.",
+            "type": "detail",
+            "para": 1,
+            "evidence": "The implementation is based on birth year: those born in 2012 or earlier qualify for access in 2027, while younger cohorts do not."
+          },
+          {
+            "t": "Age verification must balance eligibility, accuracy and privacy.",
+            "ok": true,
+            "why": "Captures a key implementation challenge.",
+            "type": "main",
+            "para": 4,
+            "evidence": "A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity."
+          },
+          {
+            "t": "All private messaging services are prohibited.",
+            "ok": false,
+            "why": "Private messaging is exempt.",
+            "type": "contra",
+            "para": 2,
+            "evidence": "Private messaging applications are exempt, although the status of some services that combine messaging and short-form video remains uncertain."
+          },
+          {
+            "t": "Long-term effects require evaluating well-being and behaviour, including possible unintended consequences.",
+            "ok": true,
+            "why": "Captures the evidence standard.",
+            "type": "main",
+            "para": 6,
+            "evidence": "Researchers would need to examine changes in sleep, well-being, online behaviour and access to support, ideally comparing outcomes over time and considering other influences."
+          },
+          {
+            "t": "Greece introduced a nationwide school examination in digital literacy.",
+            "ok": false,
+            "why": "No such examination is mentioned.",
+            "type": "not",
+            "para": 0,
+            "evidence": ""
+          }
+        ]
+      },
+      "speak": {
+        "p": "Should social media platforms or parents bear primary responsibility for protecting younger users?",
+        "hint": "Consider safety, privacy and individual freedom.",
+        "sec": 60
+      },
+      "write": {
+        "p": "Discuss whether a social media age limit is likely to improve adolescents' well-being.",
+        "steps": [
+          "Describe the rule",
+          "Explain a possible benefit",
+          "Consider a limitation or substitution effect",
+          "Identify evidence needed"
+        ],
+        "minWords": 120
+      },
+      "voice": "af_bella"
+    }
+  ],
+  "uoe": {
+    "title": "Use of English · CAE & TOEFL",
+    "intro": "Apply today's vocabulary and language patterns across all three stories.",
+    "parts": [
+      {
+        "part": 3,
+        "type": "wf",
+        "title": "Word families",
+        "topic": "Today's key words",
+        "task": "Change the word in capitals to complete each gap.",
+        "text": "In the first minutes after an earthquake, a {1} estimate may not be possible. Tsunami danger depends on the {2} of water rather than shaking alone. A revised warning is an {3} based on improved observations. In particle physics, an unexpected pattern must similarly be interpreted {4}. Quantum fields may occupy different {5}, and the proposed signal involves {6} in the distribution of particles. Meanwhile, Greece faces the practical challenge of age {7} on social media. Users who do not satisfy the age requirement are {8} for access. An effective system must consider accuracy, privacy and {9} rather than account closures alone.",
+        "items": [
+          {
+            "n": 1,
+            "stem": "PRECISION",
+            "ans": [
+              "precise"
+            ],
+            "family": "precise (adj) · precisely (adv) · precision (noun)",
+            "focus": "Adjective before estimate",
+            "why": "Word family: precise (adj) · precisely (adv) · precision (noun). The adjective modifies the noun estimate."
+          },
+          {
+            "n": 2,
+            "stem": "DISPLACE",
+            "ans": [
+              "displacement"
+            ],
+            "family": "displace (verb) · displacement (noun)",
+            "focus": "Verb → noun",
+            "why": "Word family: displace (verb) · displacement (noun). The noun refers to movement of water."
+          },
+          {
+            "n": 3,
+            "stem": "INFER",
+            "ans": [
+              "inference"
+            ],
+            "family": "infer (verb) · inference (noun)",
+            "focus": "Verb → noun",
+            "why": "Word family: infer (verb) · inference (noun). An is followed by a singular countable noun."
+          },
+          {
+            "n": 4,
+            "stem": "TENTATIVE",
+            "ans": [
+              "tentatively"
+            ],
+            "family": "tentative (adj) · tentatively (adv)",
+            "focus": "Adjective → adverb",
+            "why": "Word family: tentative (adj) · tentatively (adv). The adverb modifies interpreted."
+          },
+          {
+            "n": 5,
+            "stem": "CONFIGURE",
+            "ans": [
+              "configurations"
+            ],
+            "family": "configure (verb) · configuration (noun)",
+            "focus": "Verb → plural noun",
+            "why": "Word family: configure (verb) · configuration (noun). Different modifies plural configurations."
+          },
+          {
+            "n": 6,
+            "stem": "ISOTROPIC",
+            "ans": [
+              "isotropy"
+            ],
+            "family": "isotropic (adj) · isotropy (noun)",
+            "focus": "Adjective → noun",
+            "why": "Word family: isotropic (adj) · isotropy (noun). The noun names the property of uniformity."
+          },
+          {
+            "n": 7,
+            "stem": "VERIFY",
+            "ans": [
+              "verification"
+            ],
+            "family": "verify (verb) · verification (noun)",
+            "focus": "Verb → noun",
+            "why": "Word family: verify (verb) · verification (noun). Age verification is the process of checking eligibility."
+          },
+          {
+            "n": 8,
+            "stem": "ELIGIBLE",
+            "ans": [
+              "ineligible"
+            ],
+            "family": "eligible (adj) · eligibility (noun) · ineligible (adj)",
+            "focus": "Negative prefix",
+            "why": "Word family: eligible (adj) · eligibility (noun) · ineligible (adj). People without the required age are ineligible."
+          },
+          {
+            "n": 9,
+            "stem": "ACCESS",
+            "ans": [
+              "accessibility"
+            ],
+            "family": "access (noun/verb) · accessible (adj) · accessibility (noun)",
+            "focus": "Noun → abstract noun",
+            "why": "Word family: access (noun/verb) · accessible (adj) · accessibility (noun). The noun is parallel to accuracy and privacy."
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "type": "kwt",
+        "title": "Key word transformation",
+        "topic": "All three stories",
+        "task": "Complete the second sentence with two to six words including the key word, without changing its meaning.",
+        "items": [
+          {
+            "n": 10,
+            "s1": "The initial estimates were definitely not final.",
+            "key": "FAR",
+            "pre": "The initial estimates were",
+            "post": "being final.",
+            "ans": [
+              "far from",
+              "still far from",
+              "very far from"
+            ],
+            "focus": "Far from + -ing",
+            "why": "Far from being final emphasizes the provisional nature of the estimates."
+          },
+          {
+            "n": 11,
+            "s1": "A tsunami cannot be predicted using depth alone.",
+            "key": "ENOUGH",
+            "pre": "Depth alone is",
+            "post": "predict a tsunami.",
+            "ans": [
+              "not enough to",
+              "never enough to",
+              "not nearly enough to"
+            ],
+            "focus": "Enough + infinitive",
+            "why": "Not enough to conveys insufficiency."
+          },
+          {
+            "n": 12,
+            "s1": "The observation does not prove that instantons caused the excess.",
+            "key": "MEAN",
+            "pre": "The observation does",
+            "post": "instantons caused the excess.",
+            "ans": [
+              "not mean that",
+              "not necessarily mean that",
+              "not automatically mean that"
+            ],
+            "focus": "Meaning and inference",
+            "why": "A signal need not establish its cause."
+          },
+          {
+            "n": 13,
+            "s1": "Independent teams must examine the pattern again.",
+            "key": "NEEDS",
+            "pre": "The pattern",
+            "post": "by independent teams.",
+            "ans": [
+              "needs to be examined again",
+              "needs to be re-examined",
+              "needs examining again"
+            ],
+            "focus": "Passive transformation",
+            "why": "Needs + passive infinitive or -ing expresses a necessary action."
+          },
+          {
+            "n": 14,
+            "s1": "Platforms have responsibility for implementing the restriction.",
+            "key": "RESPONSIBLE",
+            "pre": "Platforms",
+            "post": "the restriction.",
+            "ans": [
+              "are responsible for implementing",
+              "are responsible for enforcing",
+              "are responsible for applying"
+            ],
+            "focus": "Adjective + preposition",
+            "why": "Responsible for takes a noun or gerund."
+          },
+          {
+            "n": 15,
+            "s1": "Account closures alone cannot evaluate the policy effectively.",
+            "key": "RELY",
+            "pre": "We cannot",
+            "post": "account closures alone to evaluate the policy effectively.",
+            "ans": [
+              "rely on",
+              "solely rely on",
+              "just rely on"
+            ],
+            "focus": "Verb + preposition",
+            "why": "Rely on introduces the basis for a decision."
+          }
+        ]
+      },
+      {
+        "part": 6,
+        "type": "mc",
+        "title": "Vocabulary in context",
+        "topic": "All three stories",
+        "task": "Choose the meaning closest to each capitalised word as used in its context.",
+        "text": "Earthquake alerts are often PROVISIONAL {16} because monitoring agencies must act before all measurements are available. Analysts INFER {17} the source characteristics from observed waves. Similarly, ATLAS searched for an ISOTROPIC {18} distribution of particles, but a DISCREPANCY {19} between observations and expectations is not definitive evidence of a particular cause. Greece's social media rule also raises practical questions: private messaging services are generally EXEMPT {20}, and unreliable age checks could UNDERMINE {21} confidence in the policy. Across these stories, careful measurement and interpretation are essential.",
+        "items": [
+          {
+            "n": 16,
+            "opts": [
+              "temporary and revisable",
+              "permanently fixed",
+              "physically hidden",
+              "unrelated to evidence"
+            ],
+            "a": 0,
+            "focus": "Meaning in context",
+            "why": "Provisional means subject to revision."
+          },
+          {
+            "n": 17,
+            "opts": [
+              "rise abruptly",
+              "remain unchanged",
+              "help establish from evidence",
+              "record directly"
+            ],
+            "a": 2,
+            "focus": "Meaning in context",
+            "why": "Infer means draw a conclusion indirectly."
+          },
+          {
+            "n": 18,
+            "opts": [
+              "identical amount",
+              "relatively even in every direction",
+              "confined to one point",
+              "moving at maximum speed"
+            ],
+            "a": 1,
+            "focus": "Meaning in context",
+            "why": "Isotropic refers to directional uniformity."
+          },
+          {
+            "n": 19,
+            "opts": [
+              "a cause",
+              "a prediction",
+              "a law",
+              "a difference between expected and observed results"
+            ],
+            "a": 3,
+            "focus": "Meaning in context",
+            "why": "Discrepancy means a mismatch."
+          },
+          {
+            "n": 20,
+            "opts": [
+              "not subject to a rule",
+              "included in every rule",
+              "able to enforce a rule",
+              "responsible for its creation"
+            ],
+            "a": 0,
+            "focus": "Meaning in context",
+            "why": "Exempt means not required to comply with this rule."
+          },
+          {
+            "n": 21,
+            "opts": [
+              "strengthen",
+              "gradually weaken",
+              "measure precisely",
+              "distribute evenly"
+            ],
+            "a": 1,
+            "focus": "Meaning in context",
+            "why": "Undermine means weaken effectiveness or confidence."
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "On December 31, 2026, an earthquake struck beneath the Indian Ocean south of Java, Indonesia. The country's meteorological and geophysical agency, BMKG, initially reported a magnitude of 6.8 and a depth of 10 kilometres. A subsequent analysis revised these estimates to magnitude 6.4 and a depth of 71 kilometres. Although the event occurred offshore, the agency's updated tsunami modelling indicated no tsunami threat. The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.": "audio/2027-01-02/a1-p1.mp3",
+    "Java lies near a convergent plate boundary, where the oceanic plate descends beneath another tectonic plate. This process, known as subduction, generates enormous stresses. Earthquakes can occur along the interface between plates or within the descending plate itself. BMKG classified the December event as an intraslab earthquake, meaning that deformation occurred inside the descending plate rather than necessarily along its boundary.": "audio/2027-01-02/a1-p2.mp3",
+    "A tsunami requires the displacement of a substantial volume of water. When a shallow earthquake abruptly raises or lowers a large area of seabed, the overlying water is disturbed. Gravity then drives waves away from the source. In deep water, these waves can travel rapidly while remaining relatively low; as they approach shallower coastal waters, their speed decreases and their height may increase. However, seismic shaking alone does not establish that such displacement has occurred.": "audio/2027-01-02/a1-p3.mp3",
+    "Depth is therefore relevant, but it is not an absolute predictor. A deeper earthquake generally has less direct influence on the seabed than a comparable shallow rupture. The geometry of the fault, the extent of rupture and the direction of movement also matter. Even a relatively modest earthquake can sometimes trigger a submarine landslide that displaces water. Conversely, a powerful earthquake dominated by horizontal movement may produce comparatively little vertical displacement.": "audio/2027-01-02/a1-p4.mp3",
+    "Monitoring agencies must balance speed against precision. Seismic instruments record waves from which analysts infer the location, depth and magnitude of an earthquake. As more observations become available, estimates can be refined. Tsunami models incorporate information about the source and ocean depth, while sea-level instruments can help determine whether a wave has actually formed. The initial regional bulletin treated the event as potentially capable of generating a tsunami; the updated national assessment indicated no threat.": "audio/2027-01-02/a1-p5.mp3",
+    "The Java event demonstrates why responsible hazard communication should distinguish a preliminary alert from a revised assessment. Scientific uncertainty does not mean that monitoring is ineffective. Rather, updating a conclusion when better evidence arrives is a fundamental part of reliable public safety decisions.": "audio/2027-01-02/a1-p6.mp3",
+    "provisional": "audio/2027-01-02/a1-w-provisional.mp3",
+    "The council issued a provisional timetable.": "audio/2027-01-02/a1-ex-provisional.mp3",
+    "subduction": "audio/2027-01-02/a1-w-subduction.mp3",
+    "Subduction can generate volcanic activity.": "audio/2027-01-02/a1-ex-subduction.mp3",
+    "displacement": "audio/2027-01-02/a1-w-displacement.mp3",
+    "The displacement of water made the buoy rise.": "audio/2027-01-02/a1-ex-displacement.mp3",
+    "rupture": "audio/2027-01-02/a1-w-rupture.mp3",
+    "The rupture occurred deep underground.": "audio/2027-01-02/a1-ex-rupture.mp3",
+    "infer": "audio/2027-01-02/a1-w-infer.mp3",
+    "We can infer the season from the photograph.": "audio/2027-01-02/a1-ex-infer.mp3",
+    "definitive": "audio/2027-01-02/a1-w-definitive.mp3",
+    "The test did not provide a definitive answer.": "audio/2027-01-02/a1-ex-definitive.mp3",
+    "convergent": "audio/2027-01-02/a1-w-convergent.mp3",
+    "A convergent boundary may form mountains.": "audio/2027-01-02/a1-ex-convergent.mp3",
+    "precision": "audio/2027-01-02/a1-w-precision.mp3",
+    "The instrument measures distance with precision.": "audio/2027-01-02/a1-ex-precision.mp3",
+    "seismic": "audio/2027-01-02/a1-w-seismic.mp3",
+    "Seismic sensors detected the vibration.": "audio/2027-01-02/a1-ex-seismic.mp3",
+    "The revision illustrates an important feature of disaster monitoring: early estimates are provisional rather than definitive.": "audio/2027-01-02/a1-ks1.mp3",
+    "BMKG classified the December event as an intraslab earthquake, meaning that deformation occurred inside the descending plate rather than necessarily along its boundary.": "audio/2027-01-02/a1-ks2.mp3",
+    "However, seismic shaking alone does not establish that such displacement has occurred.": "audio/2027-01-02/a1-ks3.mp3",
+    "The geometry of the fault, the extent of rupture and the direction of movement also matter.": "audio/2027-01-02/a1-ks4.mp3",
+    "Monitoring agencies must balance speed against precision.": "audio/2027-01-02/a1-ks5.mp3",
+    "Rather, updating a conclusion when better evidence arrives is a fundamental part of reliable public safety decisions.": "audio/2027-01-02/a1-ks6.mp3",
+    "In everyday language, a vacuum is a region containing little or no matter. Modern physics, however, describes even an apparently empty region in terms of quantum fields. A recent analysis by the ATLAS collaboration at CERN investigates whether unusual proton collisions might reveal a particular aspect of those fields. The study was released as a preprint on November 17, 2026, and was discussed in a University of Bonn research report republished on January 1, 2027. Its interpretation remains tentative.": "audio/2027-01-02/a2-p1.mp3",
+    "Protons are not elementary particles. They contain quarks and gluons, whose interactions are described by quantum chromodynamics, or QCD. Gluons are associated with the strong interaction that binds quarks into composite particles. The mathematical description of this interaction permits different configurations of the underlying field, even when no ordinary particles are present. The configurations can differ in topology, a property concerning their overall mathematical structure rather than their precise shape.": "audio/2027-01-02/a2-p2.mp3",
+    "Quantum theory permits transitions that would be forbidden by a purely classical description. Tunnelling is a familiar example: a quantum system can have a nonzero probability of passing through a barrier that classical mechanics would not allow it to cross. In QCD, certain transitions between field configurations are associated with theoretical objects called instantons. Physicists have investigated these ideas for decades, but identifying their experimental signatures is difficult.": "audio/2027-01-02/a2-p3.mp3",
+    "The Large Hadron Collider provides an opportunity to test such predictions. When protons collide at high energy, detectors register the resulting particles. Researchers cannot simply photograph an instanton. Instead, they compare the distributions of particles with predictions. A proposed instanton signature involves many relatively low-energy particles travelling in a nearly uniform range of directions. Such a distribution is called isotropic.": "audio/2027-01-02/a2-p4.mp3",
+    "The challenge is that ordinary strong-interaction processes can produce similar patterns. ATLAS researchers used a neural network to help distinguish expected conventional events from unusual ones using information from charged-particle tracks. They reported more events with the relevant characteristics than anticipated. An excess of this kind is interesting, but it is not sufficient on its own to establish the physical mechanism responsible. Imperfect background modelling or other processes could contribute to the discrepancy.": "audio/2027-01-02/a2-p5.mp3",
+    "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions. Confirmation would provide a way to investigate field topology experimentally. Related theoretical mechanisms may also be relevant to questions about the early universe, including the imbalance between matter and antimatter. However, QCD instantons themselves do not directly explain that imbalance. The distinction between a promising clue and a demonstrated explanation is central to the scientific significance of this work.": "audio/2027-01-02/a2-p6.mp3",
+    "topology": "audio/2027-01-02/a2-w-topology.mp3",
+    "Topology can distinguish a ring from a sphere.": "audio/2027-01-02/a2-ex-topology.mp3",
+    "tunnelling": "audio/2027-01-02/a2-w-tunnelling.mp3",
+    "Quantum tunnelling is important in microscopic systems.": "audio/2027-01-02/a2-ex-tunnelling.mp3",
+    "isotropic": "audio/2027-01-02/a2-w-isotropic.mp3",
+    "The material has an isotropic structure.": "audio/2027-01-02/a2-ex-isotropic.mp3",
+    "discrepancy": "audio/2027-01-02/a2-w-discrepancy.mp3",
+    "A discrepancy emerged between the results.": "audio/2027-01-02/a2-ex-discrepancy.mp3",
+    "tentative": "audio/2027-01-02/a2-w-tentative.mp3",
+    "The researchers offered a tentative explanation.": "audio/2027-01-02/a2-ex-tentative.mp3",
+    "composite": "audio/2027-01-02/a2-w-composite.mp3",
+    "The engineer developed a composite material.": "audio/2027-01-02/a2-ex-composite.mp3",
+    "configuration": "audio/2027-01-02/a2-w-configuration.mp3",
+    "The configuration of the equipment was changed.": "audio/2027-01-02/a2-ex-configuration.mp3",
+    "mechanism": "audio/2027-01-02/a2-w-mechanism.mp3",
+    "The mechanism remains poorly understood.": "audio/2027-01-02/a2-ex-mechanism.mp3",
+    "preprint": "audio/2027-01-02/a2-w-preprint.mp3",
+    "The preprint invited discussion from other scientists.": "audio/2027-01-02/a2-ex-preprint.mp3",
+    "Its interpretation remains tentative.": "audio/2027-01-02/a2-ks1.mp3",
+    "The configurations can differ in topology, a property concerning their overall mathematical structure rather than their precise shape.": "audio/2027-01-02/a2-ks2.mp3",
+    "In QCD, certain transitions between field configurations are associated with theoretical objects called instantons.": "audio/2027-01-02/a2-ks3.mp3",
+    "A proposed instanton signature involves many relatively low-energy particles travelling in a nearly uniform range of directions.": "audio/2027-01-02/a2-ks4.mp3",
+    "An excess of this kind is interesting, but it is not sufficient on its own to establish the physical mechanism responsible.": "audio/2027-01-02/a2-ks5.mp3",
+    "Further investigations must examine whether the pattern persists in independent samples and under alternative analytical assumptions.": "audio/2027-01-02/a2-ks6.mp3",
+    "On January 1, 2027, Greece introduced a national restriction on access to certain social media services for children under fifteen. The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents. The implementation is based on birth year: those born in 2012 or earlier qualify for access in 2027, while younger cohorts do not. This administrative rule differs from checking each person's exact birthday.": "audio/2027-01-02/a3-p1.mp3",
+    "The restriction targets services characterised by features such as public content sharing, algorithmically selected feeds and continuous scrolling. Private messaging applications are exempt, although the status of some services that combine messaging and short-form video remains uncertain. Existing accounts are also covered, but their removal is expected to occur in stages rather than simultaneously. The distinction matters because announcing a legal requirement is not the same as completing its technical implementation.": "audio/2027-01-02/a3-p2.mp3",
+    "Supporters argue that adolescents deserve protection from systems designed to retain attention. Recommendation algorithms can make content discovery convenient, yet they can also encourage users to spend longer online than intended. Potential concerns include disrupted sleep, exposure to harmful content and pressure to compare oneself with others. These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.": "audio/2027-01-02/a3-p3.mp3",
+    "Enforcement raises a separate challenge: how can a platform establish a user's age without collecting unnecessary personal information? Greece has offered a digital age-verification tool, but platforms may use other methods. A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity. Nevertheless, accuracy, security and accessibility remain important considerations. A system that wrongly excludes eligible users or admits ineligible ones would undermine confidence in the policy.": "audio/2027-01-02/a3-p4.mp3",
+    "Critics also point to the benefits of online communities. Adolescents may use social platforms to explore creative interests, maintain friendships or find educational resources. A restriction could reduce some risks while also limiting access to these opportunities. Furthermore, young users might migrate to services outside the scope of the law, making the overall effect difficult to predict.": "audio/2027-01-02/a3-p5.mp3",
+    "Evaluating the policy will require more than counting closed accounts. Researchers would need to examine changes in sleep, well-being, online behaviour and access to support, ideally comparing outcomes over time and considering other influences. The Greek experiment therefore raises a broader question: how should societies balance children's protection, privacy and participation in digital life? The law's introduction is a documented event; its effectiveness is a question for future evidence.": "audio/2027-01-02/a3-p6.mp3",
+    "enforcement": "audio/2027-01-02/a3-w-enforcement.mp3",
+    "Enforcement requires clear responsibilities.": "audio/2027-01-02/a3-ex-enforcement.mp3",
+    "cohort": "audio/2027-01-02/a3-w-cohort.mp3",
+    "The cohort began secondary school together.": "audio/2027-01-02/a3-ex-cohort.mp3",
+    "causation": "audio/2027-01-02/a3-w-causation.mp3",
+    "Correlation alone cannot demonstrate causation.": "audio/2027-01-02/a3-ex-causation.mp3",
+    "verification": "audio/2027-01-02/a3-w-verification.mp3",
+    "Verification of the data took a week.": "audio/2027-01-02/a3-ex-verification.mp3",
+    "accessibility": "audio/2027-01-02/a3-w-accessibility.mp3",
+    "Accessibility matters when designing websites.": "audio/2027-01-02/a3-ex-accessibility.mp3",
+    "exempt": "audio/2027-01-02/a3-w-exempt.mp3",
+    "Small organisations are exempt from the charge.": "audio/2027-01-02/a3-ex-exempt.mp3",
+    "algorithm": "audio/2027-01-02/a3-w-algorithm.mp3",
+    "The algorithm sorted books by title.": "audio/2027-01-02/a3-ex-algorithm.mp3",
+    "undermine": "audio/2027-01-02/a3-w-undermine.mp3",
+    "Conflicting announcements may undermine trust.": "audio/2027-01-02/a3-ex-undermine.mp3",
+    "eligible": "audio/2027-01-02/a3-w-eligible.mp3",
+    "Students over a certain age are eligible.": "audio/2027-01-02/a3-ex-eligible.mp3",
+    "The policy, described by Greek news outlet Kathimerini on December 29 and January 1, places responsibility for enforcement on platform operators rather than on children or their parents.": "audio/2027-01-02/a3-ks1.mp3",
+    "The distinction matters because announcing a legal requirement is not the same as completing its technical implementation.": "audio/2027-01-02/a3-ks2.mp3",
+    "These concerns are not experienced equally by every young person, and associations between online activity and well-being do not necessarily demonstrate causation.": "audio/2027-01-02/a3-ks3.mp3",
+    "A privacy-preserving system could communicate that a user meets a minimum age requirement without revealing a complete identity.": "audio/2027-01-02/a3-ks4.mp3",
+    "Furthermore, young users might migrate to services outside the scope of the law, making the overall effect difficult to predict.": "audio/2027-01-02/a3-ks5.mp3",
+    "Researchers would need to examine changes in sleep, well-being, online behaviour and access to support, ideally comparing outcomes over time and considering other influences.": "audio/2027-01-02/a3-ks6.mp3"
+  }
+}
